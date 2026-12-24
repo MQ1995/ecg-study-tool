@@ -5,40 +5,31 @@ Muoversi nella scena
 Ruotare
 trascina; un dito sul telefono
 Spostare
-due dita sul touchpad o sul telefono; con il mouse trascina con il tasto destro, con quello centrale o tenendo premuto Maiusc. Oppure scegli «Trascina per spostare» fra i comandi a destra
+trascina con il tasto destro o con due dita; tasti W A S D
 Avvicinare
-pizzica con due dita o usa la rotella: ci si avvicina al punto indicato. Se la rotella sposta la scena, tieni premuto Ctrl
+pizzica con due dita o usa la rotella
 Centrare
 doppio clic sul punto che ti interessa
-Tornare
-«Ricentra», fra i comandi a destra
 Tastiera
 Spazio
 avvia o mette in pausa
 avanti e indietro nel battito
-ruota la scena; Alt + frecce in ogni direzione
-sposta la scena; anche Maiusc + frecce
-Esc
-chiude i menu
 Pannelli
-I pannelli chiusi sono linguette ai bordi della scena, in basso sul telefono: clicca o trascina per aprirli, clicca sul titolo per richiuderli. Trascina le maniglie per cambiarne la misura; doppio clic su una maniglia per tornare a quella iniziale.
 Come funziona e dove semplifica
 Le onde non sono disegnate. Il cuore è diviso in circa 17.000 cellette: l’impulso le attiva una dopo l’altra e la pagina calcola la tensione che arriva a ogni elettrodo, tenendo conto di polmoni, sangue e distanza.
 Il segmento azzurro è la proiezione del vettore sull’asse della derivazione: è l’idea da tenere a mente. Il tracciato reale dipende anche dalla distanza fra muscolo ed elettrodo. Con «Sola proiezione» vedi la differenza.
 Anatomia, tempi e velocità sono quelli di un adulto sano generico a 70 battiti al minuto, regolati perché l’ECG risulti normale. Non rappresentano una persona reale.
 Il calcolo elettrico usa un cuore fermo: il movimento è aggiunto alla parte visiva. Fibre, trabecole, muscoli papillari, corde tendinee, grasso e coronarie sono disegnati ma non entrano nel calcolo. L’onda U non c’è.
-D1, D2 e D3 non sono tre elettrodi: sono tre differenze fra gli stessi elettrodi. Gli arti conducono quasi come fili, quindi al polso si legge circa ciò che c’è alla spalla: il calcolo prende il segnale alla radice dell’arto. L’elettrodo nero della gamba destra è la terra e non entra nel tracciato. I colori sono quelli europei (IEC).
+D1, D2 e D3 non sono tre elettrodi: sono tre differenze fra gli stessi elettrodi. L’elettrodo nero della gamba destra è la terra e non entra nel tracciato. I colori sono quelli europei (IEC).
 <b>Lo spaccato.</b> L’aorta ascendente è aperta a finestra per mostrare la valvola aortica: tre cuspidi a tasca, di cui il taglio toglie la parte davanti. L’arteria polmonare, che passa davanti, qui è tolta: si vede in «Intero».
-<b>Le valvole dall’alto.</b> «Valvole» toglie atri e grasso e taglia aorta e polmonare appena sopra le valvole: davanti è in alto, la sinistra del cuore è a sinistra. In chiaro lo scheletro fibroso: gli anelli di mitrale e tricuspide, i due trigoni alle estremità della continuità fra aorta e mitrale, il setto membranoso verso la tricuspide. L’aortica sta più in alto della mitrale e inclinata: i due piani si aprono a circa 130°, e la lamina chiara che li unisce sale dall’una all’altra. Sembra sporgere perché qui manca l’atrio sinistro, che le sta appoggiato dietro. Posizione e inclinazione degli anelli seguono la TAC; lamina, trigoni e setto membranoso sono modellati. Qui asse, vettore e sistema di conduzione sono nascosti.
-<b>Forma da TAC.</b> Pareti, cavità, anelli valvolari, aorta ascendente, primo tratto del tronco polmonare e imbocchi delle vene vengono dal cuore medio di 19 adulti sani ricavato da TAC (Rodero e colleghi, PLoS Comput Biol 2021; dati Zenodo 4593739, licenza CC BY 4.0), adattato qui. In quei dati lo spessore di atri, ventricolo destro e grandi vasi è fissato dagli autori, non misurato. Sono modellati a mano, seguendo gli atlanti: lembi, corde, papillari, trabecole, anello fibroso, grasso, coronarie, auricola sinistra e tratti lontani dei vasi. Per l’ECG gli atri del calcolo sono quelli della TAC; il fascio di Bachmann, che la TAC non distingue, è tracciato a mano. I ventricoli del calcolo hanno pareti lisce, portate punto per punto sulla forma della TAC.
-<b>Corpo e ossa da un atlante reale.</b> Pelle, colonna, coste, cartilagini, sterno, scapole e clavicole vengono da BodyParts3D, © The Database Center for Life Science, licenza CC BY 4.0: un uomo adulto, qui ingrandito del 5% per accogliere il nostro cuore, che è una media di altre persone. Il cuore è messo dove l’atlante ha il suo, facendo coincidere valvole e cavità. Braccia aperte di circa 10°, viso e inguine semplificati; le cartilagini dall’ottava alla decima costa sono modellate. Gli elettrodi sono messi contando gli spazi intercostali sulle coste. Il calcolo dell’ECG usa questa stessa pelle e gli elettrodi del torace dove li vedi. I polmoni sono in parte stimati, perché l’atlante ne contiene solo bronchi e vasi.
+<b>Le valvole dall’alto.</b> «Valvole» toglie atri e grasso e taglia aorta e polmonare appena sopra le valvole: davanti è in alto, la sinistra del cuore è a sinistra. In chiaro lo scheletro fibroso: gli anelli di mitrale e tricuspide, i due trigoni alle estremità della continuità fra aorta e mitrale, il setto membranoso verso la tricuspide. Qui asse, vettore e sistema di conduzione sono nascosti.
+<b>Forma da TAC.</b> Pareti, cavità, anelli valvolari, aorta ascendente, primo tratto del tronco polmonare e imbocchi delle vene vengono dal cuore medio di 19 adulti sani ricavato da TAC (Rodero e colleghi, PLoS Comput Biol 2021; dati Zenodo 4593739, licenza CC BY 4.0), adattato qui. Sono modellati a mano, seguendo gli atlanti: lembi, corde, papillari, trabecole, anello fibroso, grasso, coronarie, auricola sinistra e tratti lontani dei vasi.
+<b>Corpo e ossa da un atlante reale.</b> Pelle, colonna, coste, cartilagini, sterno, scapole e clavicole vengono da BodyParts3D, © The Database Center for Life Science, licenza CC BY 4.0: un uomo adulto, qui ingrandito del 5% per accogliere il nostro cuore, che è una media di altre persone. Gli elettrodi sono messi contando gli spazi intercostali sulle coste. I polmoni sono in parte stimati, perché l’atlante ne contiene solo bronchi e vasi.
 <b>Quanto fidarsi delle ampiezze.</b> Punti d’ingresso, velocità dell’impulso e zone ischemiche sono scelti, entro limiti fisiologici, per dare tracciati tipici. Guarda forme, direzioni e confronti fra derivazioni; i millivolt sono indicativi. Qui in V4 la R supera la S di poco: di solito lì prevale di più.
 Battito normale
-Dal cuore all’ECG
 12 derivazioni
 Spiegazione
 Tracciato
-Solo 3D
 Condividi
 Guida
 Ritmi
@@ -72,7 +63,6 @@ Limiti del modello.
 Attività elettrica.
 Attività meccanica.
 Velocità
-avvicina e allontana
 Larghezza del pannello Ritmi
 Scena 3D
 Torace trasparente con il cuore che si attiva e si contrae, e il vettore cardiaco.
@@ -92,7 +82,7 @@ Altezza del tracciato
 Altezza del pannello
 Tracciato e comandi
 Momento del battito
-Chiudi la guida
+Chiudi
 Dal cuore all’ECG: un battito in 3D
 Guarda un cuore in 3D attivarsi e contrarsi mentre l’ECG si scrive: venti ritmi, 12 derivazioni e una spiegazione per ogni momento del battito.
 Riposo (tratto TP)
@@ -292,9 +282,9 @@ Calcolo…
 Lingua
 Un dito ruota il cuore, due dita lo spostano e lo avvicinano.
 Trascina per ruotare. Per spostare: due dita sul touchpad, tasto destro o WASD. Per avvicinare: pizzico o rotella.
-Stai usando la copia sul tuo computer: per condividerla invia il file. I link a una vista funzionano quando la pagina è online.
-Link copiato: apre questo ritmo, in questo istante, da questa vista.
-Copia il link a questa vista:
+Inquadra il codice per aprire l’app sul telefono.
+Chi lo apre vede lo stesso ritmo, nello stesso istante e dalla stessa angolazione.
+Copia il link a questa vista
 Braccio destro
 Braccio sinistro
 Gamba sinistra
@@ -351,3 +341,7 @@ Fascio di His
 Branca destra
 Branca sinistra
 Fibre di Purkinje
+Copia il link all’app
+Link copiato
+Altre app…
+Dettagli del modello

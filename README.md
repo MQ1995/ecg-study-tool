@@ -21,7 +21,8 @@ To use it offline, download [`index.html`](index.html) and open it: it is a sing
 - Anatomical labels you can switch on by type: chambers, valves, great vessels, coronaries, conduction system
 - A conduction system that follows the inner surface of the CT-based ventricles
 - A tracing on square ECG paper: 1 small box = 40 ms × 0.1 mV
-- Panels you open from tabs at the edges, close and resize, on computer, tablet and phone
+- Panels you open, close and resize from tabs at the edges, on computer, tablet and phone
+- Share a link to the exact view: same rhythm, instant, lead and angle
 - 14 languages: English, Italian, Spanish, French, Brazilian Portuguese, German, Polish, Turkish, Russian, Arabic, Hindi, Simplified Chinese, Japanese, Korean
 
 ## How it works

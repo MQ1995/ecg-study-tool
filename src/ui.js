@@ -4,7 +4,8 @@ import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
 
 const $=i=>document.getElementById(i), clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const sst=(a,b,x)=>{const u=clamp((x-a)/(b-a));return u*u*(3-2*u)};
-const pause=()=>new Promise(r=>setTimeout(r,15));
+// aspetta che lo schermo sia aggiornato prima di un calcolo lungo; il limite serve alle schede in secondo piano, dove requestAnimationFrame è fermo
+const pause=()=>new Promise(r=>{const v=setTimeout(r,120);requestAnimationFrame(()=>setTimeout(()=>{clearTimeout(v);r()},8))});
 const vec=a=>new THREE.Vector3(a[0],a[1],a[2]);
 
 // ------------------------------------------------------------------ lingue: il testo italiano è la chiave; DIZ = {en:[...],...} nello stesso ordine di CHIAVI
@@ -35,7 +36,7 @@ const FISSI=[];
 function raccogli(){const bl='.guida p,.guida li,.guida h3,.guida dt,.guida dd';document.querySelectorAll(bl).forEach(e=>{const h=e.innerHTML.trim();FISSI.push([h,v=>e.innerHTML=v])});
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const e=n.parentElement;if(e.closest(bl+',script,style,#load,#labels,[data-lingue]'))continue;const m=n.data.match(/^(\s*)([\s\S]*?)(\s*)$/),q=n;if(!/\p{L}/u.test(m[2]))continue;FISSI.push([m[2],v=>q.data=m[1]+v+m[3]])}
  document.querySelectorAll('[aria-label]').forEach(e=>FISSI.push([e.getAttribute('aria-label'),v=>e.setAttribute('aria-label',v)]));document.querySelectorAll('[title]').forEach(e=>FISSI.push([e.title,v=>e.title=v]));
- FISSI.push(['Dal cuore all’ECG: un battito in 3D',v=>document.title=v],['Guarda un cuore in 3D attivarsi e contrarsi mentre l’ECG si scrive: venti ritmi, 12 derivazioni e una spiegazione per ogni momento del battito.',v=>document.querySelector('meta[name=description]').content=v])}
+ FISSI.push(['Dal cuore all’ECG: un battito in 3D',v=>document.title='ECG Study Tool | '+v],['Guarda un cuore in 3D attivarsi e contrarsi mentre l’ECG si scrive: venti ritmi, 12 derivazioni e una spiegazione per ogni momento del battito.',v=>document.querySelector('meta[name=description]').content=v])}
 function usaLingua(k){LG=LINGUE[k]&&(k==='it'||DIZ[k])?k:'en';DIZ_=DIZ[LG];document.documentElement.lang=LG==='zh'?'zh-Hans':LG==='pt'?'pt-BR':LG;for(const[s,f]of FISSI)f(tr(s))}
 {let k='en';try{k=JSON.parse(localStorage.getItem('cuore-ecg'))?.lingua||k}catch{}const h=new URLSearchParams(location.hash.slice(1)).get('lang');raccogli();usaLingua(LINGUE[h]?h:k)}
 
@@ -558,7 +559,7 @@ for(const v of[.05,.1,.25,.5,1])$('speed').add(new Option('',v));speed(.1);
 {const c=$('foglio');let on=false;const f=e=>{const q=c.getBoundingClientRect(),w=winW(),L=span(),t=on+clamp(e.clientX-q.left-ML,0,q.width-ML-MR-1)/(q.width-ML-MR)*w;go(Math.min(t,L-1))};c.onpointerdown=e=>{on=0;c.setPointerCapture(e.pointerId);f(e)};c.onpointermove=e=>on!==false&&f(e);c.onpointerup=c.onpointercancel=()=>on=false}
 GRID.flat().forEach(l=>{const b=document.createElement('button');b.type='button';b.dataset.l=l;b.onclick=()=>setLead(l);$('cells').appendChild(b)});
 {const d=$('der');for(const l of LEADS){const o=document.createElement('option');o.value=l;d.appendChild(o)}d.onchange=()=>setLead(d.value)}
-addEventListener('keydown',e=>{const g=e.target.tagName,m=e.target.getAttribute?.('role');if($('guida').open||/INPUT|SELECT/.test(g)||m==='separator')return;if(e.key===' '&&g!=='BUTTON'){e.preventDefault();play(!st.play)}
+addEventListener('keydown',e=>{const g=e.target.tagName,m=e.target.getAttribute?.('role');if(document.querySelector('dialog[open]')||/INPUT|SELECT/.test(g)||m==='separator')return;if(e.key===' '&&g!=='BUTTON'){e.preventDefault();play(!st.play)}
  if(!e.ctrlKey&&!e.metaKey&&!e.altKey){const k=e.key.toLowerCase();if(TASTI[e.code]){premuti.add(e.code);return}
   if(!e.repeat&&/^[1-7]$/.test(k)&&g!=='BUTTON'){const v=['corpo','davanti','obliquo','sinistra','piedi','cuore','elettrodo'][k-1];setView(v);return}
   if(k==='+'||k==='='){avvicina(.8);return}if(k==='-'||k==='_'){avvicina(1.25);return}if(e.code==='KeyF'&&inq){inquadra(inq);return}if(e.code==='KeyL'&&!e.repeat){tutteEti();return}}
@@ -576,17 +577,18 @@ let idR='normale';const scriviNome=()=>{$('nome').textContent=$('nome-tel').text
 // ------------------------------------------------------------------ guscio dell'app: pannelli, maniglie, navigazione, condivisione
 const app=$('app'),radice=document.documentElement.style,stretto=()=>innerWidth<=760;
 const memoria={leggi(){try{return JSON.parse(localStorage.getItem('cuore-ecg'))||{}}catch{return{}}},scrivi(o){try{localStorage.setItem('cuore-ecg',JSON.stringify({...this.leggi(),...o}))}catch{}}};
-const BASE={wl:300,wr:420,hs:240,hf:300,quota:.5},misure={...BASE},aperti={ritmi:false,12:false,testo:false,striscia:true};
+const BASE={wl:300,wr:420,hs:240,hf:300,quota:.5},misure={...BASE},aperti={ritmi:true,12:false,testo:false,striscia:true};
 const numero=(x,d)=>Number.isFinite(x)?x:d,SCENA=340; // larghezza minima lasciata alla scena
 function applica(){const L=innerWidth,A=innerHeight,m=misure,sx=aperti.ritmi,dx=aperti[12]||aperti.testo;
  m.wl=clamp(m.wl,220,Math.max(220,Math.min(520,L-SCENA-(dx?300+24:72))));m.wr=clamp(m.wr,300,Math.max(300,L-SCENA-(sx?m.wl+24:72)));m.hs=clamp(m.hs,120,Math.max(120,A*.55));m.hf=clamp(m.hf,160,Math.max(160,A-(aperti.striscia?430:290)));m.quota=clamp(m.quota,.2,.8);
  for(const k of['wl','wr','hs','hf'])radice.setProperty('--'+k,Math.round(m[k])+'px');radice.setProperty('--quota',m.quota.toFixed(3));
  const st_=stretto();$('p-ritmi').hidden=$('m-sx').hidden=!sx;$('r-sx').hidden=sx;$('r-dx').hidden=dx;for(const k of['12','testo']){$('p-'+k).hidden=st_&&!aperti[k];$('p-'+k).classList.toggle('chiuso',!aperti[k])}$('dx').hidden=$('m-dx').hidden=!dx;$('m-meta').hidden=!(aperti[12]&&aperti.testo);$('dx').classList.toggle('uno',!(aperti[12]&&aperti.testo));app.classList.toggle('striscia',aperti.striscia);app.classList.toggle('testo-su',aperti.testo);app.classList.toggle('foglio-su',sx||dx);
- document.querySelectorAll('[data-pan]').forEach(b=>b.setAttribute('aria-expanded',!!aperti[b.dataset.pan]));$('b-solo').setAttribute('aria-pressed',!Object.values(aperti).some(Boolean));
+ document.querySelectorAll('[data-pan]').forEach(b=>b.setAttribute('aria-expanded',!!aperti[b.dataset.pan]));
  for(const[i,k,a,b]of[['m-sx','wl',220,520],['m-dx','wr',300,L-SCENA],['m-giu','hs',120,A*.55],['m-foglio','hf',160,A-290],['m-meta','quota',.2,.8]]){const e=$(i),f=k==='quota'?100:1;e.setAttribute('aria-valuenow',Math.round(m[k]*f));e.setAttribute('aria-valuemin',Math.round(a*f));e.setAttribute('aria-valuemax',Math.round(b*f))}misuraBarre();dirty=true}
 // la testata e i comandi si accorciano solo se le parole della lingua scelta non ci stanno
-function misuraBarre(){const T=app.querySelector('.testa'),C=app.classList;C.remove('compatta','senza-seg','stretta');for(const c of['compatta','senza-seg','stretta'])if(([...T.children].findLast(e=>e.getBoundingClientRect().width>1).getBoundingClientRect().right+8)>T.getBoundingClientRect().right+1)C.add(c);
- const B=app.querySelector('.ctl'),esce=()=>B.scrollWidth>B.clientWidth;C.remove('ctl-corta');if(esce())C.add('ctl-corta');}
+function misuraBarre(){const T=app.querySelector('.testa'),C=app.classList;const passi=['compatta','senza-tit','stretta','senza-seg','minima'],bordo=parseFloat(getComputedStyle(T).paddingRight),lunga=()=>([...T.children].findLast(e=>e.getBoundingClientRect().width>1).getBoundingClientRect().right+bordo)>T.getBoundingClientRect().right+1;C.remove(...passi);for(const c of passi)if(lunga())C.add(c);
+ if(C.contains('senza-seg')&&!C.contains('minima'))for(const c of['stretta','senza-tit']){C.remove(c);if(lunga())C.add(c)} // tolti gli aspetti, il resto può tornare a starci
+ const B=app.querySelector('.ctl'),esce=()=>B.scrollWidth>B.clientWidth;C.remove('ctl-corta','ctl-min','ctl-micro');for(const c of['ctl-corta','ctl-min','ctl-micro'])if(esce())C.add(c);}
 function pannello(k,v=!aperti[k]){aperti[k]=v;
  if(v&&stretto()&&k!=='striscia')for(const q of['ritmi','12','testo'])if(q!==k)aperti[q]=false;
  if(v&&!stretto()&&innerWidth<SCENA+220+300+24){if(k==='ritmi')aperti[12]=aperti.testo=false;else if(k!=='striscia')aperti.ritmi=false}
@@ -597,7 +599,6 @@ let tirata=false;
 // tirare una linguetta verso la scena apre il pannello e ne decide la larghezza
 document.querySelectorAll('.linguetta').forEach(b=>b.onpointerdown=e=>{if(e.button)return;const x0=e.clientX,k=b.dataset.pan,sx=k==='ritmi',m=sx?'wl':'wr';tirata=false;const muovi=q=>{const d=(q.clientX-x0)*(sx?1:-1);if(!tirata&&d<14)return;if(!tirata){tirata=true;pannello(k,true)}misure[m]=d+44;applica()},fine=()=>{removeEventListener('pointermove',muovi);removeEventListener('pointerup',fine);removeEventListener('pointercancel',fine);if(tirata){memoria.scrivi({misure:{...misure}});setTimeout(()=>tirata=false)}};addEventListener('pointermove',muovi);addEventListener('pointerup',fine);addEventListener('pointercancel',fine)});
 $('cap').onclick=()=>pannello('testo');
-let prima=null;$('b-solo').onclick=()=>{if(Object.values(aperti).some(Boolean)){prima={...aperti};for(const k in aperti)aperti[k]=false}else Object.assign(aperti,prima||{striscia:true});applica()}; // «Solo 3D» è temporaneo: non si ricorda
 // maniglie: trascinamento, frecce, doppio clic per la misura iniziale
 function maniglia(id,k,asse,verso,chiude){ // chiude: sotto questa misura il pannello si richiude da solo
  const e=$(id);let da=null;const passo=d=>k==='quota'?d/Math.max(200,$('dx').clientHeight):d,fine=()=>{da=null;e.classList.remove('tira');memoria.scrivi({misure:{...misure}})};
@@ -637,13 +638,15 @@ function muoviTasti(ms){if(!premuti.size)return;let x=0,y=0,r=0;for(const k of p
 addEventListener('keyup',e=>premuti.delete(e.code));addEventListener('blur',()=>premuti.clear());
 $('n-piu').onclick=()=>avvicina(.75);$('n-meno').onclick=()=>avvicina(1/.75);$('n-centro').onclick=()=>inq&&inquadra(inq);
 cv.addEventListener('dblclick',e=>{const q=cv.getBoundingClientRect(),n=cam.getWorldDirection(new THREE.Vector3()),r=new THREE.Raycaster();r.setFromCamera(new THREE.Vector2((e.clientX-q.left)/q.width*2-1,1-(e.clientY-q.top)/q.height*2),cam);const c=r.ray.intersectPlane(new THREE.Plane().setFromNormalAndCoplanarPoint(n,ctl.target),new THREE.Vector3());if(!c)return;const v=vista(),d=c.sub(v.t);v.t.add(d);v.p.add(d);vaiA(v)});
-// guida, avvisi, condivisione
+// guida, condivisione
 const gu=$('guida');$('b-guida').onclick=()=>gu.showModal();$('g-x').onclick=()=>gu.close();gu.onclick=e=>{if(e.target===gu)gu.close()};
-let tAvv=0;function avviso(t){const e=$('toast');e.textContent=t;e.hidden=false;clearTimeout(tAvv);tAvv=setTimeout(()=>e.hidden=true,6000)}
-function creaLink(){const n=x=>+x.toFixed(1),q=new URLSearchParams({lang:LG,ritmo:idR,der:st.lead,t:Math.round(st.t%SC.L),aspetto:st.mode,vista:st.view||'obliquo'});if(etiOn.size)q.set('etichette',[...etiOn].join('.'));if(st.libera)q.set('cam',[...cam.position.toArray(),...ctl.target.toArray()].map(n).join(','));return location.href.split('#')[0]+'#'+q}
-$('b-cond').onclick=async()=>{if(!/^https?:$/.test(location.protocol)){avviso(tr('Stai usando la copia sul tuo computer: per condividerla invia il file. I link a una vista funzionano quando la pagina è online.'));return}
- const u=creaLink();if(matchMedia('(pointer:coarse)').matches&&navigator.share){try{await navigator.share({title:document.title,url:u});return}catch(e){if(e.name==='AbortError')return}}
- try{await navigator.clipboard.writeText(u);avviso(tr('Link copiato: apre questo ritmo, in questo istante, da questa vista.'))}catch{prompt(tr('Copia il link a questa vista:'),u)}};
+// i link portano sempre alla pagina online, anche da una copia sul computer
+const SITO='https://mq1995.github.io/ecg-study-tool/',casa=()=>/^https?:$/.test(location.protocol)&&!/^(localhost|127\.|\[::1)/.test(location.hostname)?location.href.split('#')[0]:SITO;
+function creaLink(){const n=x=>+x.toFixed(1),q=new URLSearchParams({lang:LG,ritmo:idR,der:st.lead,t:Math.round(st.t%SC.L),aspetto:st.mode,vista:st.view||'obliquo'});if(etiOn.size)q.set('etichette',[...etiOn].join('.'));if(st.libera)q.set('cam',[...cam.position.toArray(),...ctl.target.toArray()].map(n).join(','));return casa()+'#'+q}
+const co=$('cond'),esito=t=>$('c-esito').textContent=t;$('b-cond').onclick=()=>{esito('');$('c-altro').hidden=!navigator.share;co.showModal()};$('c-x').onclick=()=>co.close();co.onclick=e=>{if(e.target===co)co.close()};
+const copia=async(u,t)=>{try{await navigator.clipboard.writeText(u);esito(tr('Link copiato'))}catch{prompt(tr(t),u)}};
+$('c-vista').onclick=()=>copia(creaLink(),'Copia il link a questa vista');$('c-app').onclick=()=>copia(casa(),'Copia il link all’app');
+$('c-altro').onclick=async()=>{try{await navigator.share({title:document.title,url:creaLink()})}catch(e){if(e.name!=='AbortError')console.warn(e)}};
 function testoAiuto(){$('aiuto').textContent=tr(matchMedia('(pointer:coarse)').matches?'Un dito ruota il cuore, due dita lo spostano e lo avvicinano.':'Trascina per ruotare. Per spostare: due dita sul touchpad, tasto destro o WASD. Per avvicinare: pizzico o rotella.')}
 // lingua: riscrive i testi fissi, poi tutto ciò che la scena compone da sola
 function scriviLingua(){for(const o of $('speed').options)o.text=(LG==='ar'?'\u2066':'')+dec(o.value)+'×'+(LG==='ar'?'\u2069':'');const b=$('b-lingua');b.innerHTML=bandiera(LG)+'<svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg>';b.setAttribute('aria-label',tr('Lingua')+': '+LINGUE[LG][0]);document.querySelectorAll('#t-lingua button').forEach(q=>q.setAttribute('aria-pressed',q.dataset.k===LG));
@@ -656,11 +659,12 @@ async function apri(h){const q=new URLSearchParams(h.slice(1)),id=q.get('ritmo')
  if(q.has('etichette'))usaEti(q.get('etichette').split('.'),false);const c=(q.get('cam')||'').split(',').map(Number);if(c.length===6&&c.every(x=>Number.isFinite(x)&&Math.abs(x)<700)){goal=null;st.libera=true;cam.position.set(c[0],c[1],c[2]);ctl.target.set(c[3],c[4],c[5])}else if(goal){cam.position.copy(goal.p);ctl.target.copy(goal.t);goal=null}go(numero(parseFloat(q.get('t')),0))}
 addEventListener('hashchange',()=>apri(location.hash));
 async function avvio(){const m=memoria.leggi();for(const k in BASE)misure[k]=numero(m.misure?.[k],BASE[k]);if(misure.hs===190)misure.hs=BASE.hs;if(m.aperti)for(const k in aperti)aperti[k]=!!m.aperti[k];if(!Object.values(aperti).some(Boolean))aperti.striscia=true; // si riapre sempre almeno con il tracciato
- if(stretto())aperti.ritmi=aperti[12]=aperti.testo=false;if(m.volume===false){$('c-vol').checked=false;$('mech').hidden=true}
+ if(stretto())aperti.ritmi=aperti[12]=aperti.testo=false;if(m.volume===true){$('c-vol').checked=true;$('mech').hidden=false}
  if(Array.isArray(m.etichette))usaEti(m.etichette,false);applica();await scegli('normale');scriviLingua();
  if(!m.visto){const e=$('aiuto');testoAiuto();e.hidden=false;ctl.addEventListener('start',function f(){ctl.removeEventListener('start',f);e.classList.add('via');memoria.scrivi({visto:true})});setTimeout(()=>e.classList.add('via'),14000)}
  if(location.hash)await apri(location.hash)}
 
+document.fonts?.ready.then(misuraBarre);
 setLead('D2');setMode('intero');setScenario(NORM);setView('obliquo');cam.position.copy(goal.p);ctl.target.copy(goal.t);goal=null;await avvio();
 window.__ecg={THREE,ETIS,PUNTI,etiOn,usaEti,defJ,tac,profondita,rtS,camS,cond:{SA,AVN,HIS,HB,sL,sR,sP,g:cond,PAR,bach:CALC.bachmann},torso,SHOW,pannello,misure,creaLink,cambiaLingua,MANCANTI,testi:()=>[...FISSI.map(q=>q[0]),...PH.flatMap(p=>p.slice(1)),...Object.values(LT).map(t=>t+'.'),...LX,...VALV,...VO.flatMap(v=>[v.nome,v.info.c,v.info.g,v.info.s]),...GRUPPI],heart,scegli,VO,st,S,go,setLead,setMode,setView,VIEWS,cam,ctl,R,dip,H,setScenario,NORM,look:(d,dist,t)=>look(d,dist,t?vec(t):ht,1),play,fps:()=>1000/(fpsA.reduce((a,b)=>a+b,0)/fpsA.length),get SC(){return SC},get dirty(){return dirty},redraw(){dirty=true}};
 requestAnimationFrame(n=>{last=n;frame(n);$('load').remove();play(!daLink&&!matchMedia('(prefers-reduced-motion:reduce)').matches)});

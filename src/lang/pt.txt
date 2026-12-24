@@ -5,40 +5,31 @@ Mover-se pela cena
 Girar
 arraste; um dedo no celular
 Mover
-dois dedos no touchpad ou no celular; com o mouse, arraste com o botão direito ou o do meio, ou segurando a tecla Shift. Ou escolha “Arrastar para mover” nos controles à direita
+arraste com o botão direito ou com dois dedos; teclas W A S D
 Aproximar
-faça pinça com dois dedos ou use a roda do mouse: você se aproxima do ponto indicado. Se a roda mover a cena, segure a tecla Ctrl
+faça pinça com dois dedos ou use a roda do mouse
 Centralizar
 clique duplo no ponto que interessa a você
-Voltar
-“Recentralizar”, nos controles à direita
 Teclado
 Espaço
 inicia ou pausa
 avança e recua no batimento
-gira a cena; Alt + setas em todas as direções
-move a cena; Shift + setas também
-Esc
-fecha os menus
 Painéis
-Os painéis fechados são abas nas bordas da cena, embaixo no celular: clique ou arraste para abri-los e clique no título para fechá-los. Arraste as alças para mudar o tamanho; clique duas vezes em uma alça para voltar ao tamanho inicial.
 Como funciona e onde simplifica
 As ondas não são desenhadas. O coração é dividido em cerca de 17.000 pequenas células: o impulso as ativa uma após a outra e a página calcula a tensão que chega a cada eletrodo, levando em conta pulmões, sangue e distância.
 O segmento azul é a projeção do vetor sobre o eixo da derivação: é a ideia para guardar. O traçado real também depende de quão perto o músculo está do eletrodo. Com “Só a projeção no traçado” você vê a diferença.
 Anatomia, tempos e velocidades são os de um adulto saudável genérico a 70 batimentos por minuto, ajustados para que o ECG seja normal. Não representam uma pessoa real.
 O cálculo elétrico usa um coração parado: o movimento é acrescentado só à parte visual. Fibras, trabéculas, músculos papilares, cordas tendíneas, gordura e coronárias são desenhados, mas não entram no cálculo. Não há onda U.
-D1, D2 e D3 não são três eletrodos: são três diferenças entre os mesmos eletrodos. Os membros conduzem quase como fios, então no punho se lê mais ou menos o que há no ombro: o cálculo usa o sinal na raiz do membro. O eletrodo preto da perna direita é o terra e não entra no traçado. As cores são as europeias (IEC).
+D1, D2 e D3 não são três eletrodos: são três diferenças entre os mesmos eletrodos. O eletrodo preto da perna direita é o terra e não entra no traçado. As cores são as europeias (IEC).
 <b>O corte.</b> A aorta ascendente está aberta como uma janela para mostrar a valva aórtica: três válvulas em forma de bolso, das quais o corte retira a parte da frente. A artéria pulmonar, que passa na frente, foi retirada aqui: ela aparece em “Inteiro”.
-<b>As valvas vistas de cima.</b> “Valvas” retira os átrios e a gordura e corta a aorta e a pulmonar logo acima das valvas: a frente fica no alto, a esquerda do coração fica à esquerda. Em tom claro, o esqueleto fibroso: os anéis mitral e tricúspide, os dois trígonos nas extremidades da continuidade entre a aorta e a mitral, e o septo membranoso em direção à tricúspide. A aórtica fica mais alta que a mitral e inclinada: os dois planos se abrem a cerca de 130°, e a lâmina clara que os une sobe de uma à outra. Ela parece se projetar para fora porque aqui falta o átrio esquerdo, que fica apoiado atrás dela. A posição e a inclinação dos anéis seguem a TC; a lâmina, os trígonos e o septo membranoso são modelados. Aqui o eixo, o vetor e o sistema de condução ficam ocultos.
-<b>Forma obtida da TC.</b> Paredes, cavidades, anéis valvares, aorta ascendente, primeiro trecho do tronco pulmonar e desembocaduras das veias vêm do coração médio de 19 adultos saudáveis obtido por TC (Rodero e colaboradores, PLoS Comput Biol 2021; dados Zenodo 4593739, licença CC BY 4.0), adaptado aqui. Nesses dados, a espessura dos átrios, do ventrículo direito e dos grandes vasos foi fixada pelos autores, não medida. São modelados à mão, seguindo os atlas: folhetos, cordas, papilares, trabéculas, anel fibroso, gordura, coronárias, apêndice atrial esquerdo e trechos distantes dos vasos. Para o ECG, os átrios do cálculo são os da TC; o feixe de Bachmann, que a TC não distingue, é traçado à mão. Os ventrículos do cálculo têm paredes lisas, levadas ponto a ponto para a forma da TC.
-<b>Corpo e ossos de um atlas real.</b> Pele, coluna, costelas, cartilagens, esterno, escápulas e clavículas vêm do BodyParts3D, © The Database Center for Life Science, licença CC BY 4.0: um homem adulto, aqui ampliado em 5% para acomodar o nosso coração, que é uma média de outras pessoas. O coração está colocado onde o atlas tem o dele, fazendo coincidir valvas e cavidades. Braços abertos cerca de 10°, rosto e virilha simplificados; as cartilagens da oitava à décima costela são modeladas. Os eletrodos são posicionados contando os espaços intercostais sobre as costelas. O cálculo do ECG usa esta mesma pele e os eletrodos do tórax onde você os vê. Os pulmões são em parte estimados, porque o atlas contém apenas os brônquios e os vasos.
+<b>As valvas vistas de cima.</b> “Valvas” retira os átrios e a gordura e corta a aorta e a pulmonar logo acima das valvas: a frente fica no alto, a esquerda do coração fica à esquerda. Em tom claro, o esqueleto fibroso: os anéis mitral e tricúspide, os dois trígonos nas extremidades da continuidade entre a aorta e a mitral, e o septo membranoso em direção à tricúspide. Aqui o eixo, o vetor e o sistema de condução ficam ocultos.
+<b>Forma obtida da TC.</b> Paredes, cavidades, anéis valvares, aorta ascendente, primeiro trecho do tronco pulmonar e desembocaduras das veias vêm do coração médio de 19 adultos saudáveis obtido por TC (Rodero e colaboradores, PLoS Comput Biol 2021; dados Zenodo 4593739, licença CC BY 4.0), adaptado aqui. São modelados à mão, seguindo os atlas: folhetos, cordas, papilares, trabéculas, anel fibroso, gordura, coronárias, apêndice atrial esquerdo e trechos distantes dos vasos.
+<b>Corpo e ossos de um atlas real.</b> Pele, coluna, costelas, cartilagens, esterno, escápulas e clavículas vêm do BodyParts3D, © The Database Center for Life Science, licença CC BY 4.0: um homem adulto, aqui ampliado em 5% para acomodar o nosso coração, que é uma média de outras pessoas. Os eletrodos são posicionados contando os espaços intercostais sobre as costelas. Os pulmões são em parte estimados, porque o atlas contém apenas os brônquios e os vasos.
 <b>Até onde confiar nas amplitudes.</b> Pontos de entrada, velocidades do impulso e áreas isquêmicas são escolhidos, dentro de limites fisiológicos, para dar traçados típicos. Observe formas, direções e comparações entre derivações; os milivolts são indicativos. Aqui, em V4, a R supera a S por pouco: em geral, ali ela predomina mais.
 Batimento normal
-Do coração ao ECG
 12 derivações
 Explicação
 Traçado
-Só 3D
 Compartilhar
 Guia
 Ritmos
@@ -72,7 +63,6 @@ Limites do modelo.
 Atividade elétrica.
 Atividade mecânica.
 Velocidade
-aproxima e afasta
 Largura do painel Ritmos
 Cena 3D
 Tórax transparente com o coração se ativando e se contraindo, e o vetor cardíaco.
@@ -92,7 +82,7 @@ Altura do traçado
 Altura do painel
 Traçado e controles
 Momento do batimento
-Fechar o guia
+Fechar
 Do coração ao ECG: um batimento em 3D
 Veja um coração em 3D se ativar e se contrair enquanto o ECG é escrito: vinte ritmos, 12 derivações e uma explicação para cada momento do batimento.
 Repouso (segmento TP)
@@ -292,9 +282,9 @@ Calculando…
 Idioma
 Um dedo gira o coração, dois dedos o movem e o aproximam.
 Arraste para girar. Para mover: dois dedos no touchpad, botão direito ou WASD. Para aproximar: pinça ou roda do mouse.
-Você está usando a cópia no seu computador: para compartilhar, envie o arquivo. Os links para uma vista funcionam quando a página está on-line.
-Link copiado: abre este ritmo, neste instante, a partir desta vista.
-Copie o link para esta vista:
+Aponte a câmera para o código para abrir o aplicativo no celular.
+Quem abrir verá o mesmo ritmo, no mesmo instante e do mesmo ângulo.
+Copiar o link para esta vista
 Braço direito
 Braço esquerdo
 Perna esquerda
@@ -351,3 +341,7 @@ Feixe de His
 Ramo direito
 Ramo esquerdo
 Fibras de Purkinje
+Copiar o link do aplicativo
+Link copiado
+Outros aplicativos…
+Detalhes do modelo

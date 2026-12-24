@@ -5,40 +5,31 @@ Se déplacer dans la scène
 Tourner
 faites glisser ; un doigt sur téléphone
 Déplacer
-deux doigts sur le pavé tactile ou le téléphone ; à la souris, faites glisser avec le bouton droit ou central, ou en maintenant la touche Maj. Ou choisissez « Glisser pour déplacer » dans les commandes à droite
+faites glisser avec le bouton droit ou avec deux doigts ; touches W A S D
 Zoomer
-pincez avec deux doigts ou utilisez la molette : on se rapproche du point indiqué. Si la molette déplace la scène, maintenez la touche Ctrl
+pincez avec deux doigts ou utilisez la molette
 Centrer
 double-cliquez sur le point qui vous intéresse
-Revenir
-« Recentrer », dans les commandes à droite
 Clavier
 Espace
 lance ou met en pause
 avance et recule dans le battement
-tourne la scène ; Alt + flèches dans toutes les directions
-déplace la scène ; Maj + flèches aussi
-Échap
-ferme les menus
 Panneaux
-Les panneaux fermés sont des onglets au bord de la scène, en bas sur téléphone : cliquez ou faites glisser pour les ouvrir, cliquez sur le titre pour les refermer. Faites glisser les poignées pour changer leur taille ; double-cliquez sur une poignée pour revenir à la taille initiale.
 Comment ça marche et ce qui est simplifié
 Les ondes ne sont pas dessinées. Le cœur est divisé en environ 17 000 petites cellules : l’impulsion les active l’une après l’autre et la page calcule la tension qui arrive à chaque électrode, en tenant compte des poumons, du sang et de la distance.
 Le segment bleu est la projection du vecteur sur l’axe de la dérivation : c’est l’idée à retenir. Le vrai tracé dépend aussi de la proximité entre le muscle et l’électrode. Avec « Projection seule sur le tracé », vous voyez la différence.
 L’anatomie, les durées et les vitesses sont celles d’un adulte sain générique à 70 battements par minute, réglées pour que l’ECG soit normal. Elles ne représentent pas une personne réelle.
 Le calcul électrique utilise un cœur immobile : le mouvement est ajouté uniquement à l’image. Les fibres, les trabécules, les muscles papillaires, les cordages tendineux, la graisse et les coronaires sont dessinés mais n’entrent pas dans le calcul. L’onde U est absente.
-D1, D2 et D3 ne sont pas trois électrodes : ce sont trois différences entre les mêmes électrodes. Les membres conduisent presque comme des fils, on lit donc au poignet à peu près ce qu’il y a à l’épaule : le calcul prend le signal à la racine du membre. L’électrode noire de la jambe droite est la terre et n’entre pas dans le tracé. Les couleurs sont les couleurs européennes (IEC).
+D1, D2 et D3 ne sont pas trois électrodes : ce sont trois différences entre les mêmes électrodes. L’électrode noire de la jambe droite est la terre et n’entre pas dans le tracé. Les couleurs sont les couleurs européennes (IEC).
 <b>La coupe.</b> L’aorte ascendante est ouverte comme une fenêtre pour montrer la valve aortique : trois cuspides en forme de poche, dont la coupe enlève la partie avant. L’artère pulmonaire, qui passe devant, est retirée ici : on la voit dans « Entier ».
-<b>Les valves vues d’en haut.</b> « Valves » retire les oreillettes et la graisse et coupe l’aorte et l’artère pulmonaire juste au-dessus des valves : l’avant est en haut, la gauche du cœur est à gauche. En clair, le squelette fibreux : les anneaux mitral et tricuspide, les deux trigones aux extrémités de la continuité entre l’aorte et la mitrale, et le septum membraneux vers la tricuspide. La valve aortique est plus haute que la mitrale et inclinée : les deux plans s’ouvrent à environ 130°, et la lame claire qui les relie monte de l’une à l’autre. Elle semble dépasser parce qu’il manque ici l’oreillette gauche, qui s’appuie derrière elle. La position et l’inclinaison des anneaux suivent le scanner ; la lame, les trigones et le septum membraneux sont modélisés. Ici, l’axe, le vecteur et le système de conduction sont masqués.
-<b>Une forme issue du scanner.</b> Les parois, les cavités, les anneaux valvulaires, l’aorte ascendante, la première partie du tronc pulmonaire et les abouchements des veines proviennent du cœur moyen de 19 adultes sains obtenu par scanner (Rodero et collègues, PLoS Comput Biol 2021 ; données Zenodo 4593739, licence CC BY 4.0), adapté ici. Dans ces données, l’épaisseur des oreillettes, du ventricule droit et des gros vaisseaux a été fixée par les auteurs, et non mesurée. Sont modélisés à la main, d’après les atlas : feuillets, cordages, muscles papillaires, trabécules, anneau fibreux, graisse, coronaires, auricule gauche et parties éloignées des vaisseaux. Pour l’ECG, les oreillettes du calcul sont celles du scanner ; le faisceau de Bachmann, que le scanner ne distingue pas, est tracé à la main. Les ventricules du calcul ont des parois lisses, reportées point par point sur la forme du scanner.
-<b>Corps et os issus d’un atlas réel.</b> La peau, la colonne, les côtes, les cartilages, le sternum, les scapulas et les clavicules proviennent de BodyParts3D, © The Database Center for Life Science, licence CC BY 4.0 : un homme adulte, agrandi ici de 5 % pour accueillir notre cœur, qui est une moyenne d’autres personnes. Le cœur est placé là où l’atlas a le sien, en faisant coïncider valves et cavités. Bras écartés d’environ 10°, visage et aine simplifiés ; les cartilages de la huitième à la dixième côte sont modélisés. Les électrodes sont placées en comptant les espaces intercostaux sur les côtes. Le calcul de l’ECG utilise cette même peau et les électrodes du thorax là où vous les voyez. Les poumons sont en partie estimés, car l’atlas n’en contient que les bronches et les vaisseaux.
+<b>Les valves vues d’en haut.</b> « Valves » retire les oreillettes et la graisse et coupe l’aorte et l’artère pulmonaire juste au-dessus des valves : l’avant est en haut, la gauche du cœur est à gauche. En clair, le squelette fibreux : les anneaux mitral et tricuspide, les deux trigones aux extrémités de la continuité entre l’aorte et la mitrale, et le septum membraneux vers la tricuspide. Ici, l’axe, le vecteur et le système de conduction sont masqués.
+<b>Une forme issue du scanner.</b> Les parois, les cavités, les anneaux valvulaires, l’aorte ascendante, la première partie du tronc pulmonaire et les abouchements des veines proviennent du cœur moyen de 19 adultes sains obtenu par scanner (Rodero et collègues, PLoS Comput Biol 2021 ; données Zenodo 4593739, licence CC BY 4.0), adapté ici. Sont modélisés à la main, d’après les atlas : feuillets, cordages, muscles papillaires, trabécules, anneau fibreux, graisse, coronaires, auricule gauche et parties éloignées des vaisseaux.
+<b>Corps et os issus d’un atlas réel.</b> La peau, la colonne, les côtes, les cartilages, le sternum, les scapulas et les clavicules proviennent de BodyParts3D, © The Database Center for Life Science, licence CC BY 4.0 : un homme adulte, agrandi ici de 5 % pour accueillir notre cœur, qui est une moyenne d’autres personnes. Les électrodes sont placées en comptant les espaces intercostaux sur les côtes. Les poumons sont en partie estimés, car l’atlas n’en contient que les bronches et les vaisseaux.
 <b>Quelle confiance accorder aux amplitudes.</b> Les points d’entrée, les vitesses de l’impulsion et les zones ischémiques sont choisis, dans des limites physiologiques, pour donner des tracés typiques. Regardez les formes, les directions et les comparaisons entre dérivations ; les millivolts sont indicatifs. Ici, en V4, la R dépasse à peine la S : d’habitude, elle y prédomine davantage.
 Battement normal
-Du cœur à l’ECG
 12 dérivations
 Explication
 Tracé
-3D seule
 Partager
 Guide
 Rythmes
@@ -72,7 +63,6 @@ Limites du modèle.
 Activité électrique.
 Activité mécanique.
 Vitesse
-rapproche et éloigne
 Largeur du panneau Rythmes
 Scène 3D
 Thorax transparent avec le cœur qui s’active et se contracte, et le vecteur cardiaque.
@@ -92,7 +82,7 @@ Hauteur du tracé
 Hauteur du panneau
 Tracé et commandes
 Moment du battement
-Fermer le guide
+Fermer
 Du cœur à l’ECG : un battement en 3D
 Regardez un cœur en 3D s’activer et se contracter pendant que l’ECG s’écrit : vingt rythmes, 12 dérivations et une explication pour chaque moment du battement.
 Repos (segment TP)
@@ -292,9 +282,9 @@ Calcul…
 Langue
 Un doigt fait tourner le cœur, deux doigts le déplacent et le rapprochent.
 Faites glisser pour tourner. Pour déplacer : deux doigts sur le pavé tactile, bouton droit ou touches WASD. Pour zoomer : pincement ou molette.
-Vous utilisez la copie sur votre ordinateur : pour la partager, envoyez le fichier. Les liens vers une vue fonctionnent quand la page est en ligne.
-Lien copié : il ouvre ce rythme, à cet instant, depuis cette vue.
-Copiez le lien vers cette vue :
+Scannez le code pour ouvrir l’application sur un téléphone.
+La personne qui l’ouvre voit le même rythme, au même instant et sous le même angle.
+Copier le lien vers cette vue
 Bras droit
 Bras gauche
 Jambe gauche
@@ -351,3 +341,7 @@ Faisceau de His
 Branche droite
 Branche gauche
 Fibres de Purkinje
+Copier le lien vers l’application
+Lien copié
+Autres applications…
+Détails du modèle

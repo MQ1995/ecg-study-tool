@@ -5,40 +5,31 @@ Moving around the scene
 Rotate
 drag; one finger on a phone
 Move
-two fingers on the trackpad or phone; with a mouse, drag with the right or middle button or while holding Shift. Or choose “Drag to move” in the controls on the right
+drag with the right mouse button or two fingers; W A S D keys
 Zoom
-pinch, or use the scroll wheel: you move toward the point you indicate. If the wheel moves the scene instead, hold Ctrl
+pinch, or use the scroll wheel
 Center
 double-click the point you are interested in
-Go back
-“Recenter”, in the controls on the right
 Keyboard
 Space
 play or pause
 step forward and back through the beat
-rotate the scene; Alt + arrows for every direction
-move the scene; Shift + arrows also works
-Esc
-close the menus
 Panels
-Closed panels are tabs along the edges of the scene, or at the bottom on a phone: click or drag to open them, click the title to close them. Drag the handles to resize; double-click a handle to restore its original size.
 How it works and where it simplifies
 The waves are not drawn. The heart is divided into about 17,000 small cells: the impulse activates them one after another, and the page calculates the voltage reaching each electrode, taking lungs, blood and distance into account.
 The blue segment is the projection of the vector onto the axis of the lead: that is the idea to keep in mind. The real tracing also depends on how close the muscle is to the electrode. Turn on “Projection only on the tracing” to see the difference.
 Anatomy, timing and speeds are those of a generic healthy adult at 70 beats per minute, adjusted so that the ECG is normal. They do not represent a real person.
 The electrical calculation uses a still heart: motion is added only to what you see. Fibers, trabeculae, papillary muscles, chordae tendineae, fat and coronary arteries are drawn but are not part of the calculation. There is no U wave.
-I, II and III are not three electrodes: they are three differences between the same electrodes. The limbs conduct almost like wires, so the wrist reads roughly what is present at the shoulder: the calculation takes the signal at the root of the limb. The black electrode on the right leg is the ground and does not enter the tracing. The colors are the European ones (IEC).
+I, II and III are not three electrodes: they are three differences between the same electrodes. The black electrode on the right leg is the ground and does not enter the tracing. The colors are the European ones (IEC).
 <b>The cutaway.</b> The ascending aorta is opened like a window to show the aortic valve: three pocket-shaped cusps, with the front part removed by the cut. The pulmonary artery, which passes in front, is removed here: you can see it in “Whole”.
-<b>The valves from above.</b> “Valves” removes the atria and fat and cuts the aorta and pulmonary artery just above the valves: the front is at the top, the left side of the heart is on the left. The pale structure is the fibrous skeleton: the mitral and tricuspid rings, the two trigones at the ends of the continuity between aorta and mitral valve, and the membranous septum toward the tricuspid valve. The aortic valve sits higher than the mitral valve and is tilted: the two planes open at about 130°, and the pale sheet joining them rises from one to the other. It seems to stick out because the left atrium, which rests behind it, is missing here. The position and tilt of the rings follow the CT; the sheet, trigones and membranous septum are modeled. The axis, vector and conduction system are hidden here.
-<b>Shape from CT.</b> Walls, chambers, valve rings, ascending aorta, the first part of the pulmonary trunk and the openings of the veins come from the average heart of 19 healthy adults obtained from CT (Rodero and colleagues, PLoS Comput Biol 2021; Zenodo data 4593739, CC BY 4.0 license), adapted here. In those data the thickness of the atria, right ventricle and great vessels was set by the authors, not measured. Modeled by hand, following atlases: leaflets, chordae, papillary muscles, trabeculae, fibrous ring, fat, coronary arteries, left atrial appendage and the distant parts of the vessels. For the ECG, the atria used in the calculation are those from the CT; Bachmann’s bundle, which CT cannot distinguish, is traced by hand. The ventricles used in the calculation have smooth walls, mapped point by point onto the CT shape.
-<b>Body and bones from a real atlas.</b> Skin, spine, ribs, cartilages, sternum, shoulder blades and collarbones come from BodyParts3D, © The Database Center for Life Science, CC BY 4.0 license: an adult man, enlarged here by 5% to fit our heart, which is an average of other people. The heart is placed where the atlas has its own, matching valves and chambers. Arms opened by about 10°, face and groin simplified; the cartilages of the eighth to tenth ribs are modeled. The electrodes are placed by counting the intercostal spaces on the ribs. The ECG calculation uses this same skin and the chest electrodes where you see them. The lungs are partly estimated, because the atlas contains only their bronchi and vessels.
+<b>The valves from above.</b> “Valves” removes the atria and fat and cuts the aorta and pulmonary artery just above the valves: the front is at the top, the left side of the heart is on the left. The pale structure is the fibrous skeleton: the mitral and tricuspid rings, the two trigones at the ends of the continuity between aorta and mitral valve, and the membranous septum toward the tricuspid valve. The axis, vector and conduction system are hidden here.
+<b>Shape from CT.</b> Walls, chambers, valve rings, ascending aorta, the first part of the pulmonary trunk and the openings of the veins come from the average heart of 19 healthy adults obtained from CT (Rodero and colleagues, PLoS Comput Biol 2021; Zenodo data 4593739, CC BY 4.0 license), adapted here. Modeled by hand, following atlases: leaflets, chordae, papillary muscles, trabeculae, fibrous ring, fat, coronary arteries, left atrial appendage and the distant parts of the vessels.
+<b>Body and bones from a real atlas.</b> Skin, spine, ribs, cartilages, sternum, shoulder blades and collarbones come from BodyParts3D, © The Database Center for Life Science, CC BY 4.0 license: an adult man, enlarged here by 5% to fit our heart, which is an average of other people. The electrodes are placed by counting the intercostal spaces on the ribs. The lungs are partly estimated, because the atlas contains only their bronchi and vessels.
 <b>How far to trust the amplitudes.</b> Entry points, impulse speeds and ischemic areas are chosen, within physiological limits, to give typical tracings. Look at shapes, directions and comparisons between leads; the millivolts are indicative. Here in V4 the R is only slightly larger than the S: it usually dominates more there.
 Normal beat
-From heart to ECG
 12 leads
 Explanation
 Tracing
-3D only
 Share
 Guide
 Rhythms
@@ -72,7 +63,6 @@ Model limits.
 Electrical activity.
 Mechanical activity.
 Speed
-zoom in and out
 Width of the Rhythms panel
 3D scene
 Transparent chest with the heart activating and contracting, and the cardiac vector.
@@ -92,7 +82,7 @@ Height of the tracing
 Height of the panel
 Tracing and controls
 Moment in the beat
-Close the guide
+Close
 From heart to ECG: a heartbeat in 3D
 Watch a 3D heart activate and contract while the ECG writes itself: twenty rhythms, 12 leads and an explanation for every moment of the beat.
 Rest (TP segment)
@@ -292,9 +282,9 @@ Calculating…
 Language
 One finger rotates the heart, two fingers move it and zoom in.
 Drag to rotate. To move: two fingers on the trackpad, right button or WASD. To zoom: pinch or scroll wheel.
-You are using the copy on your computer: to share it, send the file. Links to a view work once the page is online.
-Link copied: it opens this rhythm, at this moment, from this view.
-Copy the link to this view:
+Scan the code to open the app on a phone.
+Whoever opens it sees the same rhythm, at the same instant and from the same angle.
+Copy the link to this view
 Right arm
 Left arm
 Left leg
@@ -351,3 +341,7 @@ Bundle of His
 Right bundle branch
 Left bundle branch
 Purkinje fibers
+Copy the link to the app
+Link copied
+Other apps…
+Model details

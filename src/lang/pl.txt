@@ -5,40 +5,31 @@ Poruszanie się po scenie
 Obracanie
 przeciągnij; na telefonie jednym palcem
 Przesuwanie
-dwa palce na touchpadzie lub telefonie; myszą przeciągnij prawym lub środkowym przyciskiem albo z wciśniętym klawiszem Shift. Możesz też wybrać „Przeciągnij, aby przesunąć” wśród przycisków po prawej
+przeciągnij prawym przyciskiem myszy lub dwoma palcami; klawisze W A S D
 Przybliżanie
-rozsuń lub zsuń dwa palce albo użyj kółka myszy: widok zbliża się do wskazanego punktu. Jeśli kółko przesuwa scenę, przytrzymaj Ctrl
+zsuń lub rozsuń dwa palce albo użyj kółka myszy
 Centrowanie
 kliknij dwukrotnie punkt, który cię interesuje
-Powrót
-„Resetuj widok”, wśród przycisków po prawej
 Klawiatura
 Spacja
 uruchamia lub wstrzymuje
 do przodu i do tyłu w obrębie uderzenia serca
-obraca scenę; Alt + strzałki we wszystkich kierunkach
-przesuwa scenę; także Shift + strzałki
-Esc
-zamyka menu
 Panele
-Zamknięte panele to zakładki na brzegach sceny, a na telefonie u dołu: kliknij lub przeciągnij, aby je otworzyć, kliknij tytuł, aby je zamknąć. Przeciągnij uchwyt, aby zmienić rozmiar panelu; kliknij go dwukrotnie, aby przywrócić rozmiar początkowy.
 Jak to działa i co jest uproszczone
 Załamki nie są narysowane. Serce podzielono na około 17 000 małych komórek: impuls aktywuje je jedną po drugiej, a strona oblicza napięcie docierające do każdej elektrody, uwzględniając płuca, krew i odległość.
 Błękitny odcinek to rzut wektora na oś odprowadzenia: to najważniejsza myśl do zapamiętania. Prawdziwy zapis zależy też od tego, jak blisko elektrody leży mięsień. Włącz „Zapis tylko z rzutu”, aby zobaczyć różnicę.
 Anatomia, czasy i prędkości odpowiadają typowemu zdrowemu dorosłemu przy 70 uderzeniach na minutę i są dobrane tak, aby EKG było prawidłowe. Nie przedstawiają rzeczywistej osoby.
 Obliczenia elektryczne dotyczą serca nieruchomego: ruch dodano tylko do obrazu. Włókna, beleczki, mięśnie brodawkowate, struny ścięgniste, tkanka tłuszczowa i tętnice wieńcowe są narysowane, ale nie wchodzą do obliczeń. Fali U nie ma.
-I, II i III to nie trzy elektrody, lecz trzy różnice między tymi samymi elektrodami. Kończyny przewodzą prawie jak druty, więc na nadgarstku odczytuje się mniej więcej to, co jest przy barku: do obliczeń bierze się sygnał u nasady kończyny. Czarna elektroda na prawej nodze to uziemienie i nie wchodzi do zapisu. Kolory są europejskie (IEC).
+I, II i III to nie trzy elektrody, lecz trzy różnice między tymi samymi elektrodami. Czarna elektroda na prawej nodze to uziemienie i nie wchodzi do zapisu. Kolory są europejskie (IEC).
 <b>Przekrój.</b> Aorta wstępująca jest otwarta jak okno, aby pokazać zastawkę aortalną: trzy kieszonkowate płatki, których przednią część usuwa cięcie. Tętnica płucna, biegnąca z przodu, jest tu usunięta: widać ją w widoku „Całe”.
-<b>Zastawki z góry.</b> „Zastawki” usuwa przedsionki i tkankę tłuszczową oraz przecina aortę i tętnicę płucną tuż nad zastawkami: przód jest u góry, lewa strona serca jest po lewej. Jasny element to szkielet włóknisty serca: pierścienie mitralny i trójdzielny, dwa trójkąty włókniste na końcach połączenia aortalno-mitralnego oraz część błoniasta przegrody w stronę zastawki trójdzielnej. Zastawka aortalna leży wyżej niż mitralna i jest nachylona: obie płaszczyzny tworzą kąt około 130°, a łącząca je jasna blaszka wznosi się od jednej do drugiej. Wydaje się wystawać, bo brakuje tu lewego przedsionka, który przylega do niej od tyłu. Położenie i nachylenie pierścieni odpowiadają TK; blaszka, trójkąty i część błoniasta przegrody są wymodelowane. Oś, wektor i układ przewodzący są tu ukryte.
-<b>Kształt z TK.</b> Ściany, jamy serca, pierścienie zastawek, aorta wstępująca, początkowy odcinek pnia płucnego i ujścia żył pochodzą z uśrednionego serca 19 zdrowych dorosłych, uzyskanego z TK (Rodero i wsp., PLoS Comput Biol 2021; dane Zenodo 4593739, licencja CC BY 4.0), tu dostosowanego. W tych danych grubość ścian przedsionków, prawej komory i dużych naczyń została ustalona przez autorów, a nie zmierzona. Ręcznie, na podstawie atlasów, wymodelowano: płatki zastawek, struny ścięgniste, mięśnie brodawkowate, beleczki, pierścień włóknisty, tkankę tłuszczową, tętnice wieńcowe, uszko lewego przedsionka i dalsze odcinki naczyń. W obliczeniach EKG użyto przedsionków z TK; pęczek Bachmanna, którego TK nie pozwala wyodrębnić, poprowadzono ręcznie. Komory w obliczeniach mają gładkie ściany, przeniesione punkt po punkcie na kształt z TK.
-<b>Ciało i kości z prawdziwego atlasu.</b> Skóra, kręgosłup, żebra, chrząstki, mostek, łopatki i obojczyki pochodzą z BodyParts3D, © The Database Center for Life Science, licencja CC BY 4.0: dorosły mężczyzna, tu powiększony o 5%, aby zmieściło się nasze serce, które jest średnią z innych osób. Serce umieszczono tam, gdzie atlas ma własne, dopasowując zastawki i jamy. Ramiona odwiedzione o około 10°, twarz i pachwiny uproszczone; chrząstki żeber od ósmego do dziesiątego są wymodelowane. Elektrody umieszczono, licząc przestrzenie międzyżebrowe na żebrach. Obliczenia EKG używają tej samej skóry i elektrod piersiowych tam, gdzie je widzisz. Płuca są częściowo oszacowane, bo atlas zawiera tylko ich oskrzela i naczynia.
+<b>Zastawki z góry.</b> „Zastawki” usuwa przedsionki i tkankę tłuszczową oraz przecina aortę i tętnicę płucną tuż nad zastawkami: przód jest u góry, lewa strona serca jest po lewej. Jasny element to szkielet włóknisty serca: pierścienie mitralny i trójdzielny, dwa trójkąty włókniste na końcach połączenia aortalno-mitralnego oraz część błoniasta przegrody w stronę zastawki trójdzielnej. Oś, wektor i układ przewodzący są tu ukryte.
+<b>Kształt z TK.</b> Ściany, jamy serca, pierścienie zastawek, aorta wstępująca, początkowy odcinek pnia płucnego i ujścia żył pochodzą z uśrednionego serca 19 zdrowych dorosłych, uzyskanego z TK (Rodero i wsp., PLoS Comput Biol 2021; dane Zenodo 4593739, licencja CC BY 4.0), tu dostosowanego. Ręcznie, na podstawie atlasów, wymodelowano: płatki zastawek, struny ścięgniste, mięśnie brodawkowate, beleczki, pierścień włóknisty, tkankę tłuszczową, tętnice wieńcowe, uszko lewego przedsionka i dalsze odcinki naczyń.
+<b>Ciało i kości z prawdziwego atlasu.</b> Skóra, kręgosłup, żebra, chrząstki, mostek, łopatki i obojczyki pochodzą z BodyParts3D, © The Database Center for Life Science, licencja CC BY 4.0: dorosły mężczyzna, tu powiększony o 5%, aby zmieściło się nasze serce, które jest średnią z innych osób. Elektrody umieszczono, licząc przestrzenie międzyżebrowe na żebrach. Płuca są częściowo oszacowane, bo atlas zawiera tylko ich oskrzela i naczynia.
 <b>Na ile ufać amplitudom.</b> Punkty wejścia, prędkość impulsu i strefy niedokrwienia dobrano w granicach fizjologii tak, aby dawały typowe zapisy. Patrz na kształty, kierunki i porównania między odprowadzeniami; miliwolty są orientacyjne. Tutaj w V4 załamek R tylko nieznacznie przewyższa S: zwykle przeważa tam wyraźniej.
 Prawidłowe uderzenie
-Od serca do EKG
 12 odprowadzeń
 Wyjaśnienie
 Zapis
-Tylko 3D
 Udostępnij
 Pomoc
 Rytmy
@@ -72,7 +63,6 @@ Ograniczenia modelu.
 Aktywność elektryczna.
 Aktywność mechaniczna.
 Prędkość
-przybliża i oddala
 Szerokość panelu Rytmy
 Scena 3D
 Przezroczysta klatka piersiowa z sercem, które się pobudza i kurczy, oraz wektor serca.
@@ -92,7 +82,7 @@ Wysokość zapisu
 Wysokość panelu
 Zapis i sterowanie
 Moment uderzenia serca
-Zamknij pomoc
+Zamknij
 Od serca do EKG: uderzenie serca w 3D
 Zobacz, jak serce w 3D pobudza się i kurczy, podczas gdy zapisuje się EKG: dwadzieścia rytmów, 12 odprowadzeń i wyjaśnienie każdego momentu uderzenia serca.
 Spoczynek (odcinek TP)
@@ -292,9 +282,9 @@ Obliczam…
 Język
 Jeden palec obraca serce, dwa palce przesuwają je i przybliżają.
 Przeciągnij, aby obrócić. Przesuwanie: dwa palce na touchpadzie, prawy przycisk lub WASD. Przybliżanie: dwa palce lub kółko myszy.
-Używasz kopii na swoim komputerze: aby ją udostępnić, wyślij plik. Linki do widoku działają, gdy strona jest online.
-Link skopiowany: otwiera ten rytm, w tej chwili, z tego widoku.
-Skopiuj link do tego widoku:
+Zeskanuj kod, aby otworzyć aplikację na telefonie.
+Osoba, która go otworzy, zobaczy ten sam rytm, w tej samej chwili i pod tym samym kątem.
+Skopiuj link do tego widoku
 Prawa ręka
 Lewa ręka
 Lewa noga
@@ -351,3 +341,7 @@ Pęczek Hisa
 Prawa odnoga
 Lewa odnoga
 Włókna Purkiniego
+Skopiuj link do aplikacji
+Link skopiowany
+Inne aplikacje…
+Szczegóły modelu

@@ -5,40 +5,31 @@ In der Szene bewegen
 Drehen
 ziehen; am Handy mit einem Finger
 Verschieben
-zwei Finger auf dem Touchpad oder Handy; mit der Maus bei gedrückter rechter oder mittlerer Taste oder Umschalttaste ziehen. Oder rechts in der Bedienleiste „Ziehen zum Verschieben“ wählen
+mit der rechten Maustaste oder zwei Fingern ziehen; Tasten W A S D
 Zoomen
-mit zwei Fingern auf- und zuziehen oder das Mausrad drehen: Die Ansicht nähert sich dem Punkt, auf den du zeigst. Verschiebt das Mausrad die Szene, halte Strg gedrückt
+mit zwei Fingern zoomen oder das Mausrad verwenden
 Zentrieren
 Doppelklick auf den Punkt, der dich interessiert
-Zurück
-„Zurücksetzen“, rechts in der Bedienleiste
 Tastatur
 Leertaste
 Start oder Pause
 im Herzschlag vor und zurück
-dreht die Szene; Alt + Pfeile in alle Richtungen
-verschiebt die Szene; auch Umschalt + Pfeile
-Esc
-schließt die Menüs
 Bereiche
-Geschlossene Bereiche sind Reiter am Rand der Szene, am Handy unten: Zum Öffnen klicken oder ziehen, zum Schließen auf den Titel klicken. Ziehe an den Griffen, um die Größe zu ändern; ein Doppelklick auf einen Griff stellt die ursprüngliche Größe wieder her.
 Wie es funktioniert und wo es vereinfacht
 Die Wellen sind nicht gezeichnet. Das Herz ist in rund 17.000 kleine Zellen unterteilt: Der Impuls aktiviert eine nach der anderen, und die Seite berechnet die Spannung, die an jeder Elektrode ankommt. Dabei berücksichtigt sie Lunge, Blut und Abstand.
 Der hellblaue Abschnitt ist die Projektion des Vektors auf die Achse der Ableitung: Das ist die Idee, die du dir merken solltest. Die echte Kurve hängt auch davon ab, wie nah der Muskel an der Elektrode liegt. Mit „Kurve nur aus Projektion“ siehst du den Unterschied.
 Anatomie, Zeiten und Geschwindigkeiten entsprechen einem durchschnittlichen gesunden Erwachsenen mit 70 Schlägen pro Minute und sind so eingestellt, dass das EKG normal ist. Sie stellen keine reale Person dar.
 Die elektrische Berechnung verwendet ein ruhendes Herz: Die Bewegung kommt nur in der Darstellung hinzu. Fasern, Trabekel, Papillarmuskeln, Sehnenfäden, Fett und Koronararterien sind gezeichnet, gehen aber nicht in die Berechnung ein. Eine U-Welle gibt es nicht.
-I, II und III sind nicht drei Elektroden, sondern drei Differenzen zwischen denselben Elektroden. Arme und Beine leiten fast wie Drähte, daher misst man am Handgelenk ungefähr das, was an der Schulter anliegt: Die Berechnung nimmt das Signal am Ansatz der Extremität. Die schwarze Elektrode am rechten Bein ist die Erdung und geht nicht in die Kurve ein. Die Farben sind die europäischen (IEC).
+I, II und III sind nicht drei Elektroden, sondern drei Differenzen zwischen denselben Elektroden. Die schwarze Elektrode am rechten Bein ist die Erdung und geht nicht in die Kurve ein. Die Farben sind die europäischen (IEC).
 <b>Der Schnitt.</b> Die Aorta ascendens ist wie ein Fenster geöffnet, um die Aortenklappe zu zeigen: drei halbmondförmige Taschen, deren vorderer Teil durch den Schnitt entfernt ist. Die Pulmonalarterie, die davor verläuft, ist hier entfernt: Du siehst sie unter „Ganz“.
-<b>Die Klappen von oben.</b> „Klappen“ entfernt Vorhöfe und Fett und schneidet Aorta und Pulmonalarterie knapp über den Klappen ab: Vorn ist oben, die linke Seite des Herzens ist links. Hell dargestellt ist das Herzskelett: die Anuli von Mitral- und Trikuspidalklappe, die beiden Trigona fibrosa an den Enden der aortomitralen Kontinuität und das membranöse Septum zur Trikuspidalklappe hin. Die Aortenklappe liegt höher als die Mitralklappe und ist geneigt: Die beiden Ebenen bilden einen Winkel von etwa 130°, und die helle Platte zwischen ihnen steigt von der einen zur anderen an. Sie scheint vorzustehen, weil hier der linke Vorhof fehlt, der ihr von hinten anliegt. Lage und Neigung der Anuli folgen dem CT; Platte, Trigona und membranöses Septum sind modelliert. Achse, Vektor und Erregungsleitungssystem sind hier ausgeblendet.
-<b>Form aus dem CT.</b> Wände, Herzhöhlen, Klappenringe, Aorta ascendens, der erste Abschnitt des Truncus pulmonalis und die Venenmündungen stammen vom gemittelten Herzen aus CT-Daten von 19 gesunden Erwachsenen (Rodero und Kollegen, PLoS Comput Biol 2021; Zenodo-Daten 4593739, Lizenz CC BY 4.0), hier angepasst. In diesen Daten wurde die Wanddicke von Vorhöfen, rechter Kammer und großen Gefäßen von den Autoren festgelegt, nicht gemessen. Von Hand nach Atlanten modelliert sind: Klappensegel, Sehnenfäden, Papillarmuskeln, Trabekel, Faserring, Fett, Koronararterien, linkes Herzohr und die entfernten Gefäßabschnitte. Für das EKG verwendet die Berechnung die Vorhöfe aus dem CT; das Bachmann-Bündel, das im CT nicht abgrenzbar ist, ist von Hand eingezeichnet. Die Kammern der Berechnung haben glatte Wände, die Punkt für Punkt auf die CT-Form übertragen wurden.
-<b>Körper und Knochen aus einem echten Atlas.</b> Haut, Wirbelsäule, Rippen, Knorpel, Brustbein, Schulterblätter und Schlüsselbeine stammen aus BodyParts3D, © The Database Center for Life Science, Lizenz CC BY 4.0: ein erwachsener Mann, hier um 5 % vergrößert, damit unser Herz hineinpasst, das ein Mittelwert anderer Personen ist. Das Herz liegt dort, wo der Atlas sein eigenes hat, sodass Klappen und Herzhöhlen übereinstimmen. Arme um etwa 10° abgespreizt, Gesicht und Leiste vereinfacht; die Knorpel der achten bis zehnten Rippe sind modelliert. Die Elektroden sind durch Abzählen der Interkostalräume an den Rippen platziert. Die EKG-Berechnung verwendet dieselbe Haut und die Brustwandelektroden dort, wo du sie siehst. Die Lunge ist teilweise geschätzt, weil der Atlas nur Bronchien und Gefäße enthält.
+<b>Die Klappen von oben.</b> „Klappen“ entfernt Vorhöfe und Fett und schneidet Aorta und Pulmonalarterie knapp über den Klappen ab: Vorn ist oben, die linke Seite des Herzens ist links. Hell dargestellt ist das Herzskelett: die Anuli von Mitral- und Trikuspidalklappe, die beiden Trigona fibrosa an den Enden der aortomitralen Kontinuität und das membranöse Septum zur Trikuspidalklappe hin. Achse, Vektor und Erregungsleitungssystem sind hier ausgeblendet.
+<b>Form aus dem CT.</b> Wände, Herzhöhlen, Klappenringe, Aorta ascendens, der erste Abschnitt des Truncus pulmonalis und die Venenmündungen stammen vom gemittelten Herzen aus CT-Daten von 19 gesunden Erwachsenen (Rodero und Kollegen, PLoS Comput Biol 2021; Zenodo-Daten 4593739, Lizenz CC BY 4.0), hier angepasst. Von Hand nach Atlanten modelliert sind: Klappensegel, Sehnenfäden, Papillarmuskeln, Trabekel, Faserring, Fett, Koronararterien, linkes Herzohr und die entfernten Gefäßabschnitte.
+<b>Körper und Knochen aus einem echten Atlas.</b> Haut, Wirbelsäule, Rippen, Knorpel, Brustbein, Schulterblätter und Schlüsselbeine stammen aus BodyParts3D, © The Database Center for Life Science, Lizenz CC BY 4.0: ein erwachsener Mann, hier um 5 % vergrößert, damit unser Herz hineinpasst, das ein Mittelwert anderer Personen ist. Die Elektroden sind durch Abzählen der Interkostalräume an den Rippen platziert. Die Lunge ist teilweise geschätzt, weil der Atlas nur Bronchien und Gefäße enthält.
 <b>Wie verlässlich die Amplituden sind.</b> Eintrittspunkte, Impulsgeschwindigkeit und ischämische Zonen sind innerhalb physiologischer Grenzen so gewählt, dass typische Kurven entstehen. Achte auf Formen, Richtungen und Vergleiche zwischen den Ableitungen; die Millivolt-Werte sind Richtwerte. Hier ist in V4 die R-Zacke nur wenig größer als die S-Zacke: Meist überwiegt sie dort deutlicher.
 Normaler Herzschlag
-Vom Herzen zum EKG
 12 Ableitungen
 Erklärung
 Kurve
-Nur 3D
 Teilen
 Hilfe
 Rhythmen
@@ -72,7 +63,6 @@ Grenzen des Modells.
 Elektrische Aktivität.
 Mechanische Aktivität.
 Tempo
-vergrößert und verkleinert
 Breite des Bereichs Rhythmen
 3D-Szene
 Transparenter Brustkorb mit dem Herzen, das erregt wird und sich kontrahiert, und dem Herzvektor.
@@ -92,7 +82,7 @@ Höhe der Kurve
 Höhe des Bereichs
 Kurve und Steuerung
 Zeitpunkt im Herzschlag
-Hilfe schließen
+Schließen
 Vom Herzen zum EKG: ein Herzschlag in 3D
 Sieh zu, wie ein 3D-Herz erregt wird und sich kontrahiert, während das EKG geschrieben wird: zwanzig Rhythmen, 12 Ableitungen und eine Erklärung zu jedem Moment des Herzschlags.
 Ruhe (TP-Strecke)
@@ -292,9 +282,9 @@ Berechnung…
 Sprache
 Ein Finger dreht das Herz, zwei Finger verschieben und zoomen es.
 Ziehen zum Drehen. Verschieben: zwei Finger auf dem Touchpad, rechte Maustaste oder WASD. Zoomen: mit zwei Fingern oder dem Mausrad.
-Du nutzt die Kopie auf deinem Computer: Zum Teilen verschicke die Datei. Links zu einer Ansicht funktionieren, wenn die Seite online ist.
-Link kopiert: Er öffnet diesen Rhythmus, in diesem Moment, aus dieser Ansicht.
-Link zu dieser Ansicht kopieren:
+Code scannen, um die App auf dem Handy zu öffnen.
+Wer ihn öffnet, sieht denselben Rhythmus im selben Moment und aus demselben Blickwinkel.
+Link zu dieser Ansicht kopieren
 Rechter Arm
 Linker Arm
 Linkes Bein
@@ -351,3 +341,7 @@ His-Bündel
 Rechter Tawara-Schenkel
 Linker Tawara-Schenkel
 Purkinje-Fasern
+Link zur App kopieren
+Link kopiert
+Andere Apps…
+Details zum Modell

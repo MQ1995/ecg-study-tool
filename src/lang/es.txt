@@ -5,40 +5,31 @@ Moverse por la escena
 Girar
 arrastra; un dedo en el teléfono
 Desplazar
-dos dedos en el panel táctil o en el teléfono; con el ratón, arrastra con el botón derecho o el central, o manteniendo pulsada la tecla Mayús. O elige «Arrastrar para desplazar» en los controles de la derecha
+arrastra con el botón derecho o con dos dedos; teclas W A S D
 Acercar
-pellizca con dos dedos o usa la rueda: te acercas al punto señalado. Si la rueda desplaza la escena, mantén pulsada la tecla Ctrl
+pellizca con dos dedos o usa la rueda
 Centrar
 doble clic en el punto que te interesa
-Volver
-«Recentrar», en los controles de la derecha
 Teclado
 Espacio
 inicia o pausa
 adelante y atrás en el latido
-gira la escena; Alt + flechas en todas las direcciones
-desplaza la escena; también Mayús + flechas
-Esc
-cierra los menús
 Paneles
-Los paneles cerrados son pestañas en los bordes de la escena, abajo en el teléfono: haz clic o arrastra para abrirlos y haz clic en el título para cerrarlos. Arrastra los tiradores para cambiar su tamaño; haz doble clic en un tirador para volver al tamaño inicial.
 Cómo funciona y dónde simplifica
 Las ondas no están dibujadas. El corazón está dividido en unas 17.000 celdillas: el impulso las activa una tras otra y la página calcula el voltaje que llega a cada electrodo, teniendo en cuenta los pulmones, la sangre y la distancia.
 El segmento azul es la proyección del vector sobre el eje de la derivación: es la idea que hay que recordar. El trazado real también depende de lo cerca que está el músculo del electrodo. Con «Solo proyección en el trazado» ves la diferencia.
 La anatomía, los tiempos y las velocidades son los de un adulto sano genérico a 70 latidos por minuto, ajustados para que el ECG resulte normal. No representan a una persona real.
 El cálculo eléctrico usa un corazón quieto: el movimiento se añade solo a la parte visual. Las fibras, las trabéculas, los músculos papilares, las cuerdas tendinosas, la grasa y las coronarias están dibujados, pero no entran en el cálculo. La onda U no aparece.
-DI, DII y DIII no son tres electrodos: son tres diferencias entre los mismos electrodos. Las extremidades conducen casi como cables, así que en la muñeca se lee más o menos lo que hay en el hombro: el cálculo toma la señal en la raíz de la extremidad. El electrodo negro de la pierna derecha es la tierra y no entra en el trazado. Los colores son los europeos (IEC).
+DI, DII y DIII no son tres electrodos: son tres diferencias entre los mismos electrodos. El electrodo negro de la pierna derecha es la tierra y no entra en el trazado. Los colores son los europeos (IEC).
 <b>El corte.</b> La aorta ascendente está abierta como una ventana para mostrar la válvula aórtica: tres valvas en forma de bolsillo, a las que el corte quita la parte de delante. La arteria pulmonar, que pasa por delante, aquí se ha quitado: se ve en «Entero».
-<b>Las válvulas desde arriba.</b> «Válvulas» quita las aurículas y la grasa y corta la aorta y la pulmonar justo por encima de las válvulas: la parte anterior está arriba, la izquierda del corazón está a la izquierda. En claro, el esqueleto fibroso: los anillos mitral y tricuspídeo, los dos trígonos en los extremos de la continuidad entre la aorta y la mitral, y el tabique membranoso hacia la tricúspide. La aórtica está más alta que la mitral e inclinada: los dos planos se abren unos 130°, y la lámina clara que los une sube de una a otra. Parece sobresalir porque aquí falta la aurícula izquierda, que está apoyada detrás de ella. La posición y la inclinación de los anillos siguen la TC; la lámina, los trígonos y el tabique membranoso están modelados. Aquí el eje, el vector y el sistema de conducción están ocultos.
-<b>Forma a partir de la TC.</b> Las paredes, las cavidades, los anillos valvulares, la aorta ascendente, el primer tramo del tronco pulmonar y las desembocaduras de las venas proceden del corazón medio de 19 adultos sanos obtenido por TC (Rodero y colaboradores, PLoS Comput Biol 2021; datos Zenodo 4593739, licencia CC BY 4.0), adaptado aquí. En esos datos, el grosor de las aurículas, del ventrículo derecho y de los grandes vasos lo fijaron los autores, no se midió. Están modelados a mano, siguiendo los atlas: valvas, cuerdas, papilares, trabéculas, anillo fibroso, grasa, coronarias, orejuela izquierda y tramos distales de los vasos. Para el ECG, las aurículas del cálculo son las de la TC; el haz de Bachmann, que la TC no distingue, está trazado a mano. Los ventrículos del cálculo tienen paredes lisas, llevadas punto por punto a la forma de la TC.
-<b>Cuerpo y huesos de un atlas real.</b> La piel, la columna, las costillas, los cartílagos, el esternón, las escápulas y las clavículas proceden de BodyParts3D, © The Database Center for Life Science, licencia CC BY 4.0: un hombre adulto, aquí ampliado un 5% para alojar nuestro corazón, que es una media de otras personas. El corazón está colocado donde el atlas tiene el suyo, haciendo coincidir válvulas y cavidades. Brazos abiertos unos 10°, cara e ingle simplificadas; los cartílagos de la octava a la décima costilla están modelados. Los electrodos se colocan contando los espacios intercostales sobre las costillas. El cálculo del ECG usa esta misma piel y los electrodos del tórax donde los ves. Los pulmones son en parte una estimación, porque el atlas solo contiene sus bronquios y vasos.
+<b>Las válvulas desde arriba.</b> «Válvulas» quita las aurículas y la grasa y corta la aorta y la pulmonar justo por encima de las válvulas: la parte anterior está arriba, la izquierda del corazón está a la izquierda. En claro, el esqueleto fibroso: los anillos mitral y tricuspídeo, los dos trígonos en los extremos de la continuidad entre la aorta y la mitral, y el tabique membranoso hacia la tricúspide. Aquí el eje, el vector y el sistema de conducción están ocultos.
+<b>Forma a partir de la TC.</b> Las paredes, las cavidades, los anillos valvulares, la aorta ascendente, el primer tramo del tronco pulmonar y las desembocaduras de las venas proceden del corazón medio de 19 adultos sanos obtenido por TC (Rodero y colaboradores, PLoS Comput Biol 2021; datos Zenodo 4593739, licencia CC BY 4.0), adaptado aquí. Están modelados a mano, siguiendo los atlas: valvas, cuerdas, papilares, trabéculas, anillo fibroso, grasa, coronarias, orejuela izquierda y tramos distales de los vasos.
+<b>Cuerpo y huesos de un atlas real.</b> La piel, la columna, las costillas, los cartílagos, el esternón, las escápulas y las clavículas proceden de BodyParts3D, © The Database Center for Life Science, licencia CC BY 4.0: un hombre adulto, aquí ampliado un 5% para alojar nuestro corazón, que es una media de otras personas. Los electrodos se colocan contando los espacios intercostales sobre las costillas. Los pulmones son en parte una estimación, porque el atlas solo contiene sus bronquios y vasos.
 <b>Hasta qué punto fiarse de las amplitudes.</b> Los puntos de entrada, las velocidades del impulso y las zonas isquémicas se han elegido, dentro de límites fisiológicos, para dar trazados típicos. Fíjate en las formas, las direcciones y las comparaciones entre derivaciones; los milivoltios son orientativos. Aquí, en V4, la R supera a la S por poco: normalmente ahí predomina más.
 Latido normal
-Del corazón al ECG
 12 derivaciones
 Explicación
 Trazado
-Solo 3D
 Compartir
 Guía
 Ritmos
@@ -72,7 +63,6 @@ Límites del modelo.
 Actividad eléctrica.
 Actividad mecánica.
 Velocidad
-acerca y aleja
 Anchura del panel Ritmos
 Escena 3D
 Tórax transparente con el corazón que se activa y se contrae, y el vector cardíaco.
@@ -92,7 +82,7 @@ Altura del trazado
 Altura del panel
 Trazado y controles
 Momento del latido
-Cerrar la guía
+Cerrar
 Del corazón al ECG: un latido en 3D
 Mira cómo un corazón en 3D se activa y se contrae mientras se escribe el ECG: veinte ritmos, 12 derivaciones y una explicación para cada momento del latido.
 Reposo (segmento TP)
@@ -292,9 +282,9 @@ Calculando…
 Idioma
 Un dedo gira el corazón, dos dedos lo desplazan y lo acercan.
 Arrastra para girar. Para desplazar: dos dedos en el panel táctil, botón derecho o WASD. Para acercar: pellizco o rueda.
-Estás usando la copia de tu equipo: para compartirla, envía el archivo. Los enlaces a una vista funcionan cuando la página está en línea.
-Enlace copiado: abre este ritmo, en este instante, desde esta vista.
-Copia el enlace a esta vista:
+Escanea el código para abrir la aplicación en el teléfono.
+Quien lo abra verá el mismo ritmo, en el mismo instante y desde el mismo ángulo.
+Copiar el enlace a esta vista
 Brazo derecho
 Brazo izquierdo
 Pierna izquierda
@@ -351,3 +341,7 @@ Haz de His
 Rama derecha
 Rama izquierda
 Fibras de Purkinje
+Copiar el enlace a la aplicación
+Enlace copiado
+Otras aplicaciones…
+Detalles del modelo

@@ -5,40 +5,31 @@ Sahnede hareket etme
 Döndürme
 sürükleyin; telefonda tek parmakla
 Kaydırma
-dokunmatik yüzeyde veya telefonda iki parmak; fareyle sağ ya da orta tuşla veya Shift’e basılı tutarak sürükleyin. Ya da sağdaki kontrollerden “Kaydırmak için sürükle” seçeneğini seçin
+sağ fare düğmesiyle veya iki parmakla sürükleyin; W A S D tuşları
 Yakınlaştırma
-iki parmağınızı açıp kapatın veya fare tekerleğini kullanın: işaret ettiğiniz noktaya yaklaşılır. Tekerlek sahneyi kaydırıyorsa Ctrl’ye basılı tutun
+iki parmağınızla yakınlaştırın veya fare tekerleğini kullanın
 Ortalama
 ilgilendiğiniz noktaya çift tıklayın
-Geri dönme
-“Yeniden ortala”, sağdaki kontrollerde
 Klavye
 Boşluk
 oynatır veya duraklatır
 atım içinde ileri ve geri gider
-sahneyi döndürür; her yöne Alt + oklar
-sahneyi kaydırır; Shift + oklar da olur
-Esc
-menüleri kapatır
 Paneller
-Kapalı paneller sahnenin kenarlarında, telefonda altta duran sekmelerdir: açmak için tıklayın veya sürükleyin, kapatmak için başlığa tıklayın. Boyutlarını değiştirmek için tutamaçları sürükleyin; ilk boyuta dönmek için tutamaca çift tıklayın.
 Nasıl çalışır ve nerede basitleştirir
 Dalgalar çizilmiş değildir. Kalp yaklaşık 17.000 küçük hücreye bölünmüştür: uyarı bunları birbiri ardına aktive eder ve sayfa, akciğerleri, kanı ve uzaklığı hesaba katarak her elektroda ulaşan gerilimi hesaplar.
 Mavi parça, vektörün derivasyon ekseni üzerindeki izdüşümüdür: akılda tutulması gereken fikir budur. Gerçek trase, kasın elektroda ne kadar yakın olduğundan da etkilenir. Farkı görmek için “Trasede yalnızca izdüşüm” seçeneğini açın.
 Anatomi, süreler ve hızlar dakikada 70 atımlı, sağlıklı, genel bir erişkine aittir ve EKG normal çıkacak şekilde ayarlanmıştır. Gerçek bir kişiyi temsil etmezler.
 Elektriksel hesap hareketsiz bir kalp kullanır: hareket yalnızca görsel kısma eklenmiştir. Lifler, trabeküller, papiller kaslar, korda tendinealar, yağ ve koroner arterler çizilmiştir ama hesaba girmez. U dalgası yoktur.
-D1, D2 ve D3 üç elektrot değildir: aynı elektrotlar arasındaki üç farktır. Kol ve bacaklar neredeyse tel gibi iletir, bu yüzden bilekte okunan yaklaşık olarak omuzdakiyle aynıdır: hesap, sinyali uzvun kökünden alır. Sağ bacaktaki siyah elektrot topraktır ve traseye girmez. Renkler Avrupa renkleridir (IEC).
+D1, D2 ve D3 üç elektrot değildir: aynı elektrotlar arasındaki üç farktır. Sağ bacaktaki siyah elektrot topraktır ve traseye girmez. Renkler Avrupa renkleridir (IEC).
 <b>Kesit.</b> Çıkan aort, aort kapağını göstermek için pencere gibi açılmıştır: cep biçiminde üç yaprakçık; kesit bunların ön kısmını çıkarır. Önden geçen pulmoner arter burada çıkarılmıştır: “Bütün” görünümünde görülür.
-<b>Kapaklar üstten.</b> “Kapaklar” atriyumları ve yağı kaldırır, aortu ve pulmoner arteri kapakların hemen üzerinden keser: ön taraf yukarıda, kalbin solu soldadır. Açık renkli yapı fibröz iskelettir: mitral ve triküspit halkaları, aort ile mitral arasındaki devamlılığın uçlarındaki iki trigon ve triküspite doğru membranöz septum. Aort kapağı mitralden daha yukarıda ve eğiktir: iki düzlem yaklaşık 130° açıyla açılır ve onları birleştiren açık renkli tabaka birinden diğerine yükselir. Dışarı çıkıyor gibi görünür, çünkü arkasına yaslanan sol atriyum burada yoktur. Halkaların konumu ve eğimi BT’ye dayanır; tabaka, trigonlar ve membranöz septum modellenmiştir. Burada eksen, vektör ve ileti sistemi gizlidir.
-<b>BT’den alınan şekil.</b> Duvarlar, boşluklar, kapak halkaları, çıkan aort, pulmoner trunkusun ilk bölümü ve venlerin ağızları, 19 sağlıklı erişkinin BT’den elde edilen ortalama kalbinden gelir (Rodero ve arkadaşları, PLoS Comput Biol 2021; Zenodo verisi 4593739, CC BY 4.0 lisansı) ve burada uyarlanmıştır. Bu verilerde atriyumların, sağ ventrikülün ve büyük damarların kalınlığı ölçülmemiş, yazarlar tarafından belirlenmiştir. Atlaslara göre elle modellenenler: yaprakçıklar, kordalar, papiller kaslar, trabeküller, fibröz halka, yağ, koroner arterler, sol atriyal apendiks ve damarların uzak bölümleri. EKG hesabında BT’deki atriyumlar kullanılır; BT’nin ayırt edemediği Bachmann demeti elle çizilmiştir. Hesaptaki ventriküllerin duvarları pürüzsüzdür ve nokta nokta BT şekline aktarılmıştır.
-<b>Gerçek bir atlastan vücut ve kemikler.</b> Deri, omurga, kaburgalar, kıkırdaklar, sternum, kürek kemikleri ve köprücük kemikleri BodyParts3D’den gelir, © The Database Center for Life Science, CC BY 4.0 lisansı: yetişkin bir erkek; başka insanların ortalaması olan kalbimizi barındırması için burada %5 büyütülmüştür. Kalp, atlasın kendi kalbinin bulunduğu yere, kapaklar ve boşluklar çakıştırılarak yerleştirilmiştir. Kollar yaklaşık 10° açık, yüz ve kasık basitleştirilmiştir; sekizinciden onuncuya kadar olan kaburgaların kıkırdakları modellenmiştir. Elektrotlar, kaburgalar üzerinde interkostal aralıklar sayılarak yerleştirilmiştir. EKG hesabı bu aynı deriyi ve göğüs elektrotlarını gördüğünüz yerde kullanır. Akciğerler kısmen tahminidir, çünkü atlas yalnızca bronşlarını ve damarlarını içerir.
+<b>Kapaklar üstten.</b> “Kapaklar” atriyumları ve yağı kaldırır, aortu ve pulmoner arteri kapakların hemen üzerinden keser: ön taraf yukarıda, kalbin solu soldadır. Açık renkli yapı fibröz iskelettir: mitral ve triküspit halkaları, aort ile mitral arasındaki devamlılığın uçlarındaki iki trigon ve triküspite doğru membranöz septum. Burada eksen, vektör ve ileti sistemi gizlidir.
+<b>BT’den alınan şekil.</b> Duvarlar, boşluklar, kapak halkaları, çıkan aort, pulmoner trunkusun ilk bölümü ve venlerin ağızları, 19 sağlıklı erişkinin BT’den elde edilen ortalama kalbinden gelir (Rodero ve arkadaşları, PLoS Comput Biol 2021; Zenodo verisi 4593739, CC BY 4.0 lisansı) ve burada uyarlanmıştır. Atlaslara göre elle modellenenler: yaprakçıklar, kordalar, papiller kaslar, trabeküller, fibröz halka, yağ, koroner arterler, sol atriyal apendiks ve damarların uzak bölümleri.
+<b>Gerçek bir atlastan vücut ve kemikler.</b> Deri, omurga, kaburgalar, kıkırdaklar, sternum, kürek kemikleri ve köprücük kemikleri BodyParts3D’den gelir, © The Database Center for Life Science, CC BY 4.0 lisansı: yetişkin bir erkek; başka insanların ortalaması olan kalbimizi barındırması için burada %5 büyütülmüştür. Elektrotlar, kaburgalar üzerinde interkostal aralıklar sayılarak yerleştirilmiştir. Akciğerler kısmen tahminidir, çünkü atlas yalnızca bronşlarını ve damarlarını içerir.
 <b>Genliklere ne kadar güvenmeli.</b> Giriş noktaları, uyarı hızları ve iskemik bölgeler, tipik traseler vermek üzere fizyolojik sınırlar içinde seçilmiştir. Şekillere, yönlere ve derivasyonlar arasındaki karşılaştırmalara bakın; milivoltlar yaklaşık değerlerdir. Burada V4’te R, S’den yalnızca biraz büyüktür: genellikle orada daha baskındır.
 Normal atım
-Kalpten EKG’ye
 12 derivasyon
 Açıklama
 Trase
-Yalnız 3D
 Paylaş
 Kılavuz
 Ritimler
@@ -72,7 +63,6 @@ Modelin sınırları.
 Elektriksel aktivite.
 Mekanik aktivite.
 Hız
-yakınlaştırır ve uzaklaştırır
 Ritimler panelinin genişliği
 3D sahne
 Aktive olan ve kasılan kalbi ve kardiyak vektörü gösteren saydam göğüs.
@@ -92,7 +82,7 @@ Trasenin yüksekliği
 Panelin yüksekliği
 Trase ve kontroller
 Atımın anı
-Kılavuzu kapat
+Kapat
 Kalpten EKG’ye: 3D bir kalp atımı
 EKG yazılırken 3D bir kalbin aktive olup kasılmasını izleyin: yirmi ritim, 12 derivasyon ve atımın her anı için bir açıklama.
 İstirahat (TP segmenti)
@@ -292,9 +282,9 @@ Hesaplanıyor…
 Dil
 Tek parmak kalbi döndürür, iki parmak kaydırır ve yakınlaştırır.
 Döndürmek için sürükleyin. Kaydırmak için: dokunmatik yüzeyde iki parmak, sağ tuş veya WASD. Yakınlaştırmak için: iki parmak veya tekerlek.
-Bilgisayarınızdaki kopyayı kullanıyorsunuz: paylaşmak için dosyayı gönderin. Görünüm bağlantıları sayfa çevrimiçi olduğunda çalışır.
-Bağlantı kopyalandı: bu ritmi, bu anda, bu görünümden açar.
-Bu görünümün bağlantısını kopyala:
+Uygulamayı telefonda açmak için kodu taratın.
+Bağlantıyı açan kişi aynı ritmi, aynı anda ve aynı açıdan görür.
+Bu görünümün bağlantısını kopyala
 Sağ kol
 Sol kol
 Sol bacak
@@ -351,3 +341,7 @@ His demeti
 Sağ dal
 Sol dal
 Purkinje lifleri
+Uygulamanın bağlantısını kopyala
+Bağlantı kopyalandı
+Diğer uygulamalar…
+Modelin ayrıntıları
