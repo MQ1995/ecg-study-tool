@@ -1,0 +1,309 @@
+Bu, EKG’nin nasıl oluştuğunu öğrenmek için bir uygulamadır. Hastaların EKG’lerini yorumlamak için değildir.
+Ne görüyorsunuz
+Kalbin üzerindeki renk elektriksel uyarıyı izler. Yeşil ok kardiyak vektördür: o andaki bütün küçük akımların toplamı. Mavi çizgi seçilen derivasyondur: oka o yönden bakar ve okun bu çizgi üzerindeki gölgesi, kalemin neden yükseldiğini ya da alçaldığını açıklar.
+Sahnede hareket etme
+Döndürme
+sürükleyin; telefonda tek parmakla
+Kaydırma
+sağ tuşla veya Shift’e basılı tutarak sürükleyin; telefonda iki parmakla. Ya da sağdaki kontrollerden “Kaydırmak için sürükle” seçeneğini seçin
+Yakınlaştırma
+fare tekerleği veya iki parmak: işaret ettiğiniz noktaya yaklaşılır
+Ortalama
+ilgilendiğiniz noktaya çift tıklayın
+Geri dönme
+“Yeniden ortala”, sağdaki kontrollerde
+Klavye
+Boşluk
+oynatır veya duraklatır
+atım içinde ileri ve geri gider
+Shift + oklar
+sahneyi kaydırır
+Esc
+menüleri kapatır
+Paneller
+Panelleri üstteki düğmelerle açıp kapatın. Boyutlarını değiştirmek için tutamaçları sürükleyin; ilk boyuta dönmek için tutamaca çift tıklayın.
+Nasıl çalışır ve nerede basitleştirir
+Dalgalar çizilmiş değildir. Kalp yaklaşık 17.000 küçük hücreye bölünmüştür: uyarı bunları birbiri ardına aktive eder ve sayfa, akciğerleri, kanı ve uzaklığı hesaba katarak her elektroda ulaşan gerilimi hesaplar.
+Mavi gölge, vektörün derivasyon ekseni üzerindeki izdüşümüdür: akılda tutulması gereken fikir budur. Gerçek trase, kasın elektroda ne kadar yakın olduğundan da etkilenir. Farkı görmek için “Trasede yalnızca izdüşüm” seçeneğini açın.
+Anatomi, süreler ve hızlar dakikada 70 atımlı, sağlıklı, genel bir erişkine aittir ve EKG normal çıkacak şekilde ayarlanmıştır. Gerçek bir kişiyi temsil etmezler.
+Elektriksel hesap hareketsiz bir kalp kullanır: hareket yalnızca görsel kısma eklenmiştir. Lifler, trabeküller, papiller kaslar, korda tendinealar, yağ ve koroner arterler çizilmiştir ama hesaba girmez. U dalgası yoktur.
+D1, D2 ve D3 üç elektrot değildir: aynı elektrotlar arasındaki üç farktır. Kol ve bacaklar neredeyse tel gibi iletir, bu yüzden bilekte okunan yaklaşık olarak omuzdakiyle aynıdır: hesap, sinyali uzvun kökünden alır. Sağ bacaktaki siyah elektrot topraktır ve traseye girmez. Renkler Avrupa renkleridir (IEC).
+<b>Kesit.</b> Çıkan aort, aort kapağını göstermek için pencere gibi açılmıştır: cep biçiminde üç yaprakçık; kesit bunların ön kısmını çıkarır. Önden geçen pulmoner arter burada çıkarılmıştır: “Bütün” görünümünde görülür.
+<b>Kapaklar üstten.</b> “Kapaklar” atriyumları ve yağı kaldırır, aortu ve pulmoner arteri kapakların hemen üzerinden keser: ön taraf yukarıda, kalbin solu soldadır. Açık renkli yapı fibröz iskelettir: mitral ve triküspit halkaları, aort ile mitral arasındaki devamlılığın uçlarındaki iki trigon ve triküspite doğru membranöz septum. Aort kapağı mitralden daha yukarıda ve eğiktir: iki düzlem yaklaşık 130° açıyla açılır ve onları birleştiren açık renkli tabaka birinden diğerine yükselir. Dışarı çıkıyor gibi görünür, çünkü arkasına yaslanan sol atriyum burada yoktur. Halkaların konumu ve eğimi BT’ye dayanır; tabaka, trigonlar ve membranöz septum modellenmiştir. Burada eksen, vektör ve ileti sistemi gizlidir.
+<b>BT’den alınan şekil.</b> Duvarlar, boşluklar, kapak halkaları, çıkan aort, pulmoner trunkusun ilk bölümü ve venlerin ağızları, 19 sağlıklı erişkinin BT’den elde edilen ortalama kalbinden gelir (Rodero ve arkadaşları, PLoS Comput Biol 2021; Zenodo verisi 4593739, CC BY 4.0 lisansı) ve burada uyarlanmıştır. Bu verilerde atriyumların, sağ ventrikülün ve büyük damarların kalınlığı ölçülmemiş, yazarlar tarafından belirlenmiştir. Atlaslara göre elle modellenenler: yaprakçıklar, kordalar, papiller kaslar, trabeküller, fibröz halka, yağ, koroner arterler, sol atriyal apendiks ve damarların uzak bölümleri. EKG hesabında BT’deki atriyumlar kullanılır; BT’nin ayırt edemediği Bachmann demeti elle çizilmiştir. Hesaptaki ventriküllerin duvarları pürüzsüzdür ve nokta nokta BT şekline aktarılmıştır.
+<b>Gerçek bir atlastan vücut ve kemikler.</b> Deri, omurga, kaburgalar, kıkırdaklar, sternum, kürek kemikleri ve köprücük kemikleri BodyParts3D’den gelir, © The Database Center for Life Science, CC BY 4.0 lisansı: yetişkin bir erkek; başka insanların ortalaması olan kalbimizi barındırması için burada %5 büyütülmüştür. Kalp, atlasın kendi kalbinin bulunduğu yere, kapaklar ve boşluklar çakıştırılarak yerleştirilmiştir. Kollar yaklaşık 10° açık, yüz ve kasık basitleştirilmiştir; sekizinciden onuncuya kadar olan kaburgaların kıkırdakları modellenmiştir. Elektrotlar, kaburgalar üzerinde interkostal aralıklar sayılarak yerleştirilmiştir. EKG hesabı bu aynı deriyi ve göğüs elektrotlarını gördüğünüz yerde kullanır. Akciğerler kısmen tahminidir, çünkü atlas yalnızca bronşlarını ve damarlarını içerir.
+<b>Genliklere ne kadar güvenmeli.</b> Giriş noktaları, uyarı hızları ve iskemik bölgeler, tipik traseler vermek üzere fizyolojik sınırlar içinde seçilmiştir. Şekillere, yönlere ve derivasyonlar arasındaki karşılaştırmalara bakın; milivoltlar yaklaşık değerlerdir. Burada V4’te R, S’den yalnızca biraz büyüktür: genellikle orada daha baskındır.
+Normal atım
+Kalpten EKG’ye
+12 derivasyon
+Açıklama
+Trase
+Yalnız 3D
+Paylaş
+Kılavuz
+Ritimler
+Bütün
+Kesit
+Saydam
+Kapaklar
+Görünüm
+Tüm vücut
+Önden
+Oblik
+Soldan
+Ayaklardan
+Yakından
++ elektrottan
+Göster
+İleti sistemi
+Kaburgalar
+Vektörün izi
+Yerel oklar
+Trasede yalnızca izdüşüm
+Ventrikül hacmi
+istirahatte
+ilerleyen cephe
+aktive olmuş
+yeniden yükleniyor
+hasarlı bölge
+Ne oluyor.
+Neye bakmalı.
+Basitleştirilen.
+Elektrik.
+Kas.
+6 saniyelik şerit
+6 saniye
+Hız
+çok yavaş
+yavaş
+orta
+gerçek
+Ritimleri kapat
+Ritimler panelinin genişliği
+3D sahne
+Aktive olan ve kasılan kalbi ve kardiyak vektörü gösteren saydam göğüs.
+Kalbin görünümü
+Döndürmek için sürükle
+Kaydırmak için sürükle
+Yakınlaştır
+Uzaklaştır
+Yeniden ortala
+Açıklamayı aç
+Kullanılan elektrotlar: Tüm vücut görünümünü aç
+Sağdaki panellerin genişliği
+12 derivasyonu kapat
+Derivasyonlar ile açıklama arasındaki ayırıcı
+Açıklamayı kapat
+Trasenin yüksekliği
+Panelin yüksekliği
+Trase ve kontroller
+Atımın anı
+Kılavuzu kapat
+Kalpten EKG’ye: 3D bir kalp atımı
+EKG yazılırken 3D bir kalbin aktive olup kasılmasını izleyin: yirmi ritim, 12 derivasyon ve atımın her anı için bir açıklama.
+İstirahat (TP segmenti)
+Bütün hücreler yüklü ve aynı durumdadır: fark yok, vektör yok. Düz çizgi referans sıfırıdır.
+Ventriküller gevşektir: atriyoventriküler kapaklar açıkken yavaşça dolarlar.
+P dalgası: sağ atriyum
+Sinoatriyal düğüm sağ atriyumu aktive eder. Aşağı ve öne doğru küçük bir vektör: V1’de P yukarı doğru başlar.
+Atriyumlar elektriksel olarak aktiftir, ama henüz kasılmamıştır.
+P dalgası: sol atriyum
+Cephe, arkada bulunan sol atriyuma geçer: vektör sola ve arkaya döner. Bu nedenle V1’de P’nin sonu aşağı iner.
+Atriyumların kasılması başlar.
+PR segmenti
+Uyarı AV düğümü yavaşça geçer, sonra His demetinde hızla ilerler. Yüzeyden görülemeyecek kadar az doku söz konusudur.
+Atriyumlar kanın son bölümünü ventriküllere iter.
+QRS: septum aktive olur
+Septum soldan sağa aktive olur. Öne, V1 ve V2’ye doğru kısa bir vektör: bu, onların başlangıçtaki r’sidir. V6’da genellikle küçük bir q bulunur: burada ancak belli belirsizdir.
+Ventriküller dolu ve hâlâ gevşektir.
+QRS: ana ventrikül kitlesi
+Cephe duvarları içten dışa doğru geçer. Daha kalın olan sol ventrikül baskın gelir: sola ve arkaya doğru uzun bir ok. V5 ve V6’da yüksek R, V1 ve V2’de derin S.
+Ventriküller kasılmak üzeredir: elektrik her zaman önce gelir.
+QRS’in sonu: bazaller
+En son üst ve arka bölgeler aktive olur. Sonra vektör sıfırlanır: burası J noktasıdır.
+Ventriküller gerilir ve basınç yükselir: mitral ve triküspit yaprakçıklarını yelken gibi şişirip kapatır (birinci kalp sesi, S1). Papiller kaslar ve kordalar onları tutar. Bir an için bütün kapaklar kapalıdır ve hacim değişmez: duvar iter, ama kalp henüz küçülmez.
+ST segmenti
+Bütün ventrikül kası aynı düzeyde aktive olmuştur: fark yok, çizgi neredeyse düz.
+Hızlı ejeksiyon: aort kapağı açıktır ve ventrikül boşalır. Nabız burada doğar.
+T dalgası
+Hücreler yeniden yüklenir. Duvarın en son aktive olan dış kısmı ilk olarak yeniden yüklenir: bu yüzden T genellikle QRS ile aynı yöndedir.
+Ejeksiyon yavaşlar ve biter. Aort kapağı kapanır: ikinci kalp sesi (S2).
+Repolarizasyonun sonu
+Bütün hücreler yeniden istirahattedir: vektör kaybolmuştur.
+İzovolümetrik gevşeme: basınç düşer, hacim henüz değişmez.
+Vektör yok: kalem bir sonraki P’ye kadar izoelektrik hatta kalır.
+Doluş: önce hızlı, sonra yavaş. Kalp kanın büyük bölümünü burada alır.
+sağ koldan sol kola: lateral duvara bakar.
+sağ koldan sol bacağa: inferior duvara bakar.
+sol koldan sol bacağa: inferior duvara bakar.
+sağ kola doğru: kalbe sağ üstten bakar.
+sol kola doğru: yüksek lateral duvara bakar.
+ayaklara doğru: inferior duvara bakar.
+4. interkostal aralık, sternumun sağı: septuma ve sağ ventriküle bakar.
+4. interkostal aralık, sternumun solu: septuma bakar.
+V2 ile V4’ün tam ortası: anterior duvara bakar.
+5. interkostal aralık, midklaviküler hat: apekse yakın anterior duvara bakar.
+V4 ile aynı hizada, ön aksiller hat: lateral duvara bakar.
+V4 ile aynı hizada, orta aksiller hat: lateral duvara bakar.
+Burada gölge tek başına yeterli değildir: elektrodun hemen altındaki kas, toplam vektörden daha ağır basar. Bu, yakınlık etkisidir.
+Kalem izoelektrik hattadır: vektör neredeyse sıfırdır ya da bu derivasyona diktir.
+Kalem çizginin üstündedir: genel olarak vektör + kutba doğru yönelir.
+Kalem çizginin altındadır: genel olarak vektör + kutuptan uzaklaşır.
+Mitral ve triküspit açık, aort ve pulmoner kapalı.
+Bütün kapaklar kapalı.
+Mitral ve triküspit kapalı, aort ve pulmoner açık.
+Bütün kapaklar açık.
+Sinüs bradikardisi
+Sinoatriyal düğüm yavaş uyarı çıkarır, iletinin geri kalanı normaldir. Uykuda, sporcularda ve beta bloker kullananlarda sıktır.
+Hız 60/dk’nın altında, her QRS’ten önce bir P, sabit PR, dar QRS. Özellikle TP segmenti uzar.
+QT, bütün hücreler için aynı olan genel bir kuralla uzar.
+Sinüs taşikardisi
+Sinoatriyal düğüm hızlanır: efor, ateş, ağrı, hipovolemi, anksiyete. Bu bir yanıttır, kendi başına bir ritim hastalığı değildir.
+Hız 100/dk’nın üzerinde, her QRS’ten önce normal P, kısa TP segmenti. Ventriküllerin doluş süresi kısalır.
+PR ve QT sabit bir kuralla kısalır.
+Birinci derece AV blok
+Uyarı her zaman geçer, ama AV düğümde fazla zaman harcar. Hiçbir atım kaybolmaz.
+PR 200 ms’den uzun (5 küçük kareden fazla) ve her atımda aynı. Her P’yi kendi QRS’i izler.
+Gecikme, AV düğümde bekleme süresi olarak eklenmiştir: düğüm hücre hücre simüle edilmemiştir.
+İkinci derece AV blok, Mobitz 1 (Wenckebach)
+AV düğüm yorulur: her atımda biraz daha yavaşlar, sonunda bir uyarı durur. Duraklamadan sonra dinlenmiş olarak yeniden başlar.
+PR atımdan atıma uzar, sonra bir P’nin ardından QRS gelmez. Duraklamadan hemen sonraki PR en kısa olandır.
+PR uzamaları (4:3 dizisi) önceden belirlenmiştir. Gerçekte dizi değişebilir.
+İkinci derece AV blok, Mobitz 2
+Blok AV düğümün altında, His demetinde ya da dallardadır: uyarı, önceden belirti vermeden ya geçer ya geçmez. Mobitz 1’den daha tehlikelidir, çünkü tam AV bloğa dönüşebilir.
+PR hep aynı, sonra aniden QRS’siz bir P. Duraklama iki PP aralığına eşittir.
+Burada sorunu tek başına göstermek için QRS dardır. Gerçekte çoğu zaman geniştir, çünkü dallar da hastadır.
+Üçüncü derece (tam) AV blok
+Hiçbir atriyal uyarı ventriküllere ulaşmaz. Kavşaktaki yedek bir uyarı odağı onları kendi başlarına, daha yavaş attırır. Atriyumlar ve ventriküller iki ayrı saattir.
+P’ler düzenli, QRS’ler düzenli, ama aralarında ilişki yok: PR sürekli değişir. P’ler QRS’lerden fazladır. Bazı P’ler QRS’in ya da T’nin içinde gizlidir.
+Kaçış ritmi kavşak kaynaklıdır: dar QRS, yaklaşık 43/dk. Daha aşağıdan doğarsa QRS geniş, ritim daha da yavaştır.
+Atriyal fibrilasyon
+Atriyumlarda birçok cephe durmadan döner ve parçalanır. Atriyumlar kasılmak yerine titrer. AV düğüm uyarı bombardımanı altındadır ve uyarıları rastgele aralıklarla geçirir.
+P dalgası yok: izoelektrik hat dalgalanır (f dalgaları). RR aralıkları belli bir düzen olmaksızın düzensizdir. QRS dardır.
+Atriyumlar, pulmoner venlerin yakınında odakları olan simüle edilmiş uyarılabilir bir dokudur. AV düğüm, refrakterliği değişken bir filtredir. Gerçek f dalgaları kişiden kişiye çok değişir.
+Atriyal flutter, 4:1 ileti
+Tek bir cephe sağ atriyumda triküspitin çevresinde dakikada yaklaşık 300 kez döner. AV düğüm dörtte birini geçirir.
+D2, D3 ve aVF’de testere dişi dalgalar; bir dalga ile diğeri arasında düz çizgi yoktur. Dar ve düzenli QRS, yaklaşık 75/dk.
+Dönüş yolu önceden belirlenmiştir (saat yönünün tersine, en sık görülen); bunun sonucunda sol atriyum aşağıdan aktive olur.
+Atriyal flutter, 2:1 ileti
+Aynı atriyal dönüş 300/dk hızındadır, ama AV düğüm iki uyarıdan birini geçirir. İlaçsız durumda en sık görülen biçimdir.
+Yaklaşık 150/dk hızında dar ve düzenli QRS. İki flutter dalgasından biri QRS’in ya da T’nin içinde gizlenir: hız 150’de sabitse flutterdan şüphelenin.
+Yukarıdaki gibi: önceden belirlenmiş dönüş ve sabit AV filtre.
+PSVT (AV nodal reentri)
+Uyarı AV düğümün içindeki küçük bir devrede döner. Her turda aynı anda aşağıya doğru ventrikülleri, geriye doğru atriyumları aktive eder.
+Dar, çok düzenli QRS, yaklaşık 175/dk. P, QRS’in içine ya da hemen sonrasına düşer: çoğu zaman görülmez ya da QRS’in sonunda, V1’de pozitif olan küçük bir çentik yapar (psödo r′).
+Düğümdeki devre simüle edilmemiştir: burada yalnızca iki çıkışı, atriyumlar ve ventriküller görülür.
+Ventriküler ekstrasistol
+Ventrikülün bir noktası, burada pulmoner kapağın altı, erken uyarı çıkarır. Cephe hızlı ağı kullanmadan hücreden hücreye ilerler. Sonraki P, ventrikülleri refrakter bulur.
+Öncesinde P olmayan, erken, geniş ve farklı biçimde bir QRS. Ardından duraklama: sonraki atım beklendiği anda gelir (kompansatuvar duraklama). O erken atımın nabzı zayıftır.
+Odak sabittir ve ekstrasistolden sonraki P, T’nin içinde gizli kalır.
+Monomorfik ventriküler taşikardi
+Sol ventrikülün bir duvarındaki, genellikle bir skarın yakınındaki devre ya da odak, kalbi yaklaşık 170/dk hızla yönetir. Atriyumlar bağımsız olarak devam eder.
+Geniş QRS (120 ms’den uzun), hepsi aynı ve düzenli. P’ler görüldüğünde QRS’lerle ilişkisizdir. Hacim ve nabız azalır; nabız alınamayabilir.
+Kaynak, inferolateral duvarda sabit bir noktadır; skar ve devre çizilmemiştir. Füzyon ve yakalama atımları yoktur.
+Torsades de pointes
+QT uzundur: hücreler geç ve homojen olmayan biçimde yeniden yüklenir. Bir duraklamadan sonra ekstrasistol T’nin üzerine düşer ve kaynağı her turda yer değiştiren bir taşikardi başlar.
+Önce: uzun QT. Sonra genliği değişen ve izoelektrik hat çevresinde bükülüyor gibi görünen geniş ve hızlı QRS’ler. Burada kendiliğinden durur, ama ventriküler fibrilasyona dönüşebilir.
+Kaynağın dönüşü önceden belirlenmiştir: model bunun yarattığı EKG’yi hesaplar, neden döndüğünü değil. Ard depolarizasyonlar ve U dalgası yoktur.
+Ventriküler fibrilasyon
+Ventriküllerde birçok cephe birbirini kovalar, çarpışır ve parçalanır. Kas titrer ve kan pompalamaz: bu kardiyak arresttir. Hemen KPR ve defibrilasyon gerekir.
+Şekli, genliği ve ritmi düzensiz dalgalar. P, QRS ve T ayırt edilemez. Nabız yoktur.
+Ventriküller, refrakterliği homojen olmayan simüle edilmiş uyarılabilir bir dokudur. Dalgalar modelden doğar, ama girdapların boyutu ve sayısı yaklaşıktır.
+Anterior STEMI
+Sol ön inen arter (LAD) tıkanır: ön duvar ve septum tüm kalınlığıyla kansız kalır. Hasarlı hücreler yüklerini koruyamaz: sağlam bölge ile hasarlı bölge arasında bir hasar akımı akar.
+Anterior derivasyonlarda ST çizginin üstünde: burada V2–V4’te belirgin, V1, V5, D1 ve aVL’de daha az. Karşıt derivasyonlarda (D3, aVF) ST çizginin biraz altında: bu resiprokal değişikliktir, yani aynı akımın arkadan görünüşüdür.
+Tek bir evre, ilk saatler: evrim, Q dalgaları ve T negatifliği yoktur. Etkilenen duvarın azalmış hareketi gösterilmemiştir. Buradaki resiprokal değişiklikler birçok gerçek EKG’dekinden küçüktür.
+İnferior STEMI
+Genellikle sağ koroner arter tıkanır: diyaframa oturan duvar tüm kalınlığıyla etkilenir. Hasar akımı aşağı yönelir.
+D2, D3 ve aVF’de ST çizginin üstünde. Resiprokal: aVL’de, burada ayrıca V1–V3’te ST çizginin altında. Pratikte sağ derivasyonlar (V4R) da kaydedilir.
+Tek bir evre; evrim ve Q dalgaları yoktur. Bu yerleşimde sık görülen bradikardi ve AV blok yoktur. Duvarın azalmış hareketi gösterilmemiştir.
+NSTEMI (subendokardiyal iskemi)
+Akım azalmıştır ama tamamen kesilmemiştir: duvarın koroner arterlere en uzak olan iç tabakası etkilenir. Hasar akımı içeriye, elektrotlardan uzağa yönelir.
+Birçok derivasyonda (burada V3–V6, D1 ve aVL) ST çizginin altında, aVR’de üstünde.
+Bu, ST çökmesi olan bir biçimdir. Birçok NSTEMI’de yalnızca negatif T’ler ya da normal bir EKG vardır: tanı için troponin gerekir. Negatif T’ler burada yoktur.
+Sağ dal bloğu
+Sağ dal iletmez. Sol ventrikül normal aktive olur; sağ ventriküle cephe septum üzerinden geç ulaşır.
+QRS en az 120 ms. V1’de ikinci bir pozitif tepe (rSR′); D1 ve V6’da geniş S. V1’de T negatiftir.
+Bloklu sağ ventriküldeki hız, her yerde aynı olan seçilmiş bir değerdir.
+Sol dal bloğu
+Sol dal iletmez. Septum tersine, sağdan sola aktive olur ve sol ventrikül geç ve yavaş aktive olur. Kasılma da eşzamanlılığını yitirir.
+QRS en az 120 ms. V1’de derin ve geniş bir dalga; D1 ve V6’da q’suz geniş R. V1–V3’te ST ve T, QRS’in ters yönündedir.
+Kasılma burada düzgün dağılımlı kalır: eşzamanlılık kaybı gösterilmemiştir. V6’daki R tipik olandan daha alçaktır. D1 ve V6’da T pozitif kalır, oysa genellikle negatiftir: model bunu yansıtmaz.
+Asistoli
+Hiçbir hücre aktive olmaz: ne atriyumlar ne ventriküller. Bu kardiyak arresttir. KPR yapılır; defibrilasyon yapılmaz, çünkü sıfırlanacak bir aktivite yoktur.
+Bütün derivasyonlarda düz çizgi. Pratikte hemen elektrotları, kabloları ve kazancı kontrol edin: düz çizgi, çıkmış bir kablodan kaynaklanabilir.
+Çizgi burada tamamen düzdür. Gerçekte her zaman biraz dalgalanma vardır.
+Sinüs ritmi
+Atriyoventriküler bloklar
+Atriyal aritmiler
+Ventriküler aritmiler
+İskemi
+Dal blokları
+Arrest
+Diyastol
+Hücreler istirahattedir: fark yok, vektör yok.
+Ventriküller dolar.
+P dalgası: atriyumlar aktive olur
+Cephe atriyumları geçer. Küçük vektör.
+Atriyumlar kasılmak ve kanın son bölümünü itmek üzeredir.
+Atriyumlar ile ventriküller arasında bekleme
+Uyarı AV düğümde ve His demetindedir: görülemeyecek kadar az doku.
+Atriyumlar kasılır.
+Bloke P
+Uyarı ventriküllerden önce durur: bu P’den sonra QRS yoktur.
+Atriyumlar kasılır, ventriküller hareketsiz kalır: bir ejeksiyon eksiktir.
+QRS: ventriküller aktive olur
+Cephe ventrikül duvarlarını kateder. Kas içinde ne kadar çok yol alırsa QRS o kadar geniş olur.
+Ventriküller kasılmak üzeredir.
+Ventriküler atım
+Cephe ventrikülün bir noktasından başlar ve hızlı ağı kullanmadan hücreden hücreye ilerler.
+Kasılma daha az koordinelidir ve doluş çoğu zaman azdır.
+Repolarizasyon (ST ve T)
+Ventriküller aktive olmuştur, sonra yeniden yüklenir.
+Ejeksiyon, sonra gevşeme.
+Kaotik atriyal aktivite
+Atriyumlarda birçok cephe döner. Ventriküller şimdilik istirahattedir.
+Atriyumlar gerçekten kasılmadan titrer: itişleri eksiktir.
+Sağ atriyumda dönüş
+Cephe triküspitin çevresinde döner ve sonra yeniden başlar. Ventriküller şimdilik istirahattedir.
+Atriyumlar çok hızlı kasılır ve az kan iter.
+Birçok cephe birbirini kovalar ve parçalanır. Düzenli bir vektör yoktur.
+Ventriküller titrer: ejeksiyon yok, nabız yok.
+Hasarlı bölgeyle diyastol
+Hasarlı hücreler istirahatte bile sağlam hücrelerden daha az yüklüdür. EKG cihazı yine de çizgiyi sıfıra getirir: fark daha sonra ST segmentinde görülür.
+Aktivite yok
+Hiçbir hücre aktive olmaz.
+Kalp hareketsiz: nabız yok.
+D1
+D2
+D3
+PR
+VES
+Duraklat
+Oynat
+Uyarı kasta yayılıyor…
+12 derivasyon elde ediliyor…
+Kalp modelleniyor…
+İleti sistemi çiziliyor…
+Göğüs ve kaburgalar modelleniyor…
+3D sahne gösterilemiyor: WebGL 2 etkin, güncel bir tarayıcı gerekir.
+1 küçük kare = 40 ms × 0,1 mV
+1 büyük kare = 200 ms × 0,5 mV
+ejeksiyon
+doluş
+Sol ventrikül hacmi
+Derivasyon {x}
+EKG cihazı
+Hesaplanıyor…
+Dil
+Tek parmak kalbi döndürür, iki parmak kaydırır ve yakınlaştırır.
+Döndürmek için sürükleyin, kaydırmak için sağ tuşla sürükleyin. Tekerlek, işaret ettiğiniz noktaya yakınlaştırır.
+Bilgisayarınızdaki kopyayı kullanıyorsunuz: paylaşmak için dosyayı gönderin. Görünüm bağlantıları sayfa çevrimiçi olduğunda çalışır.
+Bağlantı kopyalandı: bu ritmi, bu anda, bu görünümden açar.
+Bu görünümün bağlantısını kopyala:
+Sağ kol
+Sol kol
+Sol bacak
+Sağ bacak (toprak)
+S1
+S2

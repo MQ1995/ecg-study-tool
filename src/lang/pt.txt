@@ -1,0 +1,309 @@
+Este é um aplicativo para estudar como o ECG se forma. Não serve para interpretar ECGs de pacientes.
+O que você vê
+A cor sobre o coração acompanha o impulso elétrico. A seta verde é o vetor cardíaco: a soma de todas as pequenas correntes naquele instante. A linha azul é a derivação escolhida: ela olha a seta a partir daquela direção, e a sombra da seta sobre essa linha explica se a pena sobe ou desce.
+Mover-se pela cena
+Girar
+arraste; um dedo no celular
+Mover
+arraste com o botão direito ou segurando a tecla Shift; dois dedos no celular. Ou escolha “Arrastar para mover” nos controles à direita
+Aproximar
+roda do mouse ou dois dedos: você se aproxima do ponto indicado
+Centralizar
+clique duplo no ponto que interessa a você
+Voltar
+“Recentralizar”, nos controles à direita
+Teclado
+Espaço
+inicia ou pausa
+avança e recua no batimento
+Shift + setas
+move a cena
+Esc
+fecha os menus
+Painéis
+Abra e feche os painéis pelos botões no alto. Arraste as alças para mudar o tamanho; clique duas vezes em uma alça para voltar ao tamanho inicial.
+Como funciona e onde simplifica
+As ondas não são desenhadas. O coração é dividido em cerca de 17.000 pequenas células: o impulso as ativa uma após a outra e a página calcula a tensão que chega a cada eletrodo, levando em conta pulmões, sangue e distância.
+A sombra azul é a projeção do vetor sobre o eixo da derivação: é a ideia para guardar. O traçado real também depende de quão perto o músculo está do eletrodo. Com “Só a projeção no traçado” você vê a diferença.
+Anatomia, tempos e velocidades são os de um adulto saudável genérico a 70 batimentos por minuto, ajustados para que o ECG seja normal. Não representam uma pessoa real.
+O cálculo elétrico usa um coração parado: o movimento é acrescentado só à parte visual. Fibras, trabéculas, músculos papilares, cordas tendíneas, gordura e coronárias são desenhados, mas não entram no cálculo. Não há onda U.
+D1, D2 e D3 não são três eletrodos: são três diferenças entre os mesmos eletrodos. Os membros conduzem quase como fios, então no punho se lê mais ou menos o que há no ombro: o cálculo usa o sinal na raiz do membro. O eletrodo preto da perna direita é o terra e não entra no traçado. As cores são as europeias (IEC).
+<b>O corte.</b> A aorta ascendente está aberta como uma janela para mostrar a valva aórtica: três válvulas em forma de bolso, das quais o corte retira a parte da frente. A artéria pulmonar, que passa na frente, foi retirada aqui: ela aparece em “Inteiro”.
+<b>As valvas vistas de cima.</b> “Valvas” retira os átrios e a gordura e corta a aorta e a pulmonar logo acima das valvas: a frente fica no alto, a esquerda do coração fica à esquerda. Em tom claro, o esqueleto fibroso: os anéis mitral e tricúspide, os dois trígonos nas extremidades da continuidade entre a aorta e a mitral, e o septo membranoso em direção à tricúspide. A aórtica fica mais alta que a mitral e inclinada: os dois planos se abrem a cerca de 130°, e a lâmina clara que os une sobe de uma à outra. Ela parece se projetar para fora porque aqui falta o átrio esquerdo, que fica apoiado atrás dela. A posição e a inclinação dos anéis seguem a TC; a lâmina, os trígonos e o septo membranoso são modelados. Aqui o eixo, o vetor e o sistema de condução ficam ocultos.
+<b>Forma obtida da TC.</b> Paredes, cavidades, anéis valvares, aorta ascendente, primeiro trecho do tronco pulmonar e desembocaduras das veias vêm do coração médio de 19 adultos saudáveis obtido por TC (Rodero e colaboradores, PLoS Comput Biol 2021; dados Zenodo 4593739, licença CC BY 4.0), adaptado aqui. Nesses dados, a espessura dos átrios, do ventrículo direito e dos grandes vasos foi fixada pelos autores, não medida. São modelados à mão, seguindo os atlas: folhetos, cordas, papilares, trabéculas, anel fibroso, gordura, coronárias, apêndice atrial esquerdo e trechos distantes dos vasos. Para o ECG, os átrios do cálculo são os da TC; o feixe de Bachmann, que a TC não distingue, é traçado à mão. Os ventrículos do cálculo têm paredes lisas, levadas ponto a ponto para a forma da TC.
+<b>Corpo e ossos de um atlas real.</b> Pele, coluna, costelas, cartilagens, esterno, escápulas e clavículas vêm do BodyParts3D, © The Database Center for Life Science, licença CC BY 4.0: um homem adulto, aqui ampliado em 5% para acomodar o nosso coração, que é uma média de outras pessoas. O coração está colocado onde o atlas tem o dele, fazendo coincidir valvas e cavidades. Braços abertos cerca de 10°, rosto e virilha simplificados; as cartilagens da oitava à décima costela são modeladas. Os eletrodos são posicionados contando os espaços intercostais sobre as costelas. O cálculo do ECG usa esta mesma pele e os eletrodos do tórax onde você os vê. Os pulmões são em parte estimados, porque o atlas contém apenas os brônquios e os vasos.
+<b>Até onde confiar nas amplitudes.</b> Pontos de entrada, velocidades do impulso e áreas isquêmicas são escolhidos, dentro de limites fisiológicos, para dar traçados típicos. Observe formas, direções e comparações entre derivações; os milivolts são indicativos. Aqui, em V4, a R supera a S por pouco: em geral, ali ela predomina mais.
+Batimento normal
+Do coração ao ECG
+12 derivações
+Explicação
+Traçado
+Só 3D
+Compartilhar
+Guia
+Ritmos
+Inteiro
+Corte
+Transparente
+Valvas
+Vista
+Corpo inteiro
+De frente
+Oblíqua
+Da esquerda
+Dos pés
+De perto
+Do eletrodo +
+Mostrar
+Sistema de condução
+Costelas
+Rastro do vetor
+Setas locais
+Só a projeção no traçado
+Volume do ventrículo
+em repouso
+frente que avança
+ativado
+recarregando
+área lesada
+O que acontece.
+O que observar.
+Simplificado.
+Eletricidade.
+Músculo.
+Tira de 6 segundos
+6 segundos
+Velocidade
+lentíssima
+lenta
+média
+real
+Fechar Ritmos
+Largura do painel Ritmos
+Cena 3D
+Tórax transparente com o coração se ativando e se contraindo, e o vetor cardíaco.
+Aparência do coração
+Arrastar para girar
+Arrastar para mover
+Aproximar
+Afastar
+Recentralizar
+Abrir a explicação
+Eletrodos usados: abrir a vista Corpo inteiro
+Largura dos painéis à direita
+Fechar 12 derivações
+Divisão entre derivações e explicação
+Fechar Explicação
+Altura do traçado
+Altura do painel
+Traçado e controles
+Momento do batimento
+Fechar o guia
+Do coração ao ECG: um batimento em 3D
+Veja um coração em 3D se ativar e se contrair enquanto o ECG é escrito: vinte ritmos, 12 derivações e uma explicação para cada momento do batimento.
+Repouso (segmento TP)
+Todas as células estão carregadas e no mesmo estado: nenhuma diferença, nenhum vetor. A linha reta é o zero de referência.
+Ventrículos relaxados: enchem-se devagar, com as valvas atrioventriculares abertas.
+Onda P: átrio direito
+O nó sinusal ativa o átrio direito. Vetor pequeno, para baixo e para a frente: em V1 a P começa para cima.
+Os átrios estão eletricamente ativos, mas ainda não se contraíram.
+Onda P: átrio esquerdo
+A frente passa para o átrio esquerdo, que fica atrás: o vetor gira para a esquerda e para trás. Por isso, em V1, o final da P vai para baixo.
+Começa a contração dos átrios.
+Segmento PR
+O impulso atravessa devagar o nó AV e depois corre pelo feixe de His. O tecido envolvido é tão pouco que não aparece na superfície.
+Os átrios empurram a última parcela de sangue para os ventrículos.
+QRS: o septo se ativa
+O septo se ativa da esquerda para a direita. Vetor breve para a frente, em direção a V1 e V2: é a r inicial delas. Em V6 costuma haver uma pequena q: aqui ela mal aparece.
+Ventrículos cheios e ainda relaxados.
+QRS: grande massa ventricular
+A frente atravessa as paredes de dentro para fora. O ventrículo esquerdo, mais espesso, vence: seta longa para a esquerda e para trás. R alta em V5 e V6, S profunda em V1 e V2.
+Os ventrículos estão prestes a se contrair: a eletricidade sempre chega antes.
+Fim do QRS: as bases
+As áreas altas e posteriores são as últimas a se ativar. Depois o vetor se anula: é o ponto J.
+Os ventrículos se tensionam e a pressão sobe: ela enche os folhetos da mitral e da tricúspide como velas e os fecha (primeira bulha, B1). Papilares e cordas os seguram. Por um instante todas as valvas estão fechadas e o volume não muda: a parede empurra, mas o coração ainda não diminui.
+Segmento ST
+Todo o músculo ventricular está ativado no mesmo nível: nenhuma diferença, linha quase reta.
+Ejeção rápida: a valva aórtica está aberta e o ventrículo se esvazia. É aqui que nasce o pulso.
+Onda T
+As células se recarregam. A parte externa da parede, ativada por último, se recarrega primeiro: por isso a T costuma ter o mesmo sentido do QRS.
+A ejeção desacelera e termina. A valva aórtica se fecha: segunda bulha (B2).
+Fim da repolarização
+Todas as células estão de novo em repouso: o vetor desapareceu.
+Relaxamento isovolumétrico: a pressão cai, o volume ainda não muda.
+Nenhum vetor: a pena fica na linha de base até a próxima P.
+Enchimento: primeiro rápido, depois lento. É aqui que o coração recebe a maior parte do sangue.
+do braço direito ao esquerdo: olha a parede lateral.
+do braço direito à perna esquerda: olha a parede inferior.
+do braço esquerdo à perna esquerda: olha a parede inferior.
+em direção ao braço direito: olha o coração do alto, à direita.
+em direção ao braço esquerdo: olha a parede lateral alta.
+em direção aos pés: olha a parede inferior.
+4º espaço intercostal, à direita do esterno: olha o septo e o ventrículo direito.
+4º espaço intercostal, à esquerda do esterno: olha o septo.
+a meio caminho entre V2 e V4: olha a parede anterior.
+5º espaço intercostal, linha hemiclavicular: olha a parede anterior, perto do ápice.
+mesma altura de V4, linha axilar anterior: olha a parede lateral.
+mesma altura de V4, linha axilar média: olha a parede lateral.
+Aqui a sombra sozinha não basta: o músculo logo abaixo do eletrodo pesa mais que o vetor total. É o efeito da proximidade.
+A pena está na linha de base: o vetor é quase nulo, ou então é perpendicular a esta derivação.
+A pena está acima da linha: no conjunto, o vetor aponta para o polo +.
+A pena está abaixo da linha: no conjunto, o vetor se afasta do polo +.
+Mitral e tricúspide abertas, aórtica e pulmonar fechadas.
+Todas as valvas estão fechadas.
+Mitral e tricúspide fechadas, aórtica e pulmonar abertas.
+Todas as valvas estão abertas.
+Bradicardia sinusal
+O nó sinusal dispara lentamente, o resto da condução é normal. É comum no sono, em atletas e com betabloqueadores.
+Frequência abaixo de 60/min, uma P antes de cada QRS, PR constante, QRS estreito. O que mais se alonga é o segmento TP.
+O QT se alonga por uma regra geral, igual para todas as células.
+Taquicardia sinusal
+O nó sinusal acelera: esforço, febre, dor, hipovolemia, ansiedade. É uma resposta, não uma doença do ritmo em si.
+Frequência acima de 100/min, P normal antes de cada QRS, segmento TP curto. O enchimento dos ventrículos fica mais curto.
+O PR e o QT se encurtam por uma regra fixa.
+BAV de primeiro grau
+O impulso sempre passa, mas demora demais no nó AV. Nenhum batimento se perde.
+PR acima de 200 ms (mais de 5 quadradinhos) e igual em todos os batimentos. Depois de cada P vem o seu QRS.
+O atraso é acrescentado como tempo de espera no nó AV: o nó não é simulado célula por célula.
+BAV de segundo grau, Mobitz I (Wenckebach)
+O nó AV se cansa: a cada batimento fica um pouco mais lento, até que um impulso para. Depois da pausa, recomeça descansado.
+O PR se alonga de batimento em batimento, até que uma P fica sem QRS. O PR logo depois da pausa é o mais curto.
+Os aumentos do PR (sequência 4:3) são impostos. Na realidade, a sequência pode variar.
+BAV de segundo grau, Mobitz II
+O bloqueio está abaixo do nó AV, no feixe de His ou nos ramos: o impulso passa ou não passa, sem aviso. É mais perigoso que o Mobitz I, porque pode evoluir para BAV total.
+PR sempre igual e, de repente, uma P sem QRS. A pausa equivale a dois intervalos PP.
+Aqui o QRS é estreito para isolar o problema. Na realidade, muitas vezes é largo, porque os ramos também estão doentes.
+BAV de terceiro grau (total)
+Nenhum impulso atrial chega aos ventrículos. Um marca-passo de reserva na junção os faz bater sozinhos, mais devagar. Átrios e ventrículos são dois relógios separados.
+P regulares e QRS regulares, mas sem relação entre si: o PR muda o tempo todo. Mais P do que QRS. Algumas P ficam escondidas no QRS ou na T.
+O escape é juncional: QRS estreito, cerca de 43/min. Se nasce mais abaixo, o QRS é largo e o ritmo, ainda mais lento.
+Fibrilação atrial
+Nos átrios, várias frentes giram e se quebram sem parar. Os átrios tremem em vez de se contrair. O nó AV é bombardeado e deixa passar impulsos a intervalos aleatórios.
+Não há ondas P: a linha de base ondula (ondas f). Os intervalos RR são irregulares, sem nenhum padrão. O QRS é estreito.
+Os átrios são um tecido excitável simulado, com focos perto das veias pulmonares. O nó AV é um filtro com refratariedade variável. As ondas f reais variam muito de pessoa para pessoa.
+Flutter atrial, condução 4:1
+Uma única frente gira em círculo no átrio direito em torno da tricúspide, cerca de 300 vezes por minuto. O nó AV deixa passar uma em cada quatro.
+Dentes de serra em D2, D3 e aVF, sem linha reta entre uma onda e outra. QRS estreito e regular, cerca de 75/min.
+O percurso do circuito é imposto (anti-horário, o mais comum); por consequência, o átrio esquerdo se ativa de baixo para cima.
+Flutter atrial, condução 2:1
+O mesmo circuito atrial a 300/min, mas o nó AV deixa passar um impulso em cada dois. É a forma mais frequente sem medicamentos.
+QRS estreito e regular a cerca de 150/min. Uma em cada duas ondas de flutter se esconde no QRS ou na T: com 150 fixos, suspeite de flutter.
+Como acima: circuito imposto e filtro AV fixo.
+TPSV (reentrada no nó AV)
+O impulso gira em um pequeno circuito dentro do nó AV. A cada volta ativa ao mesmo tempo os ventrículos, para baixo, e os átrios, para trás.
+QRS estreito, muito regular, cerca de 175/min. A P cai dentro do QRS ou logo depois: muitas vezes não se vê, ou então forma um pequeno entalhe no fim do QRS, positivo em V1 (pseudo-r′).
+O circuito no nó não é simulado: aqui se veem só as duas saídas, átrios e ventrículos.
+Extrassístole ventricular
+Um ponto do ventrículo, aqui abaixo da valva pulmonar, dispara antes da hora. A frente avança de célula em célula, sem a rede rápida. A P seguinte encontra os ventrículos refratários.
+Um QRS precoce, largo e de forma diferente, sem uma P antes. Depois, uma pausa: o batimento seguinte chega quando era esperado (pausa compensatória). O pulso desse batimento precoce é fraco.
+O foco é fixo e a P depois da extrassístole fica escondida na T.
+Taquicardia ventricular monomórfica
+Um circuito ou um foco em uma parede do ventrículo esquerdo, em geral perto de uma cicatriz, comanda o coração a cerca de 170/min. Os átrios continuam por conta própria.
+QRS largos (acima de 120 ms), todos iguais e regulares. As P, quando aparecem, não têm relação com os QRS. Volume e pulso caem; o pulso pode estar ausente.
+A origem é um ponto fixo na parede inferolateral; a cicatriz e o circuito não são desenhados. Faltam os batimentos de fusão e de captura.
+Torsades de pointes
+O QT é longo: as células se recarregam tarde e de modo heterogêneo. Depois de uma pausa, uma extrassístole cai sobre a T e começa uma taquicardia cuja origem se desloca volta após volta.
+Antes: QT longo. Depois, QRS largos e rápidos, que mudam de amplitude e parecem se torcer em torno da linha de base. Aqui ela para sozinha, mas pode se transformar em fibrilação ventricular.
+A rotação da origem é imposta: o modelo calcula o ECG resultante, não o motivo pelo qual ela gira. Faltam as pós-despolarizações e a onda U.
+Fibrilação ventricular
+Nos ventrículos, muitas frentes se perseguem, se chocam e se quebram. O músculo treme e não bombeia sangue: é parada cardíaca. RCP e desfibrilação são necessárias imediatamente.
+Ondas irregulares em forma, amplitude e ritmo. Não se reconhecem P, QRS nem T. Não há pulso.
+Os ventrículos são um tecido excitável simulado, com refratariedade heterogênea. As ondas nascem do modelo, mas o tamanho e o número dos vórtices são indicativos.
+IAMCSST anterior
+A artéria descendente anterior é ocluída: a parede da frente e o septo ficam sem sangue em toda a espessura. As células lesadas não mantêm a carga: entre a área saudável e a área lesada circula uma corrente de lesão.
+ST acima da linha nas derivações anteriores: aqui nítido em V2–V4, menor em V1, V5, D1 e aVL. ST levemente abaixo nas derivações opostas (D3, aVF): é a alteração recíproca, a mesma corrente vista por trás.
+Uma única fase, as primeiras horas: faltam a evolução, as ondas Q e a inversão da T. O movimento reduzido da parede afetada não é mostrado. As alterações recíprocas aqui são menores que em muitos ECGs reais.
+IAMCSST inferior
+Em geral, é a coronária direita que é ocluída: sofre a parede que se apoia no diafragma, em toda a espessura. A corrente de lesão aponta para baixo.
+ST acima da linha em D2, D3 e aVF. Alteração recíproca: ST abaixo em aVL, e aqui também em V1–V3. Na prática, registram-se também as derivações direitas (V4R).
+Uma única fase, sem evolução nem ondas Q. Faltam a bradicardia e o BAV, frequentes nesta localização. O movimento reduzido da parede não é mostrado.
+IAMSSST (isquemia subendocárdica)
+O fluxo está reduzido, mas não ausente: sofre a camada interna da parede, a mais distante das coronárias. A corrente de lesão aponta para dentro, para longe dos eletrodos.
+ST abaixo da linha em várias derivações (aqui V3–V6, D1 e aVL) e acima em aVR.
+É uma forma com infradesnivelamento do ST. Muitos IAMSSST têm só T invertidas ou um ECG normal: o diagnóstico exige a troponina. Aqui não há T invertidas.
+Bloqueio de ramo direito
+O ramo direito não conduz. O ventrículo esquerdo se ativa normalmente; o direito recebe a frente com atraso, através do septo.
+QRS de pelo menos 120 ms. Em V1, um segundo pico positivo (rSR′); em D1 e V6, uma S larga. Em V1 a T é invertida.
+A velocidade no ventrículo direito bloqueado é um valor escolhido, igual em toda parte.
+Bloqueio de ramo esquerdo
+O ramo esquerdo não conduz. O septo se ativa ao contrário, da direita para a esquerda, e o ventrículo esquerdo se ativa tarde e lentamente. A contração também perde a sincronia.
+QRS de pelo menos 120 ms. Em V1, uma onda profunda e larga; em D1 e V6, uma R larga sem q. Em V1–V3, o ST e a T vão na direção oposta ao QRS.
+Aqui a contração permanece uniforme: a perda de sincronia não é mostrada. A R em V6 é mais baixa que o típico. Em D1 e V6 a T continua positiva, enquanto em geral é invertida: o modelo não reproduz isso.
+Assistolia
+Nenhuma célula se ativa: nem átrios nem ventrículos. É parada cardíaca. Faz-se RCP; não se desfibrila, porque não há atividade para zerar.
+Linha reta em todas as derivações. Na prática, verifique logo eletrodos, cabos e ganho: uma linha reta pode ser um cabo solto.
+Aqui a linha é perfeitamente reta. Na vida real há sempre um pouco de ondulação.
+Ritmo sinusal
+Bloqueios atrioventriculares
+Arritmias atriais
+Arritmias ventriculares
+Isquemia
+Bloqueios de ramo
+Parada cardíaca
+Diástole
+As células estão em repouso: nenhuma diferença, nenhum vetor.
+Os ventrículos se enchem.
+Onda P: os átrios se ativam
+A frente atravessa os átrios. Vetor pequeno.
+Os átrios estão prestes a se contrair e empurrar a última parcela de sangue.
+Espera entre átrios e ventrículos
+O impulso está no nó AV e no feixe de His: o tecido é tão pouco que não aparece.
+Os átrios se contraem.
+P bloqueada
+O impulso para antes dos ventrículos: depois desta P não há QRS.
+Os átrios se contraem, os ventrículos ficam parados: falta uma ejeção.
+QRS: os ventrículos se ativam
+A frente percorre as paredes dos ventrículos. Quanto mais caminho ela faz no músculo, mais largo é o QRS.
+Os ventrículos estão prestes a se contrair.
+Batimento ventricular
+A frente parte de um ponto do ventrículo e avança de célula em célula, sem a rede rápida.
+A contração é menos coordenada, muitas vezes com pouco enchimento.
+Repolarização (ST e T)
+Os ventrículos estão ativados, depois se recarregam.
+Ejeção, depois relaxamento.
+Atividade atrial caótica
+Várias frentes giram nos átrios. Os ventrículos, por enquanto, estão em repouso.
+Os átrios tremem sem se contrair de verdade: falta o impulso que eles dão ao sangue.
+Circuito no átrio direito
+A frente gira em torno da tricúspide e depois recomeça. Os ventrículos, por enquanto, estão em repouso.
+Os átrios se contraem rapidíssimo e empurram pouco.
+Muitas frentes se perseguem e se quebram. Não há um vetor ordenado.
+Os ventrículos tremem: nenhuma ejeção, nenhum pulso.
+Diástole com área lesada
+As células lesadas estão menos carregadas que as saudáveis já em repouso. O eletrocardiógrafo leva a linha a zero mesmo assim: a diferença aparece depois no segmento ST.
+Nenhuma atividade
+Nenhuma célula se ativa.
+Coração parado: nenhum pulso.
+D1
+D2
+D3
+PR
+EV
+Pausar
+Iniciar
+Propagando o impulso no músculo…
+Obtendo as 12 derivações…
+Modelando o coração…
+Traçando o sistema de condução…
+Modelando o tórax e as costelas…
+Não é possível mostrar a cena 3D: é preciso um navegador recente com WebGL 2 ativado.
+1 quadradinho = 40 ms × 0,1 mV
+1 quadrado grande = 200 ms × 0,5 mV
+ejeção
+enchimento
+Volume do ventrículo esquerdo
+Derivação {x}
+Eletrocardiógrafo
+Calculando…
+Idioma
+Um dedo gira o coração, dois dedos o movem e o aproximam.
+Arraste para girar, ou com o botão direito para mover. A roda do mouse aproxima o ponto que você indica.
+Você está usando a cópia no seu computador: para compartilhar, envie o arquivo. Os links para uma vista funcionam quando a página está on-line.
+Link copiado: abre este ritmo, neste instante, a partir desta vista.
+Copie o link para esta vista:
+Braço direito
+Braço esquerdo
+Perna esquerda
+Perna direita (terra)
+B1
+B2

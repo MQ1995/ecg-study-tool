@@ -1,0 +1,309 @@
+Cette application sert à apprendre comment naît l’ECG. Elle ne sert pas à interpréter les ECG de patients.
+Ce que vous voyez
+La couleur sur le cœur suit l’impulsion électrique. La flèche verte est le vecteur cardiaque : la somme de tous les petits courants à cet instant. La ligne bleue est la dérivation choisie : elle regarde la flèche depuis cette direction, et l’ombre de la flèche sur cette ligne explique si le stylet monte ou descend.
+Se déplacer dans la scène
+Tourner
+faites glisser ; un doigt sur téléphone
+Déplacer
+faites glisser avec le bouton droit ou en maintenant la touche Maj ; deux doigts sur téléphone. Ou choisissez « Glisser pour déplacer » dans les commandes à droite
+Zoomer
+molette ou deux doigts : on se rapproche du point indiqué
+Centrer
+double-cliquez sur le point qui vous intéresse
+Revenir
+« Recentrer », dans les commandes à droite
+Clavier
+Espace
+lance ou met en pause
+avance et recule dans le battement
+Maj + flèches
+déplace la scène
+Échap
+ferme les menus
+Panneaux
+Ouvrez et fermez les panneaux avec les boutons en haut. Faites glisser les poignées pour changer leur taille ; double-cliquez sur une poignée pour revenir à la taille initiale.
+Comment ça marche et ce qui est simplifié
+Les ondes ne sont pas dessinées. Le cœur est divisé en environ 17 000 petites cellules : l’impulsion les active l’une après l’autre et la page calcule la tension qui arrive à chaque électrode, en tenant compte des poumons, du sang et de la distance.
+L’ombre bleue est la projection du vecteur sur l’axe de la dérivation : c’est l’idée à retenir. Le vrai tracé dépend aussi de la proximité entre le muscle et l’électrode. Avec « Projection seule sur le tracé », vous voyez la différence.
+L’anatomie, les durées et les vitesses sont celles d’un adulte sain générique à 70 battements par minute, réglées pour que l’ECG soit normal. Elles ne représentent pas une personne réelle.
+Le calcul électrique utilise un cœur immobile : le mouvement est ajouté uniquement à l’image. Les fibres, les trabécules, les muscles papillaires, les cordages tendineux, la graisse et les coronaires sont dessinés mais n’entrent pas dans le calcul. L’onde U est absente.
+D1, D2 et D3 ne sont pas trois électrodes : ce sont trois différences entre les mêmes électrodes. Les membres conduisent presque comme des fils, on lit donc au poignet à peu près ce qu’il y a à l’épaule : le calcul prend le signal à la racine du membre. L’électrode noire de la jambe droite est la terre et n’entre pas dans le tracé. Les couleurs sont les couleurs européennes (IEC).
+<b>La coupe.</b> L’aorte ascendante est ouverte comme une fenêtre pour montrer la valve aortique : trois cuspides en forme de poche, dont la coupe enlève la partie avant. L’artère pulmonaire, qui passe devant, est retirée ici : on la voit dans « Entier ».
+<b>Les valves vues d’en haut.</b> « Valves » retire les oreillettes et la graisse et coupe l’aorte et l’artère pulmonaire juste au-dessus des valves : l’avant est en haut, la gauche du cœur est à gauche. En clair, le squelette fibreux : les anneaux mitral et tricuspide, les deux trigones aux extrémités de la continuité entre l’aorte et la mitrale, et le septum membraneux vers la tricuspide. La valve aortique est plus haute que la mitrale et inclinée : les deux plans s’ouvrent à environ 130°, et la lame claire qui les relie monte de l’une à l’autre. Elle semble dépasser parce qu’il manque ici l’oreillette gauche, qui s’appuie derrière elle. La position et l’inclinaison des anneaux suivent le scanner ; la lame, les trigones et le septum membraneux sont modélisés. Ici, l’axe, le vecteur et le système de conduction sont masqués.
+<b>Une forme issue du scanner.</b> Les parois, les cavités, les anneaux valvulaires, l’aorte ascendante, la première partie du tronc pulmonaire et les abouchements des veines proviennent du cœur moyen de 19 adultes sains obtenu par scanner (Rodero et collègues, PLoS Comput Biol 2021 ; données Zenodo 4593739, licence CC BY 4.0), adapté ici. Dans ces données, l’épaisseur des oreillettes, du ventricule droit et des gros vaisseaux a été fixée par les auteurs, et non mesurée. Sont modélisés à la main, d’après les atlas : feuillets, cordages, muscles papillaires, trabécules, anneau fibreux, graisse, coronaires, auricule gauche et parties éloignées des vaisseaux. Pour l’ECG, les oreillettes du calcul sont celles du scanner ; le faisceau de Bachmann, que le scanner ne distingue pas, est tracé à la main. Les ventricules du calcul ont des parois lisses, reportées point par point sur la forme du scanner.
+<b>Corps et os issus d’un atlas réel.</b> La peau, la colonne, les côtes, les cartilages, le sternum, les scapulas et les clavicules proviennent de BodyParts3D, © The Database Center for Life Science, licence CC BY 4.0 : un homme adulte, agrandi ici de 5 % pour accueillir notre cœur, qui est une moyenne d’autres personnes. Le cœur est placé là où l’atlas a le sien, en faisant coïncider valves et cavités. Bras écartés d’environ 10°, visage et aine simplifiés ; les cartilages de la huitième à la dixième côte sont modélisés. Les électrodes sont placées en comptant les espaces intercostaux sur les côtes. Le calcul de l’ECG utilise cette même peau et les électrodes du thorax là où vous les voyez. Les poumons sont en partie estimés, car l’atlas n’en contient que les bronches et les vaisseaux.
+<b>Quelle confiance accorder aux amplitudes.</b> Les points d’entrée, les vitesses de l’impulsion et les zones ischémiques sont choisis, dans des limites physiologiques, pour donner des tracés typiques. Regardez les formes, les directions et les comparaisons entre dérivations ; les millivolts sont indicatifs. Ici, en V4, la R dépasse à peine la S : d’habitude, elle y prédomine davantage.
+Battement normal
+Du cœur à l’ECG
+12 dérivations
+Explication
+Tracé
+3D seule
+Partager
+Guide
+Rythmes
+Entier
+Coupe
+Transparent
+Valves
+Vue
+Corps entier
+De face
+Oblique
+De la gauche
+Des pieds
+De près
+De l’électrode +
+Afficher
+Système de conduction
+Côtes
+Trace du vecteur
+Flèches locales
+Projection seule sur le tracé
+Volume du ventricule
+au repos
+front qui avance
+activé
+se recharge
+zone lésée
+Ce qui se passe.
+Ce qu’il faut regarder.
+Simplifié.
+Électricité.
+Muscle.
+Bande de 6 secondes
+6 secondes
+Vitesse
+très lente
+lente
+moyenne
+réelle
+Fermer Rythmes
+Largeur du panneau Rythmes
+Scène 3D
+Thorax transparent avec le cœur qui s’active et se contracte, et le vecteur cardiaque.
+Aspect du cœur
+Glisser pour tourner
+Glisser pour déplacer
+Zoom avant
+Zoom arrière
+Recentrer
+Ouvrir l’explication
+Électrodes utilisées : ouvrir la vue Corps entier
+Largeur des panneaux de droite
+Fermer 12 dérivations
+Séparation entre dérivations et explication
+Fermer Explication
+Hauteur du tracé
+Hauteur du panneau
+Tracé et commandes
+Moment du battement
+Fermer le guide
+Du cœur à l’ECG : un battement en 3D
+Regardez un cœur en 3D s’activer et se contracter pendant que l’ECG s’écrit : vingt rythmes, 12 dérivations et une explication pour chaque moment du battement.
+Repos (segment TP)
+Toutes les cellules sont chargées et dans le même état : aucune différence, aucun vecteur. La ligne plate est le zéro de référence.
+Ventricules relâchés : ils se remplissent doucement, valves atrio-ventriculaires ouvertes.
+Onde P : oreillette droite
+Le nœud sinusal active l’oreillette droite. Petit vecteur, vers le bas et vers l’avant : en V1, l’onde P commence vers le haut.
+Les oreillettes sont électriquement actives, mais ne se sont pas encore contractées.
+Onde P : oreillette gauche
+Le front passe à l’oreillette gauche, qui est en arrière : le vecteur tourne vers la gauche et vers l’arrière. C’est pourquoi, en V1, la fin de l’onde P va vers le bas.
+La contraction des oreillettes commence.
+Segment PQ
+L’impulsion traverse lentement le nœud AV, puis file dans le faisceau de His. Il y a trop peu de tissu pour que cela se voie en surface.
+Les oreillettes poussent la dernière part de sang dans les ventricules.
+QRS : le septum s’active
+Le septum s’active de gauche à droite. Bref vecteur vers l’avant, vers V1 et V2 : c’est leur petite onde r initiale. En V6, il y a d’habitude une petite onde q : ici, elle est à peine ébauchée.
+Ventricules pleins et encore relâchés.
+QRS : la grande masse ventriculaire
+Le front traverse les parois de l’intérieur vers l’extérieur. Le ventricule gauche, plus épais, l’emporte : longue flèche vers la gauche et vers l’arrière. Grande onde R en V5 et V6, onde S profonde en V1 et V2.
+Les ventricules sont sur le point de se contracter : l’électricité arrive toujours en premier.
+Fin du QRS : les bases
+Les zones hautes et postérieures s’activent en dernier. Puis le vecteur s’annule : c’est le point J.
+Les ventricules se tendent et la pression monte : elle gonfle les feuillets de la mitrale et de la tricuspide comme des voiles et les ferme (premier bruit, B1). Les muscles papillaires et les cordages les retiennent. Pendant un instant, toutes les valves sont fermées et le volume ne change pas : la paroi pousse, mais le cœur ne rétrécit pas encore.
+Segment ST
+Tout le muscle ventriculaire est activé au même niveau : aucune différence, ligne presque plate.
+Éjection rapide : la valve aortique est ouverte et le ventricule se vide. C’est ici que naît le pouls.
+Onde T
+Les cellules se rechargent. L’extérieur de la paroi, activé en dernier, se recharge en premier : c’est pourquoi l’onde T a d’habitude le même sens que le QRS.
+L’éjection ralentit et se termine. La valve aortique se ferme : deuxième bruit (B2).
+Fin de la repolarisation
+Toutes les cellules sont de nouveau au repos : le vecteur a disparu.
+Relaxation isovolumétrique : la pression chute, le volume ne change pas encore.
+Aucun vecteur : le stylet reste sur la ligne de base jusqu’à la prochaine onde P.
+Remplissage : d’abord rapide, puis lent. C’est ici que le cœur reçoit la plus grande partie du sang.
+du bras droit au bras gauche : regarde la paroi latérale.
+du bras droit à la jambe gauche : regarde la paroi inférieure.
+du bras gauche à la jambe gauche : regarde la paroi inférieure.
+vers le bras droit : regarde le cœur d’en haut à droite.
+vers le bras gauche : regarde la paroi latérale haute.
+vers les pieds : regarde la paroi inférieure.
+4e espace intercostal, à droite du sternum : regarde le septum et le ventricule droit.
+4e espace intercostal, à gauche du sternum : regarde le septum.
+à mi-distance entre V2 et V4 : regarde la paroi antérieure.
+5e espace intercostal, ligne médio-claviculaire : regarde la paroi antérieure, près de l’apex.
+même hauteur que V4, ligne axillaire antérieure : regarde la paroi latérale.
+même hauteur que V4, ligne axillaire moyenne : regarde la paroi latérale.
+Ici, l’ombre seule ne suffit pas : le muscle situé juste sous l’électrode pèse plus que le vecteur total. C’est l’effet de proximité.
+Le stylet est sur la ligne de base : le vecteur est presque nul, ou bien il est perpendiculaire à cette dérivation.
+Le stylet est au-dessus de la ligne : dans l’ensemble, le vecteur pointe vers le pôle +.
+Le stylet est au-dessous de la ligne : dans l’ensemble, le vecteur s’éloigne du pôle +.
+Mitrale et tricuspide ouvertes, aortique et pulmonaire fermées.
+Toutes les valves sont fermées.
+Mitrale et tricuspide fermées, aortique et pulmonaire ouvertes.
+Toutes les valves sont ouvertes.
+Bradycardie sinusale
+Le nœud sinusal décharge lentement, le reste de la conduction est normal. Elle est fréquente pendant le sommeil, chez les sportifs et sous bêtabloquants.
+Fréquence inférieure à 60/min, une onde P avant chaque QRS, PR constant, QRS fin. C’est surtout le segment TP qui s’allonge.
+Le QT est allongé selon une règle générale, identique pour toutes les cellules.
+Tachycardie sinusale
+Le nœud sinusal accélère : effort, fièvre, douleur, hypovolémie, anxiété. C’est une réponse, et non en soi une maladie du rythme.
+Fréquence supérieure à 100/min, onde P normale avant chaque QRS, segment TP court. Le remplissage des ventricules se raccourcit.
+Le PR et le QT sont raccourcis selon une règle fixe.
+BAV du premier degré
+L’impulsion passe toujours, mais met trop de temps dans le nœud AV. Aucun battement n’est perdu.
+PR supérieur à 200 ms (plus de 5 petits carreaux) et identique à chaque battement. Chaque onde P est suivie de son QRS.
+Le retard est ajouté comme un temps d’attente dans le nœud AV : le nœud n’est pas simulé cellule par cellule.
+BAV du deuxième degré, Mobitz 1 (Wenckebach)
+Le nœud AV se fatigue : à chaque battement il ralentit un peu plus, jusqu’à ce qu’une impulsion s’arrête. Après la pause, il repart reposé.
+Le PR s’allonge de battement en battement, puis une onde P reste sans QRS. Le PR juste après la pause est le plus court.
+Les allongements du PR (séquence 4:3) sont imposés. En réalité, la séquence peut varier.
+BAV du deuxième degré, Mobitz 2
+Le bloc est situé sous le nœud AV, dans le faisceau de His ou dans les branches : l’impulsion passe ou ne passe pas, sans prévenir. Il est plus dangereux que le Mobitz 1, car il peut évoluer vers un BAV complet.
+PR toujours identique, puis soudain une onde P sans QRS. La pause vaut deux intervalles PP.
+Ici, le QRS est fin pour isoler le problème. En réalité, il est souvent large, car les branches sont malades elles aussi.
+BAV du troisième degré (complet)
+Aucune impulsion atriale n’atteint les ventricules. Un pacemaker de secours dans la jonction les fait battre seuls, plus lentement. Oreillettes et ventricules sont deux horloges séparées.
+Ondes P régulières et QRS réguliers, mais sans rapport entre eux : le PR change sans cesse. Plus d’ondes P que de QRS. Certaines ondes P sont cachées dans le QRS ou dans l’onde T.
+L’échappement est jonctionnel : QRS fin, environ 43/min. S’il naît plus bas, le QRS est large et le rythme encore plus lent.
+Fibrillation atriale
+Dans les oreillettes, plusieurs fronts tournent et se brisent sans arrêt. Les oreillettes tremblent au lieu de se contracter. Le nœud AV est bombardé et laisse passer des impulsions à intervalles aléatoires.
+Pas d’ondes P : la ligne de base ondule (ondes f). Les intervalles RR sont irréguliers, sans aucun schéma. Le QRS est fin.
+Les oreillettes sont un tissu excitable simulé, avec des foyers près des veines pulmonaires. Le nœud AV est un filtre à période réfractaire variable. Les vraies ondes f varient beaucoup d’une personne à l’autre.
+Flutter atrial, conduction 4:1
+Un seul front tourne en rond dans l’oreillette droite autour de la tricuspide, environ 300 fois par minute. Le nœud AV en laisse passer un sur quatre.
+Dents de scie en D2, D3 et aVF, sans ligne plate entre une onde et la suivante. QRS fin et régulier, environ 75/min.
+Le trajet du circuit est imposé (antihoraire, le plus fréquent) ; l’oreillette gauche s’active donc par le bas.
+Flutter atrial, conduction 2:1
+Le même circuit atrial à 300/min, mais le nœud AV laisse passer une impulsion sur deux. C’est la forme la plus fréquente sans médicaments.
+QRS fin et régulier à environ 150/min. Une onde de flutter sur deux se cache dans le QRS ou dans l’onde T : devant une fréquence fixe à 150, pensez au flutter.
+Comme ci-dessus : circuit imposé et filtre AV fixe.
+TSVP (réentrée dans le nœud AV)
+L’impulsion tourne dans un petit circuit à l’intérieur du nœud AV. À chaque tour, elle active en même temps les ventricules, vers le bas, et les oreillettes, à rebours.
+QRS fin, très régulier, environ 175/min. L’onde P tombe dans le QRS ou juste après : souvent on ne la voit pas, ou bien elle donne un petit crochet à la fin du QRS, positif en V1 (pseudo-r′).
+Le circuit dans le nœud n’est pas simulé : on ne voit ici que ses deux sorties, oreillettes et ventricules.
+Extrasystole ventriculaire
+Un point du ventricule, ici sous la valve pulmonaire, se déclenche en avance. Le front avance de cellule en cellule, sans le réseau rapide. L’onde P suivante trouve les ventricules réfractaires.
+Un QRS prématuré, large et de forme différente, sans onde P avant lui. Puis une pause : le battement suivant arrive au moment attendu (pause compensatrice). Le pouls de ce battement prématuré est faible.
+Le foyer est fixe et l’onde P qui suit l’extrasystole reste cachée dans l’onde T.
+Tachycardie ventriculaire monomorphe
+Un circuit ou un foyer dans une paroi du ventricule gauche, d’habitude près d’une cicatrice, commande le cœur à environ 170/min. Les oreillettes continuent de leur côté.
+QRS larges (plus de 120 ms), tous identiques et réguliers. Les ondes P, quand on les voit, n’ont pas de rapport avec les QRS. Le volume et le pouls diminuent ; le pouls peut être absent.
+La source est un point fixe dans la paroi inféro-latérale ; la cicatrice et le circuit ne sont pas dessinés. Il manque les complexes de fusion et de capture.
+Torsades de pointes
+Le QT est long : les cellules se rechargent tard et de façon hétérogène. Après une pause, une extrasystole tombe sur l’onde T et déclenche une tachycardie dont la source se déplace tour après tour.
+Avant : QT long. Puis des QRS larges et rapides, qui changent d’amplitude et semblent se tordre autour de la ligne de base. Ici, l’accès s’arrête tout seul, mais il peut dégénérer en fibrillation ventriculaire.
+La rotation de la source est imposée : le modèle calcule l’ECG qui en résulte, pas la raison pour laquelle elle tourne. Il manque les post-dépolarisations et l’onde U.
+Fibrillation ventriculaire
+Dans les ventricules, de nombreux fronts se poursuivent, se heurtent et se brisent. Le muscle tremble et ne propulse pas de sang : c’est un arrêt cardiaque. Il faut immédiatement une RCP et une défibrillation.
+Ondes irrégulières par leur forme, leur amplitude et leur rythme. On ne reconnaît ni P, ni QRS, ni T. Il n’y a pas de pouls.
+Les ventricules sont un tissu excitable simulé, à périodes réfractaires hétérogènes. Les ondes naissent du modèle, mais la taille et le nombre des tourbillons sont indicatifs.
+STEMI antérieur (SCA ST+)
+L’artère interventriculaire antérieure se bouche : la paroi antérieure et le septum sont privés de sang sur toute leur épaisseur. Les cellules lésées ne gardent pas leur charge : un courant de lésion circule entre la zone saine et la zone lésée.
+ST au-dessus de la ligne dans les dérivations antérieures : ici net en V2–V4, moindre en V1, V5, D1 et aVL. ST légèrement au-dessous dans les dérivations opposées (D3, aVF) : c’est le miroir, le même courant vu de derrière.
+Une seule phase, les premières heures : il manque l’évolution, les ondes Q et l’inversion de l’onde T. Le mouvement réduit de la paroi atteinte n’est pas montré. Les miroirs sont ici plus petits que dans beaucoup de vrais ECG.
+STEMI inférieur (SCA ST+)
+C’est d’habitude la coronaire droite qui se bouche : la paroi qui repose sur le diaphragme souffre sur toute son épaisseur. Le courant de lésion pointe vers le bas.
+ST au-dessus de la ligne en D2, D3 et aVF. Miroir : ST au-dessous en aVL, et ici aussi en V1–V3. En pratique, on enregistre aussi les dérivations droites (V4R).
+Une seule phase, sans évolution ni ondes Q. Il manque la bradycardie et le BAV, fréquents dans cette localisation. Le mouvement réduit de la paroi n’est pas montré.
+NSTEMI (ischémie sous-endocardique)
+Le débit est réduit mais pas absent : c’est la couche interne de la paroi qui souffre, la plus éloignée des coronaires. Le courant de lésion pointe vers l’intérieur, à l’opposé des électrodes.
+ST au-dessous de la ligne dans plusieurs dérivations (ici V3–V6, D1 et aVL) et au-dessus en aVR.
+C’est une forme avec sous-décalage du ST. Beaucoup de NSTEMI n’ont que des ondes T inversées ou un ECG normal : le diagnostic nécessite la troponine. Il n’y a pas d’ondes T inversées ici.
+Bloc de branche droit
+La branche droite ne conduit pas. Le ventricule gauche s’active normalement ; le droit reçoit le front en retard, à travers le septum.
+QRS d’au moins 120 ms. En V1, un second pic positif (rSR′) ; en D1 et V6, une onde S large. En V1, l’onde T est inversée.
+La vitesse dans le ventricule droit bloqué est une valeur choisie, identique partout.
+Bloc de branche gauche
+La branche gauche ne conduit pas. Le septum s’active à l’envers, de droite à gauche, et le ventricule gauche s’active tard et lentement. La contraction perd elle aussi sa synchronie.
+QRS d’au moins 120 ms. En V1, une onde profonde et large ; en D1 et V6, une onde R large sans onde q. En V1–V3, le ST et l’onde T vont dans la direction opposée au QRS.
+Ici, la contraction reste uniforme : la perte de synchronie n’est pas montrée. L’onde R en V6 est plus basse que d’ordinaire. En D1 et V6, l’onde T reste positive, alors qu’elle est d’habitude inversée : le modèle ne le reproduit pas.
+Asystolie
+Aucune cellule ne s’active : ni oreillettes ni ventricules. C’est un arrêt cardiaque. On fait une RCP ; on ne défibrille pas, car il n’y a pas d’activité à remettre à zéro.
+Ligne plate dans toutes les dérivations. En pratique, vérifiez tout de suite les électrodes, les câbles et le gain : une ligne plate peut être un câble débranché.
+Ici, la ligne est parfaitement plate. En vrai, il y a toujours un peu d’ondulation.
+Rythme sinusal
+Blocs atrio-ventriculaires
+Arythmies atriales
+Arythmies ventriculaires
+Ischémie
+Blocs de branche
+Arrêt cardiaque
+Diastole
+Les cellules sont au repos : aucune différence, aucun vecteur.
+Les ventricules se remplissent.
+Onde P : les oreillettes s’activent
+Le front traverse les oreillettes. Petit vecteur.
+Les oreillettes sont sur le point de se contracter et de pousser la dernière part de sang.
+Attente entre oreillettes et ventricules
+L’impulsion est dans le nœud AV et le faisceau de His : trop peu de tissu pour que cela se voie.
+Les oreillettes se contractent.
+Onde P bloquée
+L’impulsion s’arrête avant les ventricules : après cette onde P, il n’y a pas de QRS.
+Les oreillettes se contractent, les ventricules restent immobiles : il manque une éjection.
+QRS : les ventricules s’activent
+Le front parcourt les parois des ventricules. Plus il fait de chemin dans le muscle, plus le QRS est large.
+Les ventricules sont sur le point de se contracter.
+Battement ventriculaire
+Le front part d’un point du ventricule et avance de cellule en cellule, sans le réseau rapide.
+La contraction est moins coordonnée, souvent avec peu de remplissage.
+Repolarisation (ST et T)
+Les ventricules sont activés, puis se rechargent.
+Éjection, puis relaxation.
+Activité atriale chaotique
+Plusieurs fronts tournent dans les oreillettes. Les ventricules sont pour l’instant au repos.
+Les oreillettes tremblent sans vraiment se contracter : il manque leur poussée.
+Circuit dans l’oreillette droite
+Le front tourne autour de la tricuspide, puis recommence. Les ventricules sont pour l’instant au repos.
+Les oreillettes se contractent très vite et poussent peu.
+De nombreux fronts se poursuivent et se brisent. Il n’y a pas de vecteur ordonné.
+Les ventricules tremblent : aucune éjection, aucun pouls.
+Diastole avec zone lésée
+Les cellules lésées sont moins chargées que les saines, déjà au repos. L’électrocardiographe ramène quand même la ligne à zéro : la différence se voit ensuite dans le segment ST.
+Aucune activité
+Aucune cellule ne s’active.
+Cœur à l’arrêt : aucun pouls.
+D1
+D2
+D3
+PQ
+ESV
+Pause
+Lancer
+Propagation de l’impulsion dans le muscle…
+Calcul des 12 dérivations…
+Modélisation du cœur…
+Tracé du système de conduction…
+Modélisation du thorax et des côtes…
+Impossible d’afficher la scène 3D : il faut un navigateur récent avec WebGL 2 activé.
+1 petit carreau = 40 ms × 0,1 mV
+1 grand carreau = 200 ms × 0,5 mV
+éjection
+remplissage
+Volume du ventricule gauche
+Dérivation {x}
+Électrocardiographe
+Calcul…
+Langue
+Un doigt fait tourner le cœur, deux doigts le déplacent et le rapprochent.
+Faites glisser pour tourner, avec le bouton droit pour déplacer. La molette rapproche le point que vous indiquez.
+Vous utilisez la copie sur votre ordinateur : pour la partager, envoyez le fichier. Les liens vers une vue fonctionnent quand la page est en ligne.
+Lien copié : il ouvre ce rythme, à cet instant, depuis cette vue.
+Copiez le lien vers cette vue :
+Bras droit
+Bras gauche
+Jambe gauche
+Jambe droite (terre)
+B1
+B2

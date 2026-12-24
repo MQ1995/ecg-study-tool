@@ -1,0 +1,309 @@
+Questa è un’app per studiare come nasce l’ECG. Non serve a interpretare gli ECG di pazienti.
+Cosa vedi
+Il colore sul cuore segue l’impulso elettrico. La freccia verde è il vettore cardiaco: la somma di tutte le piccole correnti in quell’istante. La linea azzurra è la derivazione scelta: guarda la freccia da quella direzione, e l’ombra della freccia su quella linea spiega se la penna sale o scende.
+Muoversi nella scena
+Ruotare
+trascina; un dito sul telefono
+Spostare
+trascina con il tasto destro o tenendo premuto Maiusc; due dita sul telefono. Oppure scegli «Trascina per spostare» fra i comandi a destra
+Avvicinare
+rotella o due dita: ci si avvicina al punto indicato
+Centrare
+doppio clic sul punto che ti interessa
+Tornare
+«Ricentra», fra i comandi a destra
+Tastiera
+Spazio
+avvia o mette in pausa
+avanti e indietro nel battito
+Maiusc + frecce
+sposta la scena
+Esc
+chiude i menu
+Pannelli
+Apri e chiudi i pannelli dai pulsanti in alto. Trascina le maniglie per cambiarne la misura; doppio clic su una maniglia per tornare a quella iniziale.
+Come funziona e dove semplifica
+Le onde non sono disegnate. Il cuore è diviso in circa 17.000 cellette: l’impulso le attiva una dopo l’altra e la pagina calcola la tensione che arriva a ogni elettrodo, tenendo conto di polmoni, sangue e distanza.
+L’ombra azzurra è la proiezione del vettore sull’asse della derivazione: è l’idea da tenere a mente. Il tracciato vero sente anche quanto il muscolo è vicino all’elettrodo. Con «Sola proiezione» vedi la differenza.
+Anatomia, tempi e velocità sono quelli di un adulto sano generico a 70 battiti al minuto, regolati perché l’ECG risulti normale. Non rappresentano una persona reale.
+Il calcolo elettrico usa un cuore fermo: il movimento è aggiunto alla parte visiva. Fibre, trabecole, muscoli papillari, corde tendinee, grasso e coronarie sono disegnati ma non entrano nel calcolo. L’onda U non c’è.
+D1, D2 e D3 non sono tre elettrodi: sono tre differenze fra gli stessi elettrodi. Gli arti conducono quasi come fili, quindi al polso si legge circa ciò che c’è alla spalla: il calcolo prende il segnale alla radice dell’arto. L’elettrodo nero della gamba destra è la terra e non entra nel tracciato. I colori sono quelli europei (IEC).
+<b>Lo spaccato.</b> L’aorta ascendente è aperta a finestra per mostrare la valvola aortica: tre cuspidi a tasca, di cui il taglio toglie la parte davanti. L’arteria polmonare, che passa davanti, qui è tolta: si vede in «Intero».
+<b>Le valvole dall’alto.</b> «Valvole» toglie atri e grasso e taglia aorta e polmonare appena sopra le valvole: davanti è in alto, la sinistra del cuore è a sinistra. In chiaro lo scheletro fibroso: gli anelli di mitrale e tricuspide, i due trigoni alle estremità della continuità fra aorta e mitrale, il setto membranoso verso la tricuspide. L’aortica sta più in alto della mitrale e inclinata: i due piani si aprono a circa 130°, e la lamina chiara che li unisce sale dall’una all’altra. Sembra sporgere perché qui manca l’atrio sinistro, che le sta appoggiato dietro. Posizione e inclinazione degli anelli seguono la TAC; lamina, trigoni e setto membranoso sono modellati. Qui asse, vettore e sistema di conduzione sono nascosti.
+<b>Forma da TAC.</b> Pareti, cavità, anelli valvolari, aorta ascendente, primo tratto del tronco polmonare e imbocchi delle vene vengono dal cuore medio di 19 adulti sani ricavato da TAC (Rodero e colleghi, PLoS Comput Biol 2021; dati Zenodo 4593739, licenza CC BY 4.0), adattato qui. In quei dati lo spessore di atri, ventricolo destro e grandi vasi è fissato dagli autori, non misurato. Sono modellati a mano, seguendo gli atlanti: lembi, corde, papillari, trabecole, anello fibroso, grasso, coronarie, auricola sinistra e tratti lontani dei vasi. Per l’ECG gli atri del calcolo sono quelli della TAC; il fascio di Bachmann, che la TAC non distingue, è tracciato a mano. I ventricoli del calcolo hanno pareti lisce, portate punto per punto sulla forma della TAC.
+<b>Corpo e ossa da un atlante reale.</b> Pelle, colonna, coste, cartilagini, sterno, scapole e clavicole vengono da BodyParts3D, © The Database Center for Life Science, licenza CC BY 4.0: un uomo adulto, qui ingrandito del 5% per accogliere il nostro cuore, che è una media di altre persone. Il cuore è messo dove l’atlante ha il suo, facendo coincidere valvole e cavità. Braccia aperte di circa 10°, viso e inguine semplificati; le cartilagini dall’ottava alla decima costa sono modellate. Gli elettrodi sono messi contando gli spazi intercostali sulle coste. Il calcolo dell’ECG usa questa stessa pelle e gli elettrodi del torace dove li vedi. I polmoni sono in parte stimati, perché l’atlante ne contiene solo bronchi e vasi.
+<b>Quanto fidarsi delle ampiezze.</b> Punti d’ingresso, velocità dell’impulso e zone ischemiche sono scelti, entro limiti fisiologici, per dare tracciati tipici. Guarda forme, direzioni e confronti fra derivazioni; i millivolt sono indicativi. Qui in V4 la R supera la S di poco: di solito lì prevale di più.
+Battito normale
+Dal cuore all’ECG
+12 derivazioni
+Spiegazione
+Tracciato
+Solo 3D
+Condividi
+Guida
+Ritmi
+Intero
+Spaccato
+Trasparente
+Valvole
+Vista
+Corpo intero
+Davanti
+Obliquo
+Da sinistra
+Dai piedi
+Vicino
+Dall’elettrodo +
+Mostra
+Sistema di conduzione
+Coste
+Scia del vettore
+Frecce locali
+Sola proiezione sul tracciato
+Volume del ventricolo
+a riposo
+fronte che avanza
+attivato
+si ricarica
+zona lesa
+Cosa succede.
+Cosa guardare.
+Semplificato.
+Elettricità.
+Muscolo.
+Striscia di 6 secondi
+6 secondi
+Velocità
+lentissima
+lenta
+media
+reale
+Chiudi Ritmi
+Larghezza del pannello Ritmi
+Scena 3D
+Torace trasparente con il cuore che si attiva e si contrae, e il vettore cardiaco.
+Aspetto del cuore
+Trascina per ruotare
+Trascina per spostare
+Avvicina
+Allontana
+Ricentra
+Apri la spiegazione
+Elettrodi usati: apri la vista Corpo intero
+Larghezza dei pannelli a destra
+Chiudi 12 derivazioni
+Divisione fra derivazioni e spiegazione
+Chiudi Spiegazione
+Altezza del tracciato
+Altezza del pannello
+Tracciato e comandi
+Momento del battito
+Chiudi la guida
+Dal cuore all’ECG: un battito in 3D
+Guarda un cuore in 3D attivarsi e contrarsi mentre l’ECG si scrive: venti ritmi, 12 derivazioni e una spiegazione per ogni momento del battito.
+Riposo (tratto TP)
+Tutte le cellule sono cariche e nello stesso stato: nessuna differenza, nessun vettore. La linea piatta è lo zero di riferimento.
+Ventricoli rilassati: si riempiono piano, con le valvole atrioventricolari aperte.
+Onda P: atrio destro
+Il nodo senoatriale accende l’atrio destro. Vettore piccolo, verso il basso e in avanti: in V1 la P comincia verso l’alto.
+Gli atri sono elettricamente attivi, ma non si sono ancora contratti.
+Onda P: atrio sinistro
+Il fronte passa all’atrio sinistro, che sta dietro: il vettore gira verso sinistra e all’indietro. Per questo in V1 la fine della P va in giù.
+Comincia la contrazione degli atri.
+Tratto PQ
+L’impulso attraversa lento il nodo AV e poi corre nel fascio di His. È troppo poco tessuto per vedersi in superficie.
+Gli atri spingono l’ultima quota di sangue nei ventricoli.
+QRS: si attiva il setto
+Il setto si accende da sinistra a destra. Vettore breve in avanti, verso V1 e V2: è la loro r iniziale. In V6 di solito c’è una piccola q: qui è appena accennata.
+Ventricoli pieni e ancora rilassati.
+QRS: grande massa ventricolare
+Il fronte attraversa le pareti dall’interno verso l’esterno. Il ventricolo sinistro, più spesso, vince: freccia lunga verso sinistra e all’indietro. R alta in V5 e V6, S profonda in V1 e V2.
+I ventricoli stanno appena per contrarsi: l’elettricità arriva sempre prima.
+Fine del QRS: le basi
+Si attivano per ultime le zone alte e posteriori. Poi il vettore si annulla: siamo al punto J.
+I ventricoli si tendono e la pressione sale: gonfia i lembi di mitrale e tricuspide come vele e li chiude (primo tono, S1). Papillari e corde li trattengono. Per un attimo tutte le valvole sono chiuse e il volume non cambia: la parete spinge, ma il cuore non si rimpicciolisce ancora.
+Tratto ST
+Tutto il muscolo ventricolare è attivato allo stesso livello: nessuna differenza, linea quasi piatta.
+Eiezione rapida: la valvola aortica è aperta e il ventricolo si svuota. Qui nasce il polso.
+Onda T
+Le cellule si ricaricano. L’esterno della parete, attivato per ultimo, si ricarica per primo: perciò la T ha di solito lo stesso verso del QRS.
+L’eiezione rallenta e finisce. La valvola aortica si chiude: secondo tono (S2).
+Fine della ripolarizzazione
+Le cellule sono di nuovo tutte a riposo: il vettore è sparito.
+Rilassamento isovolumetrico: la pressione cade, il volume non cambia ancora.
+Nessun vettore: la penna resta sulla linea di base fino alla prossima P.
+Riempimento: prima rapido, poi lento. Qui il cuore riceve gran parte del sangue.
+dal braccio destro al sinistro: guarda la parete laterale.
+dal braccio destro alla gamba sinistra: guarda la parete inferiore.
+dal braccio sinistro alla gamba sinistra: guarda la parete inferiore.
+verso il braccio destro: guarda il cuore da destra in alto.
+verso il braccio sinistro: guarda la parete laterale alta.
+verso i piedi: guarda la parete inferiore.
+4º spazio intercostale, a destra dello sterno: guarda setto e ventricolo destro.
+4º spazio intercostale, a sinistra dello sterno: guarda il setto.
+a metà strada tra V2 e V4: guarda la parete anteriore.
+5º spazio intercostale, linea emiclaveare: guarda la parete anteriore, vicino all’apice.
+stessa altezza di V4, ascellare anteriore: guarda la parete laterale.
+stessa altezza di V4, ascellare media: guarda la parete laterale.
+Qui l’ombra da sola non basta: il muscolo proprio sotto l’elettrodo pesa più del vettore totale. È l’effetto della vicinanza.
+La penna è sulla linea di base: il vettore è quasi nullo, oppure è perpendicolare a questa derivazione.
+La penna è sopra la linea: nel complesso il vettore punta verso il polo +.
+La penna è sotto la linea: nel complesso il vettore si allontana dal polo +.
+Mitrale e tricuspide aperte, aortica e polmonare chiuse.
+Tutte le valvole sono chiuse.
+Mitrale e tricuspide chiuse, aortica e polmonare aperte.
+Tutte le valvole sono aperte.
+Bradicardia sinusale
+Il nodo senoatriale scarica lentamente, il resto della conduzione è normale. È comune nel sonno, negli sportivi e con i beta-bloccanti.
+Frequenza sotto 60/min, una P prima di ogni QRS, PR costante, QRS stretto. Si allunga soprattutto il tratto TP.
+Il QT si allunga con una regola generale, uguale per tutte le cellule.
+Tachicardia sinusale
+Il nodo senoatriale accelera: sforzo, febbre, dolore, ipovolemia, ansia. È una risposta, non di per sé una malattia del ritmo.
+Frequenza sopra 100/min, P normale prima di ogni QRS, intervallo TP breve. Il riempimento dei ventricoli si accorcia.
+PR e QT si accorciano con una regola fissa.
+BAV di I grado
+L’impulso passa sempre, ma nel nodo AV impiega troppo tempo. Nessun battito si perde.
+PR oltre 200 ms (più di 5 quadretti piccoli) e uguale in ogni battito. Dopo ogni P c’è il suo QRS.
+Il ritardo è aggiunto come tempo di attesa nel nodo AV: il nodo non è simulato cellula per cellula.
+BAV II, Mobitz 1 (Wenckebach)
+Il nodo AV si affatica: a ogni battito rallenta un po’ di più, finché un impulso si ferma. Dopo la pausa riparte riposato.
+Il PR si allunga di battito in battito, poi una P resta senza QRS. Il PR subito dopo la pausa è il più corto.
+Gli allungamenti del PR (sequenza 4:3) sono imposti. Nella realtà la sequenza può variare.
+BAV II, Mobitz 2
+Il blocco è sotto il nodo AV, nel fascio di His o nelle branche: l’impulso passa o non passa, senza preavviso. È più pericoloso del Mobitz 1, perché può diventare un BAV completo.
+PR sempre uguale, poi all’improvviso una P senza QRS. La pausa vale due intervalli PP.
+Qui il QRS è stretto per isolare il problema. Nella realtà spesso è largo, perché sono malate anche le branche.
+BAV di III grado (completo)
+Nessun impulso atriale raggiunge i ventricoli. Un segnapassi di riserva nella giunzione li fa battere da soli, più lenti. Atri e ventricoli sono due orologi separati.
+P regolari e QRS regolari, ma senza rapporto fra loro: il PR cambia di continuo. Più P che QRS. Alcune P sono nascoste nel QRS o nella T.
+Lo scappamento è giunzionale: QRS stretto, circa 43/min. Se nasce più in basso, il QRS è largo e il ritmo ancora più lento.
+Fibrillazione atriale
+Negli atri più fronti girano e si spezzano senza sosta. Gli atri tremano invece di contrarsi. Il nodo AV è bombardato e lascia passare impulsi a intervalli casuali.
+Niente onde P: la linea di base ondeggia (onde f). Gli intervalli RR sono irregolari senza uno schema. Il QRS è stretto.
+Gli atri sono un tessuto eccitabile simulato, con focolai vicino alle vene polmonari. Il nodo AV è un filtro con refrattarietà variabile. Le onde f vere cambiano molto da persona a persona.
+Flutter atriale, conduzione 4:1
+Un solo fronte gira in tondo nell’atrio destro attorno alla tricuspide, circa 300 volte al minuto. Il nodo AV ne lascia passare uno su quattro.
+Denti di sega in D2, D3 e aVF, senza linea piatta fra un’onda e l’altra. QRS stretto e regolare, circa 75/min.
+Il percorso del giro è imposto (antiorario, il più comune); il sinistro si attiva dal basso, di conseguenza.
+Flutter atriale, conduzione 2:1
+Lo stesso giro atriale a 300/min, ma il nodo AV fa passare un impulso su due. È la forma più frequente senza farmaci.
+QRS stretto e regolare a circa 150/min. Un’onda di flutter su due si nasconde nel QRS o nella T: a 150 fissi, sospetta il flutter.
+Come sopra: giro imposto e filtro AV fisso.
+TPSV (rientro nel nodo AV)
+L’impulso gira in un piccolo circuito dentro il nodo AV. A ogni giro accende insieme i ventricoli, verso il basso, e gli atri, all’indietro.
+QRS stretto, regolarissimo, circa 175/min. La P cade dentro il QRS o subito dopo: spesso non si vede, oppure dà un piccolo scatto alla fine del QRS, positivo in V1 (pseudo r′).
+Il circuito nel nodo non è simulato: qui si vedono solo le due uscite, atri e ventricoli.
+Extrasistole ventricolare
+Un punto del ventricolo, qui sotto la valvola polmonare, scatta in anticipo. Il fronte avanza da cellula a cellula, senza la rete rapida. La P successiva trova i ventricoli refrattari.
+Un QRS precoce, largo e di forma diversa, senza una P prima. Poi una pausa: il battito dopo arriva dove era atteso (pausa compensatoria). Il polso di quel battito è debole.
+Il focolaio è fisso e la P dopo l’extrasistole resta nascosta nella T.
+Tachicardia ventricolare monomorfa
+Un circuito o un focolaio in una parete del ventricolo sinistro, di solito vicino a una cicatrice, comanda il cuore a circa 170/min. Gli atri continuano per conto loro.
+QRS largo (oltre 120 ms), tutti uguali e regolari. Le P, quando si vedono, non hanno rapporto con i QRS. Volume e polso calano; il polso può mancare.
+La sorgente è un punto fisso nella parete inferolaterale; la cicatrice e il circuito non sono disegnati. Mancano i battiti di fusione e di cattura.
+Torsione di punta
+Il QT è lungo: le cellule si ricaricano tardi e in modo disomogeneo. Dopo una pausa, un’extrasistole cade sulla T e parte una tachicardia la cui sorgente si sposta giro dopo giro.
+Prima: QT lungo. Poi QRS larghi e rapidi, che cambiano ampiezza e sembrano torcersi attorno alla linea di base. Qui si ferma da sola, ma può diventare fibrillazione ventricolare.
+La rotazione della sorgente è imposta: il modello calcola l’ECG che ne deriva, non il motivo per cui ruota. Mancano le postdepolarizzazioni e l’onda U.
+Fibrillazione ventricolare
+Nei ventricoli molti fronti si inseguono, si scontrano e si spezzano. Il muscolo trema e non spinge sangue: è arresto cardiaco. Servono subito RCP e defibrillazione.
+Onde irregolari per forma, ampiezza e ritmo. Non si riconoscono P, QRS né T. Non c’è polso.
+I ventricoli sono un tessuto eccitabile simulato, con refrattarietà disomogenea. Le onde nascono dal modello, ma dimensioni e numero dei vortici sono indicativi.
+STEMI anteriore
+Si chiude la discendente anteriore: la parete davanti e il setto restano senza sangue a tutto spessore. Le cellule lese non mantengono la carica: fra zona sana e zona lesa scorre una corrente di lesione.
+ST sopra la linea nelle derivazioni anteriori: qui netto in V2–V4, minore in V1, V5, D1 e aVL. ST lievemente sotto nelle derivazioni opposte (D3, aVF): è l’alterazione reciproca, la stessa corrente vista da dietro.
+Una sola fase, le prime ore: mancano l’evoluzione, le onde Q e l’inversione della T. Il movimento ridotto della parete colpita non è mostrato. Le reciproche qui sono più piccole che in molti ECG veri.
+STEMI inferiore
+Si chiude di solito la coronaria destra: soffre la parete che poggia sul diaframma, a tutto spessore. La corrente di lesione punta verso il basso.
+ST sopra la linea in D2, D3 e aVF. Reciproca: ST sotto in aVL, e qui anche in V1–V3. Nella pratica si registrano anche le derivazioni destre (V4R).
+Una sola fase, senza evoluzione né onde Q. Mancano bradicardia e BAV, frequenti in questa sede. Il movimento ridotto della parete non è mostrato.
+NSTEMI (ischemia subendocardica)
+Il flusso è ridotto ma non assente: soffre lo strato interno della parete, il più lontano dalle coronarie. La corrente di lesione punta verso l’interno, lontano dagli elettrodi.
+ST sotto la linea in più derivazioni (qui V3–V6, D1 e aVL) e sopra in aVR.
+È una forma con ST sottoslivellato. Molti NSTEMI hanno solo T invertite o un ECG normale: la diagnosi richiede la troponina. Le T invertite qui non ci sono.
+Blocco di branca destra
+La branca destra non conduce. Il ventricolo sinistro si attiva normalmente; il destro riceve il fronte in ritardo, attraverso il setto.
+QRS di almeno 120 ms. In V1 un secondo picco positivo (rSR′); in D1 e V6 una S larga. In V1 la T è invertita.
+La velocità nel ventricolo destro bloccato è un valore scelto, uguale dappertutto.
+Blocco di branca sinistra
+La branca sinistra non conduce. Il setto si attiva al contrario, da destra a sinistra, e il ventricolo sinistro si accende tardi e lentamente. Anche la contrazione perde sincronia.
+QRS di almeno 120 ms. In V1 un’onda profonda e larga; in D1 e V6 una R larga senza q. In V1–V3 ST e T vanno in direzione opposta al QRS.
+La contrazione qui resta uniforme: la perdita di sincronia non è mostrata. L’R in V6 è più bassa del tipico. In D1 e V6 la T resta positiva, mentre di solito è invertita: il modello non lo riproduce.
+Asistolia
+Nessuna cellula si attiva: né atri né ventricoli. È arresto cardiaco. Si fa RCP; non si defibrilla, perché non c’è attività da azzerare.
+Linea piatta in tutte le derivazioni. Nella pratica controlla subito elettrodi, cavi e guadagno: una linea piatta può essere un cavo staccato.
+La linea qui è perfettamente piatta. Dal vivo c’è sempre un po’ di ondulazione.
+Ritmo sinusale
+Blocchi atrio-ventricolari
+Aritmie atriali
+Aritmie ventricolari
+Ischemia
+Blocchi di branca
+Arresto
+Diastole
+Le cellule sono a riposo: nessuna differenza, nessun vettore.
+I ventricoli si riempiono.
+Onda P: si attivano gli atri
+Il fronte attraversa gli atri. Vettore piccolo.
+Gli atri stanno per contrarsi e spingere l’ultima quota di sangue.
+Attesa fra atri e ventricoli
+L’impulso è nel nodo AV e nel fascio di His: troppo poco tessuto per vedersi.
+Gli atri si contraggono.
+P bloccata
+L’impulso si ferma prima dei ventricoli: dopo questa P non c’è il QRS.
+Gli atri si contraggono, i ventricoli restano fermi: manca un’eiezione.
+QRS: si attivano i ventricoli
+Il fronte percorre le pareti dei ventricoli. Più strada fa nel muscolo, più il QRS è largo.
+I ventricoli stanno per contrarsi.
+Battito ventricolare
+Il fronte parte da un punto del ventricolo e avanza da cellula a cellula, senza la rete rapida.
+La contrazione è meno coordinata, spesso con poco riempimento.
+Ripolarizzazione (ST e T)
+I ventricoli sono attivati, poi si ricaricano.
+Eiezione, poi rilassamento.
+Attività atriale caotica
+Più fronti girano negli atri. I ventricoli per ora sono a riposo.
+Gli atri tremano senza contrarsi davvero: manca la loro spinta.
+Giro nell’atrio destro
+Il fronte gira attorno alla tricuspide e poi ricomincia. I ventricoli per ora sono a riposo.
+Gli atri si contraggono rapidissimi e spingono poco.
+Molti fronti si inseguono e si spezzano. Non c’è un vettore ordinato.
+I ventricoli tremano: nessuna eiezione, nessun polso.
+Diastole con zona lesa
+Le cellule lese sono meno cariche delle sane già a riposo. L’elettrocardiografo riporta comunque la linea a zero: la differenza si vede poi nel tratto ST.
+Nessuna attività
+Nessuna cellula si attiva.
+Cuore fermo: nessun polso.
+D1
+D2
+D3
+PQ
+BEV
+Pausa
+Avvia
+Propago l’impulso nel muscolo…
+Ricavo le 12 derivazioni…
+Modello il cuore…
+Traccio il sistema di conduzione…
+Modello torace e coste…
+Non riesco a mostrare la scena 3D: serve un browser recente con WebGL 2 attivo.
+1 quadretto = 40 ms × 0,1 mV
+1 quadrato = 200 ms × 0,5 mV
+eiezione
+riempimento
+Volume del ventricolo sinistro
+Derivazione {x}
+Elettrocardiografo
+Calcolo…
+Lingua
+Un dito ruota il cuore, due dita lo spostano e lo avvicinano.
+Trascina per ruotare, con il tasto destro per spostare. La rotella avvicina il punto che indichi.
+Stai usando la copia sul tuo computer: per condividerla invia il file. I link a una vista funzionano quando la pagina è online.
+Link copiato: apre questo ritmo, in questo istante, da questa vista.
+Copia il link a questa vista:
+Braccio destro
+Braccio sinistro
+Gamba sinistra
+Gamba destra (terra)
+S1
+S2

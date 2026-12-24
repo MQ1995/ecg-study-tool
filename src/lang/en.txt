@@ -1,0 +1,309 @@
+This is an app for learning how the ECG is made. It is not for interpreting patients’ ECGs.
+What you see
+The color on the heart follows the electrical impulse. The green arrow is the cardiac vector: the sum of all the tiny currents at that instant. The blue line is the selected lead: it looks at the arrow from that direction, and the arrow’s shadow on that line explains whether the pen goes up or down.
+Moving around the scene
+Rotate
+drag; one finger on a phone
+Move
+drag with the right button or while holding Shift; two fingers on a phone. Or choose “Drag to move” in the controls on the right
+Zoom
+scroll or pinch: you move toward the point you indicate
+Center
+double-click the point you are interested in
+Go back
+“Recenter”, in the controls on the right
+Keyboard
+Space
+play or pause
+step forward and back through the beat
+Shift + arrows
+move the scene
+Esc
+close the menus
+Panels
+Open and close the panels with the buttons at the top. Drag the handles to resize them; double-click a handle to restore its original size.
+How it works and where it simplifies
+The waves are not drawn. The heart is divided into about 17,000 small cells: the impulse activates them one after another, and the page calculates the voltage reaching each electrode, taking lungs, blood and distance into account.
+The blue shadow is the projection of the vector onto the axis of the lead: that is the idea to keep in mind. The real tracing also depends on how close the muscle is to the electrode. Turn on “Projection only on the tracing” to see the difference.
+Anatomy, timing and speeds are those of a generic healthy adult at 70 beats per minute, adjusted so that the ECG is normal. They do not represent a real person.
+The electrical calculation uses a still heart: motion is added only to what you see. Fibers, trabeculae, papillary muscles, chordae tendineae, fat and coronary arteries are drawn but are not part of the calculation. There is no U wave.
+I, II and III are not three electrodes: they are three differences between the same electrodes. The limbs conduct almost like wires, so the wrist reads roughly what is present at the shoulder: the calculation takes the signal at the root of the limb. The black electrode on the right leg is the ground and does not enter the tracing. The colors are the European ones (IEC).
+<b>The cutaway.</b> The ascending aorta is opened like a window to show the aortic valve: three pocket-shaped cusps, with the front part removed by the cut. The pulmonary artery, which passes in front, is removed here: you can see it in “Whole”.
+<b>The valves from above.</b> “Valves” removes the atria and fat and cuts the aorta and pulmonary artery just above the valves: the front is at the top, the left side of the heart is on the left. The pale structure is the fibrous skeleton: the mitral and tricuspid rings, the two trigones at the ends of the continuity between aorta and mitral valve, and the membranous septum toward the tricuspid valve. The aortic valve sits higher than the mitral valve and is tilted: the two planes open at about 130°, and the pale sheet joining them rises from one to the other. It seems to stick out because the left atrium, which rests behind it, is missing here. The position and tilt of the rings follow the CT; the sheet, trigones and membranous septum are modeled. The axis, vector and conduction system are hidden here.
+<b>Shape from CT.</b> Walls, chambers, valve rings, ascending aorta, the first part of the pulmonary trunk and the openings of the veins come from the average heart of 19 healthy adults obtained from CT (Rodero and colleagues, PLoS Comput Biol 2021; Zenodo data 4593739, CC BY 4.0 license), adapted here. In those data the thickness of the atria, right ventricle and great vessels was set by the authors, not measured. Modeled by hand, following atlases: leaflets, chordae, papillary muscles, trabeculae, fibrous ring, fat, coronary arteries, left atrial appendage and the distant parts of the vessels. For the ECG, the atria used in the calculation are those from the CT; Bachmann’s bundle, which CT cannot distinguish, is traced by hand. The ventricles used in the calculation have smooth walls, mapped point by point onto the CT shape.
+<b>Body and bones from a real atlas.</b> Skin, spine, ribs, cartilages, sternum, shoulder blades and collarbones come from BodyParts3D, © The Database Center for Life Science, CC BY 4.0 license: an adult man, enlarged here by 5% to fit our heart, which is an average of other people. The heart is placed where the atlas has its own, matching valves and chambers. Arms opened by about 10°, face and groin simplified; the cartilages of the eighth to tenth ribs are modeled. The electrodes are placed by counting the intercostal spaces on the ribs. The ECG calculation uses this same skin and the chest electrodes where you see them. The lungs are partly estimated, because the atlas contains only their bronchi and vessels.
+<b>How far to trust the amplitudes.</b> Entry points, impulse speeds and ischemic areas are chosen, within physiological limits, to give typical tracings. Look at shapes, directions and comparisons between leads; the millivolts are indicative. Here in V4 the R is only slightly larger than the S: it usually dominates more there.
+Normal beat
+From heart to ECG
+12 leads
+Explanation
+Tracing
+3D only
+Share
+Guide
+Rhythms
+Whole
+Cutaway
+Transparent
+Valves
+View
+Whole body
+Front
+Oblique
+From the left
+From the feet
+Close-up
+From the + electrode
+Show
+Conduction system
+Ribs
+Vector trail
+Local arrows
+Projection only on the tracing
+Ventricular volume
+at rest
+advancing front
+activated
+recharging
+injured area
+What happens.
+What to look for.
+Simplified.
+Electricity.
+Muscle.
+6-second strip
+6 seconds
+Speed
+very slow
+slow
+medium
+real time
+Close Rhythms
+Width of the Rhythms panel
+3D scene
+Transparent chest with the heart activating and contracting, and the cardiac vector.
+Heart appearance
+Drag to rotate
+Drag to move
+Zoom in
+Zoom out
+Recenter
+Open the explanation
+Electrodes in use: open the Whole body view
+Width of the panels on the right
+Close 12 leads
+Divider between leads and explanation
+Close Explanation
+Height of the tracing
+Height of the panel
+Tracing and controls
+Moment in the beat
+Close the guide
+From heart to ECG: a heartbeat in 3D
+Watch a 3D heart activate and contract while the ECG writes itself: twenty rhythms, 12 leads and an explanation for every moment of the beat.
+Rest (TP segment)
+All cells are charged and in the same state: no difference, no vector. The flat line is the reference zero.
+Ventricles relaxed: they fill slowly, with the atrioventricular valves open.
+P wave: right atrium
+The sinoatrial node switches on the right atrium. Small vector, downward and forward: in V1 the P wave starts upward.
+The atria are electrically active but have not contracted yet.
+P wave: left atrium
+The front moves to the left atrium, which lies behind: the vector turns to the left and backward. That is why the end of the P wave goes down in V1.
+The atria begin to contract.
+PR segment
+The impulse crosses the AV node slowly, then races down the bundle of His. Too little tissue is involved to show at the surface.
+The atria push the last share of blood into the ventricles.
+QRS: the septum activates
+The septum activates from left to right. Brief forward vector, toward V1 and V2: this is their initial r. V6 usually shows a small q: here it is barely visible.
+Ventricles full and still relaxed.
+QRS: main ventricular mass
+The front crosses the walls from inside to outside. The left ventricle, being thicker, wins: a long arrow to the left and backward. Tall R in V5 and V6, deep S in V1 and V2.
+The ventricles are just about to contract: electricity always comes first.
+End of the QRS: the bases
+The upper and posterior areas activate last. Then the vector vanishes: this is the J point.
+The ventricles tighten and pressure rises: it fills the mitral and tricuspid leaflets like sails and closes them (first heart sound, S1). Papillary muscles and chordae hold them back. For a moment all the valves are closed and the volume does not change: the wall pushes, but the heart is not shrinking yet.
+ST segment
+All the ventricular muscle is activated to the same level: no difference, almost flat line.
+Rapid ejection: the aortic valve is open and the ventricle empties. This is where the pulse begins.
+T wave
+The cells recharge. The outer part of the wall, activated last, recharges first: that is why the T wave usually points the same way as the QRS.
+Ejection slows and ends. The aortic valve closes: second heart sound (S2).
+End of repolarization
+All the cells are at rest again: the vector has disappeared.
+Isovolumetric relaxation: pressure falls, volume does not change yet.
+No vector: the pen stays on the baseline until the next P wave.
+Filling: first fast, then slow. This is when the heart receives most of its blood.
+from the right arm to the left arm: looks at the lateral wall.
+from the right arm to the left leg: looks at the inferior wall.
+from the left arm to the left leg: looks at the inferior wall.
+toward the right arm: looks at the heart from the upper right.
+toward the left arm: looks at the high lateral wall.
+toward the feet: looks at the inferior wall.
+4th intercostal space, right of the sternum: looks at the septum and right ventricle.
+4th intercostal space, left of the sternum: looks at the septum.
+halfway between V2 and V4: looks at the anterior wall.
+5th intercostal space, midclavicular line: looks at the anterior wall, near the apex.
+same level as V4, anterior axillary line: looks at the lateral wall.
+same level as V4, midaxillary line: looks at the lateral wall.
+Here the shadow alone is not enough: the muscle right under the electrode counts more than the total vector. This is the proximity effect.
+The pen is on the baseline: the vector is almost zero, or it is perpendicular to this lead.
+The pen is above the line: overall, the vector points toward the + pole.
+The pen is below the line: overall, the vector points away from the + pole.
+Mitral and tricuspid open, aortic and pulmonary closed.
+All the valves are closed.
+Mitral and tricuspid closed, aortic and pulmonary open.
+All the valves are open.
+Sinus bradycardia
+The sinoatrial node fires slowly; the rest of the conduction is normal. It is common during sleep, in athletes and with beta-blockers.
+Rate below 60/min, a P wave before every QRS, constant PR, narrow QRS. It is mainly the TP segment that gets longer.
+The QT is lengthened with a general rule, the same for all cells.
+Sinus tachycardia
+The sinoatrial node speeds up: exertion, fever, pain, hypovolemia, anxiety. It is a response, not in itself a rhythm disorder.
+Rate above 100/min, normal P wave before every QRS, short TP segment. Ventricular filling time gets shorter.
+PR and QT are shortened with a fixed rule.
+First-degree AV block
+The impulse always gets through but takes too long in the AV node. No beat is lost.
+PR longer than 200 ms (more than 5 small squares) and the same in every beat. Every P wave is followed by its QRS.
+The delay is added as waiting time in the AV node: the node is not simulated cell by cell.
+Second-degree AV block, Mobitz 1 (Wenckebach)
+The AV node tires: with each beat it slows a little more, until one impulse stops. After the pause it starts again, rested.
+The PR gets longer beat by beat, then one P wave has no QRS. The PR right after the pause is the shortest.
+The PR increments (4:3 sequence) are imposed. In reality the sequence can vary.
+Second-degree AV block, Mobitz 2
+The block is below the AV node, in the bundle of His or in the bundle branches: the impulse either gets through or does not, without warning. It is more dangerous than Mobitz 1, because it can progress to complete AV block.
+PR always the same, then suddenly a P wave without a QRS. The pause equals two PP intervals.
+Here the QRS is narrow to isolate the problem. In reality it is often wide, because the bundle branches are diseased too.
+Third-degree (complete) AV block
+No atrial impulse reaches the ventricles. A backup pacemaker in the junction makes them beat on their own, more slowly. Atria and ventricles are two separate clocks.
+Regular P waves and regular QRS complexes, but unrelated to each other: the PR changes constantly. More P waves than QRS complexes. Some P waves are hidden in the QRS or in the T wave.
+The escape rhythm is junctional: narrow QRS, about 43/min. If it arises lower down, the QRS is wide and the rhythm even slower.
+Atrial fibrillation
+In the atria several fronts circle and break up without pause. The atria quiver instead of contracting. The AV node is bombarded and lets impulses through at random intervals.
+No P waves: the baseline undulates (f waves). The RR intervals are irregular with no pattern. The QRS is narrow.
+The atria are a simulated excitable tissue, with foci near the pulmonary veins. The AV node is a filter with variable refractoriness. Real f waves vary greatly from person to person.
+Atrial flutter, 4:1 conduction
+A single front circles in the right atrium around the tricuspid valve, about 300 times a minute. The AV node lets one in four through.
+Sawtooth waves in II, III and aVF, with no flat line between one wave and the next. Narrow, regular QRS, about 75/min.
+The path of the circuit is imposed (counterclockwise, the most common); as a result, the left atrium activates from below.
+Atrial flutter, 2:1 conduction
+The same atrial circuit at 300/min, but the AV node lets every second impulse through. It is the most frequent form without medication.
+Narrow, regular QRS at about 150/min. Every second flutter wave hides in the QRS or in the T wave: with a fixed rate of 150, suspect flutter.
+As above: imposed circuit and fixed AV filter.
+PSVT (AV nodal reentry)
+The impulse circles in a small circuit inside the AV node. With each lap it activates the ventricles, downward, and the atria, backward, at the same time.
+Narrow, very regular QRS, about 175/min. The P wave falls inside the QRS or just after it: often it cannot be seen, or it makes a small notch at the end of the QRS, positive in V1 (pseudo r′).
+The circuit in the node is not simulated: here you see only its two outputs, atria and ventricles.
+Premature ventricular beat
+A point in the ventricle, here below the pulmonary valve, fires early. The front advances from cell to cell, without the fast network. The next P wave finds the ventricles refractory.
+An early, wide QRS with a different shape and no P wave before it. Then a pause: the following beat arrives when it was expected (compensatory pause). The pulse of that early beat is weak.
+The focus is fixed, and the P wave after the premature beat stays hidden in the T wave.
+Monomorphic ventricular tachycardia
+A circuit or a focus in a wall of the left ventricle, usually near a scar, drives the heart at about 170/min. The atria carry on independently.
+Wide QRS complexes (over 120 ms), all alike and regular. The P waves, when visible, are unrelated to the QRS. Volume and pulse fall; there may be no pulse.
+The source is a fixed point in the inferolateral wall; the scar and the circuit are not drawn. Fusion and capture beats are missing.
+Torsades de pointes
+The QT is long: the cells recharge late and unevenly. After a pause, a premature beat falls on the T wave and starts a tachycardia whose source shifts lap after lap.
+Before: long QT. Then wide, rapid QRS complexes that change amplitude and seem to twist around the baseline. Here it stops on its own, but it can turn into ventricular fibrillation.
+The rotation of the source is imposed: the model calculates the resulting ECG, not the reason it rotates. Afterdepolarizations and the U wave are missing.
+Ventricular fibrillation
+In the ventricles many fronts chase each other, collide and break up. The muscle quivers and pumps no blood: this is cardiac arrest. CPR and defibrillation are needed immediately.
+Waves irregular in shape, amplitude and rhythm. No P, QRS or T can be recognized. There is no pulse.
+The ventricles are a simulated excitable tissue with uneven refractoriness. The waves arise from the model, but the size and number of the vortices are indicative.
+Anterior STEMI
+The left anterior descending artery is blocked: the front wall and the septum are left without blood through their full thickness. The injured cells cannot hold their charge: an injury current flows between the healthy and the injured area.
+ST above the line in the anterior leads: here marked in V2–V4, smaller in V1, V5, I and aVL. ST slightly below the line in the opposite leads (III, aVF): this is the reciprocal change, the same current seen from behind.
+A single phase, the first hours: evolution, Q waves and T wave inversion are missing. The reduced motion of the affected wall is not shown. The reciprocal changes here are smaller than in many real ECGs.
+Inferior STEMI
+Usually the right coronary artery is blocked: the wall resting on the diaphragm suffers through its full thickness. The injury current points downward.
+ST above the line in II, III and aVF. Reciprocal change: ST below the line in aVL, and here also in V1–V3. In practice the right-sided leads (V4R) are recorded too.
+A single phase, without evolution or Q waves. Bradycardia and AV block, frequent in this location, are missing. The reduced motion of the wall is not shown.
+NSTEMI (subendocardial ischemia)
+Flow is reduced but not absent: the inner layer of the wall suffers, the one farthest from the coronary arteries. The injury current points inward, away from the electrodes.
+ST below the line in several leads (here V3–V6, I and aVL) and above it in aVR.
+This is a form with ST depression. Many NSTEMIs show only inverted T waves or a normal ECG: the diagnosis requires troponin. Inverted T waves are not present here.
+Right bundle branch block
+The right bundle branch does not conduct. The left ventricle activates normally; the right one receives the front late, through the septum.
+QRS of at least 120 ms. In V1 a second positive peak (rSR′); in I and V6 a wide S. In V1 the T wave is inverted.
+The speed in the blocked right ventricle is a chosen value, the same everywhere.
+Left bundle branch block
+The left bundle branch does not conduct. The septum activates in reverse, from right to left, and the left ventricle activates late and slowly. Contraction loses synchrony too.
+QRS of at least 120 ms. In V1 a deep, wide wave; in I and V6 a wide R without a q. In V1–V3 the ST and T go in the opposite direction to the QRS.
+Contraction stays uniform here: the loss of synchrony is not shown. The R in V6 is lower than typical. In I and V6 the T wave stays positive, whereas it is usually inverted: the model does not reproduce this.
+Asystole
+No cell activates: neither atria nor ventricles. This is cardiac arrest. Perform CPR; do not defibrillate, because there is no activity to reset.
+Flat line in all leads. In practice, check electrodes, cables and gain immediately: a flat line can be a disconnected cable.
+The line here is perfectly flat. In real life there is always some undulation.
+Sinus rhythm
+Atrioventricular blocks
+Atrial arrhythmias
+Ventricular arrhythmias
+Ischemia
+Bundle branch blocks
+Arrest
+Diastole
+The cells are at rest: no difference, no vector.
+The ventricles fill.
+P wave: the atria activate
+The front crosses the atria. Small vector.
+The atria are about to contract and push the last share of blood.
+Waiting between atria and ventricles
+The impulse is in the AV node and the bundle of His: too little tissue to be seen.
+The atria contract.
+Blocked P wave
+The impulse stops before the ventricles: there is no QRS after this P wave.
+The atria contract, the ventricles stay still: one ejection is missing.
+QRS: the ventricles activate
+The front travels through the walls of the ventricles. The farther it goes through muscle, the wider the QRS.
+The ventricles are about to contract.
+Ventricular beat
+The front starts from a point in the ventricle and advances from cell to cell, without the fast network.
+Contraction is less coordinated, often with little filling.
+Repolarization (ST and T)
+The ventricles are activated, then they recharge.
+Ejection, then relaxation.
+Chaotic atrial activity
+Several fronts circle in the atria. The ventricles are at rest for now.
+The atria quiver without really contracting: their push is missing.
+Circuit in the right atrium
+The front circles around the tricuspid valve and then starts again. The ventricles are at rest for now.
+The atria contract very rapidly and push little.
+Many fronts chase each other and break up. There is no orderly vector.
+The ventricles quiver: no ejection, no pulse.
+Diastole with an injured area
+The injured cells are less charged than the healthy ones even at rest. The electrocardiograph still brings the line back to zero: the difference then shows in the ST segment.
+No activity
+No cell activates.
+Heart still: no pulse.
+I
+II
+III
+PR
+PVC
+Pause
+Play
+Spreading the impulse through the muscle…
+Deriving the 12 leads…
+Modeling the heart…
+Tracing the conduction system…
+Modeling chest and ribs…
+The 3D scene cannot be shown: you need a recent browser with WebGL 2 turned on.
+1 small square = 40 ms × 0.1 mV
+1 large square = 200 ms × 0.5 mV
+ejection
+filling
+Left ventricular volume
+Lead {x}
+Electrocardiograph
+Calculating…
+Language
+One finger rotates the heart, two fingers move it and zoom in.
+Drag to rotate, or with the right button to move. Scroll to zoom toward the point you indicate.
+You are using the copy on your computer: to share it, send the file. Links to a view work once the page is online.
+Link copied: it opens this rhythm, at this moment, from this view.
+Copy the link to this view:
+Right arm
+Left arm
+Left leg
+Right leg (ground)
+S1
+S2

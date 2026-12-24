@@ -1,0 +1,4 @@
+node_modules/
+src/app.tmp*
+src/lang/languages.dati.js
+.DS_Store
