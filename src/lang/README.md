@@ -11,4 +11,4 @@
 - Conservare `<b>` e `</b>`, `{x}`, il segno + dei poli, i nomi propri, le licenze e le citazioni. Virgolette e decimali secondo l'uso della lingua (riga 290-291). Cifre occidentali (0-9) in tutte le lingue.
 - Righe 299-303: istruzioni e messaggi. Righe 304-307: nomi degli elettrodi degli arti. Righe 308-309: sigle del primo e secondo tono.
 
-Controllo: `ZITTO=1 PROVA=1 node src/lang/merge.js` non deve segnalare errori per la lingua; senza `ZITTO` elenca le righe in cui i numeri non coincidono (normale solo per i nomi delle derivazioni). Righe 310-315: menu delle etichette. Righe 316-359: strutture anatomiche, con il nome d'uso clinico in quella lingua.
+Controllo: `ZITTO=1 PROVA=1 node src/lang/merge.js` non deve segnalare errori per la lingua; senza `ZITTO` elenca le righe in cui i numeri non coincidono (normale solo per i nomi delle derivazioni). Righe 304-309: menu delle etichette. Righe 310-353: strutture anatomiche, con il nome d'uso clinico in quella lingua.

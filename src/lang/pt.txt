@@ -1,6 +1,6 @@
 Este é um aplicativo para estudar como o ECG se forma. Não serve para interpretar ECGs de pacientes.
 O que você vê
-A cor sobre o coração acompanha o impulso elétrico. A seta verde é o vetor cardíaco: a soma de todas as pequenas correntes naquele instante. A linha azul é a derivação escolhida: ela olha a seta a partir daquela direção, e a sombra da seta sobre essa linha explica se a pena sobe ou desce.
+A cor sobre o coração acompanha o impulso elétrico. A seta verde é o vetor cardíaco: a soma de todas as pequenas correntes naquele instante. A linha azul é o eixo da derivação escolhida: a projeção do vetor sobre esse eixo indica se a deflexão é positiva ou negativa.
 Mover-se pela cena
 Girar
 arraste; um dedo no celular
@@ -24,7 +24,7 @@ Painéis
 Os painéis fechados são abas nas bordas da cena, embaixo no celular: clique ou arraste para abri-los e clique no título para fechá-los. Arraste as alças para mudar o tamanho; clique duas vezes em uma alça para voltar ao tamanho inicial.
 Como funciona e onde simplifica
 As ondas não são desenhadas. O coração é dividido em cerca de 17.000 pequenas células: o impulso as ativa uma após a outra e a página calcula a tensão que chega a cada eletrodo, levando em conta pulmões, sangue e distância.
-A sombra azul é a projeção do vetor sobre o eixo da derivação: é a ideia para guardar. O traçado real também depende de quão perto o músculo está do eletrodo. Com “Só a projeção no traçado” você vê a diferença.
+O segmento azul é a projeção do vetor sobre o eixo da derivação: é a ideia para guardar. O traçado real também depende de quão perto o músculo está do eletrodo. Com “Só a projeção no traçado” você vê a diferença.
 Anatomia, tempos e velocidades são os de um adulto saudável genérico a 70 batimentos por minuto, ajustados para que o ECG seja normal. Não representam uma pessoa real.
 O cálculo elétrico usa um coração parado: o movimento é acrescentado só à parte visual. Fibras, trabéculas, músculos papilares, cordas tendíneas, gordura e coronárias são desenhados, mas não entram no cálculo. Não há onda U.
 D1, D2 e D3 não são três eletrodos: são três diferenças entre os mesmos eletrodos. Os membros conduzem quase como fios, então no punho se lê mais ou menos o que há no ombro: o cálculo usa o sinal na raiz do membro. O eletrodo preto da perna direita é o terra e não entra no traçado. As cores são as europeias (IEC).
@@ -62,22 +62,16 @@ Setas locais
 Só a projeção no traçado
 Volume do ventrículo
 em repouso
-frente que avança
-ativado
-recarregando
+frente de despolarização
+despolarizado
+em repolarização
 área lesada
 O que acontece.
 O que observar.
-Simplificado.
-Eletricidade.
-Músculo.
-Tira de 6 segundos
-6 segundos
+Limites do modelo.
+Atividade elétrica.
+Atividade mecânica.
 Velocidade
-lentíssima
-lenta
-média
-real
 aproxima e afasta
 Largura do painel Ritmos
 Cena 3D
@@ -102,7 +96,7 @@ Fechar o guia
 Do coração ao ECG: um batimento em 3D
 Veja um coração em 3D se ativar e se contrair enquanto o ECG é escrito: vinte ritmos, 12 derivações e uma explicação para cada momento do batimento.
 Repouso (segmento TP)
-Todas as células estão carregadas e no mesmo estado: nenhuma diferença, nenhum vetor. A linha reta é o zero de referência.
+Todas as células estão polarizadas e no mesmo estado: nenhuma diferença, nenhum vetor. A linha reta é o zero de referência.
 Ventrículos relaxados: enchem-se devagar, com as valvas atrioventriculares abertas.
 Onda P: átrio direito
 O nó sinusal ativa o átrio direito. Vetor pequeno, para baixo e para a frente: em V1 a P começa para cima.
@@ -117,7 +111,7 @@ QRS: o septo se ativa
 O septo se ativa da esquerda para a direita. Vetor breve para a frente, em direção a V1 e V2: é a r inicial delas. Em V6 costuma haver uma pequena q: aqui ela mal aparece.
 Ventrículos cheios e ainda relaxados.
 QRS: grande massa ventricular
-A frente atravessa as paredes de dentro para fora. O ventrículo esquerdo, mais espesso, vence: seta longa para a esquerda e para trás. R alta em V5 e V6, S profunda em V1 e V2.
+A frente atravessa as paredes de dentro para fora. O ventrículo esquerdo, mais espesso, predomina: vetor grande para a esquerda e para trás. R alta em V5 e V6, S profunda em V1 e V2.
 Os ventrículos estão prestes a se contrair: a eletricidade sempre chega antes.
 Fim do QRS: as bases
 As áreas altas e posteriores são as últimas a se ativar. Depois o vetor se anula: é o ponto J.
@@ -126,12 +120,12 @@ Segmento ST
 Todo o músculo ventricular está ativado no mesmo nível: nenhuma diferença, linha quase reta.
 Ejeção rápida: a valva aórtica está aberta e o ventrículo se esvazia. É aqui que nasce o pulso.
 Onda T
-As células se recarregam. A parte externa da parede, ativada por último, se recarrega primeiro: por isso a T costuma ter o mesmo sentido do QRS.
+As células se repolarizam. A parte externa da parede, ativada por último, se repolariza primeiro: por isso a T costuma ter o mesmo sentido do QRS.
 A ejeção desacelera e termina. A valva aórtica se fecha: segunda bulha (B2).
 Fim da repolarização
 Todas as células estão de novo em repouso: o vetor desapareceu.
 Relaxamento isovolumétrico: a pressão cai, o volume ainda não muda.
-Nenhum vetor: a pena fica na linha de base até a próxima P.
+Nenhum vetor: o traçado fica na linha de base até a próxima P.
 Enchimento: primeiro rápido, depois lento. É aqui que o coração recebe a maior parte do sangue.
 do braço direito ao esquerdo: olha a parede lateral.
 do braço direito à perna esquerda: olha a parede inferior.
@@ -145,10 +139,10 @@ a meio caminho entre V2 e V4: olha a parede anterior.
 5º espaço intercostal, linha hemiclavicular: olha a parede anterior, perto do ápice.
 mesma altura de V4, linha axilar anterior: olha a parede lateral.
 mesma altura de V4, linha axilar média: olha a parede lateral.
-Aqui a sombra sozinha não basta: o músculo logo abaixo do eletrodo pesa mais que o vetor total. É o efeito da proximidade.
-A pena está na linha de base: o vetor é quase nulo, ou então é perpendicular a esta derivação.
-A pena está acima da linha: no conjunto, o vetor aponta para o polo +.
-A pena está abaixo da linha: no conjunto, o vetor se afasta do polo +.
+Aqui a projeção sozinha não basta: o músculo logo abaixo do eletrodo pesa mais que o vetor total. É o efeito da proximidade.
+O traçado está na linha de base: o vetor é quase nulo, ou então é perpendicular a esta derivação.
+O traçado está acima da linha: no conjunto, o vetor aponta para o polo +.
+O traçado está abaixo da linha: no conjunto, o vetor se afasta do polo +.
 Mitral e tricúspide abertas, aórtica e pulmonar fechadas.
 Todas as valvas estão fechadas.
 Mitral e tricúspide fechadas, aórtica e pulmonar abertas.
@@ -174,7 +168,7 @@ O bloqueio está abaixo do nó AV, no feixe de His ou nos ramos: o impulso passa
 PR sempre igual e, de repente, uma P sem QRS. A pausa equivale a dois intervalos PP.
 Aqui o QRS é estreito para isolar o problema. Na realidade, muitas vezes é largo, porque os ramos também estão doentes.
 BAV de terceiro grau (total)
-Nenhum impulso atrial chega aos ventrículos. Um marca-passo de reserva na junção os faz bater sozinhos, mais devagar. Átrios e ventrículos são dois relógios separados.
+Nenhum impulso atrial chega aos ventrículos. Um marca-passo de reserva na junção os faz bater sozinhos, mais devagar. Átrios e ventrículos estão dissociados: cada um segue seu próprio ritmo.
 P regulares e QRS regulares, mas sem relação entre si: o PR muda o tempo todo. Mais P do que QRS. Algumas P ficam escondidas no QRS ou na T.
 O escape é juncional: QRS estreito, cerca de 43/min. Se nasce mais abaixo, o QRS é largo e o ritmo, ainda mais lento.
 Fibrilação atrial
@@ -202,7 +196,7 @@ Um circuito ou um foco em uma parede do ventrículo esquerdo, em geral perto de 
 QRS largos (acima de 120 ms), todos iguais e regulares. As P, quando aparecem, não têm relação com os QRS. Volume e pulso caem; o pulso pode estar ausente.
 A origem é um ponto fixo na parede inferolateral; a cicatriz e o circuito não são desenhados. Faltam os batimentos de fusão e de captura.
 Torsades de pointes
-O QT é longo: as células se recarregam tarde e de modo heterogêneo. Depois de uma pausa, uma extrassístole cai sobre a T e começa uma taquicardia cuja origem se desloca volta após volta.
+O QT é longo: as células se repolarizam tarde e de modo heterogêneo. Depois de uma pausa, uma extrassístole cai sobre a T e começa uma taquicardia cuja origem se desloca volta após volta.
 Antes: QT longo. Depois, QRS largos e rápidos, que mudam de amplitude e parecem se torcer em torno da linha de base. Aqui ela para sozinha, mas pode se transformar em fibrilação ventricular.
 A rotação da origem é imposta: o modelo calcula o ECG resultante, não o motivo pelo qual ela gira. Faltam as pós-despolarizações e a onda U.
 Fibrilação ventricular
@@ -259,7 +253,7 @@ Batimento ventricular
 A frente parte de um ponto do ventrículo e avança de célula em célula, sem a rede rápida.
 A contração é menos coordenada, muitas vezes com pouco enchimento.
 Repolarização (ST e T)
-Os ventrículos estão ativados, depois se recarregam.
+Os ventrículos estão despolarizados, depois se repolarizam.
 Ejeção, depois relaxamento.
 Atividade atrial caótica
 Várias frentes giram nos átrios. Os ventrículos, por enquanto, estão em repouso.
@@ -270,7 +264,7 @@ Os átrios se contraem rapidíssimo e empurram pouco.
 Muitas frentes se perseguem e se quebram. Não há um vetor ordenado.
 Os ventrículos tremem: nenhuma ejeção, nenhum pulso.
 Diástole com área lesada
-As células lesadas estão menos carregadas que as saudáveis já em repouso. O eletrocardiógrafo leva a linha a zero mesmo assim: a diferença aparece depois no segmento ST.
+As células lesadas estão menos polarizadas que as saudáveis já em repouso. O eletrocardiógrafo leva a linha a zero mesmo assim: a diferença aparece depois no segmento ST.
 Nenhuma atividade
 Nenhuma célula se ativa.
 Coração parado: nenhum pulso.

@@ -1,6 +1,6 @@
 Bu, EKG’nin nasıl oluştuğunu öğrenmek için bir uygulamadır. Hastaların EKG’lerini yorumlamak için değildir.
 Ne görüyorsunuz
-Kalbin üzerindeki renk elektriksel uyarıyı izler. Yeşil ok kardiyak vektördür: o andaki bütün küçük akımların toplamı. Mavi çizgi seçilen derivasyondur: oka o yönden bakar ve okun bu çizgi üzerindeki gölgesi, kalemin neden yükseldiğini ya da alçaldığını açıklar.
+Kalbin üzerindeki renk elektriksel uyarıyı izler. Yeşil ok kardiyak vektördür: o andaki bütün küçük akımların toplamı. Mavi çizgi seçilen derivasyonun eksenidir: vektörün bu eksen üzerindeki izdüşümü, defleksiyonun pozitif mi negatif mi olduğunu gösterir.
 Sahnede hareket etme
 Döndürme
 sürükleyin; telefonda tek parmakla
@@ -24,7 +24,7 @@ Paneller
 Kapalı paneller sahnenin kenarlarında, telefonda altta duran sekmelerdir: açmak için tıklayın veya sürükleyin, kapatmak için başlığa tıklayın. Boyutlarını değiştirmek için tutamaçları sürükleyin; ilk boyuta dönmek için tutamaca çift tıklayın.
 Nasıl çalışır ve nerede basitleştirir
 Dalgalar çizilmiş değildir. Kalp yaklaşık 17.000 küçük hücreye bölünmüştür: uyarı bunları birbiri ardına aktive eder ve sayfa, akciğerleri, kanı ve uzaklığı hesaba katarak her elektroda ulaşan gerilimi hesaplar.
-Mavi gölge, vektörün derivasyon ekseni üzerindeki izdüşümüdür: akılda tutulması gereken fikir budur. Gerçek trase, kasın elektroda ne kadar yakın olduğundan da etkilenir. Farkı görmek için “Trasede yalnızca izdüşüm” seçeneğini açın.
+Mavi parça, vektörün derivasyon ekseni üzerindeki izdüşümüdür: akılda tutulması gereken fikir budur. Gerçek trase, kasın elektroda ne kadar yakın olduğundan da etkilenir. Farkı görmek için “Trasede yalnızca izdüşüm” seçeneğini açın.
 Anatomi, süreler ve hızlar dakikada 70 atımlı, sağlıklı, genel bir erişkine aittir ve EKG normal çıkacak şekilde ayarlanmıştır. Gerçek bir kişiyi temsil etmezler.
 Elektriksel hesap hareketsiz bir kalp kullanır: hareket yalnızca görsel kısma eklenmiştir. Lifler, trabeküller, papiller kaslar, korda tendinealar, yağ ve koroner arterler çizilmiştir ama hesaba girmez. U dalgası yoktur.
 D1, D2 ve D3 üç elektrot değildir: aynı elektrotlar arasındaki üç farktır. Kol ve bacaklar neredeyse tel gibi iletir, bu yüzden bilekte okunan yaklaşık olarak omuzdakiyle aynıdır: hesap, sinyali uzvun kökünden alır. Sağ bacaktaki siyah elektrot topraktır ve traseye girmez. Renkler Avrupa renkleridir (IEC).
@@ -62,22 +62,16 @@ Yerel oklar
 Trasede yalnızca izdüşüm
 Ventrikül hacmi
 istirahatte
-ilerleyen cephe
-aktive olmuş
-yeniden yükleniyor
+depolarizasyon cephesi
+depolarize
+repolarize oluyor
 hasarlı bölge
 Ne oluyor.
 Neye bakmalı.
-Basitleştirilen.
-Elektrik.
-Kas.
-6 saniyelik şerit
-6 saniye
+Modelin sınırları.
+Elektriksel aktivite.
+Mekanik aktivite.
 Hız
-çok yavaş
-yavaş
-orta
-gerçek
 yakınlaştırır ve uzaklaştırır
 Ritimler panelinin genişliği
 3D sahne
@@ -102,7 +96,7 @@ Kılavuzu kapat
 Kalpten EKG’ye: 3D bir kalp atımı
 EKG yazılırken 3D bir kalbin aktive olup kasılmasını izleyin: yirmi ritim, 12 derivasyon ve atımın her anı için bir açıklama.
 İstirahat (TP segmenti)
-Bütün hücreler yüklü ve aynı durumdadır: fark yok, vektör yok. Düz çizgi referans sıfırıdır.
+Bütün hücreler polarize ve aynı durumdadır: fark yok, vektör yok. Düz çizgi referans sıfırıdır.
 Ventriküller gevşektir: atriyoventriküler kapaklar açıkken yavaşça dolarlar.
 P dalgası: sağ atriyum
 Sinoatriyal düğüm sağ atriyumu aktive eder. Aşağı ve öne doğru küçük bir vektör: V1’de P yukarı doğru başlar.
@@ -117,7 +111,7 @@ QRS: septum aktive olur
 Septum soldan sağa aktive olur. Öne, V1 ve V2’ye doğru kısa bir vektör: bu, onların başlangıçtaki r’sidir. V6’da genellikle küçük bir q bulunur: burada ancak belli belirsizdir.
 Ventriküller dolu ve hâlâ gevşektir.
 QRS: ana ventrikül kitlesi
-Cephe duvarları içten dışa doğru geçer. Daha kalın olan sol ventrikül baskın gelir: sola ve arkaya doğru uzun bir ok. V5 ve V6’da yüksek R, V1 ve V2’de derin S.
+Cephe duvarları içten dışa doğru geçer. Daha kalın olan sol ventrikül baskın gelir: sola ve arkaya doğru büyük bir vektör. V5 ve V6’da yüksek R, V1 ve V2’de derin S.
 Ventriküller kasılmak üzeredir: elektrik her zaman önce gelir.
 QRS’in sonu: bazaller
 En son üst ve arka bölgeler aktive olur. Sonra vektör sıfırlanır: burası J noktasıdır.
@@ -126,12 +120,12 @@ ST segmenti
 Bütün ventrikül kası aynı düzeyde aktive olmuştur: fark yok, çizgi neredeyse düz.
 Hızlı ejeksiyon: aort kapağı açıktır ve ventrikül boşalır. Nabız burada doğar.
 T dalgası
-Hücreler yeniden yüklenir. Duvarın en son aktive olan dış kısmı ilk olarak yeniden yüklenir: bu yüzden T genellikle QRS ile aynı yöndedir.
+Hücreler repolarize olur. Duvarın en son aktive olan dış kısmı ilk olarak repolarize olur: bu yüzden T genellikle QRS ile aynı yöndedir.
 Ejeksiyon yavaşlar ve biter. Aort kapağı kapanır: ikinci kalp sesi (S2).
 Repolarizasyonun sonu
 Bütün hücreler yeniden istirahattedir: vektör kaybolmuştur.
 İzovolümetrik gevşeme: basınç düşer, hacim henüz değişmez.
-Vektör yok: kalem bir sonraki P’ye kadar izoelektrik hatta kalır.
+Vektör yok: trase bir sonraki P’ye kadar izoelektrik hatta kalır.
 Doluş: önce hızlı, sonra yavaş. Kalp kanın büyük bölümünü burada alır.
 sağ koldan sol kola: lateral duvara bakar.
 sağ koldan sol bacağa: inferior duvara bakar.
@@ -145,10 +139,10 @@ V2 ile V4’ün tam ortası: anterior duvara bakar.
 5. interkostal aralık, midklaviküler hat: apekse yakın anterior duvara bakar.
 V4 ile aynı hizada, ön aksiller hat: lateral duvara bakar.
 V4 ile aynı hizada, orta aksiller hat: lateral duvara bakar.
-Burada gölge tek başına yeterli değildir: elektrodun hemen altındaki kas, toplam vektörden daha ağır basar. Bu, yakınlık etkisidir.
-Kalem izoelektrik hattadır: vektör neredeyse sıfırdır ya da bu derivasyona diktir.
-Kalem çizginin üstündedir: genel olarak vektör + kutba doğru yönelir.
-Kalem çizginin altındadır: genel olarak vektör + kutuptan uzaklaşır.
+Burada izdüşüm tek başına yeterli değildir: elektrodun hemen altındaki kas, toplam vektörden daha ağır basar. Bu, yakınlık etkisidir.
+Trase izoelektrik hattadır: vektör neredeyse sıfırdır ya da bu derivasyona diktir.
+Trase çizginin üstündedir: genel olarak vektör + kutba doğru yönelir.
+Trase çizginin altındadır: genel olarak vektör + kutuptan uzaklaşır.
 Mitral ve triküspit açık, aort ve pulmoner kapalı.
 Bütün kapaklar kapalı.
 Mitral ve triküspit kapalı, aort ve pulmoner açık.
@@ -174,7 +168,7 @@ Blok AV düğümün altında, His demetinde ya da dallardadır: uyarı, önceden
 PR hep aynı, sonra aniden QRS’siz bir P. Duraklama iki PP aralığına eşittir.
 Burada sorunu tek başına göstermek için QRS dardır. Gerçekte çoğu zaman geniştir, çünkü dallar da hastadır.
 Üçüncü derece (tam) AV blok
-Hiçbir atriyal uyarı ventriküllere ulaşmaz. Kavşaktaki yedek bir uyarı odağı onları kendi başlarına, daha yavaş attırır. Atriyumlar ve ventriküller iki ayrı saattir.
+Hiçbir atriyal uyarı ventriküllere ulaşmaz. Kavşaktaki yedek bir uyarı odağı onları kendi başlarına, daha yavaş attırır. Atriyumlar ve ventriküller disosiyedir: her biri kendi ritmini izler.
 P’ler düzenli, QRS’ler düzenli, ama aralarında ilişki yok: PR sürekli değişir. P’ler QRS’lerden fazladır. Bazı P’ler QRS’in ya da T’nin içinde gizlidir.
 Kaçış ritmi kavşak kaynaklıdır: dar QRS, yaklaşık 43/dk. Daha aşağıdan doğarsa QRS geniş, ritim daha da yavaştır.
 Atriyal fibrilasyon
@@ -202,7 +196,7 @@ Sol ventrikülün bir duvarındaki, genellikle bir skarın yakınındaki devre y
 Geniş QRS (120 ms’den uzun), hepsi aynı ve düzenli. P’ler görüldüğünde QRS’lerle ilişkisizdir. Hacim ve nabız azalır; nabız alınamayabilir.
 Kaynak, inferolateral duvarda sabit bir noktadır; skar ve devre çizilmemiştir. Füzyon ve yakalama atımları yoktur.
 Torsades de pointes
-QT uzundur: hücreler geç ve homojen olmayan biçimde yeniden yüklenir. Bir duraklamadan sonra ekstrasistol T’nin üzerine düşer ve kaynağı her turda yer değiştiren bir taşikardi başlar.
+QT uzundur: hücreler geç ve homojen olmayan biçimde repolarize olur. Bir duraklamadan sonra ekstrasistol T’nin üzerine düşer ve kaynağı her turda yer değiştiren bir taşikardi başlar.
 Önce: uzun QT. Sonra genliği değişen ve izoelektrik hat çevresinde bükülüyor gibi görünen geniş ve hızlı QRS’ler. Burada kendiliğinden durur, ama ventriküler fibrilasyona dönüşebilir.
 Kaynağın dönüşü önceden belirlenmiştir: model bunun yarattığı EKG’yi hesaplar, neden döndüğünü değil. Ard depolarizasyonlar ve U dalgası yoktur.
 Ventriküler fibrilasyon
@@ -259,7 +253,7 @@ Ventriküler atım
 Cephe ventrikülün bir noktasından başlar ve hızlı ağı kullanmadan hücreden hücreye ilerler.
 Kasılma daha az koordinelidir ve doluş çoğu zaman azdır.
 Repolarizasyon (ST ve T)
-Ventriküller aktive olmuştur, sonra yeniden yüklenir.
+Ventriküller depolarizedir, sonra repolarize olur.
 Ejeksiyon, sonra gevşeme.
 Kaotik atriyal aktivite
 Atriyumlarda birçok cephe döner. Ventriküller şimdilik istirahattedir.
@@ -270,7 +264,7 @@ Atriyumlar çok hızlı kasılır ve az kan iter.
 Birçok cephe birbirini kovalar ve parçalanır. Düzenli bir vektör yoktur.
 Ventriküller titrer: ejeksiyon yok, nabız yok.
 Hasarlı bölgeyle diyastol
-Hasarlı hücreler istirahatte bile sağlam hücrelerden daha az yüklüdür. EKG cihazı yine de çizgiyi sıfıra getirir: fark daha sonra ST segmentinde görülür.
+Hasarlı hücreler istirahatte bile sağlam hücrelerden daha az polarizedir. EKG cihazı yine de çizgiyi sıfıra getirir: fark daha sonra ST segmentinde görülür.
 Aktivite yok
 Hiçbir hücre aktive olmaz.
 Kalp hareketsiz: nabız yok.

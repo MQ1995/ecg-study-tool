@@ -73,11 +73,11 @@ function Ritmi(H,E){
     ['P bloccata','L’impulso si ferma prima dei ventricoli: dopo questa P non c’è il QRS.','Gli atri si contraggono, i ventricoli restano fermi: manca un’eiezione.'],
     ['QRS: si attivano i ventricoli','Il fronte percorre le pareti dei ventricoli. Più strada fa nel muscolo, più il QRS è largo.','I ventricoli stanno per contrarsi.'],
     ['Battito ventricolare','Il fronte parte da un punto del ventricolo e avanza da cellula a cellula, senza la rete rapida.','La contrazione è meno coordinata, spesso con poco riempimento.'],
-    ['Ripolarizzazione (ST e T)','I ventricoli sono attivati, poi si ricaricano.','Eiezione, poi rilassamento.'],
+    ['Ripolarizzazione (ST e T)','I ventricoli sono depolarizzati, poi si ripolarizzano.','Eiezione, poi rilassamento.'],
     ['Attività atriale caotica','Più fronti girano negli atri. I ventricoli per ora sono a riposo.','Gli atri tremano senza contrarsi davvero: manca la loro spinta.'],
     ['Giro nell’atrio destro','Il fronte gira attorno alla tricuspide e poi ricomincia. I ventricoli per ora sono a riposo.','Gli atri si contraggono rapidissimi e spingono poco.'],
     ['Fibrillazione ventricolare','Molti fronti si inseguono e si spezzano. Non c’è un vettore ordinato.','I ventricoli tremano: nessuna eiezione, nessun polso.'],
-    ['Diastole con zona lesa','Le cellule lese sono meno cariche delle sane già a riposo. L’elettrocardiografo riporta comunque la linea a zero: la differenza si vede poi nel tratto ST.','I ventricoli si riempiono.'],
+    ['Diastole con zona lesa','Le cellule lese sono meno polarizzate delle sane già a riposo. L’elettrocardiografo riporta comunque la linea a zero: la differenza si vede poi nel tratto ST.','I ventricoli si riempiono.'],
     ['Nessuna attività','Nessuna cellula si attiva.','Cuore fermo: nessun polso.']];
   function fase(s,V,A,def,t){if(def.fermo)return FASI[def.vuoto?11:9];const v=s.ev(t).v[0],a=s.ev(t).a[0];if(v){const u=t-v.o;if(u<v.m.max+4)return FASI[v.bad?5:4];if(u<v.m.max+300+(v.d||0))return FASI[6]}
     if(def.atri==='fa')return FASI[7];if(def.atri==='fl')return FASI[8];if(a){const u=t-a.o;if(u<a.m.max+6)return FASI[1];if(a.salta&&u<a.m.max+260)return FASI[3];if(!a.salta&&u<222+(a.D||0))return FASI[2]}return FASI[s.lesa?10:0]}

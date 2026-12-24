@@ -1,6 +1,6 @@
 Mit dieser App lernst du, wie das EKG entsteht. Sie dient nicht zur Befundung von Patienten-EKGs.
 Was du siehst
-Die Farbe auf dem Herzen folgt dem elektrischen Impuls. Der grüne Pfeil ist der Herzvektor: die Summe aller winzigen Ströme in diesem Augenblick. Die hellblaue Linie ist die gewählte Ableitung: Sie betrachtet den Pfeil aus dieser Richtung, und der Schatten des Pfeils auf dieser Linie erklärt, ob der Schreiber nach oben oder nach unten ausschlägt.
+Die Farbe auf dem Herzen folgt dem elektrischen Impuls. Der grüne Pfeil ist der Herzvektor: die Summe aller winzigen Ströme in diesem Augenblick. Die hellblaue Linie ist die Achse der gewählten Ableitung: Die Projektion des Vektors auf diese Achse zeigt, ob der Ausschlag positiv oder negativ ist.
 In der Szene bewegen
 Drehen
 ziehen; am Handy mit einem Finger
@@ -24,7 +24,7 @@ Bereiche
 Geschlossene Bereiche sind Reiter am Rand der Szene, am Handy unten: Zum Öffnen klicken oder ziehen, zum Schließen auf den Titel klicken. Ziehe an den Griffen, um die Größe zu ändern; ein Doppelklick auf einen Griff stellt die ursprüngliche Größe wieder her.
 Wie es funktioniert und wo es vereinfacht
 Die Wellen sind nicht gezeichnet. Das Herz ist in rund 17.000 kleine Zellen unterteilt: Der Impuls aktiviert eine nach der anderen, und die Seite berechnet die Spannung, die an jeder Elektrode ankommt. Dabei berücksichtigt sie Lunge, Blut und Abstand.
-Der hellblaue Schatten ist die Projektion des Vektors auf die Achse der Ableitung: Das ist die Idee, die du dir merken solltest. Die echte Kurve hängt auch davon ab, wie nah der Muskel an der Elektrode liegt. Mit „Kurve nur aus Projektion“ siehst du den Unterschied.
+Der hellblaue Abschnitt ist die Projektion des Vektors auf die Achse der Ableitung: Das ist die Idee, die du dir merken solltest. Die echte Kurve hängt auch davon ab, wie nah der Muskel an der Elektrode liegt. Mit „Kurve nur aus Projektion“ siehst du den Unterschied.
 Anatomie, Zeiten und Geschwindigkeiten entsprechen einem durchschnittlichen gesunden Erwachsenen mit 70 Schlägen pro Minute und sind so eingestellt, dass das EKG normal ist. Sie stellen keine reale Person dar.
 Die elektrische Berechnung verwendet ein ruhendes Herz: Die Bewegung kommt nur in der Darstellung hinzu. Fasern, Trabekel, Papillarmuskeln, Sehnenfäden, Fett und Koronararterien sind gezeichnet, gehen aber nicht in die Berechnung ein. Eine U-Welle gibt es nicht.
 I, II und III sind nicht drei Elektroden, sondern drei Differenzen zwischen denselben Elektroden. Arme und Beine leiten fast wie Drähte, daher misst man am Handgelenk ungefähr das, was an der Schulter anliegt: Die Berechnung nimmt das Signal am Ansatz der Extremität. Die schwarze Elektrode am rechten Bein ist die Erdung und geht nicht in die Kurve ein. Die Farben sind die europäischen (IEC).
@@ -62,22 +62,16 @@ Lokale Pfeile
 Kurve nur aus Projektion
 Kammervolumen
 in Ruhe
-vorrückende Front
-erregt
-lädt sich wieder auf
+Depolarisationsfront
+depolarisiert
+repolarisiert
 geschädigte Zone
 Was passiert.
 Worauf achten.
-Vereinfacht.
-Elektrik.
-Muskel.
-6-Sekunden-Streifen
-6 Sekunden
+Grenzen des Modells.
+Elektrische Aktivität.
+Mechanische Aktivität.
 Tempo
-sehr langsam
-langsam
-mittel
-Echtzeit
 vergrößert und verkleinert
 Breite des Bereichs Rhythmen
 3D-Szene
@@ -102,7 +96,7 @@ Hilfe schließen
 Vom Herzen zum EKG: ein Herzschlag in 3D
 Sieh zu, wie ein 3D-Herz erregt wird und sich kontrahiert, während das EKG geschrieben wird: zwanzig Rhythmen, 12 Ableitungen und eine Erklärung zu jedem Moment des Herzschlags.
 Ruhe (TP-Strecke)
-Alle Zellen sind geladen und im gleichen Zustand: keine Differenz, kein Vektor. Die flache Linie ist die Nulllinie.
+Alle Zellen sind polarisiert und im gleichen Zustand: keine Differenz, kein Vektor. Die flache Linie ist die Nulllinie.
 Kammern entspannt: Sie füllen sich langsam, die AV-Klappen sind offen.
 P-Welle: rechter Vorhof
 Der Sinusknoten erregt den rechten Vorhof. Kleiner Vektor nach unten und vorn: In V1 beginnt die P-Welle nach oben.
@@ -117,7 +111,7 @@ QRS: Das Septum wird erregt
 Das Septum wird von links nach rechts erregt. Kurzer Vektor nach vorn, in Richtung V1 und V2: Das ist deren kleine r-Zacke am Anfang. In V6 sieht man meist eine kleine q-Zacke: Hier ist sie nur angedeutet.
 Kammern gefüllt und noch entspannt.
 QRS: Hauptmasse der Kammern
-Die Front durchquert die Wände von innen nach außen. Die linke Kammer ist dicker und setzt sich durch: langer Pfeil nach links und hinten. Hohe R-Zacke in V5 und V6, tiefe S-Zacke in V1 und V2.
+Die Front durchquert die Wände von innen nach außen. Die linke Kammer ist dicker und überwiegt: großer Vektor nach links und hinten. Hohe R-Zacke in V5 und V6, tiefe S-Zacke in V1 und V2.
 Die Kammern kontrahieren sich jeden Moment: Die Elektrik kommt immer zuerst.
 Ende des QRS: die Basis
 Zuletzt werden die oberen und hinteren Bereiche erregt. Dann verschwindet der Vektor: Das ist der J-Punkt.
@@ -126,12 +120,12 @@ ST-Strecke
 Die gesamte Kammermuskulatur ist gleich stark erregt: keine Differenz, fast flache Linie.
 Schnelle Austreibung: Die Aortenklappe ist offen, und die Kammer entleert sich. Hier entsteht der Puls.
 T-Welle
-Die Zellen laden sich wieder auf. Die Außenseite der Wand, die zuletzt erregt wurde, lädt sich zuerst wieder auf: Deshalb zeigt die T-Welle meist in die gleiche Richtung wie der QRS-Komplex.
+Die Zellen repolarisieren. Die Außenseite der Wand, die zuletzt erregt wurde, repolarisiert zuerst: Deshalb zeigt die T-Welle meist in die gleiche Richtung wie der QRS-Komplex.
 Die Austreibung wird langsamer und endet. Die Aortenklappe schließt sich: zweiter Herzton (S2).
 Ende der Repolarisation
 Alle Zellen sind wieder in Ruhe: Der Vektor ist verschwunden.
 Isovolumetrische Relaxation: Der Druck fällt, das Volumen ändert sich noch nicht.
-Kein Vektor: Der Schreiber bleibt bis zur nächsten P-Welle auf der Grundlinie.
+Kein Vektor: Die Kurve bleibt bis zur nächsten P-Welle auf der Grundlinie.
 Füllung: erst schnell, dann langsam. Hier nimmt das Herz den größten Teil des Blutes auf.
 vom rechten zum linken Arm: blickt auf die Seitenwand.
 vom rechten Arm zum linken Bein: blickt auf die inferiore Wand.
@@ -145,10 +139,10 @@ in der Mitte zwischen V2 und V4: blickt auf die Vorderwand.
 5. Interkostalraum, Medioklavikularlinie: blickt auf die Vorderwand, nahe der Herzspitze.
 gleiche Höhe wie V4, vordere Axillarlinie: blickt auf die Seitenwand.
 gleiche Höhe wie V4, mittlere Axillarlinie: blickt auf die Seitenwand.
-Hier reicht der Schatten allein nicht: Der Muskel direkt unter der Elektrode zählt mehr als der Gesamtvektor. Das ist der Effekt der Nähe.
-Der Schreiber steht auf der Grundlinie: Der Vektor ist fast null oder steht senkrecht zu dieser Ableitung.
-Der Schreiber steht über der Linie: Insgesamt zeigt der Vektor zum Pol +.
-Der Schreiber steht unter der Linie: Insgesamt zeigt der Vektor vom Pol + weg.
+Hier reicht die Projektion allein nicht: Der Muskel direkt unter der Elektrode zählt mehr als der Gesamtvektor. Das ist der Effekt der Nähe.
+Die Kurve liegt auf der Grundlinie: Der Vektor ist fast null oder steht senkrecht zu dieser Ableitung.
+Die Kurve liegt über der Linie: Insgesamt zeigt der Vektor zum Pol +.
+Die Kurve liegt unter der Linie: Insgesamt zeigt der Vektor vom Pol + weg.
 Mitral- und Trikuspidalklappe offen, Aorten- und Pulmonalklappe geschlossen.
 Alle Klappen sind geschlossen.
 Mitral- und Trikuspidalklappe geschlossen, Aorten- und Pulmonalklappe offen.
@@ -174,7 +168,7 @@ Der Block liegt unterhalb des AV-Knotens, im His-Bündel oder in den Tawara-Sche
 PQ-Zeit immer gleich, dann plötzlich eine P-Welle ohne QRS. Die Pause entspricht zwei PP-Intervallen.
 Hier ist der QRS schmal, um das Problem isoliert zu zeigen. In Wirklichkeit ist er oft breit, weil auch die Tawara-Schenkel erkrankt sind.
 AV-Block III. Grades (komplett)
-Kein Vorhofimpuls erreicht die Kammern. Ein Ersatzschrittmacher in der AV-Junktion lässt sie eigenständig und langsamer schlagen. Vorhöfe und Kammern sind zwei getrennte Uhren.
+Kein Vorhofimpuls erreicht die Kammern. Ein Ersatzschrittmacher in der AV-Junktion lässt sie eigenständig und langsamer schlagen. Vorhöfe und Kammern sind dissoziiert: Jeder Teil folgt seinem eigenen Rhythmus.
 Regelmäßige P-Wellen und regelmäßige QRS-Komplexe, aber ohne Bezug zueinander: Die PQ-Zeit wechselt ständig. Mehr P-Wellen als QRS-Komplexe. Manche P-Wellen sind im QRS oder in der T-Welle versteckt.
 Der Ersatzrhythmus ist junktional: schmaler QRS, etwa 43/min. Entsteht er weiter unten, ist der QRS breit und der Rhythmus noch langsamer.
 Vorhofflimmern
@@ -202,7 +196,7 @@ Ein Erregungskreis oder Fokus in einer Wand der linken Kammer, meist nahe einer 
 Breite QRS-Komplexe (über 120 ms), alle gleich und regelmäßig. Die P-Wellen haben, wenn sichtbar, keinen Bezug zu den QRS-Komplexen. Volumen und Puls nehmen ab; der Puls kann fehlen.
 Die Quelle ist ein fester Punkt in der inferolateralen Wand; Narbe und Erregungskreis sind nicht gezeichnet. Fusionsschläge und Capture Beats fehlen.
 Torsade de pointes
-Die QT-Zeit ist lang: Die Zellen laden sich spät und ungleichmäßig wieder auf. Nach einer Pause fällt eine Extrasystole auf die T-Welle und löst eine Tachykardie aus, deren Quelle Runde für Runde wandert.
+Die QT-Zeit ist lang: Die Zellen repolarisieren spät und ungleichmäßig. Nach einer Pause fällt eine Extrasystole auf die T-Welle und löst eine Tachykardie aus, deren Quelle Runde für Runde wandert.
 Vorher: lange QT-Zeit. Dann breite, schnelle QRS-Komplexe, die ihre Amplitude ändern und sich um die Grundlinie zu drehen scheinen. Hier endet sie von selbst, sie kann aber in Kammerflimmern übergehen.
 Die Drehung der Quelle ist vorgegeben: Das Modell berechnet das daraus entstehende EKG, nicht den Grund der Drehung. Nachdepolarisationen und U-Welle fehlen.
 Kammerflimmern
@@ -259,7 +253,7 @@ Ventrikulärer Schlag
 Die Front startet an einem Punkt der Kammer und rückt von Zelle zu Zelle vor, ohne das schnelle Leitungsnetz.
 Die Kontraktion ist weniger koordiniert, oft bei geringer Füllung.
 Repolarisation (ST und T)
-Die Kammern sind erregt, dann laden sie sich wieder auf.
+Die Kammern sind depolarisiert, dann repolarisieren sie.
 Austreibung, dann Erschlaffung.
 Chaotische Vorhofaktivität
 Mehrere Fronten kreisen in den Vorhöfen. Die Kammern sind gerade in Ruhe.
@@ -270,7 +264,7 @@ Die Vorhöfe kontrahieren sich sehr schnell und drücken wenig.
 Viele Fronten jagen sich und zerfallen. Es gibt keinen geordneten Vektor.
 Die Kammern zittern: keine Austreibung, kein Puls.
 Diastole mit geschädigter Zone
-Die geschädigten Zellen sind schon in Ruhe weniger geladen als die gesunden. Das EKG-Gerät setzt die Linie trotzdem auf null: Der Unterschied zeigt sich dann in der ST-Strecke.
+Die geschädigten Zellen sind schon in Ruhe weniger polarisiert als die gesunden. Das EKG-Gerät setzt die Linie trotzdem auf null: Der Unterschied zeigt sich dann in der ST-Strecke.
 Keine Aktivität
 Keine Zelle wird erregt.
 Herz steht still: kein Puls.

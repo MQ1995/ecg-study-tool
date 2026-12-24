@@ -1,6 +1,6 @@
 This is an app for learning how the ECG is made. It is not for interpreting patients’ ECGs.
 What you see
-The color on the heart follows the electrical impulse. The green arrow is the cardiac vector: the sum of all the tiny currents at that instant. The blue line is the selected lead: it looks at the arrow from that direction, and the arrow’s shadow on that line explains whether the pen goes up or down.
+The color on the heart follows the electrical impulse. The green arrow is the cardiac vector: the sum of all the tiny currents at that instant. The blue line is the axis of the selected lead: the projection of the vector onto that axis tells whether the deflection is positive or negative.
 Moving around the scene
 Rotate
 drag; one finger on a phone
@@ -24,7 +24,7 @@ Panels
 Closed panels are tabs along the edges of the scene, or at the bottom on a phone: click or drag to open them, click the title to close them. Drag the handles to resize; double-click a handle to restore its original size.
 How it works and where it simplifies
 The waves are not drawn. The heart is divided into about 17,000 small cells: the impulse activates them one after another, and the page calculates the voltage reaching each electrode, taking lungs, blood and distance into account.
-The blue shadow is the projection of the vector onto the axis of the lead: that is the idea to keep in mind. The real tracing also depends on how close the muscle is to the electrode. Turn on “Projection only on the tracing” to see the difference.
+The blue segment is the projection of the vector onto the axis of the lead: that is the idea to keep in mind. The real tracing also depends on how close the muscle is to the electrode. Turn on “Projection only on the tracing” to see the difference.
 Anatomy, timing and speeds are those of a generic healthy adult at 70 beats per minute, adjusted so that the ECG is normal. They do not represent a real person.
 The electrical calculation uses a still heart: motion is added only to what you see. Fibers, trabeculae, papillary muscles, chordae tendineae, fat and coronary arteries are drawn but are not part of the calculation. There is no U wave.
 I, II and III are not three electrodes: they are three differences between the same electrodes. The limbs conduct almost like wires, so the wrist reads roughly what is present at the shoulder: the calculation takes the signal at the root of the limb. The black electrode on the right leg is the ground and does not enter the tracing. The colors are the European ones (IEC).
@@ -62,22 +62,16 @@ Local arrows
 Projection only on the tracing
 Ventricular volume
 at rest
-advancing front
-activated
-recharging
+depolarization front
+depolarized
+repolarizing
 injured area
 What happens.
 What to look for.
-Simplified.
-Electricity.
-Muscle.
-6-second strip
-6 seconds
+Model limits.
+Electrical activity.
+Mechanical activity.
 Speed
-very slow
-slow
-medium
-real time
 zoom in and out
 Width of the Rhythms panel
 3D scene
@@ -102,10 +96,10 @@ Close the guide
 From heart to ECG: a heartbeat in 3D
 Watch a 3D heart activate and contract while the ECG writes itself: twenty rhythms, 12 leads and an explanation for every moment of the beat.
 Rest (TP segment)
-All cells are charged and in the same state: no difference, no vector. The flat line is the reference zero.
+All cells are polarized and in the same state: no difference, no vector. The flat line is the reference zero.
 Ventricles relaxed: they fill slowly, with the atrioventricular valves open.
 P wave: right atrium
-The sinoatrial node switches on the right atrium. Small vector, downward and forward: in V1 the P wave starts upward.
+The sinoatrial node activates the right atrium. Small vector, downward and forward: in V1 the P wave starts upward.
 The atria are electrically active but have not contracted yet.
 P wave: left atrium
 The front moves to the left atrium, which lies behind: the vector turns to the left and backward. That is why the end of the P wave goes down in V1.
@@ -117,7 +111,7 @@ QRS: the septum activates
 The septum activates from left to right. Brief forward vector, toward V1 and V2: this is their initial r. V6 usually shows a small q: here it is barely visible.
 Ventricles full and still relaxed.
 QRS: main ventricular mass
-The front crosses the walls from inside to outside. The left ventricle, being thicker, wins: a long arrow to the left and backward. Tall R in V5 and V6, deep S in V1 and V2.
+The front crosses the walls from inside to outside. The left ventricle, being thicker, dominates: a large vector to the left and backward. Tall R in V5 and V6, deep S in V1 and V2.
 The ventricles are just about to contract: electricity always comes first.
 End of the QRS: the bases
 The upper and posterior areas activate last. Then the vector vanishes: this is the J point.
@@ -126,12 +120,12 @@ ST segment
 All the ventricular muscle is activated to the same level: no difference, almost flat line.
 Rapid ejection: the aortic valve is open and the ventricle empties. This is where the pulse begins.
 T wave
-The cells recharge. The outer part of the wall, activated last, recharges first: that is why the T wave usually points the same way as the QRS.
+The cells repolarize. The outer part of the wall, activated last, repolarizes first: that is why the T wave usually points the same way as the QRS.
 Ejection slows and ends. The aortic valve closes: second heart sound (S2).
 End of repolarization
 All the cells are at rest again: the vector has disappeared.
 Isovolumetric relaxation: pressure falls, volume does not change yet.
-No vector: the pen stays on the baseline until the next P wave.
+No vector: the tracing stays on the baseline until the next P wave.
 Filling: first fast, then slow. This is when the heart receives most of its blood.
 from the right arm to the left arm: looks at the lateral wall.
 from the right arm to the left leg: looks at the inferior wall.
@@ -145,10 +139,10 @@ halfway between V2 and V4: looks at the anterior wall.
 5th intercostal space, midclavicular line: looks at the anterior wall, near the apex.
 same level as V4, anterior axillary line: looks at the lateral wall.
 same level as V4, midaxillary line: looks at the lateral wall.
-Here the shadow alone is not enough: the muscle right under the electrode counts more than the total vector. This is the proximity effect.
-The pen is on the baseline: the vector is almost zero, or it is perpendicular to this lead.
-The pen is above the line: overall, the vector points toward the + pole.
-The pen is below the line: overall, the vector points away from the + pole.
+Here the projection alone is not enough: the muscle right under the electrode counts more than the total vector. This is the proximity effect.
+The tracing is on the baseline: the vector is almost zero, or it is perpendicular to this lead.
+The tracing is above the line: overall, the vector points toward the + pole.
+The tracing is below the line: overall, the vector points away from the + pole.
 Mitral and tricuspid open, aortic and pulmonary closed.
 All the valves are closed.
 Mitral and tricuspid closed, aortic and pulmonary open.
@@ -174,7 +168,7 @@ The block is below the AV node, in the bundle of His or in the bundle branches: 
 PR always the same, then suddenly a P wave without a QRS. The pause equals two PP intervals.
 Here the QRS is narrow to isolate the problem. In reality it is often wide, because the bundle branches are diseased too.
 Third-degree (complete) AV block
-No atrial impulse reaches the ventricles. A backup pacemaker in the junction makes them beat on their own, more slowly. Atria and ventricles are two separate clocks.
+No atrial impulse reaches the ventricles. A backup pacemaker in the junction makes them beat on their own, more slowly. Atria and ventricles are dissociated: each follows its own rhythm.
 Regular P waves and regular QRS complexes, but unrelated to each other: the PR changes constantly. More P waves than QRS complexes. Some P waves are hidden in the QRS or in the T wave.
 The escape rhythm is junctional: narrow QRS, about 43/min. If it arises lower down, the QRS is wide and the rhythm even slower.
 Atrial fibrillation
@@ -202,7 +196,7 @@ A circuit or a focus in a wall of the left ventricle, usually near a scar, drive
 Wide QRS complexes (over 120 ms), all alike and regular. The P waves, when visible, are unrelated to the QRS. Volume and pulse fall; there may be no pulse.
 The source is a fixed point in the inferolateral wall; the scar and the circuit are not drawn. Fusion and capture beats are missing.
 Torsades de pointes
-The QT is long: the cells recharge late and unevenly. After a pause, a premature beat falls on the T wave and starts a tachycardia whose source shifts lap after lap.
+The QT is long: the cells repolarize late and unevenly. After a pause, a premature beat falls on the T wave and starts a tachycardia whose source shifts lap after lap.
 Before: long QT. Then wide, rapid QRS complexes that change amplitude and seem to twist around the baseline. Here it stops on its own, but it can turn into ventricular fibrillation.
 The rotation of the source is imposed: the model calculates the resulting ECG, not the reason it rotates. Afterdepolarizations and the U wave are missing.
 Ventricular fibrillation
@@ -259,7 +253,7 @@ Ventricular beat
 The front starts from a point in the ventricle and advances from cell to cell, without the fast network.
 Contraction is less coordinated, often with little filling.
 Repolarization (ST and T)
-The ventricles are activated, then they recharge.
+The ventricles are depolarized, then they repolarize.
 Ejection, then relaxation.
 Chaotic atrial activity
 Several fronts circle in the atria. The ventricles are at rest for now.
@@ -270,7 +264,7 @@ The atria contract very rapidly and push little.
 Many fronts chase each other and break up. There is no orderly vector.
 The ventricles quiver: no ejection, no pulse.
 Diastole with an injured area
-The injured cells are less charged than the healthy ones even at rest. The electrocardiograph still brings the line back to zero: the difference then shows in the ST segment.
+The injured cells are less polarized than the healthy ones even at rest. The electrocardiograph still brings the line back to zero: the difference then shows in the ST segment.
 No activity
 No cell activates.
 Heart still: no pulse.

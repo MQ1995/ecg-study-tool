@@ -1,6 +1,6 @@
 Ta aplikacja pomaga zrozumieć, jak powstaje EKG. Nie służy do interpretacji zapisów EKG pacjentów.
 Co widzisz
-Kolor na sercu podąża za impulsem elektrycznym. Zielona strzałka to wektor serca: suma wszystkich drobnych prądów w danej chwili. Błękitna linia to wybrane odprowadzenie: patrzy na strzałkę z tego kierunku, a cień strzałki na tej linii wyjaśnia, czy pisak idzie w górę, czy w dół.
+Kolor na sercu podąża za impulsem elektrycznym. Zielona strzałka to wektor serca: suma wszystkich drobnych prądów w danej chwili. Błękitna linia to oś wybranego odprowadzenia: rzut wektora na tę oś wskazuje, czy wychylenie jest dodatnie, czy ujemne.
 Poruszanie się po scenie
 Obracanie
 przeciągnij; na telefonie jednym palcem
@@ -24,7 +24,7 @@ Panele
 Zamknięte panele to zakładki na brzegach sceny, a na telefonie u dołu: kliknij lub przeciągnij, aby je otworzyć, kliknij tytuł, aby je zamknąć. Przeciągnij uchwyt, aby zmienić rozmiar panelu; kliknij go dwukrotnie, aby przywrócić rozmiar początkowy.
 Jak to działa i co jest uproszczone
 Załamki nie są narysowane. Serce podzielono na około 17 000 małych komórek: impuls aktywuje je jedną po drugiej, a strona oblicza napięcie docierające do każdej elektrody, uwzględniając płuca, krew i odległość.
-Błękitny cień to rzut wektora na oś odprowadzenia: to najważniejsza myśl do zapamiętania. Prawdziwy zapis zależy też od tego, jak blisko elektrody leży mięsień. Włącz „Zapis tylko z rzutu”, aby zobaczyć różnicę.
+Błękitny odcinek to rzut wektora na oś odprowadzenia: to najważniejsza myśl do zapamiętania. Prawdziwy zapis zależy też od tego, jak blisko elektrody leży mięsień. Włącz „Zapis tylko z rzutu”, aby zobaczyć różnicę.
 Anatomia, czasy i prędkości odpowiadają typowemu zdrowemu dorosłemu przy 70 uderzeniach na minutę i są dobrane tak, aby EKG było prawidłowe. Nie przedstawiają rzeczywistej osoby.
 Obliczenia elektryczne dotyczą serca nieruchomego: ruch dodano tylko do obrazu. Włókna, beleczki, mięśnie brodawkowate, struny ścięgniste, tkanka tłuszczowa i tętnice wieńcowe są narysowane, ale nie wchodzą do obliczeń. Fali U nie ma.
 I, II i III to nie trzy elektrody, lecz trzy różnice między tymi samymi elektrodami. Kończyny przewodzą prawie jak druty, więc na nadgarstku odczytuje się mniej więcej to, co jest przy barku: do obliczeń bierze się sygnał u nasady kończyny. Czarna elektroda na prawej nodze to uziemienie i nie wchodzi do zapisu. Kolory są europejskie (IEC).
@@ -62,22 +62,16 @@ Strzałki lokalne
 Zapis tylko z rzutu
 Objętość komory
 w spoczynku
-przesuwający się front
-pobudzone
-ładuje się ponownie
+front depolaryzacji
+zdepolaryzowane
+w repolaryzacji
 strefa uszkodzenia
 Co się dzieje.
 Na co patrzeć.
-Uproszczenia.
-Elektryka.
-Mięsień.
-Pasek 6-sekundowy
-6 sekund
+Ograniczenia modelu.
+Aktywność elektryczna.
+Aktywność mechaniczna.
 Prędkość
-minimalna
-mała
-średnia
-realna
 przybliża i oddala
 Szerokość panelu Rytmy
 Scena 3D
@@ -102,7 +96,7 @@ Zamknij pomoc
 Od serca do EKG: uderzenie serca w 3D
 Zobacz, jak serce w 3D pobudza się i kurczy, podczas gdy zapisuje się EKG: dwadzieścia rytmów, 12 odprowadzeń i wyjaśnienie każdego momentu uderzenia serca.
 Spoczynek (odcinek TP)
-Wszystkie komórki są naładowane i w tym samym stanie: brak różnicy, brak wektora. Płaska linia to zero odniesienia.
+Wszystkie komórki są spolaryzowane i w tym samym stanie: brak różnicy, brak wektora. Płaska linia to zero odniesienia.
 Komory rozluźnione: napełniają się powoli przy otwartych zastawkach przedsionkowo-komorowych.
 Załamek P: prawy przedsionek
 Węzeł zatokowy pobudza prawy przedsionek. Mały wektor, w dół i do przodu: w V1 załamek P zaczyna się ku górze.
@@ -117,7 +111,7 @@ QRS: pobudza się przegroda
 Przegroda pobudza się od lewej do prawej. Krótki wektor do przodu, w stronę V1 i V2: to ich początkowy załamek r. W V6 zwykle widać mały załamek q: tutaj jest ledwo zaznaczony.
 Komory pełne i jeszcze rozluźnione.
 QRS: główna masa komór
-Front przechodzi przez ściany od wewnątrz na zewnątrz. Grubsza lewa komora wygrywa: długa strzałka w lewo i do tyłu. Wysoki R w V5 i V6, głęboki S w V1 i V2.
+Front przechodzi przez ściany od wewnątrz na zewnątrz. Grubsza lewa komora dominuje: duży wektor w lewo i do tyłu. Wysoki R w V5 i V6, głęboki S w V1 i V2.
 Komory zaraz się skurczą: elektryka zawsze jest pierwsza.
 Koniec QRS: podstawa serca
 Na końcu pobudzają się okolice górne i tylne. Potem wektor zanika: to punkt J.
@@ -126,12 +120,12 @@ Odcinek ST
 Cały mięsień komór jest pobudzony w tym samym stopniu: brak różnicy, linia prawie płaska.
 Szybki wyrzut: zastawka aortalna jest otwarta i komora się opróżnia. Tu powstaje tętno.
 Załamek T
-Komórki ładują się ponownie. Zewnętrzna część ściany, pobudzona jako ostatnia, ładuje się pierwsza: dlatego załamek T ma zwykle ten sam kierunek co QRS.
+Komórki repolaryzują się. Zewnętrzna część ściany, pobudzona jako ostatnia, repolaryzuje się pierwsza: dlatego załamek T ma zwykle ten sam kierunek co QRS.
 Wyrzut zwalnia i się kończy. Zastawka aortalna się zamyka: drugi ton serca (S2).
 Koniec repolaryzacji
 Wszystkie komórki są znów w spoczynku: wektor zniknął.
 Rozkurcz izowolumetryczny: ciśnienie spada, objętość jeszcze się nie zmienia.
-Brak wektora: pisak pozostaje na linii izoelektrycznej aż do następnego załamka P.
+Brak wektora: zapis pozostaje na linii izoelektrycznej aż do następnego załamka P.
 Napełnianie: najpierw szybkie, potem wolne. W tym czasie serce otrzymuje większość krwi.
 od prawej do lewej ręki: patrzy na ścianę boczną.
 od prawej ręki do lewej nogi: patrzy na ścianę dolną.
@@ -145,10 +139,10 @@ w połowie drogi między V2 a V4: patrzy na ścianę przednią.
 5. przestrzeń międzyżebrowa, linia środkowo-obojczykowa: patrzy na ścianę przednią, blisko koniuszka.
 na wysokości V4, linia pachowa przednia: patrzy na ścianę boczną.
 na wysokości V4, linia pachowa środkowa: patrzy na ścianę boczną.
-Tutaj sam cień nie wystarcza: mięsień tuż pod elektrodą ma większy wpływ niż wektor całkowity. To efekt bliskości.
-Pisak jest na linii izoelektrycznej: wektor jest prawie zerowy albo prostopadły do tego odprowadzenia.
-Pisak jest nad linią: ogólnie wektor wskazuje biegun +.
-Pisak jest pod linią: ogólnie wektor oddala się od bieguna +.
+Tutaj sam rzut nie wystarcza: mięsień tuż pod elektrodą ma większy wpływ niż wektor całkowity. To efekt bliskości.
+Zapis jest na linii izoelektrycznej: wektor jest prawie zerowy albo prostopadły do tego odprowadzenia.
+Zapis jest nad linią: ogólnie wektor wskazuje biegun +.
+Zapis jest pod linią: ogólnie wektor oddala się od bieguna +.
 Mitralna i trójdzielna otwarte, aortalna i płucna zamknięte.
 Wszystkie zastawki są zamknięte.
 Mitralna i trójdzielna zamknięte, aortalna i płucna otwarte.
@@ -174,7 +168,7 @@ Blok leży poniżej węzła AV, w pęczku Hisa lub w jego odnogach: impuls przec
 PQ zawsze taki sam, potem nagle załamek P bez QRS. Przerwa równa się dwóm odstępom PP.
 Tutaj QRS jest wąski, aby wyodrębnić problem. W rzeczywistości często jest szeroki, bo chore są także odnogi pęczka Hisa.
 Blok AV III stopnia (całkowity)
-Żaden impuls z przedsionków nie dociera do komór. Zastępczy rozrusznik w łączu AV pobudza je niezależnie i wolniej. Przedsionki i komory to dwa osobne zegary.
+Żaden impuls z przedsionków nie dociera do komór. Zastępczy rozrusznik w łączu AV pobudza je niezależnie i wolniej. Przedsionki i komory są rozkojarzone: każde mają własny rytm.
 Regularne załamki P i regularne zespoły QRS, ale bez związku ze sobą: PQ stale się zmienia. Więcej załamków P niż QRS. Niektóre załamki P są ukryte w QRS lub w załamku T.
 Rytm zastępczy pochodzi z łącza AV: wąski QRS, około 43/min. Jeśli powstaje niżej, QRS jest szeroki, a rytm jeszcze wolniejszy.
 Migotanie przedsionków
@@ -202,7 +196,7 @@ Pętla lub ognisko w ścianie lewej komory, zwykle w pobliżu blizny, narzuca se
 Szerokie zespoły QRS (ponad 120 ms), wszystkie jednakowe i miarowe. Załamki P, jeśli są widoczne, nie mają związku z QRS. Objętość wyrzutowa i tętno słabną; tętna może nie być.
 Źródło to stały punkt w ścianie dolno-bocznej; blizny i pętli nie narysowano. Brakuje pobudzeń zsumowanych i przechwyconych.
 Torsade de pointes
-Odstęp QT jest długi: komórki ładują się późno i niejednorodnie. Po przerwie pobudzenie przedwczesne trafia na załamek T i zaczyna się częstoskurcz, którego źródło przesuwa się z każdym okrążeniem.
+Odstęp QT jest długi: komórki repolaryzują się późno i niejednorodnie. Po przerwie pobudzenie przedwczesne trafia na załamek T i zaczyna się częstoskurcz, którego źródło przesuwa się z każdym okrążeniem.
 Najpierw: długi QT. Potem szerokie i szybkie zespoły QRS, które zmieniają amplitudę i zdają się skręcać wokół linii izoelektrycznej. Tutaj ustaje samoistnie, ale może przejść w migotanie komór.
 Rotacja źródła jest narzucona: model oblicza wynikające z niej EKG, a nie przyczynę rotacji. Brakuje depolaryzacji następczych i fali U.
 Migotanie komór
@@ -259,7 +253,7 @@ Pobudzenie komorowe
 Front wychodzi z punktu w komorze i przesuwa się od komórki do komórki, bez szybkiej sieci.
 Skurcz jest gorzej skoordynowany, często przy słabym napełnieniu.
 Repolaryzacja (ST i T)
-Komory są pobudzone, potem ładują się ponownie.
+Komory są zdepolaryzowane, potem repolaryzują się.
 Wyrzut, potem rozkurcz.
 Chaotyczna aktywność przedsionków
 W przedsionkach krąży kilka frontów. Komory są na razie w spoczynku.
@@ -270,7 +264,7 @@ Przedsionki kurczą się bardzo szybko i tłoczą niewiele.
 Wiele frontów goni się i rozpada. Nie ma uporządkowanego wektora.
 Komory drżą: brak wyrzutu, brak tętna.
 Rozkurcz ze strefą uszkodzenia
-Uszkodzone komórki już w spoczynku są słabiej naładowane niż zdrowe. Elektrokardiograf i tak sprowadza linię do zera: różnica ujawnia się potem w odcinku ST.
+Uszkodzone komórki już w spoczynku są słabiej spolaryzowane niż zdrowe. Elektrokardiograf i tak sprowadza linię do zera: różnica ujawnia się potem w odcinku ST.
 Brak aktywności
 Żadna komórka się nie pobudza.
 Serce stoi: brak tętna.
