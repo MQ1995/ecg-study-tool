@@ -8,7 +8,9 @@
 
 ## Use it
 
-Download [`index.html`](index.html) and open it in a recent browser with WebGL 2. It is a single file, works offline and sends no data anywhere.
+**[Open the app](https://mq1995.github.io/ecg-study-tool/)** in a recent browser with WebGL 2 (about 6 MB).
+
+To use it offline, download [`index.html`](index.html) and open it: it is a single file. The app itself sends no data anywhere.
 
 ## What it does
 
