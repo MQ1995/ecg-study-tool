@@ -602,7 +602,7 @@ let tirata=false;
 // tirare una linguetta verso la scena apre il pannello e ne decide la larghezza
 document.querySelectorAll('.linguetta').forEach(b=>b.onpointerdown=e=>{if(e.button)return;const x0=e.clientX,k=b.dataset.pan,sx=k==='ritmi',m=sx?'wl':'wr';tirata=false;const muovi=q=>{const d=(q.clientX-x0)*(sx?1:-1);if(!tirata&&d<14)return;if(!tirata){tirata=true;pannello(k,true)}misure[m]=d+44;applica()},fine=()=>{removeEventListener('pointermove',muovi);removeEventListener('pointerup',fine);removeEventListener('pointercancel',fine);if(tirata){memoria.scrivi({misure:{...misure}});setTimeout(()=>tirata=false)}};addEventListener('pointermove',muovi);addEventListener('pointerup',fine);addEventListener('pointercancel',fine)});
 $('cap').onclick=()=>pannello('testo');
-let prima=null;$('b-solo').onclick=()=>{if(Object.values(aperti).some(Boolean)){prima={...aperti};for(const k in aperti)aperti[k]=false}else Object.assign(aperti,prima||{striscia:true});applica();memoria.scrivi({aperti:{...aperti}})};
+let prima=null;$('b-solo').onclick=()=>{if(Object.values(aperti).some(Boolean)){prima={...aperti};for(const k in aperti)aperti[k]=false}else Object.assign(aperti,prima||{striscia:true});applica()}; // «Solo 3D» è temporaneo: non si ricorda
 // maniglie: trascinamento, frecce, doppio clic per la misura iniziale
 function maniglia(id,k,asse,verso,chiude){ // chiude: sotto questa misura il pannello si richiude da solo
  const e=$(id);let da=null;const passo=d=>k==='quota'?d/Math.max(200,$('dx').clientHeight):d,fine=()=>{da=null;e.classList.remove('tira');memoria.scrivi({misure:{...misure}})};
@@ -660,7 +660,8 @@ let daLink=false;
 async function apri(h){const q=new URLSearchParams(h.slice(1)),id=q.get('ritmo'),lg=q.get('lang');if(LINGUE[lg]&&lg!==LG){usaLingua(lg);scriviLingua()}if(!id||!(id==='normale'||VO.some(v=>v.id===id)))return;daLink=true;await scegli(id);if(LEADS.includes(q.get('der')))setLead(q.get('der'));const v=q.get('vista'),a=q.get('aspetto');if(Object.hasOwn(VIEWS,v))setView(v);if(['intero','spaccato','trasparente','valvole'].includes(a))setMode(a);
  if(q.has('etichette'))usaEti(q.get('etichette').split('.'),false);if(q.get('lunga'))setLong(true);const c=(q.get('cam')||'').split(',').map(Number);if(c.length===6&&c.every(x=>Number.isFinite(x)&&Math.abs(x)<700)){goal=null;st.libera=true;cam.position.set(c[0],c[1],c[2]);ctl.target.set(c[3],c[4],c[5])}else if(goal){cam.position.copy(goal.p);ctl.target.copy(goal.t);goal=null}go(numero(parseFloat(q.get('t')),0))}
 addEventListener('hashchange',()=>apri(location.hash));
-async function avvio(){const m=memoria.leggi();for(const k in BASE)misure[k]=numero(m.misure?.[k],BASE[k]);if(misure.hs===190)misure.hs=BASE.hs;if(m.aperti)for(const k in aperti)aperti[k]=!!m.aperti[k];if(stretto())aperti.ritmi=aperti[12]=aperti.testo=false;if(m.volume===false){$('c-vol').checked=false;$('mech').hidden=true}
+async function avvio(){const m=memoria.leggi();for(const k in BASE)misure[k]=numero(m.misure?.[k],BASE[k]);if(misure.hs===190)misure.hs=BASE.hs;if(m.aperti)for(const k in aperti)aperti[k]=!!m.aperti[k];if(!Object.values(aperti).some(Boolean))aperti.striscia=true; // si riapre sempre almeno con il tracciato
+ if(stretto())aperti.ritmi=aperti[12]=aperti.testo=false;if(m.volume===false){$('c-vol').checked=false;$('mech').hidden=true}
  if(Array.isArray(m.etichette))usaEti(m.etichette,false);applica();await scegli('normale');scriviLingua();
  if(!m.visto){const e=$('aiuto');testoAiuto();e.hidden=false;ctl.addEventListener('start',function f(){ctl.removeEventListener('start',f);e.classList.add('via');memoria.scrivi({visto:true})});setTimeout(()=>e.classList.add('via'),14000)}
  if(location.hash)await apri(location.hash)}
