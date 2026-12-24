@@ -5,9 +5,9 @@ Se déplacer dans la scène
 Tourner
 faites glisser ; un doigt sur téléphone
 Déplacer
-faites glisser avec le bouton droit ou en maintenant la touche Maj ; deux doigts sur téléphone. Ou choisissez « Glisser pour déplacer » dans les commandes à droite
+deux doigts sur le pavé tactile ou le téléphone ; à la souris, faites glisser avec le bouton droit ou central, ou en maintenant la touche Maj. Ou choisissez « Glisser pour déplacer » dans les commandes à droite
 Zoomer
-molette ou deux doigts : on se rapproche du point indiqué
+pincez avec deux doigts ou utilisez la molette : on se rapproche du point indiqué. Si la molette déplace la scène, maintenez la touche Ctrl
 Centrer
 double-cliquez sur le point qui vous intéresse
 Revenir
@@ -16,12 +16,12 @@ Clavier
 Espace
 lance ou met en pause
 avance et recule dans le battement
-Maj + flèches
-déplace la scène
+tourne la scène ; Alt + flèches dans toutes les directions
+déplace la scène ; Maj + flèches aussi
 Échap
 ferme les menus
 Panneaux
-Ouvrez et fermez les panneaux avec les boutons en haut. Faites glisser les poignées pour changer leur taille ; double-cliquez sur une poignée pour revenir à la taille initiale.
+Les panneaux fermés sont des onglets au bord de la scène, en bas sur téléphone : cliquez ou faites glisser pour les ouvrir, cliquez sur le titre pour les refermer. Faites glisser les poignées pour changer leur taille ; double-cliquez sur une poignée pour revenir à la taille initiale.
 Comment ça marche et ce qui est simplifié
 Les ondes ne sont pas dessinées. Le cœur est divisé en environ 17 000 petites cellules : l’impulsion les active l’une après l’autre et la page calcule la tension qui arrive à chaque électrode, en tenant compte des poumons, du sang et de la distance.
 L’ombre bleue est la projection du vecteur sur l’axe de la dérivation : c’est l’idée à retenir. Le vrai tracé dépend aussi de la proximité entre le muscle et l’électrode. Avec « Projection seule sur le tracé », vous voyez la différence.
@@ -78,7 +78,7 @@ très lente
 lente
 moyenne
 réelle
-Fermer Rythmes
+rapproche et éloigne
 Largeur du panneau Rythmes
 Scène 3D
 Thorax transparent avec le cœur qui s’active et se contracte, et le vecteur cardiaque.
@@ -91,9 +91,9 @@ Recentrer
 Ouvrir l’explication
 Électrodes utilisées : ouvrir la vue Corps entier
 Largeur des panneaux de droite
-Fermer 12 dérivations
+recentre la vue
 Séparation entre dérivations et explication
-Fermer Explication
+change de vue, dans l’ordre du menu « Vue »
 Hauteur du tracé
 Hauteur du panneau
 Tracé et commandes
@@ -297,7 +297,7 @@ Dérivation {x}
 Calcul…
 Langue
 Un doigt fait tourner le cœur, deux doigts le déplacent et le rapprochent.
-Faites glisser pour tourner, avec le bouton droit pour déplacer. La molette rapproche le point que vous indiquez.
+Faites glisser pour tourner. Pour déplacer : deux doigts sur le pavé tactile, bouton droit ou touches WASD. Pour zoomer : pincement ou molette.
 Vous utilisez la copie sur votre ordinateur : pour la partager, envoyez le fichier. Les liens vers une vue fonctionnent quand la page est en ligne.
 Lien copié : il ouvre ce rythme, à cet instant, depuis cette vue.
 Copiez le lien vers cette vue :
@@ -307,3 +307,53 @@ Jambe gauche
 Jambe droite (terre)
 B1
 B2
+affiche ou masque les étiquettes
+Étiquettes
+Toutes
+Cavités et parois
+Gros vaisseaux
+Vaisseaux coronaires
+Oreillette droite
+Oreillette gauche
+Auricule droit
+Auricule gauche
+Ventricule droit
+Ventricule gauche
+Septum interventriculaire
+Apex
+Graisse épicardique
+Valve mitrale
+Valve tricuspide
+Valve aortique
+Valve pulmonaire
+Cordages tendineux
+Muscle papillaire
+Squelette fibreux
+Aorte ascendante
+Arc aortique
+Aorte descendante
+Tronc brachiocéphalique
+Carotide commune gauche
+Subclavière gauche
+Tronc pulmonaire
+Artère pulmonaire droite
+Artère pulmonaire gauche
+Veine cave supérieure
+Veine cave inférieure
+Veines pulmonaires droites
+Veines pulmonaires gauches
+Coronaire droite
+Tronc coronaire gauche
+Interventriculaire antérieure (IVA)
+Circonflexe
+Interventriculaire postérieure
+Grande veine du cœur
+Sinus coronaire
+Nœud sinusal
+Nœud atrioventriculaire
+Voies internodales
+Faisceau de Bachmann
+Faisceau de His
+Branche droite
+Branche gauche
+Fibres de Purkinje

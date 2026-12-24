@@ -5,9 +5,9 @@ Moverse por la escena
 Girar
 arrastra; un dedo en el teléfono
 Desplazar
-arrastra con el botón derecho o manteniendo pulsada la tecla Mayús; dos dedos en el teléfono. O elige «Arrastrar para desplazar» en los controles de la derecha
+dos dedos en el panel táctil o en el teléfono; con el ratón, arrastra con el botón derecho o el central, o manteniendo pulsada la tecla Mayús. O elige «Arrastrar para desplazar» en los controles de la derecha
 Acercar
-rueda o dos dedos: te acercas al punto señalado
+pellizca con dos dedos o usa la rueda: te acercas al punto señalado. Si la rueda desplaza la escena, mantén pulsada la tecla Ctrl
 Centrar
 doble clic en el punto que te interesa
 Volver
@@ -16,12 +16,12 @@ Teclado
 Espacio
 inicia o pausa
 adelante y atrás en el latido
-Mayús + flechas
-desplaza la escena
+gira la escena; Alt + flechas en todas las direcciones
+desplaza la escena; también Mayús + flechas
 Esc
 cierra los menús
 Paneles
-Abre y cierra los paneles con los botones de arriba. Arrastra los tiradores para cambiar su tamaño; haz doble clic en un tirador para volver al tamaño inicial.
+Los paneles cerrados son pestañas en los bordes de la escena, abajo en el teléfono: haz clic o arrastra para abrirlos y haz clic en el título para cerrarlos. Arrastra los tiradores para cambiar su tamaño; haz doble clic en un tirador para volver al tamaño inicial.
 Cómo funciona y dónde simplifica
 Las ondas no están dibujadas. El corazón está dividido en unas 17.000 celdillas: el impulso las activa una tras otra y la página calcula el voltaje que llega a cada electrodo, teniendo en cuenta los pulmones, la sangre y la distancia.
 La sombra azul es la proyección del vector sobre el eje de la derivación: es la idea que hay que recordar. El trazado real también depende de lo cerca que está el músculo del electrodo. Con «Solo proyección en el trazado» ves la diferencia.
@@ -78,7 +78,7 @@ lentísima
 lenta
 media
 real
-Cerrar Ritmos
+acerca y aleja
 Anchura del panel Ritmos
 Escena 3D
 Tórax transparente con el corazón que se activa y se contrae, y el vector cardíaco.
@@ -91,9 +91,9 @@ Recentrar
 Abrir la explicación
 Electrodos usados: abrir la vista Cuerpo entero
 Anchura de los paneles de la derecha
-Cerrar 12 derivaciones
+vuelve a centrar la vista
 División entre derivaciones y explicación
-Cerrar Explicación
+cambia de vista, en el orden del menú «Vista»
 Altura del trazado
 Altura del panel
 Trazado y controles
@@ -297,7 +297,7 @@ Electrocardiógrafo
 Calculando…
 Idioma
 Un dedo gira el corazón, dos dedos lo desplazan y lo acercan.
-Arrastra para girar, o con el botón derecho para desplazar. La rueda acerca el punto que señalas.
+Arrastra para girar. Para desplazar: dos dedos en el panel táctil, botón derecho o WASD. Para acercar: pellizco o rueda.
 Estás usando la copia de tu equipo: para compartirla, envía el archivo. Los enlaces a una vista funcionan cuando la página está en línea.
 Enlace copiado: abre este ritmo, en este instante, desde esta vista.
 Copia el enlace a esta vista:
@@ -307,3 +307,53 @@ Pierna izquierda
 Pierna derecha (tierra)
 R1
 R2
+muestra u oculta las etiquetas
+Etiquetas
+Todas
+Cavidades y paredes
+Grandes vasos
+Vasos coronarios
+Aurícula derecha
+Aurícula izquierda
+Orejuela derecha
+Orejuela izquierda
+Ventrículo derecho
+Ventrículo izquierdo
+Tabique interventricular
+Ápex
+Grasa epicárdica
+Válvula mitral
+Válvula tricúspide
+Válvula aórtica
+Válvula pulmonar
+Cuerdas tendinosas
+Músculo papilar
+Esqueleto fibroso
+Aorta ascendente
+Arco aórtico
+Aorta descendente
+Tronco braquiocefálico
+Carótida común izquierda
+Subclavia izquierda
+Tronco pulmonar
+Arteria pulmonar derecha
+Arteria pulmonar izquierda
+Vena cava superior
+Vena cava inferior
+Venas pulmonares derechas
+Venas pulmonares izquierdas
+Coronaria derecha
+Tronco coronario izquierdo
+Descendente anterior
+Circunfleja
+Descendente posterior
+Vena cardíaca magna
+Seno coronario
+Nodo sinoauricular
+Nodo auriculoventricular
+Vías internodales
+Haz de Bachmann
+Haz de His
+Rama derecha
+Rama izquierda
+Fibras de Purkinje

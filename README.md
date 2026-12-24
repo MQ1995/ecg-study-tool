@@ -17,8 +17,11 @@ To use it offline, download [`index.html`](index.html) and open it: it is a sing
 - Follows the electrical impulse through the heart, with the cardiac vector and its projection on the selected lead
 - 12 leads and 20 rhythms: sinus rhythms, AV blocks, atrial and ventricular arrhythmias, ischemia, bundle branch blocks, asystole
 - An explanation for every phase of the beat and every rhythm, including what the model simplifies
-- Whole, cutaway, transparent and valve views; rotate, move and zoom freely
-- Panels you can open, close and resize, on computer, tablet and phone
+- Whole, cutaway, transparent and valve views; rotate, move and zoom with mouse, trackpad, touch or keyboard
+- Anatomical labels you can switch on by type: chambers, valves, great vessels, coronaries, conduction system
+- A conduction system that follows the inner surface of the CT-based ventricles
+- A tracing on square ECG paper: 1 small box = 40 ms × 0.1 mV
+- Panels you open from tabs at the edges, close and resize, on computer, tablet and phone
 - 14 languages: English, Italian, Spanish, French, Brazilian Portuguese, German, Polish, Turkish, Russian, Arabic, Hindi, Simplified Chinese, Japanese, Korean
 
 ## How it works

@@ -5,9 +5,9 @@ Moving around the scene
 Rotate
 drag; one finger on a phone
 Move
-drag with the right button or while holding Shift; two fingers on a phone. Or choose “Drag to move” in the controls on the right
+two fingers on the trackpad or phone; with a mouse, drag with the right or middle button or while holding Shift. Or choose “Drag to move” in the controls on the right
 Zoom
-scroll or pinch: you move toward the point you indicate
+pinch, or use the scroll wheel: you move toward the point you indicate. If the wheel moves the scene instead, hold Ctrl
 Center
 double-click the point you are interested in
 Go back
@@ -16,12 +16,12 @@ Keyboard
 Space
 play or pause
 step forward and back through the beat
-Shift + arrows
-move the scene
+rotate the scene; Alt + arrows for every direction
+move the scene; Shift + arrows also works
 Esc
 close the menus
 Panels
-Open and close the panels with the buttons at the top. Drag the handles to resize them; double-click a handle to restore its original size.
+Closed panels are tabs along the edges of the scene, or at the bottom on a phone: click or drag to open them, click the title to close them. Drag the handles to resize; double-click a handle to restore its original size.
 How it works and where it simplifies
 The waves are not drawn. The heart is divided into about 17,000 small cells: the impulse activates them one after another, and the page calculates the voltage reaching each electrode, taking lungs, blood and distance into account.
 The blue shadow is the projection of the vector onto the axis of the lead: that is the idea to keep in mind. The real tracing also depends on how close the muscle is to the electrode. Turn on “Projection only on the tracing” to see the difference.
@@ -78,7 +78,7 @@ very slow
 slow
 medium
 real time
-Close Rhythms
+zoom in and out
 Width of the Rhythms panel
 3D scene
 Transparent chest with the heart activating and contracting, and the cardiac vector.
@@ -91,9 +91,9 @@ Recenter
 Open the explanation
 Electrodes in use: open the Whole body view
 Width of the panels on the right
-Close 12 leads
+recenter the view
 Divider between leads and explanation
-Close Explanation
+change view, in the order of the “View” menu
 Height of the tracing
 Height of the panel
 Tracing and controls
@@ -297,7 +297,7 @@ Electrocardiograph
 Calculating…
 Language
 One finger rotates the heart, two fingers move it and zoom in.
-Drag to rotate, or with the right button to move. Scroll to zoom toward the point you indicate.
+Drag to rotate. To move: two fingers on the trackpad, right button or WASD. To zoom: pinch or scroll wheel.
 You are using the copy on your computer: to share it, send the file. Links to a view work once the page is online.
 Link copied: it opens this rhythm, at this moment, from this view.
 Copy the link to this view:
@@ -307,3 +307,53 @@ Left leg
 Right leg (ground)
 S1
 S2
+show or hide the labels
+Labels
+All
+Chambers and walls
+Great vessels
+Coronary vessels
+Right atrium
+Left atrium
+Right auricle
+Left auricle
+Right ventricle
+Left ventricle
+Interventricular septum
+Apex
+Epicardial fat
+Mitral valve
+Tricuspid valve
+Aortic valve
+Pulmonary valve
+Chordae tendineae
+Papillary muscle
+Fibrous skeleton
+Ascending aorta
+Aortic arch
+Descending aorta
+Brachiocephalic trunk
+Left common carotid artery
+Left subclavian artery
+Pulmonary trunk
+Right pulmonary artery
+Left pulmonary artery
+Superior vena cava
+Inferior vena cava
+Right pulmonary veins
+Left pulmonary veins
+Right coronary artery
+Left main coronary artery
+Left anterior descending (LAD)
+Circumflex artery
+Posterior descending artery
+Great cardiac vein
+Coronary sinus
+Sinoatrial node
+Atrioventricular node
+Internodal pathways
+Bachmann’s bundle
+Bundle of His
+Right bundle branch
+Left bundle branch
+Purkinje fibers

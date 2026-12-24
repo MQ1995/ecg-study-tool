@@ -5,9 +5,9 @@ Mover-se pela cena
 Girar
 arraste; um dedo no celular
 Mover
-arraste com o botão direito ou segurando a tecla Shift; dois dedos no celular. Ou escolha “Arrastar para mover” nos controles à direita
+dois dedos no touchpad ou no celular; com o mouse, arraste com o botão direito ou o do meio, ou segurando a tecla Shift. Ou escolha “Arrastar para mover” nos controles à direita
 Aproximar
-roda do mouse ou dois dedos: você se aproxima do ponto indicado
+faça pinça com dois dedos ou use a roda do mouse: você se aproxima do ponto indicado. Se a roda mover a cena, segure a tecla Ctrl
 Centralizar
 clique duplo no ponto que interessa a você
 Voltar
@@ -16,12 +16,12 @@ Teclado
 Espaço
 inicia ou pausa
 avança e recua no batimento
-Shift + setas
-move a cena
+gira a cena; Alt + setas em todas as direções
+move a cena; Shift + setas também
 Esc
 fecha os menus
 Painéis
-Abra e feche os painéis pelos botões no alto. Arraste as alças para mudar o tamanho; clique duas vezes em uma alça para voltar ao tamanho inicial.
+Os painéis fechados são abas nas bordas da cena, embaixo no celular: clique ou arraste para abri-los e clique no título para fechá-los. Arraste as alças para mudar o tamanho; clique duas vezes em uma alça para voltar ao tamanho inicial.
 Como funciona e onde simplifica
 As ondas não são desenhadas. O coração é dividido em cerca de 17.000 pequenas células: o impulso as ativa uma após a outra e a página calcula a tensão que chega a cada eletrodo, levando em conta pulmões, sangue e distância.
 A sombra azul é a projeção do vetor sobre o eixo da derivação: é a ideia para guardar. O traçado real também depende de quão perto o músculo está do eletrodo. Com “Só a projeção no traçado” você vê a diferença.
@@ -78,7 +78,7 @@ lentíssima
 lenta
 média
 real
-Fechar Ritmos
+aproxima e afasta
 Largura do painel Ritmos
 Cena 3D
 Tórax transparente com o coração se ativando e se contraindo, e o vetor cardíaco.
@@ -91,9 +91,9 @@ Recentralizar
 Abrir a explicação
 Eletrodos usados: abrir a vista Corpo inteiro
 Largura dos painéis à direita
-Fechar 12 derivações
+centraliza a vista de novo
 Divisão entre derivações e explicação
-Fechar Explicação
+muda a vista, na ordem do menu “Vista”
 Altura do traçado
 Altura do painel
 Traçado e controles
@@ -297,7 +297,7 @@ Eletrocardiógrafo
 Calculando…
 Idioma
 Um dedo gira o coração, dois dedos o movem e o aproximam.
-Arraste para girar, ou com o botão direito para mover. A roda do mouse aproxima o ponto que você indica.
+Arraste para girar. Para mover: dois dedos no touchpad, botão direito ou WASD. Para aproximar: pinça ou roda do mouse.
 Você está usando a cópia no seu computador: para compartilhar, envie o arquivo. Os links para uma vista funcionam quando a página está on-line.
 Link copiado: abre este ritmo, neste instante, a partir desta vista.
 Copie o link para esta vista:
@@ -307,3 +307,53 @@ Perna esquerda
 Perna direita (terra)
 B1
 B2
+mostra ou oculta os rótulos
+Rótulos
+Todos
+Câmaras e paredes
+Grandes vasos
+Vasos coronários
+Átrio direito
+Átrio esquerdo
+Aurícula direita
+Aurícula esquerda
+Ventrículo direito
+Ventrículo esquerdo
+Septo interventricular
+Ápice
+Gordura epicárdica
+Valva mitral
+Valva tricúspide
+Valva aórtica
+Valva pulmonar
+Cordas tendíneas
+Músculo papilar
+Esqueleto fibroso
+Aorta ascendente
+Arco aórtico
+Aorta descendente
+Tronco braquiocefálico
+Carótida comum esquerda
+Subclávia esquerda
+Tronco pulmonar
+Artéria pulmonar direita
+Artéria pulmonar esquerda
+Veia cava superior
+Veia cava inferior
+Veias pulmonares direitas
+Veias pulmonares esquerdas
+Coronária direita
+Tronco da coronária esquerda
+Descendente anterior
+Circunflexa
+Descendente posterior
+Veia cardíaca magna
+Seio coronário
+Nó sinoatrial
+Nó atrioventricular
+Vias internodais
+Feixe de Bachmann
+Feixe de His
+Ramo direito
+Ramo esquerdo
+Fibras de Purkinje

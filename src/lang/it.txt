@@ -5,9 +5,9 @@ Muoversi nella scena
 Ruotare
 trascina; un dito sul telefono
 Spostare
-trascina con il tasto destro o tenendo premuto Maiusc; due dita sul telefono. Oppure scegli «Trascina per spostare» fra i comandi a destra
+due dita sul touchpad o sul telefono; con il mouse trascina con il tasto destro, con quello centrale o tenendo premuto Maiusc. Oppure scegli «Trascina per spostare» fra i comandi a destra
 Avvicinare
-rotella o due dita: ci si avvicina al punto indicato
+pizzica con due dita o usa la rotella: ci si avvicina al punto indicato. Se la rotella sposta la scena, tieni premuto Ctrl
 Centrare
 doppio clic sul punto che ti interessa
 Tornare
@@ -16,12 +16,12 @@ Tastiera
 Spazio
 avvia o mette in pausa
 avanti e indietro nel battito
-Maiusc + frecce
-sposta la scena
+ruota la scena; Alt + frecce in ogni direzione
+sposta la scena; anche Maiusc + frecce
 Esc
 chiude i menu
 Pannelli
-Apri e chiudi i pannelli dai pulsanti in alto. Trascina le maniglie per cambiarne la misura; doppio clic su una maniglia per tornare a quella iniziale.
+I pannelli chiusi sono linguette ai bordi della scena, in basso sul telefono: clicca o trascina per aprirli, clicca sul titolo per richiuderli. Trascina le maniglie per cambiarne la misura; doppio clic su una maniglia per tornare a quella iniziale.
 Come funziona e dove semplifica
 Le onde non sono disegnate. Il cuore è diviso in circa 17.000 cellette: l’impulso le attiva una dopo l’altra e la pagina calcola la tensione che arriva a ogni elettrodo, tenendo conto di polmoni, sangue e distanza.
 L’ombra azzurra è la proiezione del vettore sull’asse della derivazione: è l’idea da tenere a mente. Il tracciato vero sente anche quanto il muscolo è vicino all’elettrodo. Con «Sola proiezione» vedi la differenza.
@@ -78,7 +78,7 @@ lentissima
 lenta
 media
 reale
-Chiudi Ritmi
+avvicina e allontana
 Larghezza del pannello Ritmi
 Scena 3D
 Torace trasparente con il cuore che si attiva e si contrae, e il vettore cardiaco.
@@ -91,9 +91,9 @@ Ricentra
 Apri la spiegazione
 Elettrodi usati: apri la vista Corpo intero
 Larghezza dei pannelli a destra
-Chiudi 12 derivazioni
+ricentra la vista
 Divisione fra derivazioni e spiegazione
-Chiudi Spiegazione
+cambia vista, nell’ordine del menu «Vista»
 Altezza del tracciato
 Altezza del pannello
 Tracciato e comandi
@@ -297,7 +297,7 @@ Elettrocardiografo
 Calcolo…
 Lingua
 Un dito ruota il cuore, due dita lo spostano e lo avvicinano.
-Trascina per ruotare, con il tasto destro per spostare. La rotella avvicina il punto che indichi.
+Trascina per ruotare. Per spostare: due dita sul touchpad, tasto destro o WASD. Per avvicinare: pizzico o rotella.
 Stai usando la copia sul tuo computer: per condividerla invia il file. I link a una vista funzionano quando la pagina è online.
 Link copiato: apre questo ritmo, in questo istante, da questa vista.
 Copia il link a questa vista:
@@ -307,3 +307,53 @@ Gamba sinistra
 Gamba destra (terra)
 S1
 S2
+mostra o nasconde le etichette
+Etichette
+Tutte
+Camere e pareti
+Grandi vasi
+Coronarie
+Atrio destro
+Atrio sinistro
+Auricola destra
+Auricola sinistra
+Ventricolo destro
+Ventricolo sinistro
+Setto interventricolare
+Apice
+Grasso epicardico
+Valvola mitrale
+Valvola tricuspide
+Valvola aortica
+Valvola polmonare
+Corde tendinee
+Muscolo papillare
+Scheletro fibroso
+Aorta ascendente
+Arco aortico
+Aorta discendente
+Tronco brachiocefalico
+Carotide comune sinistra
+Succlavia sinistra
+Tronco polmonare
+Arteria polmonare destra
+Arteria polmonare sinistra
+Vena cava superiore
+Vena cava inferiore
+Vene polmonari destre
+Vene polmonari sinistre
+Coronaria destra
+Tronco della coronaria sinistra
+Interventricolare anteriore
+Circonflessa
+Interventricolare posteriore
+Grande vena cardiaca
+Seno coronarico
+Nodo senoatriale
+Nodo atrioventricolare
+Vie internodali
+Fascio di Bachmann
+Fascio di His
+Branca destra
+Branca sinistra
+Fibre di Purkinje

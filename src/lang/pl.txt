@@ -5,9 +5,9 @@ Poruszanie się po scenie
 Obracanie
 przeciągnij; na telefonie jednym palcem
 Przesuwanie
-przeciągnij prawym przyciskiem myszy lub z wciśniętym klawiszem Shift; na telefonie dwoma palcami. Możesz też wybrać „Przeciągnij, aby przesunąć” wśród przycisków po prawej
+dwa palce na touchpadzie lub telefonie; myszą przeciągnij prawym lub środkowym przyciskiem albo z wciśniętym klawiszem Shift. Możesz też wybrać „Przeciągnij, aby przesunąć” wśród przycisków po prawej
 Przybliżanie
-kółko myszy lub dwa palce: widok zbliża się do wskazanego punktu
+rozsuń lub zsuń dwa palce albo użyj kółka myszy: widok zbliża się do wskazanego punktu. Jeśli kółko przesuwa scenę, przytrzymaj Ctrl
 Centrowanie
 kliknij dwukrotnie punkt, który cię interesuje
 Powrót
@@ -16,12 +16,12 @@ Klawiatura
 Spacja
 uruchamia lub wstrzymuje
 do przodu i do tyłu w obrębie uderzenia serca
-Shift + strzałki
-przesuwa scenę
+obraca scenę; Alt + strzałki we wszystkich kierunkach
+przesuwa scenę; także Shift + strzałki
 Esc
 zamyka menu
 Panele
-Otwieraj i zamykaj panele przyciskami u góry. Przeciągnij uchwyt, aby zmienić rozmiar panelu; kliknij go dwukrotnie, aby przywrócić rozmiar początkowy.
+Zamknięte panele to zakładki na brzegach sceny, a na telefonie u dołu: kliknij lub przeciągnij, aby je otworzyć, kliknij tytuł, aby je zamknąć. Przeciągnij uchwyt, aby zmienić rozmiar panelu; kliknij go dwukrotnie, aby przywrócić rozmiar początkowy.
 Jak to działa i co jest uproszczone
 Załamki nie są narysowane. Serce podzielono na około 17 000 małych komórek: impuls aktywuje je jedną po drugiej, a strona oblicza napięcie docierające do każdej elektrody, uwzględniając płuca, krew i odległość.
 Błękitny cień to rzut wektora na oś odprowadzenia: to najważniejsza myśl do zapamiętania. Prawdziwy zapis zależy też od tego, jak blisko elektrody leży mięsień. Włącz „Zapis tylko z rzutu”, aby zobaczyć różnicę.
@@ -78,7 +78,7 @@ minimalna
 mała
 średnia
 realna
-Zamknij Rytmy
+przybliża i oddala
 Szerokość panelu Rytmy
 Scena 3D
 Przezroczysta klatka piersiowa z sercem, które się pobudza i kurczy, oraz wektor serca.
@@ -91,9 +91,9 @@ Resetuj widok
 Otwórz wyjaśnienie
 Używane elektrody: otwórz widok Całe ciało
 Szerokość paneli po prawej
-Zamknij 12 odprowadzeń
+ponownie wyśrodkowuje widok
 Podział między odprowadzeniami a wyjaśnieniem
-Zamknij Wyjaśnienie
+zmienia widok, w kolejności z menu „Widok”
 Wysokość zapisu
 Wysokość panelu
 Zapis i sterowanie
@@ -297,7 +297,7 @@ Elektrokardiograf
 Obliczam…
 Język
 Jeden palec obraca serce, dwa palce przesuwają je i przybliżają.
-Przeciągnij, aby obrócić, a prawym przyciskiem, aby przesunąć. Kółko myszy przybliża wskazany punkt.
+Przeciągnij, aby obrócić. Przesuwanie: dwa palce na touchpadzie, prawy przycisk lub WASD. Przybliżanie: dwa palce lub kółko myszy.
 Używasz kopii na swoim komputerze: aby ją udostępnić, wyślij plik. Linki do widoku działają, gdy strona jest online.
 Link skopiowany: otwiera ten rytm, w tej chwili, z tego widoku.
 Skopiuj link do tego widoku:
@@ -307,3 +307,53 @@ Lewa noga
 Prawa noga (uziemienie)
 S1
 S2
+pokazuje lub ukrywa etykiety
+Etykiety
+Wszystkie
+Jamy i ściany
+Duże naczynia
+Naczynia wieńcowe
+Prawy przedsionek
+Lewy przedsionek
+Uszko prawe
+Uszko lewe
+Prawa komora
+Lewa komora
+Przegroda międzykomorowa
+Koniuszek
+Tłuszcz nasierdziowy
+Zastawka mitralna
+Zastawka trójdzielna
+Zastawka aortalna
+Zastawka pnia płucnego
+Struny ścięgniste
+Mięsień brodawkowaty
+Szkielet włóknisty
+Aorta wstępująca
+Łuk aorty
+Aorta zstępująca
+Pień ramienno-głowowy
+Tętnica szyjna wspólna lewa
+Tętnica podobojczykowa lewa
+Pień płucny
+Prawa tętnica płucna
+Lewa tętnica płucna
+Żyła główna górna
+Żyła główna dolna
+Prawe żyły płucne
+Lewe żyły płucne
+Prawa tętnica wieńcowa
+Pień lewej tętnicy wieńcowej
+Gałąź przednia zstępująca
+Gałąź okalająca
+Gałąź tylna zstępująca
+Żyła sercowa wielka
+Zatoka wieńcowa
+Węzeł zatokowo-przedsionkowy
+Węzeł przedsionkowo-komorowy
+Drogi międzywęzłowe
+Pęczek Bachmanna
+Pęczek Hisa
+Prawa odnoga
+Lewa odnoga
+Włókna Purkiniego

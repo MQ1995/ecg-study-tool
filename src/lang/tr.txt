@@ -5,9 +5,9 @@ Sahnede hareket etme
 Döndürme
 sürükleyin; telefonda tek parmakla
 Kaydırma
-sağ tuşla veya Shift’e basılı tutarak sürükleyin; telefonda iki parmakla. Ya da sağdaki kontrollerden “Kaydırmak için sürükle” seçeneğini seçin
+dokunmatik yüzeyde veya telefonda iki parmak; fareyle sağ ya da orta tuşla veya Shift’e basılı tutarak sürükleyin. Ya da sağdaki kontrollerden “Kaydırmak için sürükle” seçeneğini seçin
 Yakınlaştırma
-fare tekerleği veya iki parmak: işaret ettiğiniz noktaya yaklaşılır
+iki parmağınızı açıp kapatın veya fare tekerleğini kullanın: işaret ettiğiniz noktaya yaklaşılır. Tekerlek sahneyi kaydırıyorsa Ctrl’ye basılı tutun
 Ortalama
 ilgilendiğiniz noktaya çift tıklayın
 Geri dönme
@@ -16,12 +16,12 @@ Klavye
 Boşluk
 oynatır veya duraklatır
 atım içinde ileri ve geri gider
-Shift + oklar
-sahneyi kaydırır
+sahneyi döndürür; her yöne Alt + oklar
+sahneyi kaydırır; Shift + oklar da olur
 Esc
 menüleri kapatır
 Paneller
-Panelleri üstteki düğmelerle açıp kapatın. Boyutlarını değiştirmek için tutamaçları sürükleyin; ilk boyuta dönmek için tutamaca çift tıklayın.
+Kapalı paneller sahnenin kenarlarında, telefonda altta duran sekmelerdir: açmak için tıklayın veya sürükleyin, kapatmak için başlığa tıklayın. Boyutlarını değiştirmek için tutamaçları sürükleyin; ilk boyuta dönmek için tutamaca çift tıklayın.
 Nasıl çalışır ve nerede basitleştirir
 Dalgalar çizilmiş değildir. Kalp yaklaşık 17.000 küçük hücreye bölünmüştür: uyarı bunları birbiri ardına aktive eder ve sayfa, akciğerleri, kanı ve uzaklığı hesaba katarak her elektroda ulaşan gerilimi hesaplar.
 Mavi gölge, vektörün derivasyon ekseni üzerindeki izdüşümüdür: akılda tutulması gereken fikir budur. Gerçek trase, kasın elektroda ne kadar yakın olduğundan da etkilenir. Farkı görmek için “Trasede yalnızca izdüşüm” seçeneğini açın.
@@ -78,7 +78,7 @@ Hız
 yavaş
 orta
 gerçek
-Ritimleri kapat
+yakınlaştırır ve uzaklaştırır
 Ritimler panelinin genişliği
 3D sahne
 Aktive olan ve kasılan kalbi ve kardiyak vektörü gösteren saydam göğüs.
@@ -91,9 +91,9 @@ Yeniden ortala
 Açıklamayı aç
 Kullanılan elektrotlar: Tüm vücut görünümünü aç
 Sağdaki panellerin genişliği
-12 derivasyonu kapat
+görünümü yeniden ortalar
 Derivasyonlar ile açıklama arasındaki ayırıcı
-Açıklamayı kapat
+“Görünüm” menüsündeki sırayla görünümü değiştirir
 Trasenin yüksekliği
 Panelin yüksekliği
 Trase ve kontroller
@@ -297,7 +297,7 @@ EKG cihazı
 Hesaplanıyor…
 Dil
 Tek parmak kalbi döndürür, iki parmak kaydırır ve yakınlaştırır.
-Döndürmek için sürükleyin, kaydırmak için sağ tuşla sürükleyin. Tekerlek, işaret ettiğiniz noktaya yakınlaştırır.
+Döndürmek için sürükleyin. Kaydırmak için: dokunmatik yüzeyde iki parmak, sağ tuş veya WASD. Yakınlaştırmak için: iki parmak veya tekerlek.
 Bilgisayarınızdaki kopyayı kullanıyorsunuz: paylaşmak için dosyayı gönderin. Görünüm bağlantıları sayfa çevrimiçi olduğunda çalışır.
 Bağlantı kopyalandı: bu ritmi, bu anda, bu görünümden açar.
 Bu görünümün bağlantısını kopyala:
@@ -307,3 +307,53 @@ Sol bacak
 Sağ bacak (toprak)
 S1
 S2
+etiketleri gösterir veya gizler
+Etiketler
+Tümü
+Boşluklar ve duvarlar
+Büyük damarlar
+Koroner damarlar
+Sağ atriyum
+Sol atriyum
+Sağ auriküla
+Sol auriküla
+Sağ ventrikül
+Sol ventrikül
+İnterventriküler septum
+Apeks
+Epikardiyal yağ
+Mitral kapak
+Triküspit kapak
+Aort kapağı
+Pulmoner kapak
+Korda tendinea
+Papiller kas
+Fibröz iskelet
+Çıkan aort
+Aort arkı
+İnen aort
+Brakiyosefalik trunkus
+Sol ana karotis arter
+Sol subklavyen arter
+Pulmoner trunkus
+Sağ pulmoner arter
+Sol pulmoner arter
+Vena kava superior
+Vena kava inferior
+Sağ pulmoner venler
+Sol pulmoner venler
+Sağ koroner arter
+Sol ana koroner arter
+Sol ön inen arter (LAD)
+Sirkumfleks arter
+Arka inen arter
+Büyük kardiyak ven
+Koroner sinüs
+Sinoatriyal düğüm
+Atriyoventriküler düğüm
+İnternodal yollar
+Bachmann demeti
+His demeti
+Sağ dal
+Sol dal
+Purkinje lifleri
