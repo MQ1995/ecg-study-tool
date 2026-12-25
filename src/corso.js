@@ -66,7 +66,7 @@ const CICLO=3600,sTau=p=>clamp((p-350)/1750),sRip=p=>p<2700?0:clamp((p-2700)/500
 let gradi=0,onda=null,T=0,corre=true,pausa=false,visto=false,scambio=null;
 const stretto=()=>K.misure()[0]<560;let raggio=8.4,soloP=false;const metti=g=>{gradi=g;onda=L_.curva(g,raggio*2.02);L_.eP.set(g,raggio);L_.eM.set(g+180,raggio);L_.disco.scale.set(raggio/8.4,raggio/8.4,1);soloP?L_.as():L_.as(piano(g,.5-raggio),piano(g,raggio-.5));const a=piano(g,raggio+2.7),b=piano(g+180,raggio+2.7);POLI[0].metti(PIU.p?null:a);POLI[1].metti(soloP?null:b);if(PIU.p)PIU.metti(a);PIU.gradi(g)};
 const valOnda=p=>{const t=sTau(p)*(onda.length-1),i=Math.min(onda.length-2,t|0);return p<350||p>2100?0:onda[i]+(onda[i+1]-onda[i])*(t-i)};
-function striscia(g,o={}){lab='striscia';L_.str.visible=true;for(const e of[L_.eP,L_.eM])e.vedi(true);L_.disco.visible=true;L_.perno.visible=false;PIU.p=o.presa?new THREE.Vector3():null;raggio=o.r||8.4;soloP=!!o.solo;metti(g);if(soloP){L_.eM.vedi(false);L_.as()}if(o.senza){for(const e of[L_.eP,L_.eM])e.vedi(false);L_.disco.visible=false;L_.as();POLI[0].metti(null);POLI[1].metti(null)}T=0;corre=o.corre!==false;visto=!!o.visto;L_.colora(0,0);vista([.16,.2,1],o.d||42,ZERO)}
+function striscia(g,o={}){lab='striscia';L_.str.visible=true;for(const e of[L_.eP,L_.eM])e.vedi(true);L_.disco.visible=true;L_.perno.visible=false;PIU.p=o.presa?new THREE.Vector3():null;raggio=o.r||8.4;soloP=!!o.solo;metti(g);if(soloP){L_.eM.vedi(false);L_.as()}if(o.senza){for(const e of[L_.eP,L_.eM])e.vedi(false);L_.disco.visible=false;L_.as();POLI[0].metti(null);POLI[1].metti(null)}T=0;corre=o.corre!==false;visto=!!o.visto;L_.colora(0,0);vistaLab([.16,.2,1],o.d||42)}
 function passoStriscia(ms){if(scambio){scambio.t+=ms/650;const k=sst(0,1,scambio.t);metti(scambio.a+(scambio.b-scambio.a)*k);if(scambio.t>=1){scambio=null;T=0;corre=true}return}
  if(corre&&!pausa){T+=ms;if(T>=CICLO){T-=CICLO;visto=true;if(calmo.matches){T=CICLO-1;pausa=true;statoPausa()}}}L_.colora(sTau(T),sRip(T),(T-350)/1750-.12,1-sst(2750,3450,T))} // prima la scarica, poi la spinta: la contrazione parte circa 0,2 secondi di animazione dopo il fronte
 const foglioStriscia=o=>({tipo:'schema',f:u=>valOnda(u*CICLO),u:corre?T/CICLO:0,visto,vuoto:!corre,...o});
@@ -100,6 +100,8 @@ function disegnaAnello(){if(!anello){if(AN)AN.a.visible=AN.b.visible=false;retur
 
 // ------------------------------------------------------------------ inquadrature
 const vista=(d,dist,t)=>K.inquadra(()=>K.look(d,dist,t));
+// su schermo stretto la legenda occupa due righe in basso: il disco si rimpicciolisce un po' e sale
+const vistaLab=(d,dist)=>K.inquadra(()=>{const s=stretto()&&app.classList.contains('con-key');K.look(d,s?dist*1.14:dist,s?new THREE.Vector3(0,-dist*.027,0):ZERO)});
 function cuore(modo,d,dist,t=Cv){lab=null;st.near=true;st.eye=st.body=false;if(st.mode!==modo)K.setMode(modo);st.near=true;K.tidy();vista(d,dist,t)}
 const FRONTE=[.02,.03,1];
 
@@ -161,7 +163,7 @@ let giroMs=6500;const gira=ms=>{if(!pausa){let t=st.t+ms*(Z1-Z0)/giroMs;if(t>=Z1
 
 let vA=null,vB=null,vD=null,anim=0;
 const mostraDue=()=>{L_.fA.set(ZERO,vA);L_.fB.set(ZERO,vB);const s=vA.clone().add(vB);L_.fS.set(ZERO,s);L_.t1(vA,s);L_.t2(vB,s);PA.metti(vA);PB.metti(vB);PA.gradi(Math.atan2(-vA.y,vA.x)/rad);PB.gradi(Math.atan2(-vB.y,vB.x)/rad)};
-function due(a,b,prese){lab='due';L_.str.visible=false;for(const e of[L_.eP,L_.eM])e.vedi(false);L_.as();L_.disco.visible=true;L_.perno.visible=true;L_.fr.set(ZERO,null);vA=a;vB=b;mostraDue();if(!prese){PA.metti(null);PB.metti(null)}vista([.05,.08,1],42,ZERO)}
+function due(a,b,prese){lab='due';L_.str.visible=false;for(const e of[L_.eP,L_.eM])e.vedi(false);L_.as();L_.disco.visible=true;L_.perno.visible=true;L_.fr.set(ZERO,null);vA=a;vB=b;mostraDue();if(!prese){PA.metti(null);PB.metti(null)}vistaLab([.05,.08,1],42)}
 const tieni=(p,a=2,b=7.4)=>{p.z=0;return p.setLength(clamp(p.length(),a,b))},ruota=(v,g)=>v.applyAxisAngle(new THREE.Vector3(0,0,1),-g*rad);
 const libera=(l,ombra=true)=>{cuore('trasparente',FRONTE,42);K.fermo(0);vett=()=>vD;assi([{l,ombra}]);lati(true)};
 const lati=v=>{LATI.v=v;LATI[0].metti(v?Cv.clone().add(vec([-10.2,-9.4,0])):null);LATI[1].metti(v?Cv.clone().add(vec([10.2,-9.4,0])):null)};
