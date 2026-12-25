@@ -50,3 +50,9 @@ The texts are in `src/lang/`, one per line; the rules are in [`src/lang/README.m
 ## Credits
 
 Heart shape from CT by Rodero et al. and body from BodyParts3D, both CC BY 4.0. Details in [NOTICE.md](NOTICE.md).
+
+## License
+
+Copyright (C) 2026 MQ1995. The code and the original texts are free software under the [GNU General Public License](LICENSE), version 3 or later: you can use, study, share and change them, but if you distribute a modified version you must share its source under the same license. There is no warranty.
+
+Third-party data, fonts and three.js keep their own licenses, listed in [NOTICE.md](NOTICE.md).

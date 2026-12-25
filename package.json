@@ -2,6 +2,7 @@
   "name": "ecg-study-tool",
   "version": "1.0.0",
   "private": true,
+  "license": "GPL-3.0-or-later",
   "description": "From heart to ECG: an interactive 3D heartbeat for learning electrocardiography",
   "scripts": { "build": "sh build.sh" },
   "devDependencies": { "esbuild": "0.28.2", "three": "0.188.0" }

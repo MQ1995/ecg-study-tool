@@ -1,5 +1,7 @@
 # Data sources and attribution
 
+The project itself is licensed under the [GNU GPL, version 3 or later](LICENSE). That license does not replace the ones below, which still apply to the material they cover.
+
 The app embeds adapted data from two open sources. Both must stay credited in any copy or derivative.
 
 - **Heart shape**: average heart of 19 healthy adults from CT. Rodero C, et al., *Linking statistical shape models and simulated function in the healthy adult human heart*, PLoS Computational Biology, 2021. Data: [Zenodo 4593739](https://zenodo.org/record/4593739), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes: resampled, smoothed, combined with hand-modeled structures (leaflets, chordae, papillary muscles, trabeculae, fat, coronary arteries, distant parts of the vessels).
