@@ -2,13 +2,13 @@
 
 **From heart to ECG**: a 3D heart that activates and contracts while the ECG writes itself. For nursing and medical students, and for anyone who wants to *see* where the waves come from.
 
-![The 3D heart during the QRS, with the 12 leads, the explanation and the tracing](docs/screenshot.jpg)
+![The heart in cutaway during the QRS, with the conduction system labelled, the cardiac vector, the lead II tracing and the explanation of each phase](docs/screenshot.jpg)
 
 > **For learning only.** This is not a medical device and must not be used to interpret patients' ECGs.
 
 ## Use it
 
-**[Open the app](https://mq1995.github.io/ecg-study-tool/)** in a recent browser with WebGL 2 (about 6 MB).
+**[Open the app](https://mq1995.github.io/ecg-study-tool/)** in a recent browser with WebGL 2 (about 8 MB).
 
 To use it offline, download [`index.html`](index.html) and open it: it is a single file. The app itself sends no data anywhere.
 
