@@ -1,0 +1,1233 @@
+Position des Pols +
+Richtung des Pfeils
+Erster Pfeil
+Zweiter Pfeil
+rechts (Patient)
+links (Patient)
+Schema
+Antworte, um die Kurve zu sehen
+darüber
+darunter
+auf der Linie
+{0} Kästchen
+QRS vergrößert, nicht maßstabsgetreu
+Drei richtige Antworten
+Antworten
+Weiterer Fall
+Richtig.
+Das stimmt nicht.
+Richtige Antwort
+Deine Antwort
+Woher das Signal kommt
+Ruhende und erregte Zellen
+Die Elektrode
+Was sie misst und warum eine allein nicht reicht
+Die Ableitung
+Die beiden Pole und die Richtung der Kurve
+Die Messung zwischen zwei Punkten
+Während das Herz depolarisiert, entsteht zwischen zwei Punkten der Haut eine kleine Potenzialdifferenz von etwa 1 Millivolt (mV).
+Das EKG-Gerät misst sie zwischen einem positiven Pol (<b>+</b>) und einem negativen Pol (<b>−</b>). Ein solches Polpaar heißt <b>Ableitung</b>.
+Zur Vereinfachung siehst du hier nur ein kleines Stück Muskel. Gelb markiert ist die Erregungsfront, also die Zellen, die in diesem Moment depolarisieren.
+Wenn die Welle zum + läuft
+Die Welle startet auf der Seite des − und läuft zum +. Solange sie sich nähert, liegt die Kurve über der <b>Grundlinie</b>, der flachen Linie zwischen den Wellen.
+Sobald alle Zellen erregt sind, gibt es keinen Unterschied mehr zwischen den Bereichen, und die Kurve kehrt zur Grundlinie zurück. <b>Eine flache Linie</b> bedeutet also, dass sich die Ladung in diesem Moment nicht ändert. Das kann auch der Fall sein, wenn der gesamte Muskel erregt ist.
+Wenn sich die Welle vom + entfernt
+Die Welle ist dieselbe wie vorher, aber die beiden Pole sind vertauscht, und sie startet jetzt auf der Seite des +. Wie sieht die Kurve aus?
+Über der Grundlinie
+Unter der Grundlinie
+Flach
+Die Welle entfernt sich vom +, deshalb sinkt die Kurve unter die Grundlinie. Der Muskel wurde genauso erregt wie vorher, nur die Pole sind andere.
+Wenn die Welle quer verläuft
+Jetzt liegen die beiden Pole an den Seiten, und die Welle läuft in der Mitte hindurch, von beiden gleich weit entfernt. Wie sieht die Kurve aus?
+Fast flach
+Beide Pole messen nahezu dieselbe Spannung. Die Differenz liegt daher nahe null, und die Kurve bleibt fast flach.
+In einem echten EKG siehst du in solchen Fällen oft eine biphasische Welle, zur Hälfte über und zur Hälfte unter der Linie. Der Grund ist, dass die Erregung während des Herzschlags ihre Richtung ändert: Sie nähert sich dem + zuerst und entfernt sich dann.
+Drehe die Ableitung
+Zieh den Pol <b>+</b> um den Muskel herum und beobachte, wie sich die Kurve ändert. Die Welle im Muskel bleibt immer gleich.
+Finde die Position mit dem höchsten Ausschlag
+Finde die Position mit dem tiefsten Ausschlag
+Finde eine Position, in der der Ausschlag fast verschwindet
+Ableitung II am Körper
+In Ableitung II liegt der Pol − am rechten Arm und der Pol + am linken Bein. Die Kammern werden vor allem nach unten und nach links erregt, also zum + hin. Deshalb ist der <b>QRS-Komplex</b>, die Zackengruppe der Kammern, in II hoch und positiv.
+Mit 10 Elektroden erhält man <b>12 Ableitungen</b>, die denselben Herzschlag aus 12 verschiedenen Richtungen aufzeichnen.
+Versuch es mit aVR
+In aVR liegt das + am rechten Arm, während die Kammern nach unten und nach links erregt werden. Wie sieht der QRS aus?
+Überwiegend positiv
+Überwiegend negativ
+Die Erregung entfernt sich vom rechten Arm, an dem das + liegt. Deshalb ist der QRS in aVR überwiegend negativ.
+<b>Auf Station.</b> Wenn der QRS in aVR positiv ist und in I alle Wellen negativ sind, auch die P-Welle, prüfe sofort die Armelektroden: Wahrscheinlich sind sie vertauscht.
+Das Wichtigste
+Eine Ableitung misst die <b>Potenzialdifferenz zwischen zwei Polen</b>.
+Läuft die Erregung zum + hin, geht die Kurve <b>nach oben</b>. Entfernt sie sich vom +, geht sie <b>nach unten</b>. Verläuft sie quer, bleibt die Kurve <b>fast flach</b> oder wird biphasisch.
+Die 12 Ableitungen zeichnen denselben Herzschlag aus verschiedenen Richtungen auf.
+Die Grenzen dieses Schemas
+In diesem Schema repolarisieren alle Zellen gleichzeitig, und die Linie bleibt flach. Im echten Herzen läuft die Repolarisation in einer bestimmten Reihenfolge ab und erzeugt die T-Welle, die du später kennenlernst.
+Der Vektor
+Wie sich die Ströme des Herzens addieren
+Ein Pfeil für jeden Bereich
+Das ist ein normaler Herzschlag, angehalten in der Mitte des QRS. Jeder Bereich, der gerade erregt wird, erzeugt einen kleinen Strom mit eigener Richtung und Stärke. Man kann ihn als <b>Pfeil</b> darstellen.
+Die Spitze zeigt die Richtung der Erregung, die Länge die Stärke des Stroms.
+der Punkt markiert den gezeigten Moment
+Zwei entgegengesetzte Pfeile
+Zwei Bereiche werden gleichzeitig erregt, gleich stark und in entgegengesetzter Richtung. Wie viel Signal kommt an der Haut an?
+Das Doppelte
+Fast nichts
+Nur das des näheren Bereichs
+Die beiden Ströme heben sich auf, und an der Haut kommt fast nichts an.
+Im Herzen geschieht das ständig. Ein großer Teil der elektrischen Aktivität hebt sich so auf, und das EKG zeichnet nur den Rest auf.
+Summe null
+Die Summe zweier Pfeile
+Zieh an den beiden orangefarbenen Spitzen. Der grüne Pfeil ist ihre Summe, also das, was man aus der Entfernung misst.
+Mach die Summe so lang wie möglich
+Bring die Summe fast auf null
+Die Summe des ganzen Herzens
+Das sind die Pfeile eines einzigen Augenblicks, jeder mit seiner eigenen Richtung. Was bleibt übrig, wenn man sie alle addiert?
+Fast nichts, sie heben sich auf
+Ein einziger Pfeil
+Ein Pfeil für jede Kammer
+Viele Pfeile heben sich gegenseitig auf, aber nicht alle. Die Summe der übrigen ist ein einziger Pfeil.
+Dieser Pfeil ist der <b>Herzvektor</b>. Er stellt die elektrische Aktivität des ganzen Herzens in diesem Augenblick dar. Verschiebe den Regler, um die Pfeile aneinanderzureihen. Der Vektor reicht vom Anfang des ersten bis zur Spitze des letzten Pfeils.
+Reihe die Pfeile aneinander
+Warum er nach links zeigt
+Die linke Kammer, hier im Schnitt zu sehen, hat die dickere Wand, weil sie das Blut durch den ganzen Körper pumpen muss. Mit mehr Muskelmasse erzeugt sie stärkere Ströme, und diese verschieben die Summe auf ihre Seite.
+Deshalb zeigt der normale Vektor am Gipfel des QRS <b>nach links unten</b>.
+Der Weg des Vektors während des QRS
+Während die Kammern erregt werden, ändert der Vektor Richtung und Länge, und seine Spitze beschreibt eine Schleife. Der ganze Umlauf dauert etwa eine Zehntelsekunde.
+Zuerst wird das <b>Septum</b> erregt, die Wand zwischen den beiden Kammern, und der Vektor zeigt nach vorn. Dann werden die <b>Wände</b> erregt, und der Vektor zeigt nach links, unten und hinten. Zuletzt wird die <b>Basis</b> erregt, der klappennahe Teil der Kammern, und der Vektor zeigt nach oben.
+Zeitpunkt im QRS
+Septum
+Wände
+Basis
+Hypertrophie der rechten Kammer
+Bleibt der Druck in der Lunge lange erhöht, verdickt sich die Wand der rechten Kammer. Wohin verschiebt sich der Vektor?
+Nach rechts
+Nach links
+Er bleibt, wo er war
+Rechts ist mehr Muskelmasse, und die Ströme sind stärker. Die Summe verschiebt sich deshalb nach rechts.
+Im EKG heißt das <b>Rechtsabweichung der Herzachse</b>. Später lernst du, sie an I und aVF zu erkennen.
+Der Herzvektor ist die <b>Summe aller Ströme</b> des Herzens in einem bestimmten Augenblick.
+Entgegengesetzte Ströme heben sich auf, und das EKG zeichnet nur den Rest auf.
+Im normalen Herzen überwiegt die linke Kammer, daher zeigt der Hauptvektor <b>nach links unten</b>.
+Der Vektor verschiebt sich zu der Seite, auf der die Muskelmasse zunimmt, und weg von abgestorbenem Gewebe, zum Beispiel nach einem Infarkt.
+Die Projektion
+Vom Vektor zur Kurve
+Die Projektion des Vektors
+Eine Ableitung erfasst nur den Anteil des Vektors, der <b>entlang ihrer Achse</b> liegt. Dieser Anteil heißt Projektion. Du kannst ihn dir als Schatten des Pfeils auf der Achse vorstellen.
+Die dünne Linie ist die Achse von Ableitung I, die vom rechten Arm (−) zum linken Arm (+) verläuft. Der dicke Abschnitt ist die Projektion. Wird sie in Richtung + länger, steigt die Kurve.
+Bewege den Vektor
+Zieh an der grünen Spitze und beobachte, wie sich Projektion und Kurve ändern.
+Bring die Kurve so hoch wie möglich
+Bring die Projektion auf null, ohne den Pfeil zu verkürzen
+Bring die Kurve unter die Linie
+In welcher Ableitung ist er am höchsten?
+Derselbe Vektor wird von drei Ableitungen aufgezeichnet. In welcher ist der QRS am höchsten?
+Der Vektor verläuft parallel zur Achse von II, daher ist die Projektion in II so lang wie der Pfeil. In I und III ist sie etwa halb so lang.
+Addierst du die beiden Hälften, erhältst du die Höhe in II, also <b>I + III = II</b>. Das gilt in jedem Augenblick des Herzschlags. Warum, siehst du in der Lektion über das Einthoven-Dreieck.
+Wie der QRS entsteht
+Das ist der Vektor eines normalen Herzschlags, stark verlangsamt. Während er sich dreht, wird seine Projektion auf II länger und kürzer und liegt für einen Moment auf der Seite des −.
+In jedem Augenblick <b>entspricht die Höhe der Kurve der Länge der Projektion</b>.
+Derselbe Herzschlag in sechs Ableitungen
+Wenn der Vektor am längsten ist, zeigt er nach links unten. In welcher Ableitung ist der QRS am stärksten negativ?
+Das + von aVR liegt am rechten Arm, auf der dem Vektor gegenüberliegenden Seite. Die Projektion fällt deshalb in Richtung −.
+Sieh dir jetzt die anderen Ableitungen an und suche die mit dem höchsten QRS.
+In <b>I</b> zeigt die Projektion zum +, ist aber kürzer als der Pfeil.
+<b>II</b> hat den höchsten QRS, weil ihre Achse fast parallel zum Vektor verläuft.
+<b>III</b> ist positiv, aber niedrig, weil der Hauptvektor fast senkrecht zu ihrer Achse steht.
+<b>aVR</b> ist fast vollständig negativ.
+<b>aVL</b> ist aus demselben Grund so niedrig wie III.
+<b>aVF</b> ist hoch, weil der Vektor zu den Füßen zeigt.
+Von der Kurve zum Vektor
+Meist geht man von der Kurve aus und bestimmt daraus die Richtung des Vektors. In diesem EKG ist der QRS in I positiv und in aVF negativ. Wohin zeigt der Vektor?
+Nach links oben
+Nach links unten
+Nach rechts unten
+Ist I positiv, zeigt der Vektor nach links. Ist aVF negativ, zeigt der Vektor von den Füßen weg, also nach oben.
+Du hast gerade die <b>Herzachse</b> abgeschätzt. Hier ist auch II negativ, die Achse liegt also jenseits von −30°, und man spricht von einer <b>Linksabweichung</b> (überdrehter Linkstyp). Wäre II positiv, wäre die Achse in der Regel noch normal.
+Übung
+Zieh den Pfeil in die Richtung, die deiner Meinung nach zu diesem QRS gehört. Das Vorzeichen in I und aVF gibt den Quadranten an, die Höhe zeigt, welcher der beiden Achsen der Vektor näher liegt. II dient zur Bestätigung.
+Drei richtige Richtungen
+Prüfen
+Weiteres EKG
+Jede Ableitung zeichnet die <b>Projektion des Vektors auf ihre eigene Achse</b> auf.
+Verläuft der Vektor parallel zur Achse, ist der Ausschlag hoch. Steht er senkrecht dazu, ist der Ausschlag klein. Zeigt er zum −, ist er negativ.
+Der QRS hat positive und negative Zacken, weil <b>der Vektor seine Richtung ändert</b>, während die Kammern erregt werden.
+I und aVF reichen aus, um den Quadranten zu finden, in den der Vektor zeigt.
+Die Grenzen dieses Modells
+Die echte Kurve hängt auch davon ab, wie viel Muskel nahe an der Elektrode liegt. Das spielt vor allem in V1-V6 eine Rolle, die nur wenige Zentimeter vom Herzen entfernt sind. Für die Extremitätenableitungen funktioniert das Projektionsmodell gut.
+Das Einthoven-Dreieck
+I, II, III und ihre Beziehung zueinander
+Der Kreis der sechs Achsen
+Die Brustwandableitungen V1-V6
+Die Horizontalebene des Brustkorbs
+Elektroden anlegen
+Orientierungspunkte, Vertauschungen, Artefakte
+EKG-Papier und Frequenz
+Kästchen, Millivolt, Schläge pro Minute
+Wellen und Intervalle
+Normwerte für P, PQ, QRS, ST, T und QT
+Die Herzachse
+Normal, Linksabweichung, Rechtsabweichung
+Eine Methode für jedes EKG
+Was du in welcher Reihenfolge prüfst
+Langsame Rhythmen und AV-Blockierungen
+Von der langen PQ-Zeit bis zum kompletten Block
+Schmalkomplextachykardien
+Sinustachykardie, Vorhofflimmern, Vorhofflattern, PSVT
+Breiter QRS und Stillstandsrhythmen
+Ventrikuläre Tachykardie, Torsade, Kammerflimmern
+An V1 und V6 erkennen
+Ischämie und Infarkt
+Betroffene Wand und Notfälle erkennen
+Kalium, QT-Zeit, Schrittmacher
+Weitere wichtige Veränderungen
+Klinische Fälle
+Zehn Patienten beurteilen
+Grundlagen
+Die 12 Ableitungen
+Ein EKG lesen
+Veränderungen erkennen
+Die richtige Richtung zeigt der orangefarbene Pfeil.
+Die Achse liegt bei {0}, das ist eine Rechtsabweichung.
+Die Achse liegt bei {0}, das ist eine Linksabweichung.
+Die Achse liegt bei {0}. Sie ist normal, obwohl aVF negativ ist, denn II ist noch positiv.
+Die Achse liegt bei {0} und ist damit normal.
+Lektionen
+Erster Regler
+Zweiter Regler
+Animation fortsetzen
+Animation anhalten
+Probier die Schaltflächen aus
+Ableitung
+Nächste Lektion
+Zu den Lektionen
+Weiter
+Lerne das EKG von Grund auf
+Zwanzig kurze Lektionen mit Übungen, von der Herzzelle bis zum 12-Kanal-EKG.
+Fortsetzen: {0}
+Weiter: {0}
+Anfangen
+Abgeschlossen
+Beenden
+Zurück
+Lerne von null an, ein EKG zu lesen.
+Einladung ausblenden
+Befundung abschließen
+Nächste Frage
+QRS: 160 ms, 4 kleine Kästchen
+Welcher Rhythmus ist das?
+Ruhe
+erregt
+lädt sich auf
+Potenzial einer Zelle, Schema
+Erst der elektrische Impuls, dann die Kontraktion
+Bei jedem Herzschlag ändert sich die elektrische Ladung der Herzzellen, und gleich danach kontrahieren sie sich.
+Das EKG zeichnet <b>nur die elektrische Aktivität</b> auf. Die erregten Bereiche sind gelb und orange dargestellt.
+Die ruhende Zelle
+Das ist eine kleine Gruppe von Herzmuskelzellen. In Ruhe ist das Zellinnere gegenüber der Außenseite negativ, um etwa <b>90 Millivolt (mV)</b>.
+Diese Differenz beruht vor allem auf <b>Kalium</b>, das aus der Zelle ausströmt und das Innere negativ zurücklässt. Deshalb kann ein veränderter Kaliumspiegel im Blut das EKG verändern.
+innen negativ
+außen positiv
+Was hier zu sehen ist
+Das sind <b>Kardiomyozyten</b>, die Zellen des Herzmuskels. Sie sind etwa einen Zehntelmillimeter lang und verzweigen sich, sodass jede mit mehreren Nachbarzellen verbunden ist. Das dunkle Oval in der Mitte ist der Zellkern.<br><br>Die Querstreifen sind die <b>Sarkomere</b>, die Einheiten, die sich bei der Kontraktion verkürzen. In Wirklichkeit liegen sie viel dichter, hier sind sie vergrößert, damit man sie sieht.
+Was passiert, wenn die Zelle erregt wird
+Bewege den Regler, um einen Schlag der Zelle zu verfolgen.
+Wenn die Zelle <b>erregt wird</b>, strömt Natrium ein, und innerhalb weniger Millisekunden wird das Innere positiv. Solange sie <b>erregt bleibt</b>, strömt Kalzium ein und löst die Kontraktion aus. Wenn sie sich <b>wieder auflädt</b>, strömt Kalium aus, und das Innere wird wieder negativ.
+Ein Schlag der Zelle
+Finde den Moment, in dem die Zelle erregt wird
+Geh bis zum Ende der Wiederaufladung
+Die Fachbegriffe
+Die Erregung heißt <b>Depolarisation</b>, die Wiederaufladung <b>Repolarisation</b>. Die Kurve ist das Aktionspotenzial. Solange die Zelle erregt ist, kann sie auf keinen neuen Impuls reagieren. Diese Zeitspanne heißt Refraktärzeit.
+Alle Zellen in Ruhe
+Der ganze Muskel ist in Ruhe, und alle Zellen haben dieselbe Ladung. Wie viel Signal kommt an der Haut an?
+Das Maximum, weil alle geladen sind
+Keines
+Das hängt von der Zahl der Zellen ab
+An der Außenseite der Zellen ist die Ladung überall gleich. Ohne Unterschied zwischen zwei Punkten fließt kein Strom, und die Elektrode zeichnet nichts auf.
+Dasselbe gilt, wenn alle erregt sind. Ein Signal entsteht nur dort, wo ein erregter Bereich an einen ruhenden grenzt.
+Die Ausbreitung des Impulses
+Eine erregte Zelle erregt ihre Nachbarzellen über die <b>Glanzstreifen</b>, die dunklen Linien, an denen zwei Zellen aneinanderstoßen. Die Grenze zwischen erregtem und ruhendem Bereich heißt <b>Erregungsfront</b>. Sie ist hier gelb und wandert den Muskel entlang.
+Der grüne Pfeil zeigt Richtung und Stärke des Stroms an der Front. Diesen Strom zeichnet das EKG auf.
+Die Zellen kontrahieren sich, gleich nachdem die Front sie passiert hat. Die Kontraktion ist im EKG nicht zu sehen.
+Das Erregungsleitungssystem
+Der Impuls beginnt im <b>Sinusknoten</b>, breitet sich über die Vorhöfe aus und erreicht den <b>Atrioventrikularknoten</b> (AV-Knoten). Dort wird er verzögert, sodass die Kammern Zeit haben, sich zu füllen.
+Dann läuft er durch das <b>His-Bündel</b>, die beiden <b>Tawara-Schenkel</b> und die <b>Purkinje-Fasern</b>, und die Kammern werden in weniger als einer Zehntelsekunde erregt.
+AV-Knoten
+Normale Kurve bei einem Patienten, der nicht reagiert
+Der Monitor zeigt einen regelmäßigen Rhythmus und eine normale Kurve, aber der Patient reagiert nicht. Was prüfst du zuerst?
+Die Elektroden
+Atmung und Puls
+Den Blutdruck mit der Manschette
+Das EKG zeigt, dass der elektrische Impuls den Muskel erreicht. Es sagt aber nicht, ob das Herz Blut pumpt.
+<b>Auf Station.</b> Ein organisierter Rhythmus ohne Puls ist ein Herz-Kreislauf-Stillstand und heißt <b>pulslose elektrische Aktivität</b> (PEA). Rufe Hilfe und beginne mit der Herzdruckmassage.
+In Ruhe ist das Zellinnere negativ. Bei der Erregung (Depolarisation) wird es positiv, danach wieder negativ (Repolarisation).
+Das Signal entsteht <b>an der Grenze</b> zwischen erregten und ruhenden Bereichen.
+Der Impuls durchläuft der Reihe nach Sinusknoten, Vorhöfe, AV-Knoten, His-Bündel, Tawara-Schenkel und Purkinje-Fasern.
+Das EKG zeigt die elektrische Aktivität und <b>sagt nicht, ob das Herz Blut pumpt</b>. Den Puls prüft man am Patienten.
+Wozu die Elektrode dient
+Der Körper enthält Wasser und Salze und leitet deshalb Strom. Die elektrische Aktivität des Herzens gelangt bis zur Haut, ist dort aber stark abgeschwächt und beträgt noch etwa <b>1 Millivolt (mV)</b>.
+Die Elektrode ist ein Klebepad mit leitfähigem Gel, das das Signal aufnimmt und an das Kabel weitergibt. <b>Sie misst nur</b> und gibt keinen Strom an den Patienten ab.
+Was sie misst
+Die Scheibe stellt den Körper dar, der den Strom leitet. In der Mitte liegt ein kleines Stück Muskel, das von einer Seite zur anderen erregt wird, und am Rand sitzt eine Elektrode.
+Wenn sich die Welle der Elektrode <b>nähert</b>, misst die Elektrode eine positive Spannung. Wenn sich die Welle <b>entfernt</b>, misst sie eine negative.
+Verschiebe die Elektrode
+Zieh die Elektrode um den Muskel herum und beobachte die Kurve.
+Setze sie auf die Seite, an der die Welle ankommt
+Setze sie auf die Seite, an der die Welle startet
+Der Einfluss der Entfernung
+Das Signal wird mit der Entfernung schnell schwächer. Verschiebe den Regler, um die Elektrode vom Muskel zu entfernen.
+<b>Auf Station.</b> Auch bei gesundem Herzen können die Ausschläge niedrig sein, wenn zwischen Herz und Elektroden mehr Fett, mehr Luft (COPD) oder Flüssigkeit im Herzbeutel liegt.
+Entfernung der Elektrode
+Halbiere die Höhe der Welle
+Reicht eine einzige Elektrode?
+Du schließt nur eine einzige, gut klebende Elektrode an den Monitor an. Was siehst du?
+Eine normale Kurve
+Eine niedrigere Kurve
+Keine verwertbare Kurve
+Der Monitor misst die <b>Potenzialdifferenz</b> zwischen zwei Punkten. Mit nur einer Elektrode fehlt der zweite Punkt für den Vergleich.
+Im EKG ist der zweite Punkt eine andere Elektrode oder der Mittelwert mehrerer Elektroden.
+Zehn Elektroden, zwölf Ableitungen
+Für ein vollständiges EKG braucht man <b>10 Elektroden</b>, 4 an den Extremitäten und 6 am Brustkorb. Die <b>12 Ableitungen</b> ergeben sich aus dem Vergleich dieser Elektroden miteinander, sie entsprechen also nicht 12 Kabeln.
+Die Elektrode am rechten Bein (schwarz) geht in keine Ableitung ein. Das Gerät nutzt sie, um Störungen zu verringern.
+Bereich
+Extremitäten
+Brustkorb
+Aus den Extremitätenelektroden ergeben sich sechs Ableitungen: I, II, III, aVR, aVL und aVF.
+Jede der sechs Brustwandelektroden liefert eine Ableitung, von V1 bis V6. Hier siehst du die Achse von <b>V3</b>. Das + ist die Elektrode, das − ein berechneter Punkt: der Mittelwert aus beiden Armen und linkem Bein, der ungefähr in der Mitte des Brustkorbs liegt.
+Die Haut vorbereiten
+Ein EKG ist oft nicht lesbar, weil die Elektroden schlechten Kontakt haben. Bevor du sie anlegst:
+trockne die Haut ab und reinige sie, wenn sie fettig oder eingecremt ist;
+kürze die Haare, wenn sie den Kontakt verhindern;
+prüfe, ob das Gel noch feucht ist, denn Elektroden aus einer seit Tagen offenen Packung haften schlecht;
+lege die Kabel so, dass sie nicht ziehen;
+bitte den Patienten, sich zu entspannen und die Arme abzulegen.
+Die Elektrode misst eine sehr kleine Spannung und gibt keinen Strom an den Patienten ab.
+Nähert sich die Welle der Elektrode, steigt die Kurve. Entfernt sie sich, sinkt die Kurve.
+Liegt mehr Fett, Luft oder Flüssigkeit dazwischen, sind die <b>Ausschläge niedriger</b>.
+Gemessen wird immer eine <b>Differenz</b> zwischen zwei Punkten, eine einzige Elektrode reicht deshalb nicht.
+Mit 10 Elektroden erhält man 12 Ableitungen.
+rechter Arm
+linker Arm
+linkes Bein
+Die drei bipolaren Ableitungen
+Aus den Elektroden an beiden Armen und am linken Bein lassen sich drei Paare bilden. Das sind die ersten drei Ableitungen, eingeführt zu Beginn des 20. Jahrhunderts.
+<b>I</b>: vom rechten Arm (−) zum linken Arm (+).
+<b>II</b>: vom rechten Arm (−) zum linken Bein (+).
+<b>III</b>: vom linken Arm (−) zum linken Bein (+).
+Das Dreieck
+Willem Einthoven stellte sie als Seiten eines gleichseitigen Dreiecks dar, mit dem Herzen in der Mitte. Der Körper hat nicht diese Form, aber als Näherung funktioniert das gut.
+Der Vektor wird <b>auf alle drei Seiten gleichzeitig</b> projiziert, und jede Projektion entspricht einer Kurve.
+Stell dir drei verschiedene Höhen vor. Wenn du vom rechten zum linken Arm um 5 steigst und vom linken Arm zum Bein um weitere 3, bist du vom rechten Arm zum Bein um 8 gestiegen.
+Mit Spannungen ist es genauso. Halte den Herzschlag an einer beliebigen Stelle an und prüfe die Summe: Sie <b>stimmt in jedem Augenblick</b>.
+Ein Zahlenbeispiel
+Im selben Augenblick steht die Kurve in I bei 6 und in II bei 10 kleinen Kästchen. Wie viele kleine Kästchen sind es in III?
+4 Kästchen
+8 Kästchen
+16 Kästchen
+Wenn I + III = II ist, dann ist III = II − I, also 10 − 6 = 4 kleine Kästchen.
+Das Gerät rechnet genauso. Es misst zwei Ableitungen und <b>berechnet daraus die anderen vier</b> Extremitätenableitungen. Deshalb verändert eine falsch angelegte Elektrode mehrere Ableitungen.
+Die Elektrode mit schlechtem Kontakt finden
+Zwei Ableitungen sind gestört, eine ist sauber. Prüfen musst du die Elektrode, die <b>beide gestörten Ableitungen gemeinsam haben</b>.
+Welche Elektrode prüfst du?
+I und II nutzen beide die Elektrode am rechten Arm. III nutzt sie nicht und bleibt sauber.
+I und III nutzen beide die Elektrode am linken Arm. II nutzt sie nicht und bleibt sauber.
+II und III nutzen beide die Elektrode am linken Bein. I nutzt sie nicht und bleibt sauber.
+Der Monitor auf Station
+Monitore mit wenigen Kabeln zeigen meist Ableitung II. Dort ist die P-Welle gut zu sehen und der QRS hoch. Sie eignet sich, um den <b>Rhythmus</b> zu überwachen.
+<b>Für die Suche nach einem Infarkt reicht sie nicht</b>, denn II zeichnet nur aus einer Richtung auf und erfasst viele Wände nicht. Bei Brustschmerzen ist ein 12-Kanal-EKG nötig.
+<b>I</b> verläuft vom rechten zum linken Arm, <b>II</b> vom rechten Arm zum linken Bein, <b>III</b> vom linken Arm zum linken Bein. Der zweite Punkt ist immer der Pol +.
+<b>I + III = II</b> in jedem Augenblick.
+Sind zwei von drei Ableitungen gestört, prüfe die Elektrode, die sie gemeinsam haben.
+Der Monitor dient der Rhythmusüberwachung. Für die Suche nach einem Infarkt braucht man 12 Ableitungen.
+Die augmentierten Ableitungen
+Aus denselben drei Elektroden gewinnt man drei weitere Ableitungen. Eine Elektrode bildet den Pol <b>+</b>, der Mittelwert der beiden anderen den Pol <b>−</b>.
+Bei <b>aVR</b> liegt das + am rechten Arm. R steht für <i>right</i>, rechts.
+Bei <b>aVL</b> liegt das + am linken Arm. L steht für <i>left</i>, links.
+Bei <b>aVF</b> liegt das + am linken Bein. F steht für <i>foot</i>, Fuß.
+Was „aV“ bedeutet
+V steht für Voltage (Spannung), a für augmented (verstärkt). Das Signal dieser Ableitungen wäre kleiner als das der anderen. Das Gerät verstärkt es deshalb, damit man es vergleichen kann.
+Die sechs Achsen der Extremitätenableitungen
+Die sechs Extremitätenableitungen liegen in einer Ebene, der Frontalebene. Verlängert man die Achsen nach beiden Seiten, liegen zwischen zwei benachbarten Linien jeweils 30°.
+Der Nullpunkt liegt links vom Patienten, bei Ableitung I. <b>Nach unten sind die Winkel positiv</b>, und aVF, die zu den Füßen zeigt, liegt bei 90°. Bei wie viel Grad liegt II, die direkt vor aVF kommt?
+Zwischen zwei benachbarten Linien liegen 30°. Direkt vor aVF bei 90° kommt also II bei 60°.
+Wähle jetzt die anderen Ableitungen und schau, wo das + liegt.
+Ein Vektor in sechs Ableitungen
+Zieh an der grünen Spitze und beobachte, wie sich die sechs Ableitungen ändern.
+Mach aVF zur höchsten Ableitung
+Mach I fast flach
+Bring aVL auf den höchsten Wert
+Mach aVR positiv
+Benachbarte Ableitungen
+Ableitungen, die nebeneinanderliegen, erfassen denselben Bereich des Herzens und heißen <b>benachbart</b>.
+Ableitungsgruppe
+Inferior
+Lateral
+<b>II, III und aVF</b> erfassen die inferiore Wand, die auf dem Zwerchfell liegt.
+<b>I und aVL</b> erfassen den oberen Teil der Seitenwand.
+<b>aVR</b> blickt von rechts oben auf das Herz. Sie ist normalerweise fast vollständig negativ. Sieht sie anders aus, muss man das melden.
+Gegenüberliegende Ableitungen
+Ist eine Wand ischämisch, verändern sich die Ableitungen, die sie erfassen, in die eine Richtung und die gegenüberliegenden in die andere. Welche Extremitätenableitung liegt III fast gegenüber?
+III liegt bei 120° und aVL bei −30°, dazwischen liegen also 150°.
+<b>Auf Station.</b> Bei einem inferioren Infarkt hebt sich die ST-Strecke in III und senkt sich in aVL, oft noch bevor die Hebung deutlich wird. Das heißt <b>reziproke Veränderung</b> und kommt in der Lektion über den Infarkt wieder vor.
+Erkenne die Ableitung
+Das Herz ist normal, und der Vektor zeigt nach links unten.
+Welche Extremitätenableitung hat einen fast vollständig negativen QRS?
+Ihr + liegt rechts oben, auf der dem Vektor gegenüberliegenden Seite.
+Welche Ableitungen erfassen die inferiore Wand?
+Ihr + liegt unten, in Richtung der Füße.
+Welche Ableitungen sind benachbart?
+Sie liegen 30° auseinander und erfassen die hohe Seitenwand.
+Der Vektor zeigt senkrecht nach unten zu den Füßen. Welche Ableitung ist fast flach?
+Die Achse von I verläuft horizontal, steht also senkrecht zu einem vertikalen Vektor.
+<b>aVR</b> blickt vom rechten Arm auf das Herz, <b>aVL</b> vom linken Arm, <b>aVF</b> von den Füßen.
+Zusammen mit I, II und III bilden sie sechs Achsen im Abstand von jeweils 30°.
+<b>II, III und aVF</b> erfassen die inferiore Wand, <b>I und aVL</b> die hohe Seitenwand.
+Ableitungen, die sich fast gegenüberliegen, wie III und aVL, zeigen entgegengesetzte Veränderungen.
+Rücken
+<b>V1 und V2</b> liegen zu beiden Seiten des Brustbeins. Sie erfassen das Septum und die näher gelegene rechte Kammer.
+Vorderwand
+<b>V3 und V4</b> erfassen die Vorderwand der linken Kammer bis zur Herzspitze.
+Seitenwand
+<b>V5 und V6</b> erfassen die Seitenwand der linken Kammer.
+Die Grenzen der Extremitätenableitungen
+Die sechs Extremitätenableitungen liegen alle in der Frontalebene. Was zeichnen sie auf, wenn der Vektor <b>nach vorn</b> zeigt, zur Brust hin?
+Drehe den Pfeil mit dem Regler.
+Zur Brust hin
+Richte den Pfeil gerade nach vorn
+Die Horizontalebene
+Zeigt der Vektor nach vorn, werden I, II und aVF fast flach, weil ihre Achsen senkrecht zu ihm stehen. V2 auf der Brust zeichnet dagegen einen hohen Ausschlag auf.
+Die <b>Brustwandableitungen</b> V1 bis V6 sind in einer annähernd horizontalen Ebene um den Brustkorb angeordnet. Hier siehst du den Brustkorb von den Füßen des Patienten aus, wie im CT, mit der Brust oben.
+Jede Brustwandableitung vergleicht ihre Elektrode mit dem Mittelwert aus beiden Armen und linkem Bein. Das + ist immer <b>die Elektrode auf der Brust</b>.
+Das ist <b>V6</b> auf der linken Seite des Brustkorbs. Der Vektor zeigt zur Elektrode, und der QRS ist positiv. Wie sieht der QRS in <b>V1</b> aus, rechts vom Brustbein?
+Am Gipfel des QRS zeigt der Vektor von V1 weg, deshalb ist der QRS überwiegend negativ.
+Geh jetzt die Ableitungen von V1 bis V6 durch und beobachte, wie sich der QRS ändert.
+In <b>V1</b> ist die negative Zacke, S, größer als die positive, R, weil der Vektor der linken Kammer von der Elektrode weg zeigt.
+In <b>V2</b> ist die S-Zacke am tiefsten.
+In <b>V3</b> ist die R-Zacke gewachsen, aber die S-Zacke ist noch etwas größer.
+In <b>V4</b> ist die R-Zacke größer als die S-Zacke.
+In <b>V5</b> ist die R-Zacke am höchsten, weil die Elektrode vor der linken Kammer liegt.
+In <b>V6</b> ist die R-Zacke noch hoch, aber etwas niedriger, weil die Elektrode weiter entfernt ist.
+Die R-Progression
+Von V1 bis V6 wird die R-Zacke größer und die S-Zacke kleiner. Die Stelle, an der beide gleich groß sind, heißt <b>R/S-Umschlag</b> und liegt meist in V3 oder V4.
+Bleibt die R-Zacke bis V4 klein, spricht man von <b>mangelnder R-Progression</b>. Sie kann auf einen alten Vorderwandinfarkt hinweisen, oft wurden aber die Elektroden zu hoch angelegt.
+Die Wände in den Brustwandableitungen
+Die Brustwandelektroden liegen nur wenige Zentimeter vom Herzen entfernt und erfassen vor allem den Muskel direkt vor ihnen.
+Ableitungspaar
+Welche Wand?
+Berücksichtige sowohl die Extremitäten- als auch die Brustwandableitungen.
+V3 und V4 liegen vor der Vorderwand.
+Inferiore Wand
+Ihr + liegt unten.
+V5 und V6 erfassen den unteren Teil der Seitenwand, I und aVL den oberen.
+V1 und V2 liegen zu beiden Seiten des Brustbeins, vor dem Septum.
+Welche Wand erfassen die hervorgehobenen Ableitungen?
+Die Extremitätenableitungen zeichnen in der Frontalebene auf, die <b>Brustwandableitungen in der Horizontalebene</b>.
+Von V1 bis V6 wird die R-Zacke größer, meist überragt sie die S-Zacke ab V3 oder V4.
+<b>V1-V2</b> erfassen das Septum, <b>V3-V4</b> die Vorderwand, <b>V5-V6</b> die Seitenwand.
+Die Brustwandelektroden müssen genau an der richtigen Stelle sitzen, denn schon wenige Zentimeter verändern die Kurve.
+Vierter Interkostalraum, <b>rechter Rand</b> des Brustbeins.
+Vierter Interkostalraum, <b>linker Rand</b> des Brustbeins, auf gleicher Höhe wie V1.
+Fünfter Interkostalraum, auf der <b>Medioklavikularlinie</b>, die von der Mitte des Schlüsselbeins nach unten verläuft. V4 wird vor V3 geklebt.
+<b>In der Mitte</b> zwischen V2 und V4.
+Auf <b>gleicher Höhe wie V4</b>, auf der vorderen Axillarlinie, wo die Achselfalte beginnt.
+Auf <b>gleicher Höhe wie V4</b>, auf der mittleren Axillarlinie, in der Mitte der Achselhöhle.
+Sauber
+Die Grundlinie ist ruhig, und die Wellen sind klar zu erkennen.
+Zittern
+Die Störung kommt von <b>angespannten Muskeln</b>, etwa durch Schüttelfrost, Kälte, Anspannung oder Parkinson. Decke den Patienten zu und lass ihn Arme und Beine bequem ablegen. Reicht das nicht, setze die Extremitätenelektroden näher an den Rumpf und vermerke das auf dem Ausdruck.
+Drift
+Die Grundlinie wandert auf und ab, verursacht durch <b>Atmung, Bewegung oder schlechten Kontakt</b>. Befestige die Elektroden richtig und warte, bis der Patient ruhig liegt.
+Netz
+Die Linie ist dick und regelmäßig durch eine <b>Netzstörung</b> (Wechselstrom) mit 50 Schwingungen pro Sekunde (60 in manchen Ländern). Halte die Kabel von Steckdosen und Geräten fern und prüfe die Elektrode am rechten Bein.
+Abgelöst
+<b>Eine flache Linie oder sehr große Sprünge</b> zeigen, dass sich eine Elektrode oder ein Kabel gelöst hat. Schau zuerst nach dem Patienten, dann nach den Anschlüssen.
+Die Extremitätenelektroden
+In Europa und vielen anderen Ländern gelten die Farben der IEC-Norm. Beginnt man am rechten Arm des Patienten und geht, von vorn betrachtet, im Uhrzeigersinn weiter, sind es <b>Rot, Gelb, Grün und Schwarz</b>. In den USA gilt der AHA-Code mit Weiß, Schwarz, Rot und Grün in derselben Reihenfolge.
+Man legt sie knapp oberhalb der Hand- und Fußgelenke an, wo weniger Haare und weniger Muskeln sind. Musst du sie am Rumpf anbringen, vermerke das auf dem Ausdruck, denn die Kurve verändert sich dadurch.
+<b>Rot</b>: rechter Arm
+<b>Gelb</b>: linker Arm
+<b>Grün</b>: linkes Bein
+<b>Schwarz</b>: rechtes Bein
+Die Farben der Brustwandelektroden
+V1 Rot, V2 Gelb, V3 Grün, V4 Braun, V5 Schwarz, V6 Violett. Vier Farben sind dieselben wie an den Extremitäten, und manche Geräte verwenden andere. <b>Achte deshalb immer auf die Beschriftung am Kabel</b>.
+Den vierten Interkostalraum finden
+Er ist der Bezugspunkt für alle Brustwandelektroden, und beim Abzählen passieren sehr häufig Fehler.
+Fahre mit dem Finger am Brustbein von oben nach unten, bis du eine Kante spürst. Das ist der <b>Louis-Winkel</b>. Seitlich davon setzt die zweite Rippe an, und direkt darunter liegt der zweite Interkostalraum (ICR). Von dort gehst du weiter zum dritten und dann zum <b>vierten</b>.
+Louis-Winkel
+Zweiter ICR
+Dritter ICR
+Vierter ICR
+Die Reihenfolge der Brustwandelektroden
+Man beginnt mit V1 und V2, danach klebt man am besten <b>V4 vor V3</b>. Warum?
+Weil V4 die wichtigste Ableitung ist
+Weil V3 in der Mitte zwischen V2 und V4 liegt
+Weil V3 die Stelle von V4 verdecken würde
+V3 liegt in der Mitte zwischen V2 und V4. Um die Stelle zu finden, muss V4 also schon an ihrem Platz sein.
+V5 und V6 kommen zuletzt, auf gleicher Höhe wie V4. Wähle eine Elektrode, um zu sehen, wohin sie gehört.
+Bei großer Brust
+Klebe V4, V5 und V6 <b>unter</b> die Brust, auf die Brustwand. Bitte vorher um Erlaubnis und erkläre, was du tust. Decke den Patienten danach so bald wie möglich wieder zu.
+Übung zu den Positionen
+Wohin klebst du <b>{0}</b>?
+Vierter ICR, rechts vom Brustbein
+Vierter ICR, links vom Brustbein
+In der Mitte zwischen V2 und V4
+Fünfter ICR, Medioklavikularlinie
+Höhe von V4, vordere Axillarlinie
+Höhe von V4, mittlere Axillarlinie
+V1 und V2 zu hoch
+V1 und V2 werden oft versehentlich in den zweiten oder dritten Interkostalraum geklebt. Was kann dadurch im EKG erscheinen?
+Nichts, wenige Zentimeter ändern die Kurve nicht
+Eine Veränderung, die wie eine Krankheit aussieht
+Nur niedrigere Ausschläge
+In V1 kann eine zweite Zacke erscheinen, ähnlich wie beim Rechtsschenkelblock, oder die R-Zacke nimmt kaum zu, wie nach einem alten Infarkt.
+<b>Auf Station.</b> Ist die P-Welle in V1 vollständig negativ, könnte die Elektrode zu hoch sitzen. Wenn du ein EKG wiederholst, klebe die Elektroden an dieselben Stellen, sonst ist der Vergleich nicht verlässlich.
+Vertauschte Armelektroden
+Das ist die häufigste Vertauschung. Die Elektrode des rechten Arms landet am linken und umgekehrt. Welche Ableitung wird auf den Kopf gestellt?
+Ableitung I vergleicht die beiden Arme. Sind die Elektroden vertauscht, sind also auch + und − vertauscht.
+Vergleiche die beiden Aufzeichnungen desselben Herzens.
+Aufzeichnung
+Korrekt
+Vertauscht
+Ableitung I ist positiv und aVR negativ.
+<b>Ableitung I steht auf dem Kopf</b>, auch die P-Welle. II und III sind miteinander vertauscht, ebenso aVR und aVL. Die Brustwandableitungen sind praktisch unverändert.
+Unterscheidung von der Dextrokardie
+Bei der Dextrokardie liegt das Herz rechts, und auch die Brustwandableitungen sind auffällig: Die R-Zacke wird von V1 bis V6 kleiner. Sind nur die Arme vertauscht, sind die Brustwandableitungen normal.
+Artefakte erkennen
+Ein Artefakt kann wie eine Arrhythmie aussehen. Hier ist die Linie dick und schwingt regelmäßig. Woher kommt die Störung?
+Von den Muskeln des Patienten
+Vom Stromnetz
+Von einer abgelösten Elektrode
+Die Schwingung ist für ein Muskelzittern zu regelmäßig, sie kommt also vom Stromnetz.
+Vergleiche sie jetzt mit den anderen Artefakten.
+Art des Artefakts
+Ein Alarm am Monitor
+Der Monitor schlägt Alarm und zeigt schnelle, ungeordnete Wellen, die wie Kammerflimmern aussehen. Der Patient putzt sich gerade die Zähne und grüßt dich. Was tust du?
+Den Defibrillator holen
+Elektroden und Kabel prüfen
+Alarm stumm schalten und später wiederkommen
+Ein wacher Patient, der dich grüßt, hat kein Kammerflimmern. Die Wellen sind ein Bewegungsartefakt.
+<b>Schau zuerst auf den Patienten, dann auf den Monitor.</b> Reagiert er nicht und atmet er nicht normal, liegt ein Herz-Kreislauf-Stillstand vor. Rufe Hilfe und beginne mit der Herzdruckmassage.
+Bei den IEC-Farben gehört Rot an den rechten Arm, Gelb an den linken Arm, Grün an das linke Bein und Schwarz an das rechte Bein.
+V1 und V2 gehören in den <b>vierten Interkostalraum</b>, den man vom Louis-Winkel aus findet.
+V4 wird vor V3 geklebt. V5 und V6 liegen auf gleicher Höhe wie V4.
+Ist I vollständig negativ und aVR positiv, prüfe, ob die <b>Armelektroden</b> vertauscht sind.
+Sieht die Kurve seltsam aus, schau zuerst auf den Patienten und dann auf die Elektroden.
+Das Millimeterpapier
+Das Papier läuft mit konstanter Geschwindigkeit, <b>25 Millimeter pro Sekunde</b>. Waagerecht misst man die Zeit, senkrecht die Amplitude der Wellen.
+Kästchen auf dem Papier
+1 kleines
+1 großes
+5 große
+Ein kleines Kästchen ist 1 mm groß. Waagerecht entspricht es <b>40 ms</b> (0,04 Sekunden), senkrecht <b>0,1 mV</b>.
+Ein großes Kästchen ist 5 mm groß. Waagerecht entspricht es <b>200 ms</b> (0,2 Sekunden), senkrecht <b>0,5 mV</b>.
+Fünf große Kästchen sind 25 mm lang. Waagerecht entsprechen sie <b>einer Sekunde</b>.
+Der RR-Abstand
+Zieh die beiden Marker auf die Spitzen zweier benachbarter R-Zacken. Die Strecke zwischen ihnen heißt <b>RR-Abstand</b>.
+Setze die Marker auf zwei benachbarte R-Zacken
+Die Frequenz berechnen
+In einer Minute laufen 300 große Kästchen durch. Zähle die großen Kästchen zwischen zwei R-Zacken und rechne <b>300 : Anzahl der großen Kästchen</b>.
+Zwischen diesen beiden R-Zacken liegen 4 große Kästchen. Wie viele Schläge pro Minute sind das?
+300 : 4 = 75 Schläge pro Minute.
+Es lohnt sich, die Reihe <b>300, 150, 100, 75, 60, 50</b> auswendig zu lernen. Sie entspricht 1, 2, 3, 4, 5 und 6 großen Kästchen.
+schematische Kurve
+Übung zur Frequenz
+Die erste R-Zacke liegt auf einer dicken Linie. Zähle die großen Kästchen bis zur nächsten R-Zacke.
+Wie viele Schläge pro Minute?
+Zwischen zwei R-Zacken liegen {0} große Kästchen, also 300 : {0} = {1}.
+Die Frequenz bei unregelmäßigen Rhythmen
+Sind alle RR-Abstände verschieden, funktioniert die 300er-Regel nicht. Zähle die QRS-Komplexe in <b>6 Sekunden</b>, also in 30 großen Kästchen, und multipliziere mit 10.
+Das sind 6 Sekunden Vorhofflimmern. Wie hoch ist die Frequenz?
+70 pro Minute
+110 pro Minute
+150 pro Minute
+Es sind 11 QRS-Komplexe, und 11 × 10 = 110 Schläge pro Minute.
+Der lange Rhythmusstreifen unten umfasst meist 10 Sekunden. Zähle dann alle QRS-Komplexe und multipliziere mit 6.
+Die Geräteeinstellungen
+Am unteren Blattrand steht <b>25 mm/s, 10 mm/mV</b>. Sind diese Werte anders, ändern sich alle Messungen.
+Dieses Herz schlägt 70-mal pro Minute. Wenn das Papier mit <b>50 mm/s</b> läuft und du die Kästchen wie gewohnt zählst, welche Frequenz erhältst du?
+35 pro Minute
+140 pro Minute
+Das Papier läuft doppelt so schnell. Zwischen zwei R-Zacken liegen also doppelt so viele Kästchen, und die Frequenz scheint nur halb so hoch.
+Probiere auch die anderen Einstellungen aus.
+Einstellung
+Doppelte Amplitude
+Normale Geschwindigkeit. Zwischen zwei R-Zacken liegen etwas mehr als 4 große Kästchen, also 70 Schläge pro Minute.
+Das Papier läuft doppelt so schnell. Die Wellen wirken breit, und die Frequenz scheint bei 35 pro Minute zu liegen.
+Bei 20 mm/mV sind die Ausschläge doppelt so hoch und können an eine Hypertrophie denken lassen.
+Ein kleines Kästchen entspricht <b>40 ms</b> und 0,1 mV, ein großes <b>200 ms</b> und 0,5 mV.
+Bei regelmäßigem Rhythmus ist die Frequenz <b>300 : große Kästchen</b> zwischen zwei R-Zacken.
+Bei unregelmäßigem Rhythmus zählst du die QRS-Komplexe in 6 Sekunden und rechnest <b>× 10</b> oder in 10 Sekunden × 6.
+Unter 60 pro Minute spricht man von Bradykardie, über 100 von Tachykardie. Beurteile immer den Patienten, denn bei Sportlern können 45 pro Minute normal sein.
+Prüfe, ob 25 mm/s und 10 mm/mV eingestellt sind.
+Die drei Wellen eines Herzschlags
+Die <b>P-Welle</b> entspricht der Erregung der Vorhöfe, der <b>QRS</b> der Erregung der Kammern und die <b>T-Welle</b> ihrer Wiederaufladung (Repolarisation).
+Auch die Vorhöfe repolarisieren, aber dieses Signal ist klein und vom QRS verdeckt.
+Die P-Welle
+Der Impuls beginnt im Sinusknoten rechts oben und läuft nach links unten. Deshalb ist eine normale P-Welle <b>in II positiv und in aVR negativ</b>. Sie dauert weniger als 120 ms, also weniger als 3 kleine Kästchen.
+Geht jedem QRS eine solche P-Welle voraus, entsteht der Impuls im Sinusknoten, und man spricht von einem <b>Sinusrhythmus</b>.
+Die PQ-Zeit
+Man misst sie <b>vom Beginn der P-Welle bis zum Beginn des QRS</b>. Es ist die Zeit, die der Impuls von den Vorhöfen zu den Kammern braucht. Den größten Teil macht die Verzögerung im AV-Knoten aus.
+Normal sind <b>120 bis 200 ms</b>, also 3 bis 5 kleine Kästchen.
+Setze die Marker an den Beginn der P-Welle und an den Beginn des QRS
+Die QRS-Dauer
+Man misst sie vom Beginn der ersten Zacke des QRS bis zum Ende der letzten. Hier ist die Kurve vergrößert.
+Normal sind weniger als <b>120 ms</b>, also weniger als 3 kleine Kästchen, meist sind es 70 bis 100 ms. Ein schmaler QRS zeigt, dass der Impuls über das His-Bündel und die Purkinje-Fasern gelaufen ist, die sehr schnell leiten.
+Setze die Marker an den Beginn und an das Ende des QRS
+Die Namen der QRS-Zacken
+Jede positive Zacke heißt <b>R</b>. Eine negative Zacke heißt <b>Q</b>, wenn sie vor der R-Zacke kommt, und <b>S</b>, wenn sie danach kommt. Eine zweite R-Zacke schreibt man R′. Kleinbuchstaben stehen für kleine Zacken, rS bedeutet also kleines r und tiefes S.
+Die ST-Strecke
+Nach dem QRS sind alle Bereiche der Kammern erregt. Zwischen ihnen besteht keine Potenzialdifferenz, und die Linie ist fast flach. Der Punkt, an dem der QRS endet, heißt <b>J-Punkt</b>.
+Normalerweise liegt die ST-Strecke <b>auf der Grundlinie</b>. Ist sie in zwei benachbarten Ableitungen um 1 mm gehoben oder auch nur um einen halben Millimeter gesenkt, kann eine Ischämie vorliegen. Bei Patienten mit Brustschmerzen schaut man auf diesen Abschnitt zuerst.
+Die T-Welle
+Sie entspricht der Repolarisation der Kammern, die langsamer abläuft als die Depolarisation. Deshalb ist die T-Welle breit und abgerundet. Meist hat sie <b>dieselbe Richtung wie der QRS</b>.
+In aVR ist sie normalerweise negativ, oft auch in V1. Ist sie in mehreren benachbarten Ableitungen negativ oder erst seit Kurzem negativ, muss man das melden.
+Warum die T-Welle dieselbe Richtung hat wie der QRS
+Die Repolarisation ist der umgekehrte Vorgang der Depolarisation, man würde also einen Ausschlag in Gegenrichtung erwarten. Die äußeren Zellen, die zuletzt erregt werden, repolarisieren aber zuerst. Die beiden Umkehrungen gleichen sich aus, und die T-Welle hat dieselbe Richtung wie der QRS.
+Die QT-Zeit
+Man misst sie vom Beginn des QRS bis zum <b>Ende der T-Welle</b>. Sie umfasst Depolarisation und Repolarisation der Kammern.
+Setze die Marker an den Beginn des QRS und an das Ende der T-Welle
+Die korrigierte QT-Zeit (QTc)
+Steigt die Frequenz, wird die QT-Zeit kürzer. Um EKGs mit verschiedenen Frequenzen zu vergleichen, berechnet man die <b>QTc-Zeit</b>, also die QT-Zeit bei 60 Schlägen pro Minute. Das Gerät druckt sie aus, der Wert muss aber überprüft werden.
+Verlängert ist sie bei Männern über <b>450 ms</b> und bei Frauen über <b>460 ms</b>. Über <b>500 ms</b> ist das Risiko schwerer Arrhythmien hoch, und der Arzt muss informiert werden.
+Die Formel und die Schätzung nach Augenmaß
+Am häufigsten verwendet man die Bazett-Formel: QTc = QT geteilt durch die Quadratwurzel aus RR, mit Zeiten in Sekunden. Bei sehr hohen oder sehr niedrigen Frequenzen ist sie ungenau.<br><br>Nach Augenmaß sollte die QT-Zeit kürzer sein als der halbe RR-Abstand. Das ist eine grobe Schätzung. Bei niedrigen Frequenzen kann man damit eine lange QT-Zeit übersehen, bei hohen kann eine normale QT-Zeit verlängert wirken.
+Übung zu den Normwerten
+Vergleiche jeden Messwert mit den Referenzwerten.
+Vier richtige Antworten
+Der Wert liegt zwischen 120 und 200 ms.
+Der Wert liegt über 200 ms. Der Impuls ist verzögert, meist im AV-Knoten.
+Der Wert liegt unter 120 ms. Der Impuls lief über eine akzessorische Bahn oder kam nicht aus dem Sinusknoten.
+Der Wert liegt unter 120 ms.
+Der Wert liegt über 120 ms, der Impuls lief also nicht über das normale Erregungsleitungssystem.
+Der Wert liegt unter 450 ms.
+Über 500 ms ist das Risiko einer Torsade de pointes hoch.
+Normal
+Zu kurz
+Zu lang
+QRS
+schematische Kurve, 60 pro Minute
+<b>P-Welle</b>, Erregung der Vorhöfe. In II positiv, dauert weniger als 120 ms.
+<b>PQ-Zeit</b>, 120 bis 200 ms (3 bis 5 kleine Kästchen).
+<b>QRS</b>, Erregung der Kammern. Dauert weniger als 120 ms (3 kleine Kästchen).
+<b>ST-Strecke</b>, auf der Grundlinie.
+<b>T-Welle</b>, Repolarisation der Kammern. Hat meist dieselbe Richtung wie der QRS.
+<b>QTc</b>, bis 450 ms bei Männern und 460 ms bei Frauen. Über 500 ms den Arzt informieren.
+Linksabweichung
+Rechtsabweichung
+Extreme Achse
+Was die Herzachse ist
+Die <b>Achse</b> ist die mittlere Richtung des Vektors während des QRS in der Frontalebene. Sie ändert sich, wenn sich eine Kammer verdickt, wenn Muskelgewebe abstirbt oder wenn der Impuls einen anderen Weg nimmt.
+Um sie abzuschätzen, reichen <b>I und aVF</b>, in Zweifelsfällen zusätzlich II.
+Die Achse mit I und aVF abschätzen
+Zieh am Pfeil und beobachte den QRS in I und aVF.
+Sind <b>beide positiv</b>, ist die Achse normal. Bei <b>I positiv und aVF negativ</b> kann eine Linksabweichung vorliegen. Bei <b>I negativ und aVF positiv</b> besteht eine Rechtsabweichung. Sind <b>beide negativ</b>, ist die Achse extrem.
+Finde eine normale Achse
+Finde eine Linksabweichung
+Finde eine Rechtsabweichung
+Finde eine extreme Achse
+Der Zweifelsfall
+Ableitung I ist positiv und aVF negativ. Die normale Achse reicht bis <b>−30°</b>, sie könnte hier also noch normal sein. Um das zu klären, schaut man auf II. Wie ist die Achse?
+II ist positiv, die Achse liegt also zwischen 0° und −30° und ist noch normal.
+<b>Ist II negativ, besteht eine Linksabweichung.</b> Die Achse von II liegt bei 60°, senkrecht zur Richtung von −30°. Jenseits dieser Grenze wird der QRS in II negativ.
+Ursachen einer Achsenabweichung
+Der Vektor verschiebt sich <b>zum verdickten Muskel hin</b> und <b>vom abgestorbenen Muskel weg</b>. Ist ein Teil des Erregungsleitungssystems blockiert, verschiebt er sich zu dem Bereich, der zuletzt erregt wird.
+Richtung
+Links
+Rechts
+<b>Nach links, jenseits von −30°.</b> Die häufigste Ursache ist der linksanteriore Hemiblock, also der Block eines der beiden Faszikel des linken Tawara-Schenkels. Weitere Ursachen sind inferiorer Infarkt, Linksschenkelblock, Hypertrophie der linken Kammer und Schrittmacher.
+<b>Nach rechts, jenseits von 90°.</b> Ursachen sind eine Belastung der rechten Kammer (Lungenembolie, COPD), ein Lateralinfarkt und der linksposteriore Hemiblock. Bei Kindern und vielen jungen, großen und schlanken Menschen ist das normal. Tritt es von einem Tag auf den anderen auf, prüfe zuerst, ob die Armelektroden vertauscht sind.
+Übung zur Herzachse
+Schau auf I und aVF, in Zweifelsfällen auch auf II.
+Wie ist die Achse?
+I ist negativ und aVF positiv. Die Achse liegt bei {0}.
+I und aVF sind negativ. Die Achse liegt bei {0}.
+I und aVF sind positiv. Die Achse liegt bei {0}.
+I ist positiv, aVF negativ und II positiv. Die Achse liegt bei {0}.
+I ist positiv, aVF und II sind negativ. Die Achse liegt bei {0}.
+Die Achse in einem vollständigen EKG
+Das ist ein normales EKG. Schau dir die hervorgehobenen Ableitungen an.
+Ableitung I ist überwiegend…
+positiv
+negativ
+Die R-Zacke ist viel höher als die S-Zacke.
+aVF ist überwiegend…
+Auch hier ist die R-Zacke höher als die S-Zacke.
+Für die Achse heißt das…
+I und aVF sind positiv, II muss man also nicht prüfen.
+Die normale Achse reicht von <b>−30° bis +90°</b>.
+Sind I und aVF positiv, ist die Achse normal.
+Ist I positiv und aVF negativ, schau auf <b>II</b>. Ist sie positiv, ist die Achse normal. Ist sie negativ, besteht eine Linksabweichung.
+Ist I negativ und aVF positiv, besteht eine Rechtsabweichung, oder die Armelektroden sind vertauscht.
+Eine Achse, die sich <b>gegenüber dem Vor-EKG geändert</b> hat, ist wichtiger als eine Abweichung, die schon immer bestand.
+Anterior
+Warum eine feste Reihenfolge
+Wer ein EKG ansieht, bemerkt oft sofort die auffälligste Veränderung und übersieht den Rest. Mit einer immer gleichen Reihenfolge vergisst du nichts.
+<b>Vor der Kurve</b>: Patient, Symptome, Qualität
+<b>Frequenz und Rhythmus</b>
+<b>QRS</b>: breit oder schmal
+<b>Achse</b>
+<b>Vergleich</b> mit dem Vor-EKG
+Vor der Kurve
+<b>Identität.</b> Prüfe Name, Datum und Uhrzeit, denn EKGs zweier Patienten können verwechselt werden.
+<b>Symptome.</b> Frage nach Schmerzen, Atemnot, Herzklopfen und Ohnmacht. Dieselbe Kurve kann bei einem Patienten harmlos und bei einem anderen ein Notfall sein.
+<b>Qualität.</b> Prüfe, ob 25 mm/s und 10 mm/mV angegeben sind, ob die Grundlinie sauber ist und ob aVR negativ ist.
+Frequenz und Rhythmus
+Nimm den langen Rhythmusstreifen unten.
+Berechne die Frequenz mit der Regel 300 : große Kästchen.
+Prüfe, ob die RR-Abstände gleich sind. Markiere drei R-Zacken am Rand eines Zettels und verschiebe ihn entlang des Streifens. Stimmen die Markierungen überein, ist der Rhythmus regelmäßig.
+Prüfe, ob vor jedem QRS eine P-Welle und nach jeder P-Welle ein QRS kommt und ob die P-Welle in II positiv und in aVR negativ ist.
+Trifft das zu, liegt ein <b>Sinusrhythmus</b> vor. Miss dann die PQ-Zeit, sie muss 3 bis 5 kleine Kästchen betragen.
+Dauert der QRS 3 kleine Kästchen oder länger, ist der Impuls nicht den normalen Weg gelaufen. Schau auf <b>V1 und V6</b>, um die Ursache zu finden.
+Ist er schmal, prüfe, ob die R-Zacke von V1 bis V6 zunimmt.
+Achse
+Prüfe <b>alle zwölf</b> Ableitungen, eine Gruppe nach der anderen, und suche nach einer ST-Strecke über oder unter der Grundlinie.
+Findest du sie in einer Gruppe, schau sofort auf die gegenüberliegenden Ableitungen. Eine reziproke Veränderung macht einen Infarkt wahrscheinlicher.
+II, III und aVF erfassen die inferiore Wand.
+V1-V4 erfassen das Septum und die Vorderwand.
+I, aVL, V5 und V6 erfassen die Seitenwand.
+Prüfe, ob die T-Wellen dieselbe Richtung haben wie der QRS und ob sie in einer Ableitungsgruppe sehr hoch und spitz oder negativ sind.
+Lies dann die ausgedruckte QTc-Zeit ab und prüfe, ob das Gerät das Ende der T-Welle richtig erkannt hat.
+Den Befund schreiben
+Fasse am Ende zusammen, was du gefunden hast, immer in derselben Reihenfolge. Für dieses EKG kannst du schreiben:
+„Sinusrhythmus, 70 pro Minute. PQ 170 ms. QRS 85 ms. Achse normal. ST auf der Grundlinie. T-Wellen normal. QTc 400 ms. Unverändert gegenüber dem Vor-EKG.“
+Das Gerät druckt auch eine eigene Interpretation aus, die aber <b>oft falsch ist</b>. Lies das EKG zuerst selbst und vergleiche sie dann mit deinem Befund.
+Ein EKG mit einer Veränderung
+Lies es in derselben Reihenfolge.
+Der Rhythmus ist…
+ein Sinusrhythmus
+unregelmäßig, ohne P-Welle
+langsam, unter 50
+Vor jedem QRS kommt eine P-Welle, die RR-Abstände sind gleich, und die Frequenz liegt bei etwa 70 pro Minute.
+Der QRS ist… (in V1 bis zu der Stelle gerechnet, an der die Kurve zur Grundlinie zurückkehrt)
+schmal
+breit
+Er dauert etwa 160 ms, also 4 kleine Kästchen. Auf die erste, schmale Zacke folgt ein zweiter, niedriger und langsamer Anteil, der noch zum QRS gehört. In V1 ist das ein positiver Ausschlag, in I eine breite, flache S-Zacke.
+In V1 siehst du…
+nur eine negative Zacke
+eine erste Zacke, dann eine zweite, breitere
+Die beiden positiven Zacken bezeichnet man als rSR′. Die zweite entspricht der rechten Kammer, die verspätet erregt wird.
+Das ist also…
+ein Rechtsschenkelblock
+ein inferiorer Infarkt
+ein normales EKG
+Der QRS ist breit, mit rSR′ in V1 und breiter S-Zacke in I und V6. In der Lektion über die Schenkelblöcke kommt das wieder vor.
+Die Reihenfolge lautet: Patient und Qualität, Rhythmus, P-Welle und PQ-Zeit, QRS, Achse, ST, T-Welle und QT-Zeit, Vergleich.
+Geh immer alle Schritte durch, auch wenn du sofort eine Veränderung findest, denn es kann noch weitere geben.
+Suche immer nach einem <b>Vor-EKG</b> zum Vergleich.
+Geht es dem Patienten schlecht, rufe Hilfe, bevor du die Befundung abschließt.
+Mobitz 1
+Mobitz 2
+Kompletter AV-Block
+Die zwei Ursachen eines langsamen Rhythmus
+Eine Bradykardie kann zwei Ursachen haben. Entweder <b>bildet der Sinusknoten zu wenige Impulse</b>, oder <b>die Impulse kommen nicht</b> von den Vorhöfen zu den Kammern durch.
+Um beides zu unterscheiden, prüfe, ob nach jeder P-Welle ein QRS kommt.
+Die Frequenz liegt unter 60 pro Minute. Die P-Welle ist normal, die PQ-Zeit konstant, und nach jeder P-Welle kommt ein QRS.
+Sie ist häufig im Schlaf, bei Sportlern und unter Betablockern, Digitalis oder Kalziumkanalblockern wie Verapamil und Diltiazem.
+AV-Block steht für atrioventrikulärer Block. Beim ersten Grad erreichen alle Impulse die Kammern, aber <b>verspätet</b>.
+Die PQ-Zeit liegt über 200 ms (5 kleine Kästchen) und ist <b>immer gleich</b>. Meist macht das keine Beschwerden und muss nicht behandelt werden, gehört aber in die Übergabe.
+AV-Knoten:\nverzögerte Leitung
+Mobitz 1 (Wenckebach)
+Die PQ-Zeit <b>wird von Schlag zu Schlag länger</b>, bis auf eine P-Welle kein QRS folgt. Dann beginnt der Zyklus mit einer kurzen PQ-Zeit von vorn.
+Die Störung liegt im AV-Knoten. Sie ist meist gutartig und kommt im Schlaf, bei Sportlern und unter Medikamenten vor, die den Knoten bremsen.
+AV-Knoten:\nimmer langsamere Leitung
+Die PQ-Zeit ist <b>immer gleich</b>, und plötzlich folgt auf eine P-Welle kein QRS.
+Der Block liegt unterhalb des AV-Knotens und <b>ist gefährlich</b>, weil er jederzeit komplett werden kann. Informiere sofort den Arzt, überwache den Patienten am Monitor und halte den externen Schrittmacher bereit.
+Block ab hier\nabwärts
+2:1-AV-Block und Pausen
+Diese beiden Bilder passen nicht zu den vorherigen, kommen am Monitor aber vor.
+Bild
+2:1-AV-Block
+Nur <b>jede zweite P-Welle</b> wird übergeleitet. Es fehlen zwei aufeinanderfolgende PQ-Zeiten zum Vergleich, deshalb lassen sich Mobitz 1 und Mobitz 2 nicht unterscheiden. Behandle ihn vorsichtshalber wie einen Mobitz 2 und informiere den Arzt.
+Einige Sekunden lang gibt es <b>weder P-Wellen noch QRS-Komplexe</b>, weil der Sinusknoten aussetzt oder sein Impuls die Vorhöfe nicht erreicht. Dauert die Pause <b>länger als 3 Sekunden</b> oder wird der Patient ohnmächtig, informiere sofort den Arzt.
+3,6 Sekunden
+blockiert
+AV-Block III. Grades
+Kein Impuls gelangt von den Vorhöfen zu den Kammern. Beide schlagen in ihrem eigenen Rhythmus. <b>P-Wellen und QRS-Komplexe sind regelmäßig, aber unabhängig voneinander</b>, und die PQ-Zeit wechselt ständig.
+Die Kammern schlagen dank eines Ersatzrhythmus. Entsteht er in der AV-Junktion unterhalb des AV-Knotens, liegt die Frequenz bei 40-60 und der QRS ist schmal. Entsteht er in den Kammern, liegt die Frequenz bei <b>20-40 und der QRS ist breit</b>, und der Rhythmus ist weniger zuverlässig.
+AV-Knoten:\nkompletter Block
+Erkenne den langsamen Rhythmus
+Suche alle P-Wellen. Prüfe dann, ob auf jede ein QRS folgt und ob sich die PQ-Zeit ändert.
+Nach jeder P-Welle kommt ein QRS, und die PQ-Zeit ist normal. Der Rhythmus ist nur langsam.
+Auf alle P-Wellen folgt ein QRS, aber die PQ-Zeit ist lang und konstant.
+Die PQ-Zeit wird länger, bis auf eine P-Welle kein QRS folgt.
+Die PQ-Zeit ist bei allen Schlägen gleich, dann folgt plötzlich auf eine P-Welle kein QRS.
+P-Wellen und QRS-Komplexe sind unabhängig voneinander.
+Bradykardie mit Symptomen
+Der Monitor zeigt 43 pro Minute bei komplettem AV-Block. Der Patient ist blass und verwirrt, der Blutdruck liegt bei 75/40. Was tust du zuerst?
+Das EKG in einer Stunde wiederholen
+Sofort Hilfe rufen und den externen Schrittmacher vorbereiten
+Etwas zu trinken geben und aufstehen lassen
+Der niedrige Blutdruck und die Verwirrtheit zeigen, dass die Frequenz für einen ausreichenden Kreislauf nicht genügt. Das ist ein Notfall.
+<b>Auf Station.</b> Wie ernst die Lage ist, beurteilt man eher am Patienten als an der Frequenz. Warnzeichen sind Schock, Synkope, Brustschmerzen und schwere Herzinsuffizienz. Atropin ist bei vielen Bradykardien das erste Medikament. Bei höhergradigen Blockierungen mit breitem QRS ist es oft unwirksam und darf die Schrittmachertherapie nicht verzögern.
+Prüfe zuerst, <b>ob nach jeder P-Welle ein QRS kommt</b>.
+Beim AV-Block I. Grades ist die PQ-Zeit lang und konstant, und alle Impulse kommen durch. Bei <b>Mobitz 1</b> wird die PQ-Zeit länger, bis eine P-Welle nicht übergeleitet wird.
+Bei <b>Mobitz 2</b> ist die PQ-Zeit konstant, und plötzlich wird eine P-Welle nicht übergeleitet. Informiere sofort den Arzt.
+Beim <b>AV-Block III. Grades</b> sind P-Wellen und QRS-Komplexe unabhängig voneinander. Informiere sofort den Arzt.
+Prüfe immer, welche Medikamente der Patient nimmt.
+Vorhofflattern
+PSVT
+Was ein schmaler QRS bedeutet
+Ist der QRS schmal, erreicht der Impuls die Kammern über das normale Erregungsleitungssystem. Die Tachykardie entsteht also <b>oberhalb der Kammern</b>, im Sinusknoten, in den Vorhöfen oder im AV-Knoten.
+Prüfe dann, <b>ob sie regelmäßig ist und ob P-Wellen vorhanden sind</b>.
+Die Frequenz liegt über 100 pro Minute und der Rhythmus ist regelmäßig, mit einer normalen P-Welle vor jedem QRS. Die Frequenz steigt und fällt allmählich.
+Das Herz reagiert damit auf ein anderes Problem, deshalb <b>muss man die Ursache suchen</b>. Infrage kommen Schmerzen, Fieber, Blutung, Dehydratation, Infektion, Angst oder Lungenembolie.
+In den Vorhöfen ist die elektrische Aktivität ungeordnet. Es fehlen P-Wellen, die Grundlinie schwankt unregelmäßig, und die RR-Abstände sind <b>alle verschieden, ohne Muster</b>.
+Es ist die häufigste anhaltende Arrhythmie. Die Vorhöfe kontrahieren sich nicht wirksam, das Blut staut sich und kann Gerinnsel bilden. Dadurch steigt das Risiko für einen <b>Schlaganfall</b>, und der Arzt prüft, ob eine Antikoagulation nötig ist.
+Der Impuls kreist etwa 300-mal pro Minute im rechten Vorhof. In II, III und aVF sieht man ein <b>Sägezahnmuster</b>.
+In diesem Fall leitet der AV-Knoten jeden vierten Impuls weiter.
+Vorhofflattern mit 2:1-Überleitung
+Die Kreiserregung ist dieselbe, aber der AV-Knoten leitet jeden zweiten Impuls weiter, und die Kammerfrequenz liegt bei <b>150 pro Minute</b>. Die Flatterwellen überlagern sich mit QRS und T-Welle und sind schlecht zu erkennen.
+Eine regelmäßige Schmalkomplextachykardie mit konstant etwa <b>150</b> pro Minute gilt bis zum Beweis des Gegenteils als Vorhofflattern.
+Die paroxysmale supraventrikuläre Tachykardie entsteht in einem kleinen Erregungskreis, meist im AV-Knoten. <b>Sie beginnt und endet plötzlich</b>, oft bei jungen, gesunden Menschen.
+Sie ist sehr regelmäßig, meist mit 150 bis 220 pro Minute. Die P-Welle sieht man nicht, weil sie in den QRS oder kurz dahinter fällt.
+AV-Knoten:\nOrt des Erregungskreises
+Wie man sie beendet
+Ist der Patient stabil, beginnt man mit <b>vagalen Manövern</b>, zum Beispiel dem modifizierten Valsalva-Manöver: Der Patient presst halb sitzend kräftig Luft aus und wird dann mit angehobenen Beinen flach hingelegt. Reicht das nicht, kann der Arzt <b>Adenosin</b> geben, als sehr schnellen Bolus in eine große Vene, sofort gefolgt von einer Spülung, bei laufendem EKG und mit dem Defibrillator in der Nähe. Sag dem Patienten vorher, dass er sich einige Sekunden lang sehr schlecht fühlen wird.<br><br>Frage vorher nach <b>Asthma</b>, denn Adenosin kann einen Bronchospasmus auslösen. Man gibt es auch nicht bei Vorhofflimmern mit Präexzitation (Wolff-Parkinson-White-Syndrom), bei dem die QRS-Komplexe breit, sehr schnell und unregelmäßig sind.
+Erkenne die Tachykardie
+Prüfe, ob sie regelmäßig ist, ob P-Wellen vorhanden sind und wie hoch die Frequenz ist.
+Sie ist regelmäßig, mit einer normalen P-Welle vor jedem QRS.
+Die RR-Abstände sind alle verschieden, und die P-Wellen fehlen.
+Zwischen den QRS-Komplexen sieht man das Sägezahnmuster.
+Sie ist regelmäßig mit 150 pro Minute, bei 2:1-Überleitung. Jede zweite Flatterwelle ist verdeckt.
+Sie ist sehr regelmäßig, etwa 175 pro Minute, ohne sichtbare P-Wellen.
+Die Stabilität beurteilen
+Der Patient hat Vorhofflimmern wie dieses, aber mit 160 pro Minute. Er schwitzt, hat Brustschmerzen, und der Blutdruck liegt bei 80/50. Ist er stabil?
+Ja, Vorhofflimmern ist häufig
+Nein, der Arzt muss sofort kommen
+Das hängt vom Alter ab
+Niedriger Blutdruck und Brustschmerzen sind Zeichen von Instabilität, deshalb muss man sofort den Arzt rufen.
+Zeichen von Instabilität sind <b>Schock, Synkope, ischämische Brustschmerzen und schwere Herzinsuffizienz</b>. Liegt auch nur eines davon vor, bereitet man die <b>synchronisierte elektrische Kardioversion</b> vor. Eine Ausnahme ist die Sinustachykardie, bei der man die Ursache behandelt.
+Ist der QRS schmal, entsteht die Tachykardie <b>oberhalb der Kammern</b>.
+Ist sie unregelmäßig und ohne P-Wellen, ist es <b>Vorhofflimmern</b>.
+Ist sie regelmäßig mit etwa 150 pro Minute, denke an <b>Vorhofflattern</b>.
+Ist sie sehr regelmäßig, beginnt plötzlich und zeigt keine P-Wellen, ist eine <b>PSVT</b> wahrscheinlich.
+Sind die P-Wellen normal, ist es eine <b>Sinustachykardie</b>. Suche die Ursache.
+Beurteile immer zuerst, ob der Patient stabil ist.
+Ventrikuläre Tachykardie
+Was ein breiter QRS bedeutet
+Entsteht der Impuls an einem Punkt der Kammer, läuft er nicht über die Purkinje-Fasern. Er breitet sich viel langsamer <b>von Zelle zu Zelle</b> aus, und der QRS ist breit und abnorm geformt.
+Der QRS ist auch dann breit, wenn der Impuls oberhalb der Kammern entsteht, aber ein Tawara-Schenkel blockiert ist. Darum geht es in der nächsten Lektion.
+Es ist ein vorzeitiger Schlag, <b>breit, anders als die übrigen</b> und ohne P-Welle davor. Danach folgt eine Pause, und der Patient spürt manchmal ein Stolpern oder einen „Aussetzer“.
+Einzeln sind sie sehr häufig, auch bei gesundem Herzen. Melden muss man sie, wenn sie <b>sehr zahlreich, paarweise, in Gruppen von drei oder mehr oder während Brustschmerzen auftreten</b>. Prüfe Kalium und Magnesium.
+Der Impuls entsteht in den Kammern. Die QRS-Komplexe sind breit, alle gleich, regelmäßig und schnell. Oft ist die Narbe eines Infarkts die Ursache.
+Zur Sicherheit <b>gilt eine regelmäßige Breitkomplextachykardie bis zum Beweis des Gegenteils als ventrikulär</b>, auch wenn der Patient wach ist und spricht.
+Zeichen, die sie bestätigen
+Die P-Wellen sind unabhängig von den QRS-Komplexen. Manchmal erscheint ein schmaler Schlag (Capture Beat) oder einer mit einer Zwischenform (Fusionsschlag). Fehlen diese Zeichen, ist eine ventrikuläre Tachykardie nicht ausgeschlossen.
+Was du zuerst tust
+Am Monitor erscheint dieser Rhythmus. Was tust du zuerst?
+Prüfen, ob der Patient reagiert und atmet
+Amiodaron vorbereiten
+Ein 12-Kanal-EKG schreiben
+Die gesamte Behandlung hängt vom Zustand des Patienten ab.
+<b>Ohne Puls</b> ist es ein Herz-Kreislauf-Stillstand. Man beginnt mit der Reanimation (CPR, Herzdruckmassage und Beatmung) und defibrilliert.<br><b>Mit Puls, aber instabil</b>: Man führt eine synchronisierte elektrische Kardioversion durch.<br><b>Mit Puls und stabil</b>: Rufe den Arzt, schreibe ein 12-Kanal-EKG, bereite einen venösen Zugang vor und halte den Defibrillator in der Nähe.
+Kardioversion und Defibrillation
+Man verwendet dasselbe Gerät, aber der Schock wird zu einem anderen Zeitpunkt abgegeben.
+Schock
+Kardioversion
+Defibrillation
+Sie wird bei einem Patienten <b>mit Puls</b> durchgeführt, meist unter Sedierung. Drückt man <b>SYNC</b>, markiert das Gerät jeden QRS, hier blau, und gibt den Schock in diesem Moment ab. Fiele der Schock auf die T-Welle, könnte er Kammerflimmern auslösen. Prüfe vor jedem Schock, ob die Markierungen noch da sind.
+Sie wird bei einem Patienten <b>ohne Puls</b> durchgeführt, mit <b>ausgeschaltetem</b> SYNC und sofortigem Schock. Wäre SYNC eingeschaltet, würde das Gerät nach einem QRS suchen, den es nicht gibt, und keinen Schock abgeben.
+Es ist eine ventrikuläre Tachykardie, bei der die QRS-Komplexe abwechselnd größer und kleiner werden und sich <b>um die Grundlinie zu drehen</b> scheinen. Sie tritt bei <b>langer QT-Zeit</b> auf, bedingt durch Medikamente oder durch niedriges Kalium und Magnesium.
+Sie kann von selbst enden oder in Kammerflimmern übergehen. Man behandelt sie mit <b>Magnesium</b> i.v. (meist 2 g, nach Protokoll), gleicht das Kalium aus und setzt Medikamente ab, die die QT-Zeit verlängern.
+Die Kammern kontrahieren sich nicht koordiniert und pumpen kein Blut. Die Wellen sind chaotisch, QRS-Komplexe sind nicht erkennbar, und <b>es gibt keinen Puls</b>. Das ist ein Herz-Kreislauf-Stillstand.
+Man muss sofort mit der <b>Reanimation (CPR) beginnen und so früh wie möglich defibrillieren</b>.
+Es gibt keine elektrische Aktivität. Das ist ein Herz-Kreislauf-Stillstand, aber <b>man defibrilliert nicht</b>, denn der Schock soll eine ungeordnete Aktivität beenden, und die fehlt hier. Man reanimiert (CPR) und gibt Adrenalin.
+Reagiert der Patient dagegen, hat sich ein Kabel gelöst.
+Schockbare und nicht schockbare Rhythmen
+Der Patient reagiert nicht und hat keinen Puls. Schau auf den Monitor.
+Ist der Rhythmus schockbar?
+Ja, defibrillieren
+Nein, CPR und Adrenalin
+Das ist Kammerflimmern.
+Das ist eine pulslose ventrikuläre Tachykardie, die man wie Kammerflimmern behandelt.
+Das ist eine Asystolie, und ein Schock ist nicht wirksam.
+Ein organisierter Rhythmus ohne Puls ist eine PEA. Sie ist nicht schockbar, also reanimiert man (CPR) und sucht die Ursache.
+Das ist ein organisierter Rhythmus ohne Puls, also eine PEA.
+Die reversiblen Ursachen des Herz-Kreislauf-Stillstands
+Man merkt sie sich als 4 H und HITS. Die 4 H sind <b>Hypoxie, Hypovolämie, Hypothermie, Hypo- oder Hyperkaliämie</b> und andere Stoffwechselstörungen. <i>HITS</i> steht für <b>Herzbeuteltamponade</b>, <b>Intoxikation</b>, <b>Thrombose</b> (koronar oder pulmonal) und <b>Spannungspneumothorax</b>.
+Erkenne den Rhythmus mit breitem QRS
+Sieh dir die Kurve an und wähle den Namen des Rhythmus.
+Der Rhythmus ist normal, mit einem breiten, vorzeitigen Schlag.
+Die QRS-Komplexe sind breit, untereinander gleich und regelmäßig.
+Die Amplitude der QRS-Komplexe nimmt um die Grundlinie herum zu und ab.
+Die Wellen sind chaotisch, und kein QRS ist erkennbar.
+Die Linie ist flach. Prüfe sofort den Patienten und die Kabel.
+Eine regelmäßige Breitkomplextachykardie ist <b>bis zum Beweis des Gegenteils ventrikulär</b>.
+<b>Schockbar</b> sind Kammerflimmern und die pulslose ventrikuläre Tachykardie.
+<b>Nicht schockbar</b> sind Asystolie und PEA. Man reanimiert (CPR) und gibt Adrenalin.
+Die Torsade de pointes hängt mit einer langen QT-Zeit zusammen. Prüfe <b>Magnesium</b>, Kalium und Medikamente.
+Schau zuerst auf den Patienten, dann auf den Monitor.
+Rechter und linker Tawara-Schenkel
+Das His-Bündel teilt sich in einen <b>rechten</b> und einen <b>linken Tawara-Schenkel</b>. Normalerweise werden beide Kammern gleichzeitig erregt, und der QRS ist schmal.
+Leitet ein Schenkel nicht, wird seine Kammer <b>verspätet</b> erregt, weil der Impuls von der anderen Kammer durch den Muskel kommt. Der QRS dauert 120 ms oder länger.
+Die linke Kammer wird normal erregt, die rechte verspätet. Deshalb zeigt der Vektor im letzten Teil des QRS <b>nach rechts</b>.
+<b>V1</b> liegt rechts und zeichnet die zweite Welle positiv auf, der QRS hat also zwei Zacken. Diese Form schreibt man <b>rSR′</b>, weil die zweite Zacke meist die höhere ist. Hier ist sie niedriger, aber breiter. In <b>V6</b> ist dieselbe Welle negativ und bildet eine <b>breite S-Zacke</b>.
+Rechter Schenkel:\nunterbrochen
+Die rechte Kammer wird zuerst erregt, die linke mit ihrer größeren Muskelmasse verspätet. Während des gesamten QRS zeigt der Vektor <b>nach links</b>.
+In <b>V1</b> ist der QRS breit und <b>negativ, mit einer tiefen Zacke</b>. In <b>V6</b> sieht man eine <b>breite R-Zacke</b>, oft mit einer Kerbe, und die kleine q-Zacke am Anfang fehlt.
+Linker Schenkel:\nunterbrochen
+In V1 unterscheiden
+Ist der QRS breit, schau auf den <b>letzten Teil des QRS in V1</b>, direkt vor der ST-Strecke.
+Ist er <b>positiv</b>, ist es ein Rechtsschenkelblock. Ist er <b>negativ</b>, ist es ein Linksschenkelblock. Als Merkhilfe dient der Blinkerhebel im Auto links vom Lenkrad: nach oben zum Rechtsabbiegen, nach unten zum Linksabbiegen.
+Block
+In V1 ist der letzte Teil des QRS <b>positiv</b>.
+In V1 ist der letzte Teil des QRS <b>negativ</b>.
+Erkenne den Schenkelblock
+Prüfe zuerst die QRS-Dauer, dann V1 und zuletzt V6.
+Was siehst du?
+Normaler QRS
+Der QRS ist schmal.
+Der QRS ist breit, mit zwei Zacken in V1 und einer breiten S-Zacke in V6. Die erste Zacke ist schmal, aber der QRS endet erst nach der zweiten.
+Der QRS ist breit, mit einer tiefen Zacke in V1 und einer breiten R-Zacke in V6.
+Die klinische Bedeutung
+Der <b>Rechtsschenkelblock</b> kommt auch bei gesunden Menschen vor. Tritt er plötzlich zusammen mit Atemnot auf, denke an eine <b>Lungenembolie</b>. Bei Brustschmerzen informiere sofort den Arzt, genau wie beim Linksschenkelblock.
+Der <b>Linksschenkelblock</b> ist fast immer mit einer Herzkrankheit verbunden, etwa mit einer hypertensiven Herzkrankheit, einer koronaren Herzkrankheit oder einem Klappenfehler.
+Brustschmerzen und Linksschenkelblock
+Beim Linksschenkelblock sind ST-Strecke und T-Welle <b>bereits verschoben</b>, entgegengesetzt zum QRS. Das kann einen Infarkt verdecken. Der Patient hat starke Brustschmerzen, und der Block ist seit Jahren bekannt. Was tust du?
+Nichts Dringendes, der Block ist alt
+Sofort den Arzt informieren
+Auf das zweite Troponin warten
+Entscheidend sind die Symptome, auch wenn der Block seit Jahren bekannt ist.
+Der Arzt kann die <b>Sgarbossa-Kriterien</b> anwenden. Sie suchen nach einer ST-Verschiebung in dieselbe Richtung wie der QRS oder nach einer unverhältnismäßig großen Verschiebung. Ein Linksschenkelblock mit starkem Verdacht auf einen akuten Infarkt wird als Notfall behandelt.
+In I, V5 und V6 ist die T-Welle meist negativ
+Der QRS dauert 120 ms oder länger, also mindestens 3 kleine Kästchen.
+Beim <b>Rechtsschenkelblock</b> findet man rSR′ in V1 und eine breite S-Zacke in I und V6.
+Beim <b>Linksschenkelblock</b> findet man eine tiefe Zacke in V1 und eine breite R-Zacke in I und V6.
+Ist der letzte Teil des QRS in V1 positiv, ist es ein Rechtsschenkelblock. Ist er negativ, ist es ein Linksschenkelblock.
+Beim Linksschenkelblock beurteilt man die ST-Strecke nicht nach den üblichen Kriterien. Bei Brustschmerzen <b>informiere sofort den Arzt</b>.
+Die ST-Hebung zeigt sich in V1, V2, V3 und V4. Das entspricht dem RIVA (LAD).
+Die ST-Hebung zeigt sich in II, III und aVF. Das entspricht meist der rechten Koronararterie (RCA).
+Die ST-Hebung zeigt sich in I, aVL, V5 und V6. Das entspricht dem RCX oder einem Diagonalast.
+Vorher
+Der Herzschlag vor dem Infarkt.
+Minuten
+Die <b>T-Wellen werden hoch und breit</b>. Das ist das erste Zeichen, es hält aber nur kurz an und wird oft nicht aufgezeichnet. Sind die Schmerzen typisch, wiederhole das EKG.
+Stunden
+Es erscheint die <b>ST-Hebung</b>. Der Muskel leidet unter Sauerstoffmangel, lässt sich aber noch retten, wenn die Koronararterie wieder eröffnet wird.
+Tage
+Es erscheinen <b>tiefe Q-Zacken und negative T-Wellen</b>, während die ST-Strecke zur Grundlinie zurückkehrt. Ein Teil des Muskels ist abgestorben.
+Monate
+Oft bleibt die <b>Q-Zacke</b>, sie entspricht der Narbe. Manchmal wird sie kleiner oder verschwindet.
+<b>ST-Senkung in sechs oder mehr Ableitungen und ST-Hebung in aVR.</b> Das ist eine ausgedehnte Ischämie der Innenschicht. Ursache kann eine Stenose des Hauptstamms oder mehrerer Koronararterien sein.
+de Winter
+In V1-V6 beginnt die ST-Strecke <b>unter</b> der Grundlinie und steigt zu einer <b>hohen, symmetrischen T-Welle</b> an. Der RIVA (LAD) kann verschlossen sein, deshalb behandelt man das wie einen STEMI.
+Wellens
+In V2 und V3 sind die <b>T-Wellen tief negativ oder biphasisch</b>, oft wenn die Schmerzen schon vorbei sind. Der RIVA (LAD) hat eine kritische Stenose und kann sich in den nächsten Tagen verschließen. Ein Belastungs-EKG ist kontraindiziert.
+Der Verletzungsstrom
+Eine Zelle ohne Sauerstoff kann ihr Ruhepotenzial nicht halten. Zwischen gesundem und ischämischem Bereich fließt deshalb auch dann Strom, wenn die Kurve flach sein sollte. Das ist der <b>Verletzungsstrom</b>.
+Im EKG verschiebt er die ST-Strecke. In diesem Fall ist der <b>RIVA (LAD)</b> verschlossen.
+ST-Hebung und ST-Senkung
+Betrifft die Ischämie die <b>gesamte Wanddicke</b>, fließt der Strom zur Elektrode, die davor liegt, und <b>die ST-Strecke hebt sich</b>. Meist ist die Koronararterie verschlossen.
+Betrifft sie <b>nur die Innenschicht</b>, fließt der Strom von den Elektroden weg, und <b>die ST-Strecke senkt sich</b>. Der Blutfluss in der Koronararterie ist vermindert, aber noch vorhanden.
+Art der Ischämie
+Ganze Wand
+Innenschicht
+In V3 liegt die ST-Strecke über der Grundlinie. Das ist ein <b>STEMI</b> (Infarkt mit ST-Hebung), in diesem Fall der Vorderwand.
+In V5 liegt die ST-Strecke unter der Grundlinie. Steigt im Blut das <b>Troponin</b> an, das aus abgestorbenen Zellen freigesetzt wird, ist es ein <b>NSTEMI</b>. Ein NSTEMI kann auch bei normalem EKG vorliegen.
+Die Grenzwerte der ST-Hebung
+Man misst die Verschiebung am <b>J-Punkt</b> gegenüber der Grundlinie. Sie muss in mindestens <b>zwei benachbarten Ableitungen</b> vorhanden sein.
+Der Grenzwert beträgt <b>1 mm</b> in allen Ableitungen außer V2 und V3.
+In V2-V3 ist eine kleine Hebung normal, und der Grenzwert liegt höher. Er beträgt <b>2 mm</b> bei Männern ab 40 Jahren, <b>2,5 mm</b> bei jüngeren Männern und <b>1,5 mm</b> bei Frauen.
+Für die <b>ST-Senkung</b> genügt <b>ein halber Millimeter</b>, ebenfalls in zwei benachbarten Ableitungen.
+Wann die Grenzwerte nicht gelten
+Linksschenkelblock und Hypertrophie der linken Kammer verschieben die ST-Strecke auch ohne Infarkt, deshalb gelten die Grenzwerte in diesen Fällen nicht. Eine Hebung knapp unter dem Grenzwert zeigst du bei typischen Schmerzen trotzdem sofort dem Arzt.
+Welche Wand, welche Koronararterie
+Die Ableitungen zeigen die <b>Lokalisation</b> des Infarkts an. Blau sind die mit ST-Hebung, rot die gegenüberliegenden mit ST-Senkung.
+Wand
+<b>V1-V4</b> entsprechen dem RIVA (LAD). Das ist der ausgedehnteste Infarkt.
+<b>II, III und aVF</b> entsprechen meist der rechten Koronararterie (RCA), manchmal dem RCX. In aVL senkt sich die ST-Strecke.
+<b>I, aVL, V5 und V6</b> entsprechen dem RCX oder einem Ast des RIVA (LAD).
+ST-Verschiebung an normalen Herzschlägen, Schema
+Erkenne die Lokalisation des Infarkts
+Suche die Ableitungen mit ST-Hebung und prüfe, ob sie benachbart sind.
+Welche Wand ist betroffen?
+Zusätzliche Ableitungen
+<b>Rechte Kammer.</b> Setze bei einem inferioren Infarkt V4 auf die rechte Seite, an die spiegelbildliche Stelle, um <b>V4R</b> aufzuzeichnen. Beträgt die ST-Hebung mindestens 0,5 mm, ist auch die rechte Kammer betroffen. In diesem Fall <b>sind Nitrate zu vermeiden</b>, weil der Blutdruck stark abfallen kann.
+<b>Hinterwand.</b> Bei ST-Senkung in V1-V3 kann ein Infarkt der Hinterwand vorliegen. Schreibe <b>V7-V9</b>, auf gleicher Höhe wie V6, weiter zum Rücken hin.
+Der zeitliche Verlauf des Infarkts
+Während eines Infarkts ändert sich die Kurve innerhalb von Minuten, Stunden und Tagen. Das ist der Herzschlag vor dem Infarkt. Welche Veränderung erscheint meist zuerst?
+Tiefe Q-Zacken
+Hohe, breite T-Wellen
+Negative T-Wellen
+Hohe, breite T-Wellen erscheinen in den ersten Minuten. Tiefe Q-Zacken und negative T-Wellen kommen später.
+Deshalb muss man das EKG wiederholen und mit den früheren vergleichen. Verfolge jetzt den Ablauf.
+Zeitpunkt
+Typische Schmerzen und normales EKG
+Ein 60-jähriger Mann spürt seit einer Stunde einen Druck auf der Brust, der in den Arm ausstrahlt. Das EKG ist normal. Was denkst du?
+Es ist kein Infarkt
+Ein Infarkt ist nicht ausgeschlossen
+Es ist eine Angstattacke
+Ein normales EKG reicht nicht, um einen Infarkt auszuschließen.
+<b>Auf Station.</b> Das EKG muss innerhalb von <b>10 Minuten</b> geschrieben <b>und befundet</b> werden. Ist es normal, aber die Schmerzen halten an, wiederhole es alle 15-30 Minuten und vergleiche. Nötig sind auch Troponin, Monitor und venöser Zugang. Ältere Menschen, Frauen und Diabetiker können andere Symptome haben, etwa Atemnot, Übelkeit und Schwitzen.
+Andere Ursachen einer ST-Hebung
+Eine ST-Hebung kann andere Ursachen haben. Im Zweifel behandelt man sie als Infarkt, bis der Arzt ihn ausschließt.
+<b>Perikarditis.</b> Die ST-Strecke ist in fast allen Ableitungen sattelförmig gehoben, und die PQ-Strecke ist gesenkt. Die Schmerzen werden im Liegen stärker.
+<b>Frühe Repolarisation.</b> Sie kommt bei jungen, gesunden Menschen vor, mit einer kleinen Hebung, die über Jahre gleich bleibt.
+<b>Linksschenkelblock und Hypertrophie der linken Kammer.</b>
+<b>Aneurysma nach altem Infarkt.</b> Man sieht tiefe Q-Zacken, und die ST-Hebung bleibt über Monate bestehen. Der Vergleich mit einem Vor-EKG hilft, es zu erkennen.
+Diffuse ST-Hebung, Schema
+Gefährliche Bilder ohne typische ST-Hebung
+Die Brustschmerzen sind seit einer Stunde vorbei, aber in V2 und V3 sieht die T-Welle jetzt so aus. Was denkst du?
+Die Gefahr ist vorbei
+Die Koronararterie kann sich noch verschließen
+Das ist die Narbe eines alten Infarkts
+Diese T-Welle erscheint gerade dann, wenn die Schmerzen vorbei sind, aber die Koronararterie ist immer noch kritisch verengt.
+Diese drei Bilder zeigst du <b>sofort</b> dem Arzt, auch wenn sie nicht wie ein STEMI aussehen.
+Ein Fall zum Lesen
+Eine 66-jährige Frau hat seit 40 Minuten Brustschmerzen und schwitzt.
+Wo liegt die ST-Strecke über der Grundlinie?
+Nirgends
+Die Hebung ist in V2-V4 deutlich, in V1 und V5 kleiner.
+Hinterwand
+V1-V4 liegen vor dem Septum und der Vorderwand.
+Was tust du?
+Auf das Troponin warten
+Das EKG morgen wiederholen
+Sofort den Arzt informieren, es ist ein STEMI
+Man wartet nicht auf den Troponinwert. Je früher die Koronararterie eröffnet wird, desto weniger Muskel geht verloren.
+Eine <b>ST-Hebung</b> in zwei benachbarten Ableitungen mit Brustschmerzen behandelt man bis zum Beweis des Gegenteils als STEMI. Informiere sofort den Arzt.
+V1-V4 entsprechen der <b>Vorderwand</b>, II, III und aVF der <b>inferioren Wand</b>, I, aVL, V5 und V6 der <b>Seitenwand</b>.
+Eine reziproke Veränderung in den gegenüberliegenden Ableitungen erhärtet den Verdacht.
+Schreibe bei einem inferioren Infarkt auch <b>V4R</b>.
+Das EKG muss innerhalb von 10 Minuten geschrieben werden. <b>Ist es normal, ist ein Infarkt nicht ausgeschlossen</b>, und man muss es wiederholen.
+<b>Niedriges Kalium.</b> Die T-Welle flacht ab, nach ihr erscheint eine weitere Welle, die <b>U-Welle</b>, und die ST-Strecke senkt sich. Es drohen Kammerarrhythmien.
+<b>Normalwert</b>, etwa 3,5 bis 5 mmol/L.
+<b>Hohes Kalium.</b> Die T-Welle wird <b>hoch, schmal und spitz</b>.
+Die P-Welle flacht ab, die PQ-Zeit wird länger, und der <b>QRS wird breiter</b>.
+QRS und T-Welle verschmelzen zu einer <b>einzigen breiten Welle</b>. Innerhalb weniger Minuten kann es zum Herz-Kreislauf-Stillstand kommen.
+Ventrikulär
+Der Spike liegt <b>direkt vor dem QRS</b>. Der QRS ist breit, weil der Impuls von der Spitze der Schrittmachersonde in der Kammer ausgeht und nicht von den Purkinje-Fasern.
+Atrial
+Der Spike liegt <b>direkt vor der P-Welle</b>. Danach läuft der Impuls über das normale Erregungsleitungssystem, und der QRS ist schmal.
+Zweikammer
+Es gibt <b>zwei Spikes</b>, einen vor der P-Welle und einen vor dem QRS.
+Capture-Verlust
+<b>Auf den Spike folgt kein QRS.</b> Der Reiz wird abgegeben, aber der Muskel antwortet nicht. Prüfe sofort den Patienten und den Puls und informiere dann den Arzt, denn die Schrittmachersonde kann sich verschoben haben.
+Undersensing
+Der Schrittmacher <b>erkennt die Eigenschläge des Patienten nicht</b>, und die Spikes fallen zufällig auf den QRS, auf die T-Welle oder in die Pausen. Informiere den Arzt, denn ein Reiz auf die T-Welle kann eine Arrhythmie auslösen.
+Das Kalium
+Das Ruhepotenzial der Zellen hängt vom Kalium ab. Ändert sich der Kaliumwert im Blut, ändert sich auch die Kurve. Bewege den Regler, um zu sehen, wie.
+Kalium im Blut
+Bring das Kalium unter 3
+Bring das Kalium über 7
+schematische Kurve, die tatsächliche Abfolge kann abweichen
+Was bei hohem Kalium zu tun ist
+Ein Dialysepatient hat eine Sitzung ausgelassen. Er ist schwach, hat hohe, spitze T-Wellen und einen breiten QRS. Welches Medikament schützt das Herz sofort?
+Ein Diuretikum
+Kalzium i.v.
+Magnesium
+Kalzium stabilisiert die Membran der Herzzellen innerhalb weniger Minuten.
+Kalzium <b>senkt den Kaliumspiegel nicht</b>. Dafür braucht man Insulin mit Glukose, Salbutamol und oft die Dialyse. Das EKG kann auch bei sehr hohem Kalium fast normal sein. Deshalb gilt: <b>Ab 6,5 mmol/L ist es ein Notfall, auch wenn die Kurve normal aussieht.</b> Bei einer hämolytischen Probe kann der Wert falsch hoch ausfallen. Informiere den Arzt und wiederhole die Blutentnahme, aber warte bei verändertem EKG nicht auf das Ergebnis.
+Die lange QT-Zeit
+Dauert die Repolarisation zu lange, kann eine <b>Torsade de pointes</b> auftreten. Vergleiche das Ende der T-Welle mit der Mitte des RR-Abstands.
+Lang
+QT 380 ms bei 60 pro Minute. Die T-Welle endet vor der Mitte des RR-Abstands.
+QT 560 ms bei 60 pro Minute. Die T-Welle endet nach der Mitte des RR-Abstands. Bei <b>mehr als 500 ms</b> ist das Risiko hoch.
+<b>Antiarrhythmika</b>: Amiodaron, Sotalol
+<b>Antibiotika</b>: Clarithromycin, Azithromycin, Levofloxacin, Moxifloxacin
+<b>Andere</b>: Haloperidol, Methadon, Ondansetron
+<b>Elektrolytstörungen</b>: niedriges Kalium, Magnesium oder Kalzium
+Mehrere Risikofaktoren zusammen
+Eine Patientin nimmt seit Monaten Amiodaron, heute wurde ihr Clarithromycin verordnet. Sie hat erbrochen, das Kalium liegt bei 3,1 und die QTc-Zeit bei 510 ms. Was tust du?
+Das Medikament geben, die Dosis stimmt
+Vor der Gabe den Arzt anrufen
+Warten, bis das Erbrechen aufhört
+Die Risiken addieren sich: zwei Medikamente, die die QT-Zeit verlängern, niedriges Kalium und eine QTc-Zeit über 500 ms.
+<b>Auf Station.</b> Bevor du ein neues Medikament gibst, das die QT-Zeit verlängert, prüfe das letzte EKG, das Kalium und die übrige Medikation.
+Der Schrittmacher
+Der Reiz des Schrittmachers erscheint als dünne senkrechte Linie, der sogenannte <b>Spike</b>. Auf jeden Spike muss eine Welle folgen.
+Was passiert in dieser Kurve?
+Der Schrittmacher arbeitet richtig
+Manche Reize lösen keine Kontraktion aus
+Die Reize kommen zum falschen Zeitpunkt
+Nach einigen Spikes fehlt der QRS.
+Vergleiche das jetzt mit den anderen Stimulationsarten.
+Stimulationsart
+Wenn die Spikes nicht zu sehen sind
+Moderne Schrittmacher arbeiten mit sehr kleinen Impulsen, die der Monitor manchmal nicht anzeigt. Hat der Patient einen Schrittmacher und ist der QRS breit und regelmäßig, prüfe, ob am Monitor die Schrittmachererkennung eingeschaltet ist.
+Zu hohe oder zu niedrige QRS-Komplexe
+Die QRS-Amplitude hängt von der Muskelmasse und vom Gewebe zwischen Herz und Elektroden ab.
+<b>Hoch.</b> Die typische Ursache ist die Hypertrophie der linken Kammer, oft durch Bluthochdruck. Ein häufig verwendetes Kriterium ist S in V1 plus R in V5 oder V6 ab <b>35 mm</b>. Bei jungen, schlanken Menschen kann das normal sein.
+<b>Niedrig.</b> Die Ausschläge liegen in allen Extremitätenableitungen unter 5 mm, zum Beispiel durch Adipositas, COPD oder Flüssigkeit im Herzbeutel.
+<b>Niedrige QRS-Komplexe, Tachykardie und fallender Blutdruck</b> lassen an eine <b>Herzbeuteltamponade</b> denken. Rufe sofort Hilfe.
+Amplitude
+Hoch
+Niedrig
+Normale Amplitude.
+Die QRS-Komplexe sind in V5 und V6 hoch, mit einer tiefen S-Zacke in V1.
+Die QRS-Komplexe sind niedrig, aber ihre Form ist erhalten.
+veränderte Amplituden, Schema
+Erkenne die Veränderung
+Sieh dir die Kurve an und wähle die Antwort.
+Die T-Wellen sind hoch, schmal und spitz.
+Die T-Welle ist fast flach, und auf sie folgt eine kleine U-Welle.
+Die T-Welle endet weit nach der Mitte des RR-Abstands.
+Vor jedem breiten QRS steht ein Spike.
+Die P-Wellen fehlen, und der sehr breite QRS verschmilzt mit der T-Welle. Das ist die schwerste Veränderung.
+Was erkennst du?
+Hohes Kalium
+Niedriges Kalium
+Lange QT-Zeit
+Schrittmacher
+Bei <b>hohem Kalium</b> sind die T-Wellen spitz, dann flacht die P-Welle ab, und der QRS wird breiter. Kalzium i.v. schützt das Herz.
+Bei <b>niedrigem Kalium</b> ist die T-Welle flach, und die U-Welle erscheint.
+Liegt die <b>QTc-Zeit über 500 ms</b>, prüfe Medikamente, Kalium und Magnesium und informiere den Arzt.
+Bei einem <b>Schrittmacher</b> muss auf jeden Spike eine Welle folgen.
+Ein stark veränderter Laborwert ist auch dann wichtig, wenn das EKG normal aussieht.
+hohes Kalium, schematische Kurve
+Zehn Patienten
+Lies jeweils die Vorgeschichte, sieh dir die Kurve an und beantworte die Fragen der Reihe nach.
+Bist du bei einem Fall unsicher, wiederhole die passende Lektion und versuche es dann noch einmal.
+Fall 1
+Ein 58-jähriger Mann hat seit einer Stunde Brustschmerzen und Übelkeit. Der Blutdruck liegt bei 105/65.
+Das sind die drei inferioren Ableitungen.
+Was passiert in der gegenüberliegenden Ableitung?
+In aVL ist die ST-Strecke gesenkt
+In aVL ist die ST-Strecke gehoben
+aVL ist normal
+Das ist eine reziproke Veränderung, und sie bestätigt den Verdacht.
+Du hast den Arzt informiert. Was schreibst du danach?
+Ein EKG mit 50 mm/s
+Nur II am Monitor
+Damit siehst du, ob die rechte Kammer betroffen ist. Solange das nicht klar ist, gibt man keine Nitrate.
+Fall 2
+Eine 27-jährige Frau hat Herzrasen, das plötzlich beim Lesen begonnen hat. Sie ist wach, der Blutdruck liegt bei 118/70.
+schmal und regelmäßig
+breit und regelmäßig
+schmal und unregelmäßig
+Die Frequenz liegt bei etwa 175 pro Minute und der Rhythmus ist sehr regelmäßig.
+Welcher Rhythmus ist am wahrscheinlichsten?
+Er hat plötzlich begonnen, ist regelmäßig und zeigt keine P-Wellen.
+Die Patientin ist stabil. Was macht man zuerst?
+Elektrische Kardioversion
+Vagale Manöver
+Adrenalin
+Reichen sie nicht aus, kann der Arzt Adenosin geben.
+Fall 3
+Eine 83-jährige Frau ist im Bad gestürzt, nachdem sie kurz das Bewusstsein verloren hatte. Der Blutdruck liegt bei 95/50.
+gehören zusammen, PQ-Zeit konstant
+sind unabhängig voneinander
+Beide sind regelmäßig, aber die PQ-Zeit wechselt ständig.
+Keine P-Welle wird übergeleitet. Die Kammern schlagen in einem Ersatzrhythmus.
+Was bereitest du vor?
+Externen Schrittmacher und Monitor
+Einen Betablocker
+Den Entlassungsbrief
+Die Synkope ist ein Warnzeichen. Man muss auch die Medikamente überprüfen, die das Herz verlangsamen.
+Fall 4
+Ein 71-jähriger Mann ist am zweiten Tag nach einer Hüftoperation. Er sagt: „Mein Herz flattert.“ Der Blutdruck liegt bei 125/80.
+Die RR-Abstände sind…
+gleich
+unregelmäßig, ohne Muster
+Die Abstände sind alle verschieden.
+Er ist unregelmäßig und ohne P-Wellen.
+Du informierst den Arzt. Was prüfst du außerdem?
+Kalium, Schmerzen, Fieber, Volumenstatus, Sauerstoff
+Nichts, das ist in diesem Alter häufig
+Nach einer Operation gibt es oft eine Ursache, die man beheben kann. Danach entscheidet der Arzt über Frequenzkontrolle und Antikoagulation.
+Fall 5
+Der Monitor in Zimmer 4 schlägt Alarm. Der Patient reagiert nicht und atmet nicht.
+Bewegungsartefakt
+Die Wellen sind chaotisch, und der Patient reagiert nicht, also ist es kein Artefakt.
+Den diensthabenden Arzt anrufen und warten
+Hilfe rufen, sofort CPR, Defibrillator
+Einen venösen Zugang suchen
+Führe die Herzdruckmassage ohne Unterbrechung durch und defibrilliere, sobald das Gerät bereit ist.
+Fall 6
+Ein 64-jähriger Mann, der vor drei Jahren einen Infarkt hatte, hat Herzrasen und Schwindel. Er reagiert, der Blutdruck liegt bei 80/45.
+Er ist breit und regelmäßig, etwa 170 pro Minute.
+Wie stufst du diesen Rhythmus ein?
+Als PSVT, weil der Patient wach ist
+Als ventrikuläre Tachykardie bis zum Beweis des Gegenteils
+Auch ein wacher Patient kann eine ventrikuläre Tachykardie haben, und ein alter Infarkt macht sie sehr wahrscheinlich.
+Der Patient hat einen Puls, ist aber instabil. Was bereitest du vor?
+Synchronisierte elektrische Kardioversion
+Nur Beobachtung
+Bei einem Blutdruck von 80/45 ist der Patient instabil. Rufe sofort Hilfe und bringe den Defibrillator ans Bett.
+Fall 7
+Eine 69-jährige Dialysepatientin hat die letzte Sitzung ausgelassen. Ihre Beine sind schwach.
+Was fällt dir an der Kurve auf?
+Hohe, spitze T-Wellen, breiter QRS
+Flache T-Wellen und U-Welle
+ST-Hebung in nur einer Wand
+Auch die P-Welle ist fast verschwunden.
+Woran denkst du?
+Infarkt
+Eine Niereninsuffizienz mit ausgelassener Dialyse ist die typische Situation.
+Welches Medikament wird voraussichtlich zuerst verordnet?
+Kalium i.v.
+Kalzium i.v.
+Nitrate
+Es schützt das Herz sofort. Danach braucht man Insulin mit Glukose, Salbutamol und Dialyse. Informiere sofort den Arzt, ohne auf das Labor zu warten.
+Fall 8
+Eine 45-jährige Frau unter Methadon erbricht seit zwei Tagen. Sie hat gerade für einige Sekunden das Bewusstsein verloren.
+Was ist das für ein schneller Rhythmus?
+Die QRS-Komplexe sind breit, ändern ihre Amplitude und drehen sich um die Grundlinie.
+Was war vor der Arrhythmie zu sehen?
+Eine lange QT-Zeit
+Eine lange PQ-Zeit
+Methadon verlängert die QT-Zeit, und Erbrechen senkt Kalium und Magnesium.
+Welches Medikament erwartest du?
+Magnesium i.v.
+Amiodaron
+Digitalis
+Amiodaron verlängert die QT-Zeit und ist hier zu vermeiden. Halte den Defibrillator in der Nähe, denn die Arrhythmie kann wiederkommen und in Kammerflimmern übergehen.
+Fall 9
+Ein 35-jähriger Mann hat eine Lungenentzündung mit 39,2 °C Fieber und schneller Atmung. Der Blutdruck liegt bei 110/70.
+Kommt vor jedem QRS eine P-Welle?
+Es gibt eine normale P-Welle mit konstanter PQ-Zeit.
+Vorhofflattern 2:1
+Die Frequenz liegt bei etwa 125 pro Minute, mit normalen P-Wellen.
+Was behandelt man?
+Den Rhythmus, mit einer Kardioversion
+Die Ursache: Fieber, Infektion, Sauerstoff, Flüssigkeit
+Die Tachykardie ist eine Reaktion auf Fieber und Infektion. Eine steigende Frequenz kann auch das erste Zeichen einer Sepsis sein.
+Fall 10
+Ein 50-jähriger Mann bekommt vor einer Operation ein Kontroll-EKG. Er hat keine Beschwerden. Ableitung I sieht anders aus als vor einem Monat.
+Wie sieht Ableitung I aus?
+Vollständig negativ, auch die P-Welle
+P-Welle, QRS und T-Welle sind alle negativ.
+Wie sieht aVR aus?
+Negativ, wie immer
+Positiv
+Normalerweise ist sie negativ. Die Brustwandableitungen sind normal.
+Den Kardiologen wegen eines Lateralinfarkts rufen
+Die Armkabel prüfen und das EKG wiederholen
+Die Armelektroden sind vertauscht. Wiederhole das EKG und melde den Fehler, damit die falsche Aufzeichnung nicht in der Akte abgelegt wird.
+Wann du sofort Hilfe rufst
+Um Hilfe zu holen, musst du den genauen Namen des Rhythmus nicht kennen. Rufe in diesen Fällen sofort Hilfe:
+der Patient <b>reagiert nicht</b>, egal was der Monitor zeigt;
+der Rhythmus ist zu schnell oder zu langsam, <b>und</b> es bestehen niedriger Blutdruck, Verwirrtheit, Brustschmerzen, Synkope oder Atemnot;
+es besteht eine <b>Breitkomplextachykardie</b>, auch wenn der Patient wach ist;
+in zwei benachbarten Ableitungen besteht eine <b>ST-Hebung</b>, oder der Patient hat typische Brustschmerzen, auch bei normalem EKG;
+es besteht ein <b>Mobitz 2 oder ein kompletter AV-Block</b>;
+die <b>QTc-Zeit liegt über 500 ms</b>;
+die <b>T-Wellen sind spitz oder der QRS wird breiter</b> bei jemandem, der hohes Kalium haben kann.
+Wie es weitergeht
+Du hast die Lektionen abgeschlossen.
+Um ein EKG lesen zu lernen, braucht man <b>viel Übung</b>, immer in derselben Reihenfolge. In der Simulation findest du 21 Rhythmen. Öffne einen, ohne auf den Namen zu schauen, und versuche, ihn zu beschreiben.
+Lies auf Station jedes EKG zuerst selbst, bevor du den Befund ansiehst, und vergleiche dann.
+Die Grenzen dieser Lektionen
+Die Lektionen dienen dem Lernen und nicht der Diagnose. Bei Medikamenten und Dosierungen halte dich an die Protokolle der Station und die ärztliche Verordnung. Die Rhythmen stammen aus einem Herzmodell, ein echtes EKG kann also weniger sauber und weniger typisch sein.
+{0} von {1}
+I + III = II
+I und aVL
+II, III und aVF
+I, II und III
+I und III
+aVR und aVF
+Von V1 bis V6
+<b>P und PQ</b>
+<b>T und QT</b>
+P und PQ
+T und QT
+II, III, aVF
+Der QRS ist…
+P-Wellen und QRS…
+Ja
+Nein
+PQ
+PQ 160 ms
+PQ 260 ms
+PQ 90 ms
+In <b>{0}</b> liegt der +-Pol bei {1}.
+Sinuspause

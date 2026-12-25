@@ -1,0 +1,1233 @@
+Położenie bieguna +
+Kierunek strzałki
+Pierwsza strzałka
+Druga strzałka
+prawa strona pacjenta
+lewa strona pacjenta
+schemat
+Odpowiedz, aby zobaczyć zapis
+powyżej
+poniżej
+na linii
+{0} kratki
+QRS powiększony, bez zachowania skali
+Trzy poprawne odpowiedzi
+Odpowiedzi
+Następny
+Poprawnie.
+Niepoprawnie.
+Poprawna odpowiedź
+Twoja odpowiedź
+Skąd bierze się sygnał
+Komórki w spoczynku i komórki pobudzone
+Elektroda
+Co rejestruje i dlaczego jedna nie wystarcza
+Odprowadzenie
+Dwa bieguny i kierunek zapisu
+Pomiar między dwoma punktami
+Podczas depolaryzacji serca między dwoma punktami skóry pojawia się niewielka różnica potencjałów, około 1 miliwolta (mV).
+Elektrokardiograf mierzy ją między biegunem dodatnim (<b>+</b>) a biegunem ujemnym (<b>−</b>). Taka para biegunów to <b>odprowadzenie</b>.
+Dla uproszczenia widać tu tylko fragment mięśnia. Na żółto zaznaczono front pobudzenia, czyli komórki, które w danej chwili się depolaryzują.
+Gdy fala biegnie w stronę +
+Fala rusza od strony bieguna − i biegnie w stronę +. Dopóki się do niego zbliża, zapis znajduje się powyżej <b>linii izoelektrycznej</b>, czyli płaskiej linii między załamkami.
+Gdy wszystkie komórki są pobudzone, nie ma już różnicy między poszczególnymi strefami i zapis wraca do linii izoelektrycznej. <b>Płaska linia</b> oznacza więc, że w tej chwili ładunek się nie zmienia. Może się tak zdarzyć także wtedy, gdy pobudzony jest cały mięsień.
+Gdy fala oddala się od +
+Fala jest taka sama jak poprzednio, ale bieguny zamieniono miejscami i teraz rusza ona od strony +. Jak będzie wyglądał zapis?
+Powyżej linii izoelektrycznej
+Poniżej linii izoelektrycznej
+Płaski
+Fala oddala się od +, więc zapis schodzi poniżej linii izoelektrycznej. Mięsień pobudził się tak samo jak poprzednio, zmieniły się tylko bieguny.
+Gdy fala biegnie w poprzek
+Teraz bieguny leżą po bokach, a fala przechodzi pośrodku, w tej samej odległości od obu. Jak będzie wyglądał zapis?
+Prawie płaski
+Oba bieguny rejestrują prawie takie samo napięcie, więc różnica jest bliska zeru i zapis pozostaje prawie płaski.
+W prawdziwym EKG w takiej sytuacji często widać wychylenie dwufazowe, częściowo powyżej, a częściowo poniżej linii. Dzieje się tak dlatego, że w czasie uderzenia serca kierunek pobudzenia się zmienia: najpierw zbliża się ono do +, a potem się oddala.
+Obróć odprowadzenie
+Przeciągaj biegun <b>+</b> wokół mięśnia i obserwuj, jak zmienia się zapis. Fala w mięśniu pozostaje cały czas taka sama.
+Znajdź położenie z najwyższym wychyleniem
+Znajdź położenie z najgłębszym wychyleniem
+Znajdź położenie, w którym wychylenie prawie znika
+Odprowadzenie II na ciele
+W odprowadzeniu II biegun − znajduje się na prawej ręce, a + na lewej nodze. Komory pobudzają się głównie w dół i w lewo, czyli w stronę +. Dlatego w II <b>zespół QRS</b>, czyli grupa załamków pochodzących z komór, jest wysoki i dodatni.
+Z 10 elektrod uzyskuje się <b>12 odprowadzeń</b>, które rejestrują to samo uderzenie serca z 12 różnych kierunków.
+Wypróbuj aVR
+W aVR biegun + znajduje się na prawej ręce, a komory pobudzają się w dół i w lewo. Jaki będzie zespół QRS?
+Głównie dodatni
+Głównie ujemny
+Pobudzenie oddala się od prawej ręki, na której znajduje się +, więc w aVR zespół QRS jest głównie ujemny.
+<b>Na oddziale.</b> Jeśli QRS jest dodatni w aVR, a w odprowadzeniu I wszystkie załamki są ujemne, łącznie z P, od razu sprawdź elektrody na rękach, bo prawdopodobnie zostały zamienione.
+Zapamiętaj
+Odprowadzenie mierzy <b>różnicę potencjałów między dwoma biegunami</b>.
+Jeśli pobudzenie biegnie w stronę +, zapis <b>wznosi się</b>, a jeśli oddala się od +, <b>opada</b>. Jeśli biegnie w poprzek, zapis pozostaje <b>prawie płaski</b> albo jest dwufazowy.
+12 odprowadzeń rejestruje to samo uderzenie serca z różnych kierunków.
+Ograniczenia tego schematu
+W tym schemacie wszystkie komórki repolaryzują się jednocześnie i linia pozostaje płaska. W prawdziwym sercu repolaryzacja przebiega w określonej kolejności i tworzy załamek T, o którym będzie mowa później.
+Wektor
+Jak sumują się prądy serca
+Jedna strzałka dla każdej strefy
+To prawidłowe uderzenie serca zatrzymane w połowie zespołu QRS. Każda pobudzająca się strefa wytwarza niewielki prąd o określonym kierunku i natężeniu, który można przedstawić jako <b>strzałkę</b>.
+Grot pokazuje kierunek pobudzenia, a długość strzałki natężenie prądu.
+kropka wskazuje pokazaną chwilę
+Dwie przeciwne strzałki
+Dwie strefy pobudzają się w tej samej chwili, z tym samym natężeniem i w przeciwnych kierunkach. Ile sygnału dociera do skóry?
+Dwa razy więcej
+Prawie nic
+Tylko sygnał z bliższej strefy
+Oba prądy się znoszą i do skóry nie dociera prawie nic.
+W sercu dzieje się tak cały czas. Duża część aktywności elektrycznej znosi się w ten sposób, a EKG rejestruje tylko to, co zostaje.
+suma równa zeru
+Suma dwóch strzałek
+Przeciągaj oba pomarańczowe groty. Zielona strzałka jest ich sumą, czyli tym, co rejestruje się z daleka.
+Uzyskaj jak najdłuższą sumę
+Zmniejsz sumę prawie do zera
+Suma całego serca
+To strzałki z jednej chwili, każda o własnym kierunku. Co zostanie po zsumowaniu wszystkich?
+Prawie nic, znoszą się
+Jedna strzałka
+Po jednej strzałce na każdą komorę
+Wiele strzałek znosi się wzajemnie, ale nie wszystkie. Suma pozostałych to jedna strzałka.
+Ta strzałka to <b>wektor serca</b>. Przedstawia aktywność elektryczną całego serca w danej chwili. Przesuń suwak, aby ustawić strzałki jedną za drugą. Wektor biegnie od początku pierwszej strzałki do grotu ostatniej.
+Ułóż strzałki jedna za drugą
+Dlaczego jest skierowany w lewo
+Lewa komora, tu pokazana w przekroju, ma najgrubszą ścianę, bo musi tłoczyć krew do całego ciała. Ma więcej mięśnia, więc wytwarza silniejsze prądy, które przesuwają sumę w jej stronę.
+Dlatego na szczycie zespołu QRS prawidłowy wektor jest skierowany <b>w lewo i w dół</b>.
+Droga wektora podczas QRS
+Podczas pobudzania komór wektor zmienia kierunek i długość, a jego grot zakreśla pętlę. Pełny obieg trwa około jednej dziesiątej sekundy.
+Na początku pobudza się <b>przegroda</b>, czyli ściana między komorami, i wektor jest skierowany do przodu. Potem pobudzają się <b>ściany</b> i wektor kieruje się w lewo, w dół i do tyłu. Na końcu pobudza się <b>podstawa</b>, czyli część komór w pobliżu zastawek, i wektor kieruje się ku górze.
+Moment zespołu QRS
+Przegroda
+Ściany
+Podstawa
+Przerost prawej komory
+Jeśli ciśnienie w płucach długo pozostaje wysokie, ściana prawej komory grubieje. W którą stronę przesuwa się wektor?
+W prawo
+W lewo
+Pozostaje na miejscu
+Po prawej stronie jest więcej mięśnia i prądy są silniejsze, więc suma przesuwa się w prawo.
+W EKG nazywa się to <b>odchyleniem osi w prawo</b>. W dalszych lekcjach nauczysz się je rozpoznawać na podstawie I i aVF.
+Wektor serca to <b>suma wszystkich prądów</b> serca w danej chwili.
+Przeciwne prądy się znoszą, a EKG rejestruje tylko to, co zostaje.
+W zdrowym sercu przeważa lewa komora, więc główny wektor jest skierowany <b>w lewo i w dół</b>.
+Wektor przesuwa się w stronę, po której przybywa mięśnia, a oddala się od stref martwych, na przykład po zawale.
+Rzut
+Od wektora do zapisu
+Rzut wektora
+Odprowadzenie rejestruje tylko tę część wektora, która leży <b>wzdłuż jego osi</b>. Tę część nazywa się rzutem i można ją sobie wyobrazić jako cień strzałki na osi.
+Cienka linia to oś odprowadzenia I, biegnąca od prawej ręki (−) do lewej ręki (+). Gruby odcinek to rzut. Gdy wydłuża się w stronę +, zapis się wznosi.
+Poruszaj wektorem
+Przeciągaj zielony grot i obserwuj, jak zmieniają się rzut i zapis.
+Doprowadź zapis jak najwyżej
+Sprowadź rzut do zera bez skracania strzałki
+Doprowadź zapis poniżej linii
+W którym odprowadzeniu jest najwyższy?
+Ten sam wektor rejestrują trzy odprowadzenia. W którym zespół QRS będzie najwyższy?
+Wektor jest równoległy do osi II, więc w II rzut ma taką samą długość jak strzałka. W I i w III ma mniej więcej połowę tej długości.
+Po dodaniu obu połówek otrzymujesz wysokość w II, więc <b>I + III = II</b>. Zależność ta obowiązuje w każdej chwili uderzenia serca, a w lekcji o trójkącie Einthovena zobaczysz dlaczego.
+Jak powstaje zespół QRS
+To wektor prawidłowego uderzenia serca w dużym spowolnieniu. Gdy się obraca, jego rzut na oś II wydłuża się i skraca, a przez chwilę przechodzi na stronę −.
+W każdej chwili <b>wysokość zapisu odpowiada długości rzutu</b>.
+To samo uderzenie w sześciu odprowadzeniach
+Gdy wektor jest najdłuższy, jest skierowany w dół i w lewo. W którym odprowadzeniu zespół QRS będzie najbardziej ujemny?
+Biegun + odprowadzenia aVR znajduje się na prawej ręce, po stronie przeciwnej do kierunku wektora, więc rzut wypada po stronie −.
+Teraz przejrzyj pozostałe odprowadzenia i znajdź to z najwyższym zespołem QRS.
+W odprowadzeniu <b>I</b> rzut jest skierowany w stronę +, ale jest krótszy od strzałki.
+W odprowadzeniu <b>II</b> zespół QRS jest najwyższy, bo oś tego odprowadzenia jest prawie równoległa do wektora.
+W odprowadzeniu <b>III</b> zespół QRS jest dodatni, ale niski, bo główny wektor jest prawie prostopadły do osi tego odprowadzenia.
+W <b>aVR</b> zapis jest prawie w całości ujemny.
+W <b>aVL</b> zespół QRS jest niski, tak jak w III i z tego samego powodu.
+W <b>aVF</b> zespół QRS jest wysoki, bo wektor biegnie w stronę stóp.
+Od zapisu do wektora
+Zwykle wychodzi się od zapisu i na jego podstawie ustala kierunek wektora. W tym EKG zespół QRS jest dodatni w I i ujemny w aVF. Dokąd jest skierowany wektor?
+W lewo i w górę
+W lewo i w dół
+W prawo i w dół
+Jeśli QRS w I jest dodatni, wektor jest skierowany w lewo. Jeśli w aVF jest ujemny, wektor oddala się od stóp, czyli kieruje się ku górze.
+W ten sposób udało ci się oszacować <b>oś serca</b>. Tutaj QRS jest ujemny także w II, więc oś leży poza −30° i mówi się o <b>odchyleniu osi w lewo</b>. Gdyby QRS w II był dodatni, oś zwykle mieściłaby się jeszcze w normie.
+Ćwiczenie
+Przeciągnij strzałkę w kierunku, który twoim zdaniem odpowiada temu zespołowi QRS. Znak w I i aVF wskazuje ćwiartkę, a wysokość mówi, do której z dwóch osi wektor leży bliżej. Odprowadzenie II służy do potwierdzenia.
+Trzy poprawne kierunki
+Sprawdź
+Następne EKG
+Każde odprowadzenie rejestruje <b>rzut wektora na własną oś</b>.
+Jeśli wektor jest równoległy do osi, wychylenie jest wysokie, jeśli prostopadły, wychylenie jest małe, a jeśli jest skierowany w stronę −, wychylenie jest ujemne.
+Zespół QRS ma wychylenia dodatnie i ujemne, bo podczas pobudzania komór <b>wektor zmienia kierunek</b>.
+Odprowadzenia I i aVF wystarczą, aby ustalić ćwiartkę, w którą skierowany jest wektor.
+Ograniczenia tego modelu
+Prawdziwy zapis zależy też od ilości mięśnia w pobliżu elektrody. Ma to znaczenie przede wszystkim w V1-V6, które leżą kilka centymetrów od serca. W odprowadzeniach kończynowych model rzutu dobrze się sprawdza.
+Trójkąt Einthovena
+I, II, III i zależność między nimi
+Układ sześciu osi
+Odprowadzenia przedsercowe V1-V6
+Płaszczyzna pozioma klatki piersiowej
+Zakładanie elektrod
+Punkty orientacyjne, zamiany, artefakty
+Papier i częstość rytmu
+Kratki, miliwolty, uderzenia na minutę
+Załamki i odstępy
+Prawidłowe wartości P, PQ, QRS, ST, T i QT
+Oś serca
+Prawidłowa, odchylona w lewo, odchylona w prawo
+Jak czytać każde EKG
+Co sprawdzać i w jakiej kolejności
+Wolne rytmy i bloki AV
+Od długiego PQ do bloku całkowitego
+Tachykardie z wąskimi QRS
+Zatokowa, migotanie, trzepotanie, PSVT
+Szerokie QRS i zatrzymanie krążenia
+Częstoskurcz komorowy, torsade, VF
+Rozpoznawanie w V1 i V6
+Niedokrwienie i zawał
+Rozpoznawanie zajętej ściany i stanów nagłych
+Potas, QT, stymulator
+Inne zmiany, które trzeba rozpoznać
+Przypadki kliniczne
+Dziesięcioro pacjentów do oceny
+Podstawy
+12 odprowadzeń
+Czytanie EKG
+Rozpoznawanie nieprawidłowości
+Poprawny kierunek wskazuje pomarańczowa strzałka.
+Oś wynosi {0}, więc jest odchylona w prawo.
+Oś wynosi {0}, więc jest odchylona w lewo.
+Oś wynosi {0}. Jest prawidłowa mimo ujemnego QRS w aVF, bo w II zespół QRS jest nadal dodatni.
+Oś wynosi {0}, więc jest prawidłowa.
+Lekcje
+Pierwszy kursor
+Drugi kursor
+Wznów animację
+Zatrzymaj animację
+Naciskaj przyciski, aby poznać szczegóły
+Odprowadzenie
+Następna lekcja
+Do listy lekcji
+Dalej
+Naucz się EKG od podstaw
+Dwadzieścia krótkich lekcji z ćwiczeniami, od komórki serca do odczytania 12-odprowadzeniowego EKG.
+Wróć do: {0}
+Kontynuuj: {0}
+Zacznij
+Ukończona
+Wyjdź
+Wstecz
+Naucz się czytać EKG, zaczynając od zera.
+Ukryj zaproszenie
+Dokończ odczyt
+Następne pytanie
+QRS: 160 ms, 4 małe kratki
+Jaki to rytm?
+spoczynek
+pobudzona
+ładuje się
+potencjał komórki, schemat
+Najpierw impuls elektryczny, potem skurcz
+Przy każdym uderzeniu serca jego komórki zmieniają ładunek elektryczny, a zaraz potem się kurczą.
+EKG rejestruje <b>tylko aktywność elektryczną</b>. Pobudzone strefy są zaznaczone na żółto i pomarańczowo.
+Komórka w spoczynku
+To niewielka grupa komórek mięśnia sercowego. W spoczynku wnętrze komórki jest ujemne względem otoczenia, o około <b>90 miliwoltów (mV)</b>.
+Ta różnica zależy głównie od <b>potasu</b>, który wypływa z komórki i pozostawia jej wnętrze ujemne. Dlatego nieprawidłowe stężenie potasu we krwi może zmienić EKG.
+wnętrze ujemne
+otoczenie dodatnie
+Co tu widać
+To <b>kardiomiocyty</b>, czyli komórki mięśnia sercowego. Mają około jednej dziesiątej milimetra długości i rozgałęziają się, więc każda łączy się z kilkoma sąsiednimi. Ciemny owal pośrodku to jądro.<br><br>Poprzeczne prążki to <b>sarkomery</b>, czyli jednostki, które skracają się podczas skurczu. W rzeczywistości leżą znacznie gęściej. Tutaj są powiększone, aby było je widać.
+Co się dzieje, gdy komórka się pobudza
+Przesuwaj suwak, aby prześledzić jedno uderzenie komórki.
+Gdy komórka <b>się pobudza</b>, wpływa do niej sód i w ciągu kilku milisekund jej wnętrze staje się dodatnie. Gdy <b>pozostaje pobudzona</b>, wpływa wapń, który wywołuje skurcz. Gdy <b>ładuje się ponownie</b>, wypływa potas i wnętrze znów staje się ujemne.
+Jedno uderzenie komórki
+Znajdź moment, w którym komórka się pobudza
+Dojdź do końca ponownego ładowania
+Terminy fachowe
+Pobudzenie nazywa się <b>depolaryzacją</b>, a ponowne ładowanie <b>repolaryzacją</b>. Krzywa przedstawia potencjał czynnościowy. Dopóki komórka jest pobudzona, nie może odpowiedzieć na nowy impuls. Ten czas nazywa się okresem refrakcji.
+Wszystkie komórki w spoczynku
+Cały mięsień jest w spoczynku i wszystkie komórki mają taki sam ładunek. Jaki sygnał dociera do skóry?
+Najsilniejszy, bo wszystkie są naładowane
+Żaden
+To zależy od liczby komórek
+Na zewnątrz komórek ładunek jest wszędzie taki sam. Bez różnicy między punktami prąd nie płynie i elektroda niczego nie rejestruje.
+Tak samo jest, gdy wszystkie komórki są pobudzone. Sygnał powstaje tylko wtedy, gdy strefa pobudzona graniczy ze strefą w spoczynku.
+Rozchodzenie się impulsu
+Pobudzona komórka pobudza sąsiednie przez <b>wstawki</b>, czyli ciemne linie w miejscach styku dwóch komórek. Granica między strefą pobudzoną a strefą w spoczynku to <b>front pobudzenia</b>, tu zaznaczony na żółto, który przesuwa się wzdłuż mięśnia.
+Zielona strzałka pokazuje kierunek i natężenie prądu na froncie. To właśnie ten prąd rejestruje EKG.
+Komórki kurczą się tuż po przejściu frontu. Skurczu nie widać w EKG.
+Układ przewodzący
+Impuls powstaje w <b>węźle zatokowo-przedsionkowym</b>, przechodzi przez przedsionki i dociera do <b>węzła przedsionkowo-komorowego</b> (węzła AV). Tu zwalnia, dzięki czemu komory mają czas się napełnić.
+Następnie przechodzi przez <b>pęczek Hisa</b>, jego dwie <b>odnogi</b> i <b>włókna Purkiniego</b>, a komory pobudzają się w czasie krótszym niż jedna dziesiąta sekundy.
+Węzeł AV
+Prawidłowy zapis u pacjenta, który nie reaguje
+Monitor pokazuje miarowy rytm i prawidłowy zapis, ale pacjent nie reaguje. Co sprawdzasz najpierw?
+Elektrody
+Oddech i tętno
+Ciśnienie za pomocą mankietu
+EKG pokazuje, że impuls elektryczny dociera do mięśnia, ale nie mówi, czy serce pompuje krew.
+<b>Na oddziale.</b> Zorganizowany rytm bez tętna to zatrzymanie krążenia, nazywane <b>aktywnością elektryczną bez tętna</b> (PEA). Wezwij pomoc i rozpocznij uciskanie klatki piersiowej.
+W spoczynku wnętrze komórek jest ujemne. Podczas pobudzenia (depolaryzacji) staje się dodatnie, a potem znów ujemne (repolaryzacja).
+Sygnał powstaje <b>na granicy</b> między strefami pobudzonymi a strefami w spoczynku.
+Impuls przechodzi kolejno przez węzeł zatokowo-przedsionkowy, przedsionki, węzeł AV, pęczek Hisa, jego odnogi i włókna Purkiniego.
+EKG pokazuje aktywność elektryczną i <b>nie mówi, czy serce pompuje krew</b>. Tętno sprawdza się u pacjenta.
+Do czego służy elektroda
+Ciało zawiera wodę i sole, więc przewodzi prąd. Aktywność elektryczna serca dociera do skóry, ale mocno osłabiona, na poziomie około <b>1 miliwolta (mV)</b>.
+Elektroda to naklejka z żelem przewodzącym, która odbiera sygnał i przekazuje go do przewodu. <b>Tylko rejestruje</b> i nie wysyła prądu do pacjenta.
+Co rejestruje
+Krążek przedstawia ciało, które przewodzi prąd. W środku znajduje się fragment mięśnia pobudzający się od jednej strony do drugiej, a na brzegu elektroda.
+Gdy fala <b>zbliża się</b> do elektrody, elektroda rejestruje napięcie dodatnie. Gdy fala <b>się oddala</b>, rejestruje napięcie ujemne.
+Przesuń elektrodę
+Przeciągaj elektrodę wokół mięśnia i obserwuj zapis.
+Umieść ją po stronie, do której fala dociera
+Umieść ją po stronie, z której fala rusza
+Wpływ odległości
+Sygnał szybko słabnie wraz z odległością. Przesuń suwak, aby oddalić elektrodę od mięśnia.
+<b>Na oddziale.</b> Zapis może mieć niską amplitudę także przy zdrowym sercu, gdy między sercem a elektrodami jest więcej tkanki tłuszczowej, więcej powietrza (POChP) albo płyn w osierdziu.
+Odległość elektrody
+Zmniejsz wychylenie o połowę
+Czy wystarczy jedna elektroda?
+Podłączasz do monitora tylko jedną elektrodę, prawidłowo przyklejoną. Co widzisz?
+Prawidłowy zapis
+Zapis o niższej amplitudzie
+Brak zapisu nadającego się do oceny
+Monitor mierzy <b>różnicę potencjałów</b> między dwoma punktami. Przy jednej elektrodzie brakuje drugiego punktu do porównania.
+W EKG drugim punktem jest inna elektroda albo średnia z kilku elektrod.
+Dziesięć elektrod, dwanaście odprowadzeń
+Do pełnego EKG potrzeba <b>10 elektrod</b>: 4 na kończynach i 6 na klatce piersiowej. <b>12 odprowadzeń</b> uzyskuje się przez porównywanie tych elektrod ze sobą, więc nie odpowiadają one 12 przewodom.
+Elektroda na prawej nodze (czarna) nie wchodzi w skład żadnego odprowadzenia. Pomaga aparatowi ograniczyć zakłócenia.
+Okolica
+Kończyny
+Klatka piersiowa
+Z elektrod kończynowych uzyskuje się sześć odprowadzeń: I, II, III, aVR, aVL i aVF.
+Każda z sześciu elektrod na klatce piersiowej daje jedno odprowadzenie, od V1 do V6. Tutaj widać oś <b>V3</b>. Biegunem + jest elektroda, a biegunem − punkt obliczony jako średnia z obu rąk i lewej nogi, który wypada mniej więcej w środku klatki piersiowej.
+Przygotowanie skóry
+EKG jest często nieczytelne z powodu słabego kontaktu elektrod ze skórą. Przed ich przyklejeniem:
+osusz skórę i oczyść ją, jeśli jest tłusta lub posmarowana kremem;
+jeśli owłosienie utrudnia kontakt, skróć je;
+sprawdź, czy żel nie wysechł, bo elektrody z opakowania otwartego przed kilkoma dniami słabo się trzymają;
+ułóż przewody tak, aby nie ciągnęły elektrod;
+poproś pacjenta, aby się rozluźnił i oparł ręce.
+Elektroda rejestruje bardzo małe napięcie i nie wysyła prądu do pacjenta.
+Jeśli fala zbliża się do elektrody, zapis się wznosi, a jeśli się oddala, opada.
+Gdy między sercem a elektrodą jest więcej tłuszczu, powietrza lub płynu, <b>zapis ma niższą amplitudę</b>.
+Zawsze mierzy się <b>różnicę</b> między dwoma punktami, więc jedna elektroda nie wystarcza.
+Z 10 elektrod uzyskuje się 12 odprowadzeń.
+prawa ręka
+lewa ręka
+lewa noga
+Trzy odprowadzenia dwubiegunowe
+Z elektrod na obu rękach i lewej nodze tworzy się trzy pary. To trzy pierwsze odprowadzenia, wprowadzone na początku XX wieku.
+<b>I</b>: od prawej ręki (−) do lewej ręki (+).
+<b>II</b>: od prawej ręki (−) do lewej nogi (+).
+<b>III</b>: od lewej ręki (−) do lewej nogi (+).
+Trójkąt
+Willem Einthoven przedstawił je jako boki trójkąta równobocznego z sercem pośrodku. Ciało nie ma takiego kształtu, ale jako przybliżenie dobrze się to sprawdza.
+Wektor rzutuje się <b>na wszystkie trzy boki jednocześnie</b>, a każdemu rzutowi odpowiada jeden zapis.
+Wyobraź sobie trzy różne wysokości. Jeśli od prawej ręki do lewej wchodzisz o 5 w górę, a od lewej ręki do nogi o kolejne 3, to od prawej ręki do nogi łącznie wchodzisz o 8.
+Z napięciami jest tak samo. Zatrzymaj uderzenie serca w dowolnym punkcie i sprawdź sumę, która <b>zgadza się w każdej chwili</b>.
+Przykład z liczbami
+W tej samej chwili zapis ma wysokość 6 małych kratek w I i 10 w II. Ile małych kratek ma w III?
+4 małe kratki
+8 małych kratek
+16 małych kratek
+Jeśli I + III = II, to III = II − I, czyli 10 − 6 = 4 małe kratki.
+Aparat wykonuje to samo obliczenie. Mierzy dwa odprowadzenia i <b>wylicza pozostałe cztery</b> kończynowe. Dlatego jedna źle założona elektroda zmienia zapis w kilku odprowadzeniach.
+Jak znaleźć elektrodę o słabym kontakcie
+Dwa odprowadzenia są zakłócone, a jedno jest czyste. Sprawdzić trzeba elektrodę <b>wspólną dla obu zakłóconych odprowadzeń</b>.
+Którą elektrodę sprawdzasz?
+Odprowadzenia I i II korzystają z elektrody na prawej ręce. Odprowadzenie III jej nie używa i pozostaje czyste.
+Odprowadzenia I i III korzystają z elektrody na lewej ręce. Odprowadzenie II jej nie używa i pozostaje czyste.
+Odprowadzenia II i III korzystają z elektrody na lewej nodze. Odprowadzenie I jej nie używa i pozostaje czyste.
+Monitor na oddziale
+Monitory z niewielką liczbą przewodów pokazują zwykle odprowadzenie II, w którym dobrze widać załamek P, a zespół QRS jest wysoki. Nadaje się ono do śledzenia <b>rytmu</b>.
+<b>Nie wystarcza do rozpoznania zawału</b>, bo rejestruje tylko z jednego kierunku i nie obejmuje wielu ścian. Jeśli pacjent ma ból w klatce piersiowej, potrzebne jest 12-odprowadzeniowe EKG.
+<b>I</b> biegnie od prawej ręki do lewej ręki, <b>II</b> od prawej ręki do lewej nogi, <b>III</b> od lewej ręki do lewej nogi. Drugi punkt to zawsze biegun +.
+<b>I + III = II</b> w każdej chwili.
+Jeśli dwa z trzech odprowadzeń są zakłócone, sprawdź elektrodę, którą mają wspólną.
+Monitor służy do śledzenia rytmu. Do rozpoznania zawału potrzeba 12 odprowadzeń.
+Odprowadzenia wzmocnione
+Z tych samych trzech elektrod uzyskuje się jeszcze trzy odprowadzenia. Jedna elektroda jest biegunem <b>+</b>, a średnia z dwóch pozostałych biegunem <b>−</b>.
+<b>aVR</b> ma biegun + na prawej ręce. R pochodzi od angielskiego <i>right</i>, czyli prawa.
+<b>aVL</b> ma biegun + na lewej ręce. L pochodzi od angielskiego <i>left</i>, czyli lewa.
+<b>aVF</b> ma biegun + na lewej nodze. F pochodzi od angielskiego <i>foot</i>, czyli stopa.
+Co oznacza „aV”
+V oznacza napięcie (ang. voltage), a litera a wzmocnienie (ang. augmented). Sygnał tych odprowadzeń byłby słabszy, więc aparat go wzmacnia, aby można go było porównać z pozostałymi.
+Sześć osi kończynowych
+Sześć odprowadzeń kończynowych leży w jednej płaszczyźnie, czołowej. Jeśli przedłużysz osie w obie strony, między sąsiednimi liniami będzie po 30°.
+Zero znajduje się po lewej stronie pacjenta, tam gdzie odprowadzenie I. <b>Ku dołowi kąty są dodatnie</b>, a aVF, skierowane w stronę stóp, leży na 90°. Na ilu stopniach leży II, które znajduje się tuż przed aVF?
+Sąsiednie linie dzieli 30°, więc tuż przed aVF, które leży na 90°, znajduje się II na 60°.
+Teraz wybieraj pozostałe odprowadzenia i sprawdzaj, gdzie znajduje się +.
+Jeden wektor w sześciu odprowadzeniach
+Przeciągaj zielony grot i obserwuj, jak zmienia się sześć odprowadzeń.
+Uzyskaj najwyższe wychylenie w aVF
+Uzyskaj prawie płaski zapis w I
+Uzyskaj największe wychylenie w aVL
+Uzyskaj dodatni zapis w aVR
+Odprowadzenia sąsiadujące
+Odprowadzenia leżące blisko siebie oceniają tę samą okolicę serca i nazywają się <b>sąsiadującymi</b>.
+Grupa odprowadzeń
+Dolne
+Boczne
+<b>II, III i aVF</b> oceniają ścianę dolną, która opiera się na przeponie.
+<b>I i aVL</b> oceniają górną część ściany bocznej.
+<b>aVR</b> rejestruje od góry i od prawej strony. Zwykle jest prawie w całości ujemne, a zmianę jego wyglądu trzeba zgłosić.
+Odprowadzenia przeciwstawne
+Gdy jedna ze ścian jest niedokrwiona, w odprowadzeniach, które ją oceniają, zapis zmienia się w jednym kierunku, a w przeciwstawnych w kierunku odwrotnym. Które odprowadzenie kończynowe leży prawie naprzeciw III?
+III leży na 120°, a aVL na −30°, więc dzieli je 150°.
+<b>Na oddziale.</b> W zawale ściany dolnej odcinek ST unosi się w III i obniża w aVL, często zanim uniesienie stanie się wyraźne. Nazywa się to <b>zmianą przeciwstawną</b>. Wrócimy do niej w lekcji o zawale.
+Rozpoznaj odprowadzenie
+Serce jest zdrowe, a wektor jest skierowany w dół i w lewo.
+W którym odprowadzeniu kończynowym zespół QRS jest prawie w całości ujemny?
+Jego biegun + leży u góry po prawej, po stronie przeciwnej do kierunku wektora.
+Które odprowadzenia oceniają ścianę dolną?
+Mają biegun + na dole, w stronę stóp.
+Które odprowadzenia sąsiadują ze sobą?
+Dzieli je 30° i oceniają górną część ściany bocznej.
+Wektor jest skierowany prosto w stronę stóp. W którym odprowadzeniu zapis jest prawie płaski?
+Oś odprowadzenia I jest pozioma, czyli prostopadła do pionowego wektora.
+<b>aVR</b> rejestruje od prawej ręki, <b>aVL</b> od lewej, a <b>aVF</b> od stóp.
+Razem z I, II i III tworzą sześć osi rozmieszczonych co 30°.
+<b>II, III i aVF</b> oceniają ścianę dolną, a <b>I i aVL</b> górną część ściany bocznej.
+Odprowadzenia leżące prawie naprzeciw siebie, takie jak III i aVL, pokazują przeciwne zmiany.
+plecy
+<b>V1 i V2</b> leżą po obu stronach mostka. Oceniają przegrodę oraz położoną bliżej prawą komorę.
+Przednia
+<b>V3 i V4</b> oceniają ścianę przednią lewej komory aż po koniuszek.
+Boczna
+<b>V5 i V6</b> oceniają ścianę boczną lewej komory.
+Ograniczenia odprowadzeń kończynowych
+Wszystkie sześć odprowadzeń kończynowych leży w płaszczyźnie czołowej. Co rejestrują, gdy wektor jest skierowany <b>do przodu</b>, w stronę klatki piersiowej?
+Obróć strzałkę suwakiem.
+Do przodu
+Skieruj strzałkę prosto do przodu
+Płaszczyzna pozioma
+Gdy wektor jest skierowany do przodu, zapis w I, II i aVF staje się prawie płaski, bo osie tych odprowadzeń są do niego prostopadłe. Natomiast V2, które leży na klatce piersiowej, rejestruje wysokie wychylenie.
+Odprowadzenia <b>przedsercowe</b>, od V1 do V6, są rozmieszczone wokół klatki piersiowej w płaszczyźnie zbliżonej do poziomej. Klatka piersiowa jest tu widziana od strony stóp pacjenta, jak w TK, z mostkiem u góry.
+Każde odprowadzenie przedsercowe porównuje swoją elektrodę ze średnią z obu rąk i lewej nogi. Biegunem + jest zawsze <b>elektroda na klatce piersiowej</b>.
+To <b>V6</b>, po lewej stronie klatki piersiowej. Wektor biegnie w stronę elektrody i zespół QRS jest dodatni. Jaki będzie zespół QRS w <b>V1</b>, na prawo od mostka?
+Na szczycie zespołu QRS wektor oddala się od V1, więc QRS jest głównie ujemny.
+Teraz przejrzyj odprowadzenia od V1 do V6 i obserwuj, jak zmienia się zespół QRS.
+W <b>V1</b> wychylenie ujemne, czyli S, jest większe od dodatniego, czyli R, bo wektor lewej komory oddala się od elektrody.
+W <b>V2</b> załamek S jest najgłębszy.
+W <b>V3</b> załamek R jest już wyższy, ale S nadal nieco przeważa.
+W <b>V4</b> załamek R przewyższa S.
+W <b>V5</b> załamek R jest najwyższy, bo elektroda leży naprzeciw lewej komory.
+W <b>V6</b> załamek R jest nadal wysoki, ale nieco niższy, bo elektroda leży dalej.
+Progresja załamka R
+Od V1 do V6 załamek R rośnie, a S się zmniejsza. Miejsce, w którym się równoważą, nazywa się <b>strefą przejściową</b> i zwykle wypada w V3 lub V4.
+Jeśli załamek R pozostaje mały aż do V4, mówi się o <b>słabej progresji załamka R</b>. Może ona wskazywać na przebyty zawał ściany przedniej, ale często wynika ze zbyt wysokiego założenia elektrod.
+Ściany widziane przez odprowadzenia przedsercowe
+Elektrody przedsercowe leżą kilka centymetrów od serca i rejestrują głównie mięsień, który mają naprzeciw siebie.
+Para odprowadzeń
+Która to ściana?
+Uwzględnij zarówno odprowadzenia kończynowe, jak i przedsercowe.
+V3 i V4 leżą naprzeciw ściany przedniej.
+Dolna
+Mają biegun + na dole.
+V5 i V6 oceniają dolną część ściany bocznej, a I i aVL górną.
+V1 i V2 leżą po obu stronach mostka, naprzeciw przegrody.
+Którą ścianę oceniają zaznaczone odprowadzenia?
+Odprowadzenia kończynowe rejestrują w płaszczyźnie czołowej, a <b>przedsercowe w poziomej</b>.
+Od V1 do V6 załamek R rośnie i zwykle przewyższa S w V3 lub V4.
+<b>V1-V2</b> oceniają przegrodę, <b>V3-V4</b> ścianę przednią, a <b>V5-V6</b> boczną.
+Elektrody przedsercowe trzeba zakładać dokładnie we właściwych miejscach, bo przesunięcie o kilka centymetrów wystarczy, by zmienić zapis.
+Czwarta przestrzeń międzyżebrowa, przy <b>prawym brzegu</b> mostka.
+Czwarta przestrzeń międzyżebrowa, przy <b>lewym brzegu</b> mostka, na tej samej wysokości co V1.
+Piąta przestrzeń międzyżebrowa, w <b>linii środkowo-obojczykowej</b>, która biegnie w dół od środka obojczyka. V4 zakłada się przed V3.
+<b>W połowie drogi</b> między V2 a V4.
+Na <b>tej samej wysokości co V4</b>, w linii pachowej przedniej, tam gdzie zaczyna się fałd pachowy.
+Na <b>tej samej wysokości co V4</b>, w linii pachowej środkowej, pośrodku pachy.
+Czysty
+Linia izoelektryczna jest stabilna, a załamki wyraźne.
+Drżenie
+Zakłócenie pochodzi z <b>napiętych mięśni</b>: przyczyną są dreszcze, zimno, napięcie lub choroba Parkinsona. Okryj pacjenta i poproś, aby wygodnie oparł ręce i nogi. Jeśli to nie wystarczy, przesuń elektrody kończynowe bliżej tułowia i zanotuj to na wydruku.
+Falowanie
+Linia izoelektryczna unosi się i opada z powodu <b>oddychania, ruchu lub słabego kontaktu elektrod</b>. Popraw elektrody i poczekaj, aż pacjent będzie leżał nieruchomo.
+Sieć
+Linia jest gruba i regularna z powodu <b>zakłóceń z sieci elektrycznej</b>, 50 drgań na sekundę (w niektórych krajach 60). Odsuń przewody od gniazdek i urządzeń oraz sprawdź elektrodę na prawej nodze.
+Odłączona
+<b>Płaska linia albo bardzo duże skoki</b> oznaczają, że odłączyła się elektroda lub przewód. Najpierw spójrz na pacjenta, potem na połączenia.
+Elektrody kończynowe
+W Europie i w wielu innych krajach stosuje się kolory według normy IEC. Zaczynając od prawej ręki pacjenta i przechodząc zgodnie z ruchem wskazówek zegara, gdy patrzy się na niego z przodu, są to <b>czerwony, żółty, zielony i czarny</b>. W Stanach Zjednoczonych stosuje się kod AHA: w tej samej kolejności biały, czarny, czerwony i zielony.
+Zakłada się je tuż powyżej nadgarstków i kostek, gdzie jest mniej owłosienia i mięśni. Jeśli musisz umieścić je na tułowiu, zanotuj to na wydruku, bo zapis się zmienia.
+<b>Czerwony</b>: prawa ręka
+<b>Żółty</b>: lewa ręka
+<b>Zielony</b>: lewa noga
+<b>Czarny</b>: prawa noga
+Kolory elektrod przedsercowych
+V1 czerwony, V2 żółty, V3 zielony, V4 brązowy, V5 czarny, V6 fioletowy. Cztery kolory są takie same jak na kończynach, a niektóre aparaty używają innych, dlatego <b>zawsze sprawdzaj oznaczenie na przewodzie</b>.
+Jak znaleźć czwartą przestrzeń międzyżebrową
+To punkt odniesienia dla wszystkich elektrod przedsercowych, a błąd w liczeniu przestrzeni zdarza się bardzo często.
+Przesuwaj palec wzdłuż mostka z góry na dół, aż wyczujesz wyraźny próg. To <b>kąt Louisa</b> (kąt mostka). Z boku znajduje się drugie żebro, a tuż pod nim druga przestrzeń. Stamtąd zejdź do trzeciej, a potem do <b>czwartej</b>.
+Kąt Louisa
+Druga przestrzeń
+Trzecia przestrzeń
+Czwarta przestrzeń
+Kolejność elektrod przedsercowych
+Zaczyna się od V1 i V2, a następnie warto założyć <b>V4 przed V3</b>. Dlaczego?
+Bo V4 jest najważniejszym odprowadzeniem
+Bo V3 leży w połowie drogi między V2 a V4
+Bo V3 zakryłaby miejsce na V4
+V3 leży w połowie drogi między V2 a V4, więc aby znaleźć to miejsce, V4 musi być już założona.
+V5 i V6 zakłada się na końcu, na tej samej wysokości co V4. Wybierz elektrodę, aby zobaczyć jej miejsce.
+Jeśli pacjentka ma duże piersi
+Załóż V4, V5 i V6 <b>pod</b> piersią, na ścianie klatki piersiowej. Najpierw poproś o zgodę i wyjaśnij, co zamierzasz zrobić, a potem jak najszybciej okryj pacjentkę.
+Ćwiczenie z położenia elektrod
+Gdzie zakładasz <b>{0}</b>?
+Czwarta przestrzeń, na prawo od mostka
+Czwarta przestrzeń, na lewo od mostka
+W połowie drogi między V2 a V4
+Piąta przestrzeń, linia środkowo-obojczykowa
+Wysokość V4, linia pachowa przednia
+Wysokość V4, linia pachowa środkowa
+V1 i V2 za wysoko
+Często zdarza się, że V1 i V2 trafiają do drugiej lub trzeciej przestrzeni. Co może pojawić się w EKG?
+Nic, kilka centymetrów nie zmienia zapisu
+Zmiana, która wygląda jak choroba
+Tylko niższa amplituda zapisu
+W V1 może pojawić się drugi szczyt, podobny do tego w bloku prawej odnogi pęczka Hisa, albo załamek R może słabo narastać, jak po przebytym zawale.
+<b>Na oddziale.</b> Jeśli w V1 załamek P jest w całości ujemny, elektroda może być założona za wysoko. Przy powtarzaniu EKG umieść elektrody w tych samych miejscach, bo inaczej porównanie nie będzie wiarygodne.
+Zamienione elektrody na rękach
+To najczęstsza zamiana. Elektroda prawej ręki trafia na lewą i odwrotnie. Które odprowadzenie się odwraca?
+Odprowadzenie I porównuje obie ręce, więc po zamianie elektrod odwracają się także + i −.
+Porównaj dwa zapisy tego samego serca.
+Zapis
+Poprawny
+Zamieniony
+W I zapis jest dodatni, a w aVR ujemny.
+<b>Zapis w I jest odwrócony</b>, łącznie z załamkiem P. II i III zamieniły się miejscami, podobnie jak aVR i aVL. Odprowadzenia przedsercowe są praktycznie bez zmian.
+Jak odróżnić to od dekstrokardii
+W dekstrokardii serce leży po prawej stronie i nieprawidłowe są także odprowadzenia przedsercowe, w których załamek R maleje od V1 do V6. Jeśli zamieniono tylko elektrody na rękach, odprowadzenia przedsercowe są prawidłowe.
+Rozpoznawanie artefaktów
+Artefakt może przypominać arytmię. Tutaj linia jest gruba i drga regularnie. Skąd pochodzi zakłócenie?
+Z mięśni pacjenta
+Z sieci elektrycznej
+Z odłączonej elektrody
+Drgania są zbyt regularne jak na drżenie mięśni, więc pochodzą z sieci elektrycznej.
+Teraz porównaj to zakłócenie z innymi artefaktami.
+Rodzaj artefaktu
+Alarm na monitorze
+Monitor alarmuje i pokazuje szybkie, nieuporządkowane fale przypominające migotanie komór. Pacjent myje zęby i macha do ciebie na powitanie. Co robisz?
+Bierzesz defibrylator
+Sprawdzasz elektrody i przewody
+Wyciszasz alarm i wracasz później
+Przytomny pacjent, który cię wita, nie ma migotania komór. Te fale to artefakt ruchowy.
+<b>Najpierw patrz na pacjenta, potem na monitor.</b> Jeśli nie reaguje i nie oddycha prawidłowo, doszło do zatrzymania krążenia. Wezwij pomoc i rozpocznij uciskanie klatki piersiowej.
+Według kolorów IEC czerwona elektroda trafia na prawą rękę, żółta na lewą rękę, zielona na lewą nogę, a czarna na prawą nogę.
+V1 i V2 zakłada się w <b>czwartej przestrzeni międzyżebrowej</b>, którą znajduje się, zaczynając od kąta Louisa.
+V4 zakłada się przed V3. V5 i V6 leżą na tej samej wysokości co V4.
+Jeśli zapis w I jest w całości ujemny, a w aVR dodatni, sprawdź, czy nie zamieniono <b>elektrod na rękach</b>.
+Jeśli zapis wygląda nietypowo, najpierw spójrz na pacjenta, a potem na elektrody.
+Papier milimetrowy
+Papier przesuwa się ze stałą prędkością <b>25 milimetrów na sekundę</b>. W poziomie mierzy się czas, a w pionie amplitudę załamków.
+Element papieru
+1 mała kratka
+1 duża kratka
+5 dużych kratek
+Mała kratka ma 1 mm. W poziomie odpowiada <b>40 ms</b> (0,04 sekundy), a w pionie <b>0,1 mV</b>.
+Duża kratka ma 5 mm. W poziomie odpowiada <b>200 ms</b> (0,2 sekundy), a w pionie <b>0,5 mV</b>.
+Pięć dużych kratek ma 25 mm. W poziomie odpowiada to <b>jednej sekundzie</b>.
+Odstęp RR
+Przeciągnij oba kursory na szczyty dwóch sąsiednich załamków R. Odległość między nimi to <b>odstęp RR</b>.
+Ustaw kursory na dwóch sąsiednich załamkach R
+Obliczanie częstości rytmu
+W ciągu minuty przesuwa się 300 dużych kratek. Policz, ile dużych kratek dzieli dwa załamki R, i wykonaj dzielenie <b>300 : liczba dużych kratek</b>.
+Między tymi dwoma załamkami R są 4 duże kratki. Ile to uderzeń na minutę?
+300 : 4 = 75 uderzeń na minutę.
+Warto nauczyć się na pamięć ciągu <b>300, 150, 100, 75, 60, 50</b>, który odpowiada 1, 2, 3, 4, 5 i 6 dużym kratkom.
+zapis schematyczny
+Ćwiczenie z częstości rytmu
+Pierwszy załamek R wypada na grubej linii. Policz duże kratki do następnego załamka R.
+Ile uderzeń na minutę?
+Odstęp RR w dużych kratkach: {0}. Zatem 300 : {0} = {1}.
+Częstość w rytmach niemiarowych
+Jeśli wszystkie odstępy RR są różne, reguła 300 się nie sprawdza. Policz zespoły QRS w ciągu <b>6 sekund</b>, czyli na odcinku 30 dużych kratek, i pomnóż przez 10.
+To 6 sekund migotania przedsionków. Jaka jest częstość?
+70 na minutę
+110 na minutę
+150 na minutę
+Jest tu 11 zespołów QRS, a 11 × 10 = 110 uderzeń na minutę.
+Długi pasek rytmu na dole wydruku obejmuje zwykle 10 sekund. W takim przypadku policz wszystkie zespoły QRS i pomnóż przez 6.
+Ustawienia aparatu
+Na dole wydruku znajdziesz napis <b>25 mm/s, 10 mm/mV</b>. Jeśli wartości są inne, zmieniają się wszystkie pomiary.
+To serce bije 70 razy na minutę. Jeśli papier przesuwa się z prędkością <b>50 mm/s</b>, a kratki liczysz tak jak zwykle, jaką częstość otrzymasz?
+35 na minutę
+140 na minutę
+Papier przesuwa się dwa razy szybciej, więc między dwoma załamkami R jest dwa razy więcej kratek i częstość wydaje się o połowę mniejsza.
+Wypróbuj też pozostałe ustawienia.
+Ustawienie
+Podwójna amplituda
+Standardowa prędkość. Między dwoma załamkami R są nieco ponad 4 duże kratki, czyli 70 uderzeń na minutę.
+Papier przesuwa się dwa razy szybciej. Załamki wydają się szerokie, a częstość wygląda na 35 na minutę.
+Przy 20 mm/mV załamki są dwa razy wyższe i mogą sugerować przerost.
+Mała kratka to <b>40 ms</b> i 0,1 mV, a duża <b>200 ms</b> i 0,5 mV.
+Przy rytmie miarowym częstość to <b>300 : liczba dużych kratek</b> między dwoma załamkami R.
+Przy rytmie niemiarowym policz zespoły QRS w ciągu 6 sekund i pomnóż <b>× 10</b> albo w ciągu 10 sekund × 6.
+Poniżej 60 na minutę mówi się o bradykardii, a powyżej 100 o tachykardii. Zawsze oceniaj pacjenta, bo u sportowca 45 na minutę może być prawidłową częstością.
+Sprawdź, czy ustawienia to 25 mm/s i 10 mm/mV.
+Trzy elementy jednego uderzenia serca
+Załamek <b>P</b> odpowiada pobudzeniu przedsionków, zespół <b>QRS</b> pobudzeniu komór, a załamek <b>T</b> ich ponownemu ładowaniu (repolaryzacji).
+Przedsionki też się repolaryzują, ale sygnał jest mały i ukryty w zespole QRS.
+Załamek P
+Impuls powstaje w węźle zatokowo-przedsionkowym, u góry po prawej stronie, i biegnie w dół i w lewo. Dlatego prawidłowy załamek P jest <b>dodatni w II i ujemny w aVR</b>. Trwa krócej niż 120 ms, czyli mniej niż 3 małe kratki.
+Jeśli taki załamek P poprzedza każdy zespół QRS, impuls powstaje w węźle zatokowo-przedsionkowym i rytm nazywa się <b>zatokowym</b>.
+Odstęp PQ
+Mierzy się go <b>od początku załamka P do początku zespołu QRS</b>. To czas, w którym impuls przechodzi z przedsionków do komór, a najdłużej trwa zwolnienie w węźle AV.
+Prawidłowo wynosi od <b>120 do 200 ms</b>, czyli od 3 do 5 małych kratek.
+Ustaw kursory na początku załamka P i na początku zespołu QRS
+Czas trwania zespołu QRS
+Mierzy się go od początku pierwszego załamka zespołu QRS do końca ostatniego. Zapis jest tu powiększony.
+Prawidłowo trwa krócej niż <b>120 ms</b>, czyli mniej niż 3 małe kratki, a zwykle od 70 do 100 ms. Wąski QRS oznacza, że impuls przeszedł przez pęczek Hisa i włókna Purkiniego, które przewodzą bardzo szybko.
+Ustaw kursory na początku i na końcu zespołu QRS
+Nazwy załamków zespołu QRS
+Każdy załamek dodatni to <b>R</b>. Załamek ujemny nazywa się <b>Q</b>, jeśli poprzedza R, a <b>S</b>, jeśli następuje po nim. Drugi załamek R zapisuje się jako R′. Mała litera oznacza mały załamek, więc rS to małe r i głębokie S.
+Odcinek ST
+Po zespole QRS obie komory są w całości pobudzone. Między poszczególnymi strefami nie ma różnicy potencjałów i linia jest prawie płaska. Miejsce, w którym kończy się QRS, to <b>punkt J</b>.
+Prawidłowy odcinek ST leży <b>na linii izoelektrycznej</b>. Jeśli w dwóch sąsiadujących odprowadzeniach unosi się o 1 mm albo obniża choćby o pół milimetra, przyczyną może być niedokrwienie. U pacjentów z bólem w klatce piersiowej to pierwszy odcinek, który trzeba ocenić.
+Załamek T
+Odpowiada repolaryzacji komór, która przebiega wolniej niż depolaryzacja. Dlatego załamek T jest szeroki i zaokrąglony. Zwykle ma <b>ten sam kierunek co zespół QRS</b>.
+Ujemny załamek T jest prawidłowy w aVR, a często także w V1. Jeśli jest ujemny w kilku sąsiadujących odprowadzeniach albo stał się ujemny niedawno, trzeba to zgłosić.
+Dlaczego T ma ten sam kierunek co QRS
+Repolaryzacja jest procesem odwrotnym do depolaryzacji, więc można by oczekiwać załamka o przeciwnym kierunku. Jednak komórki zewnętrzne, które pobudzają się ostatnie, repolaryzują się pierwsze. Oba odwrócenia się znoszą i załamek T ma ten sam kierunek co QRS.
+Odstęp QT
+Mierzy się go od początku zespołu QRS do <b>końca załamka T</b>. Obejmuje depolaryzację i repolaryzację komór.
+Ustaw kursory na początku zespołu QRS i na końcu załamka T
+Skorygowany odstęp QT (QTc)
+Gdy częstość rytmu rośnie, odstęp QT się skraca. Aby porównywać zapisy EKG o różnej częstości, oblicza się <b>QTc</b>, czyli QT odpowiadający 60 uderzeniom na minutę. Aparat drukuje tę wartość, ale trzeba ją sprawdzić.
+Jest wydłużony powyżej <b>450 ms</b> u mężczyzn i powyżej <b>460 ms</b> u kobiet. Powyżej <b>500 ms</b> ryzyko groźnych arytmii jest duże i trzeba powiadomić lekarza.
+Wzór i ocena na oko
+Najczęściej stosuje się wzór Bazetta: QTc = QT podzielony przez pierwiastek kwadratowy z RR, z czasami w sekundach. Przy bardzo szybkich i bardzo wolnych rytmach jest mało dokładny.<br><br>Na oko odstęp QT powinien być krótszy niż połowa odstępu RR. To ocena przybliżona. Przy wolnym rytmie można przeoczyć długi QT, a przy szybkim prawidłowy QT może wydawać się długi.
+Ćwiczenie z wartości prawidłowych
+Porównaj każdy pomiar z wartościami referencyjnymi.
+Cztery poprawne odpowiedzi
+Mieści się między 120 a 200 ms.
+Przekracza 200 ms. Impuls jest spowolniony, zwykle w węźle AV.
+Wynosi mniej niż 120 ms. Impuls przeszedł drogą dodatkową albo nie powstał w węźle zatokowo-przedsionkowym.
+Wynosi mniej niż 120 ms.
+Przekracza 120 ms, więc impuls nie przeszedł prawidłową drogą przez układ przewodzący.
+Wynosi mniej niż 450 ms.
+Powyżej 500 ms ryzyko torsade de pointes jest duże.
+W normie
+Za krótki
+Za długi
+QRS
+zapis schematyczny, 60 na minutę
+<b>P</b>, pobudzenie przedsionków. Dodatni w II, trwa krócej niż 120 ms.
+<b>PQ</b>, od 120 do 200 ms (od 3 do 5 małych kratek).
+<b>QRS</b>, pobudzenie komór. Trwa krócej niż 120 ms (3 małe kratki).
+<b>ST</b>, na linii izoelektrycznej.
+<b>T</b>, repolaryzacja komór. Zwykle ma ten sam kierunek co QRS.
+<b>QTc</b>, do 450 ms u mężczyzn i 460 ms u kobiet. Powyżej 500 ms powiadom lekarza.
+Odchylona w lewo
+Odchylona w prawo
+Skrajna
+Co to jest oś serca
+<b>Oś</b> to średni kierunek wektora podczas zespołu QRS w płaszczyźnie czołowej. Zmienia się, gdy jedna z komór ulega przerostowi, gdy obumiera część mięśnia albo gdy impuls biegnie inną drogą.
+Do jej oszacowania wystarczą <b>I i aVF</b>, a w przypadkach wątpliwych także II.
+Szacowanie osi na podstawie I i aVF
+Przeciągaj strzałkę i obserwuj zespół QRS w I i w aVF.
+Jeśli QRS jest <b>dodatni w obu</b>, oś jest prawidłowa. Jeśli jest <b>dodatni w I i ujemny w aVF</b>, oś może być odchylona w lewo. Jeśli jest <b>ujemny w I i dodatni w aVF</b>, oś jest odchylona w prawo. Jeśli jest <b>ujemny w obu</b>, oś jest skrajna.
+Znajdź oś prawidłową
+Znajdź odchylenie w lewo
+Znajdź odchylenie w prawo
+Znajdź oś skrajną
+Przypadek wątpliwy
+QRS jest dodatni w I i ujemny w aVF. Zakres prawidłowej osi sięga do <b>−30°</b>, więc tutaj oś może być jeszcze prawidłowa. Aby to rozstrzygnąć, patrzy się na II. Jaka jest oś?
+W II zespół QRS jest dodatni, więc oś leży między 0° a −30° i jest jeszcze prawidłowa.
+<b>Jeśli w II zespół QRS jest ujemny, oś jest odchylona w lewo.</b> Oś odprowadzenia II leży na 60°, prostopadle do kierunku −30°. Po przekroczeniu tej granicy QRS w II staje się ujemny.
+Przyczyny odchylenia osi
+Wektor przesuwa się <b>w stronę przerośniętego mięśnia</b> i <b>oddala się od mięśnia martwego</b>. Jeśli zablokowana jest któraś gałąź układu przewodzącego, przesuwa się w stronę strefy, która pobudza się ostatnia.
+Strona
+Lewa
+Prawa
+<b>W lewo, poza −30°.</b> Najczęstszą przyczyną jest blok przedniej wiązki lewej odnogi, czyli jednej z dwóch wiązek, na które dzieli się lewa odnoga pęczka Hisa. Inne przyczyny to zawał ściany dolnej, blok lewej odnogi, przerost lewej komory i stymulator.
+<b>W prawo, poza 90°.</b> Przyczyny to przeciążenie prawej komory (zatorowość płucna, POChP), zawał ściany bocznej i blok tylnej wiązki lewej odnogi. Taka oś jest prawidłowa u dzieci oraz u wielu młodych, wysokich i szczupłych osób. Jeśli pojawi się z dnia na dzień, najpierw sprawdź, czy nie zamieniono elektrod na rękach.
+Ćwiczenie z osi serca
+Oceń I i aVF, a w przypadkach wątpliwych także II.
+Jaka jest oś?
+QRS jest ujemny w I i dodatni w aVF. Oś wynosi {0}.
+QRS jest ujemny w I i w aVF. Oś wynosi {0}.
+QRS jest dodatni w I i w aVF. Oś wynosi {0}.
+QRS jest dodatni w I, ujemny w aVF i dodatni w II. Oś wynosi {0}.
+QRS jest dodatni w I, a ujemny w aVF i w II. Oś wynosi {0}.
+Oś w pełnym EKG
+To prawidłowe EKG. Spójrz na zaznaczone odprowadzenia.
+W I zespół QRS jest przeważnie…
+dodatni
+ujemny
+Załamek R jest znacznie wyższy niż S.
+W aVF zespół QRS jest przeważnie…
+Tu też załamek R jest wyższy niż S.
+Zatem oś jest…
+QRS w I i aVF jest dodatni, więc nie trzeba sprawdzać II.
+Prawidłowa oś mieści się w zakresie od <b>−30° do +90°</b>.
+Jeśli QRS w I i aVF jest dodatni, oś jest prawidłowa.
+Jeśli QRS jest dodatni w I i ujemny w aVF, spójrz na <b>II</b>. Jeśli jest tam dodatni, oś jest prawidłowa, a jeśli ujemny, odchylona w lewo.
+Jeśli QRS jest ujemny w I i dodatni w aVF, oś jest odchylona w prawo albo zamieniono elektrody na rękach.
+Oś, która <b>zmieniła się w porównaniu z poprzednim EKG</b>, jest ważniejsza niż oś odchylona od zawsze.
+Przednie
+Dlaczego warto trzymać się kolejności
+Patrząc na EKG, zwykle od razu zauważa się najbardziej widoczną nieprawidłowość i pomija resztę. Stała kolejność pomaga niczego nie przeoczyć.
+<b>Przed oceną zapisu</b>: pacjent, objawy, jakość
+<b>Częstość i rytm</b>
+<b>QRS</b>: szeroki czy wąski
+<b>Oś</b>
+<b>Porównanie</b> z poprzednim EKG
+Przed oceną zapisu
+<b>Tożsamość.</b> Sprawdź nazwisko, datę i godzinę, bo zdarza się pomylić zapisy EKG dwóch pacjentów.
+<b>Objawy.</b> Zapytaj o ból, duszność, kołatanie serca i omdlenie. Ten sam zapis może być niegroźny u jednego pacjenta, a u drugiego wymagać pilnego działania.
+<b>Jakość.</b> Sprawdź, czy na wydruku jest napis 25 mm/s i 10 mm/mV, czy linia izoelektryczna jest czysta i czy zapis w aVR jest ujemny.
+Częstość i rytm
+Użyj długiego paska rytmu na dole wydruku.
+Oblicz częstość według reguły 300 : liczba dużych kratek.
+Sprawdź, czy odstępy RR są równe. Zaznacz trzy załamki R na brzegu kartki i przesuwaj ją wzdłuż paska. Jeśli znaki się pokrywają, rytm jest miarowy.
+Sprawdź, czy przed każdym zespołem QRS jest załamek P, a po każdym załamku P zespół QRS, oraz czy P jest dodatni w II i ujemny w aVR.
+Jeśli tak, rytm jest <b>zatokowy</b>. Następnie zmierz odstęp PQ, który powinien wynosić od 3 do 5 małych kratek.
+Jeśli QRS trwa 3 małe kratki lub dłużej, impuls nie przeszedł prawidłową drogą. Spójrz na <b>V1 i V6</b>, aby ustalić przyczynę.
+Jeśli jest wąski, sprawdź, czy załamek R rośnie od V1 do V6.
+Oś
+Sprawdź <b>wszystkie dwanaście</b> odprowadzeń, grupa po grupie, i szukaj odcinka ST powyżej lub poniżej linii izoelektrycznej.
+Jeśli znajdziesz go w jednej grupie, od razu spójrz na odprowadzenia przeciwstawne. Zmiana przeciwstawna zwiększa prawdopodobieństwo zawału.
+II, III i aVF oceniają ścianę dolną.
+V1-V4 oceniają przegrodę i ścianę przednią.
+I, aVL, V5 i V6 oceniają ścianę boczną.
+Sprawdź, czy załamki T mają ten sam kierunek co QRS i czy w którejś grupie odprowadzeń nie są bardzo wysokie i spiczaste albo ujemne.
+Następnie odczytaj wydrukowany QTc i sprawdź, czy aparat prawidłowo rozpoznał koniec załamka T.
+Zapisanie wniosku
+Na koniec podsumuj to, co udało ci się stwierdzić, zawsze w tej samej kolejności. Dla tego EKG możesz napisać:
+„Rytm zatokowy, 70 na minutę. PQ 170 ms. QRS 85 ms. Oś prawidłowa. ST na linii izoelektrycznej. Załamki T prawidłowe. QTc 400 ms. Bez zmian w porównaniu z poprzednim.”
+Aparat drukuje też własną interpretację, która jednak <b>często jest błędna</b>. Najpierw odczytaj EKG samodzielnie, a potem porównaj tę interpretację ze swoją.
+EKG z nieprawidłowością
+Odczytaj je w tej samej kolejności.
+Rytm jest…
+zatokowy
+niemiarowy, bez P
+wolny, poniżej 50
+Przed każdym zespołem QRS jest załamek P, odstępy RR są równe, a częstość wynosi około 70 na minutę.
+QRS jest… (w V1 licz aż do miejsca, w którym zapis wraca do linii izoelektrycznej)
+wąski
+szeroki
+Trwa około 160 ms, czyli 4 małe kratki. Po pierwszym, wąskim szczycie następuje druga część, niska i powolna, która nadal należy do zespołu QRS. W V1 jest to wychylenie dodatnie, a w I szeroki i płytki załamek S.
+W V1 widzisz…
+tylko jedno wychylenie ujemne
+pierwszy szczyt, a potem drugi, szerszy
+Dwa dodatnie szczyty oznacza się jako rSR′. Drugi odpowiada prawej komorze, która pobudza się z opóźnieniem.
+To zatem…
+blok prawej odnogi pęczka Hisa
+zawał ściany dolnej
+prawidłowe EKG
+QRS jest szeroki, z rSR′ w V1 i szerokim załamkiem S w I i V6. Wrócimy do tego w lekcji o blokach odnóg pęczka Hisa.
+Kolejność to: pacjent i jakość, rytm, P i PQ, QRS, oś, ST, T i QT, porównanie.
+Zawsze dokończ odczyt, nawet jeśli od razu znajdziesz nieprawidłowość, bo może ich być więcej.
+Zawsze szukaj <b>poprzedniego EKG</b> do porównania.
+Jeśli pacjent jest w złym stanie, wezwij pomoc, zanim dokończysz odczyt.
+Mobitz 1
+Mobitz 2
+Całkowity blok AV
+Dwie przyczyny wolnego rytmu
+Bradykardia może mieć dwie przyczyny. Albo <b>węzeł zatokowo-przedsionkowy wytwarza za mało impulsów</b>, albo <b>impulsy nie przechodzą</b> z przedsionków do komór.
+Aby je odróżnić, sprawdź, czy po każdym załamku P występuje zespół QRS.
+Częstość wynosi poniżej 60 na minutę. Załamek P jest prawidłowy, odstęp PQ stały, a po każdym P występuje QRS.
+Jest częsta we śnie, u sportowców i u osób przyjmujących beta-blokery, digoksynę lub antagonistów wapnia, takich jak werapamil i diltiazem.
+Blok AV to blok przedsionkowo-komorowy. W bloku I stopnia wszystkie impulsy docierają do komór, ale <b>z opóźnieniem</b>.
+Odstęp PQ przekracza 200 ms (5 małych kratek) i jest <b>zawsze taki sam</b>. Zwykle nie daje objawów i nie wymaga leczenia, ale trzeba o nim poinformować przy przekazywaniu dyżuru.
+Węzeł AV:\nzwolnione przewodzenie
+Mobitz 1 (Wenckebach)
+Odstęp PQ <b>wydłuża się z uderzenia na uderzenie</b>, aż w końcu po jednym z załamków P zabraknie QRS. Potem cykl zaczyna się od nowa z krótkim PQ.
+Zaburzenie leży w węźle AV. Zwykle jest łagodne i występuje we śnie, u sportowców oraz przy lekach zwalniających przewodzenie w węźle.
+Węzeł AV:\ncoraz wolniejsze przewodzenie
+Odstęp PQ jest <b>zawsze taki sam</b> i nagle po jednym z załamków P nie ma QRS.
+Blok leży poniżej węzła AV i <b>jest niebezpieczny</b>, bo w każdej chwili może przejść w blok całkowity. Natychmiast powiadom lekarza, monitoruj pacjenta i miej w pobliżu stymulator zewnętrzny.
+Blok stąd\nw dół
+Blok AV 2:1 i pauzy
+Te dwa obrazy nie mieszczą się w poprzednich kategoriach, ale można je zobaczyć na monitorze.
+Obraz
+Blok AV 2:1
+Przewodzony jest <b>co drugi załamek P</b>. Brakuje dwóch kolejnych odstępów PQ do porównania, więc nie da się odróżnić Mobitz 1 od Mobitz 2. Dla bezpieczeństwa traktuj go jak Mobitz 2 i powiadom lekarza.
+Przez kilka sekund <b>nie ma ani załamków P, ani zespołów QRS</b>, bo węzeł zatokowo-przedsionkowy się zatrzymał albo jego impuls nie dociera do przedsionków. Jeśli pauza <b>przekracza 3 sekundy</b> lub pacjent mdleje, natychmiast powiadom lekarza.
+3,6 sekundy
+blok
+Blok AV III stopnia
+Żaden impuls nie przechodzi z przedsionków do komór. Jedne i drugie biją we własnym rytmie. <b>Załamki P i zespoły QRS są miarowe, ale niezależne</b>, a odstęp PQ stale się zmienia.
+Komory biją dzięki rytmowi zastępczemu. Jeśli powstaje on w łączu, poniżej węzła AV, częstość wynosi 40-60, a QRS jest wąski. Jeśli powstaje w komorach, częstość wynosi <b>20-40, a QRS jest szeroki</b>, i taki rytm jest mniej stabilny.
+Węzeł AV:\nblok całkowity
+Rozpoznaj wolny rytm
+Znajdź wszystkie załamki P, a potem sprawdź, czy po każdym następuje QRS i czy odstęp PQ się zmienia.
+Po każdym załamku P jest QRS, a odstęp PQ jest prawidłowy. Rytm jest tylko wolny.
+Po wszystkich załamkach P następuje QRS, ale odstęp PQ jest długi i stały.
+Odstęp PQ wydłuża się, aż w końcu po jednym z załamków P zabraknie QRS.
+Odstęp PQ jest taki sam we wszystkich uderzeniach, a potem nagle po jednym z załamków P nie ma QRS.
+Załamki P i zespoły QRS są od siebie niezależne.
+Bradykardia z objawami
+Monitor pokazuje 43 na minutę i całkowity blok AV. Pacjent jest blady i splątany, ciśnienie wynosi 75/40. Co robisz najpierw?
+Powtarzasz EKG za godzinę
+Od razu wzywasz pomoc i przygotowujesz stymulator zewnętrzny
+Podajesz pacjentowi coś do picia i pomagasz mu wstać
+Niskie ciśnienie i splątanie świadczą o tym, że ta częstość nie wystarcza do utrzymania krążenia. To stan nagły.
+<b>Na oddziale.</b> O ciężkości stanu decyduje obraz kliniczny pacjenta bardziej niż sama częstość. Objawy alarmowe to wstrząs, omdlenie, ból w klatce piersiowej i ciężka niewydolność serca. Atropina jest lekiem pierwszego wyboru w wielu bradykardiach, ale w zaawansowanych blokach z szerokim QRS często jest nieskuteczna i nie może opóźniać stymulacji serca.
+Najpierw sprawdź, <b>czy po każdym załamku P jest QRS</b>.
+W bloku AV I stopnia odstęp PQ jest długi i stały, a wszystkie impulsy przechodzą. W bloku <b>Mobitz 1</b> odstęp PQ wydłuża się, aż w końcu jeden z załamków P zostaje zablokowany.
+W bloku <b>Mobitz 2</b> odstęp PQ jest stały i nagle jeden z załamków P nie zostaje przewiedziony. Natychmiast powiadom lekarza.
+W <b>bloku AV III stopnia</b> załamki P i zespoły QRS są niezależne. Natychmiast powiadom lekarza.
+Zawsze sprawdzaj, jakie leki przyjmuje pacjent.
+Trzepotanie przedsionków
+PSVT
+O czym świadczy wąski QRS
+Jeśli QRS jest wąski, impuls dociera do komór prawidłową drogą, przez układ przewodzący. Tachykardia powstaje zatem <b>powyżej komór</b>: w węźle zatokowo-przedsionkowym, w przedsionkach albo w węźle AV.
+Następnie sprawdź, <b>czy rytm jest miarowy i czy widać załamki P</b>.
+Częstość przekracza 100 na minutę, rytm jest miarowy, a przed każdym zespołem QRS jest prawidłowy załamek P. Częstość rośnie i zmniejsza się stopniowo.
+To odpowiedź serca na inny stan, dlatego <b>trzeba szukać przyczyny</b>. Może nią być ból, gorączka, krwawienie, odwodnienie, zakażenie, lęk lub zatorowość płucna.
+Aktywność elektryczna przedsionków jest zdezorganizowana. Nie ma załamków P, linia podstawowa faluje nieregularnie, a odstępy RR są <b>wszystkie różne, bez żadnego wzorca</b>.
+To najczęstsza arytmia utrzymująca się przez dłuższy czas. Przedsionki nie kurczą się skutecznie, krew w nich zalega i mogą powstawać skrzepliny. Zwiększa to ryzyko <b>udaru mózgu</b>, a lekarz rozważa leczenie przeciwkrzepliwe.
+Impuls krąży w pętli w prawym przedsionku, około 300 razy na minutę. W II, III i aVF widać fale w kształcie <b>zębów piły</b>.
+W tym przypadku węzeł AV przewodzi co czwarty impuls.
+Trzepotanie z przewodzeniem 2:1
+Pętla jest ta sama, ale węzeł AV przewodzi co drugi impuls i częstość komór wynosi <b>150 na minutę</b>. Fale trzepotania nakładają się na QRS i załamek T, więc słabo je widać.
+Miarową tachykardię z wąskimi QRS o stałej częstości około <b>150</b> na minutę należy traktować jako trzepotanie, dopóki się go nie wykluczy.
+Napadowy częstoskurcz nadkomorowy powstaje w małej pętli, najczęściej w węźle AV. <b>Zaczyna się i kończy nagle</b>, często u osób młodych i zdrowych.
+Jest bardzo miarowy, zwykle od 150 do 220 na minutę. Załamka P nie widać, bo wypada w zespole QRS lub tuż po nim.
+Węzeł AV:\nmiejsce pętli
+Jak się go przerywa
+U stabilnego pacjenta zaczyna się od <b>manewrów pobudzających nerw błędny</b>, na przykład zmodyfikowanej próby Valsalvy: pacjent w pozycji półsiedzącej mocno dmucha, a potem układa się go na plecach z uniesionymi nogami. Jeśli to nie wystarczy, lekarz może zastosować <b>adenozynę</b>, podawaną w bardzo szybkim bolusie do dużej żyły, którą od razu się przepłukuje, przy ciągłym zapisie EKG i z defibrylatorem w pobliżu. Uprzedź pacjenta, że przez kilka sekund będzie się czuł bardzo źle.<br><br>Najpierw zapytaj, czy choruje na <b>astmę</b>, bo adenozyna może wywołać skurcz oskrzeli. Nie stosuje się jej także w migotaniu przedsionków z preekscytacją (zespół Wolffa-Parkinsona-White’a), w którym zespoły QRS są szerokie, bardzo szybkie i niemiarowe.
+Rozpoznaj tachykardię
+Sprawdź, czy rytm jest miarowy, czy są załamki P i jaka jest częstość.
+Rytm jest miarowy, z prawidłowym załamkiem P przed każdym QRS.
+Wszystkie odstępy RR są różne i nie ma załamków P.
+Między zespołami QRS widać zęby piły.
+Rytm jest miarowy, 150 na minutę, z przewodzeniem 2:1. Co druga fala trzepotania jest ukryta.
+Rytm jest bardzo miarowy, około 175 na minutę, bez widocznych załamków P.
+Ocena stabilności
+Pacjent ma takie samo migotanie przedsionków, ale z częstością 160 na minutę. Jest spocony, ma ból w klatce piersiowej, a ciśnienie wynosi 80/50. Czy jest stabilny?
+Tak, migotanie przedsionków jest częste
+Nie, trzeba natychmiast wezwać lekarza
+To zależy od wieku
+Niskie ciśnienie i ból w klatce piersiowej są objawami niestabilności, więc trzeba natychmiast wezwać lekarza.
+Objawy niestabilności to <b>wstrząs, omdlenie, ból w klatce piersiowej spowodowany niedokrwieniem i ciężka niewydolność serca</b>. Wystarczy jeden z nich, aby przygotować <b>synchronizowaną kardiowersję elektryczną</b>. Wyjątkiem jest tachykardia zatokowa, w której leczy się przyczynę.
+Jeśli QRS jest wąski, tachykardia powstaje <b>powyżej komór</b>.
+Jeśli rytm jest niemiarowy i bez załamków P, jest to <b>migotanie przedsionków</b>.
+Jeśli rytm jest miarowy, około 150 na minutę, podejrzewaj <b>trzepotanie przedsionków</b>.
+Jeśli rytm jest bardzo miarowy, zaczyna się nagle i nie widać załamków P, prawdopodobny jest <b>PSVT</b>.
+Jeśli załamki P są prawidłowe, jest to <b>tachykardia zatokowa</b>. Szukaj przyczyny.
+Zawsze najpierw oceń, czy pacjent jest stabilny.
+Częstoskurcz komorowy
+O czym świadczy szeroki QRS
+Gdy impuls powstaje w jakimś punkcie komory, nie przechodzi przez włókna Purkiniego. Rozchodzi się <b>od komórki do komórki</b>, znacznie wolniej, więc QRS jest szeroki i ma nieprawidłowy kształt.
+QRS jest szeroki także wtedy, gdy impuls powstaje powyżej komór, ale jedna z odnóg jest zablokowana. Będzie o tym mowa w następnej lekcji.
+To przedwczesne pobudzenie, <b>szerokie, inne niż pozostałe</b> i bez poprzedzającego załamka P. Następuje po nim pauza, a pacjent może odczuwać mocne uderzenie lub „wypadnięcie” uderzenia serca.
+Pojedyncze pobudzenia są bardzo częste, także w zdrowym sercu. Trzeba je zgłosić, jeśli są <b>bardzo liczne, występują parami lub w grupach po trzy i więcej albo pojawiają się podczas bólu w klatce piersiowej</b>. Sprawdź potas i magnez.
+Impuls powstaje w komorach. Zespoły QRS są szerokie, jednakowe, miarowe i szybkie. Przyczyną jest często blizna po zawale.
+Dla bezpieczeństwa <b>miarową tachykardię z szerokimi QRS należy traktować jako częstoskurcz komorowy, dopóki się go nie wykluczy</b>, nawet jeśli pacjent jest przytomny i rozmawia.
+Cechy, które go potwierdzają
+Załamki P są niezależne od zespołów QRS. Czasem pojawia się pobudzenie wąskie (przechwycone) albo o kształcie pośrednim (zsumowane). Brak tych cech nie wyklucza częstoskurczu komorowego.
+Co zrobić najpierw
+Na monitorze pojawia się ten rytm. Co robisz najpierw?
+Sprawdzasz, czy pacjent reaguje i oddycha
+Przygotowujesz amiodaron
+Drukujesz 12-odprowadzeniowe EKG
+Całe postępowanie zależy od stanu pacjenta.
+<b>Bez tętna</b>: to zatrzymanie krążenia. Rozpoczyna się RKO (uciskanie klatki piersiowej i wentylację) i wykonuje defibrylację.<br><b>Z tętnem, ale niestabilny</b>: wykonuje się synchronizowaną kardiowersję elektryczną.<br><b>Z tętnem i stabilny</b>: wezwij lekarza, wykonaj 12-odprowadzeniowe EKG, przygotuj dostęp żylny i miej w pobliżu defibrylator.
+Kardiowersja i defibrylacja
+Używa się tego samego urządzenia, ale wyładowanie następuje w innym momencie.
+Wyładowanie
+Kardiowersja
+Defibrylacja
+Wykonuje się ją u pacjenta <b>z tętnem</b>, zwykle w sedacji. Po naciśnięciu <b>SYNC</b> urządzenie zaznacza każdy zespół QRS, tu na niebiesko, i w tym momencie dostarcza wyładowanie. Gdyby wyładowanie trafiło w załamek T, mogłoby wywołać migotanie komór. Przed każdym wyładowaniem sprawdź, czy znaczniki są nadal widoczne.
+Wykonuje się ją u pacjenta <b>bez tętna</b>, z <b>wyłączonym</b> trybem SYNC i natychmiastowym wyładowaniem. Przy włączonym trybie SYNC urządzenie szukałoby zespołu QRS, którego nie ma, i nie dostarczyłoby wyładowania.
+To częstoskurcz komorowy, w którym amplituda zespołów QRS rośnie i maleje, a one same zdają się <b>obracać wokół linii izoelektrycznej</b>. Pojawia się przy <b>długim QT</b>, pod wpływem leków albo przy niskim stężeniu potasu i magnezu.
+Może ustąpić samoistnie albo przejść w migotanie komór. Leczenie polega na podaniu <b>magnezu</b> dożylnie (zwykle 2 g, zgodnie z protokołem), wyrównaniu potasu i odstawieniu leków wydłużających QT.
+Komory nie kurczą się w sposób skoordynowany i nie pompują krwi. Fale są chaotyczne, nie da się rozpoznać zespołów QRS, a <b>tętna nie ma</b>. To zatrzymanie krążenia.
+Trzeba natychmiast rozpocząć <b>RKO i jak najszybciej wykonać defibrylację</b>.
+Nie ma aktywności elektrycznej. To zatrzymanie krążenia, ale <b>nie wykonuje się defibrylacji</b>, bo wyładowanie ma przerwać nieuporządkowaną aktywność, której tu brakuje. Prowadzi się RKO i podaje adrenalinę.
+Jeśli natomiast pacjent reaguje, odłączył się przewód.
+Rytmy do defibrylacji i nie do defibrylacji
+Pacjent nie reaguje i nie ma tętna. Spójrz na monitor.
+Czy to rytm do defibrylacji?
+Tak, defibrylacja
+Nie, RKO i adrenalina
+To migotanie komór.
+To częstoskurcz komorowy bez tętna, w którym postępuje się tak jak w migotaniu komór.
+To asystolia, w której wyładowanie nie jest skuteczne.
+Zorganizowany rytm bez tętna to PEA. Nie jest to rytm do defibrylacji, więc prowadzi się RKO i szuka przyczyny.
+To rytm zorganizowany, ale bez tętna, czyli PEA.
+Odwracalne przyczyny zatrzymania krążenia
+Zapamiętuje się je jako 4H i 4T. H to <b>hipoksja, hipowolemia, hipotermia, hipo- lub hiperkaliemia</b> i inne zaburzenia metaboliczne. T to <b>tromboza</b> (wieńcowa lub płucna), <b>tamponada</b> serca, <b>toksyny</b> i odma <b>prężna</b> (ang. <i>tension</i>).
+Rozpoznaj rytm z szerokimi QRS
+Spójrz na zapis i wybierz nazwę rytmu.
+Rytm jest prawidłowy, z jednym szerokim i przedwczesnym pobudzeniem.
+Zespoły QRS są szerokie, jednakowe i miarowe.
+Amplituda zespołów QRS rośnie i maleje wokół linii izoelektrycznej.
+Fale są chaotyczne i nie da się rozpoznać żadnego zespołu QRS.
+Linia jest płaska. Natychmiast sprawdź pacjenta i przewody.
+Miarowa tachykardia z szerokimi QRS to <b>częstoskurcz komorowy, dopóki się go nie wykluczy</b>.
+Rytmy <b>do defibrylacji</b> to migotanie komór i częstoskurcz komorowy bez tętna.
+Rytmy <b>nie do defibrylacji</b> to asystolia i PEA. Prowadzi się RKO i podaje adrenalinę.
+Torsade de pointes wiąże się z długim QT. Sprawdź <b>magnez</b>, potas i leki.
+Najpierw patrz na pacjenta, potem na monitor.
+Prawa i lewa odnoga
+Pęczek Hisa dzieli się na <b>prawą odnogę</b> i <b>lewą odnogę</b>. Prawidłowo obie komory pobudzają się jednocześnie i QRS jest wąski.
+Jeśli jedna z odnóg nie przewodzi, jej komora pobudza się <b>z opóźnieniem</b>, bo impuls dociera do niej z drugiej komory przez mięsień. QRS trwa 120 ms lub dłużej.
+Lewa komora pobudza się prawidłowo, a prawa z opóźnieniem. Dlatego w ostatniej części zespołu QRS wektor <b>kieruje się w prawo</b>.
+<b>V1</b> leży po prawej stronie i rejestruje drugie wychylenie jako dodatnie, więc QRS ma dwa szczyty. Taki kształt zapisuje się jako <b>rSR′</b>, bo drugi szczyt jest zwykle wyższy, choć tutaj jest niższy, ale szerszy. W <b>V6</b> to samo wychylenie jest ujemne i tworzy <b>szeroki załamek S</b>.
+Prawa odnoga:\nprzerwana
+Prawa komora pobudza się pierwsza, a lewa, która ma więcej mięśnia, z opóźnieniem. Przez cały zespół QRS wektor <b>jest skierowany w lewo</b>.
+W <b>V1</b> zespół QRS jest szeroki i <b>ujemny, z głębokim wychyleniem</b>. W <b>V6</b> widać <b>szeroki załamek R</b>, często z zazębieniem, i brakuje małego początkowego q.
+Lewa odnoga:\nprzerwana
+Jak je odróżnić w V1
+Jeśli QRS jest szeroki, spójrz na <b>ostatnią część QRS w V1</b>, tuż przed odcinkiem ST.
+Jeśli jest <b>dodatnia</b>, blok dotyczy prawej odnogi, a jeśli <b>ujemna</b>, lewej. Łatwo to zapamiętać dzięki dźwigni kierunkowskazów w samochodzie, po lewej stronie kierownicy: podnosi się ją przy skręcie w prawo, a opuszcza przy skręcie w lewo.
+Blok odnogi
+W V1 ostatnia część zespołu QRS jest <b>dodatnia</b>.
+W V1 ostatnia część zespołu QRS jest <b>ujemna</b>.
+Rozpoznaj blok odnogi
+Najpierw sprawdź czas trwania QRS, potem V1, a na końcu V6.
+Co widzisz?
+Prawidłowy QRS
+QRS jest wąski.
+QRS jest szeroki, z dwoma szczytami w V1 i szerokim załamkiem S w V6. Pierwszy szczyt jest wąski, ale QRS kończy się dopiero po drugim.
+QRS jest szeroki, z głębokim wychyleniem w V1 i szerokim załamkiem R w V6.
+Znaczenie kliniczne
+<b>Blok prawej odnogi</b> występuje także u osób zdrowych. Jeśli pojawi się nagle razem z dusznością, podejrzewaj <b>zatorowość płucną</b>. Jeśli występuje ból w klatce piersiowej, natychmiast powiadom lekarza, tak jak przy bloku lewej odnogi.
+<b>Blok lewej odnogi</b> prawie zawsze wiąże się z chorobą serca, taką jak choroba nadciśnieniowa serca, choroba niedokrwienna serca lub wada zastawkowa.
+Ból w klatce piersiowej i blok lewej odnogi
+W bloku lewej odnogi ST i T są <b>już przesunięte</b> w kierunku przeciwnym do QRS, co może ukryć zawał. Pacjent ma silny ból w klatce piersiowej, a blok jest znany od lat. Co robisz?
+Nic pilnego, blok jest stary
+Natychmiast powiadamiasz lekarza
+Czekasz na drugi wynik troponiny
+Liczą się objawy, nawet jeśli blok jest znany od lat.
+Lekarz może zastosować <b>kryteria Sgarbossy</b>, w których szuka się przesunięcia ST w tym samym kierunku co QRS albo przesunięcia nieproporcjonalnie dużego. Blok lewej odnogi z silnym podejrzeniem trwającego zawału traktuje się jako stan nagły.
+Załamek T w I, V5 i V6 jest zwykle ujemny
+QRS trwa 120 ms lub dłużej, czyli co najmniej 3 małe kratki.
+W <b>bloku prawej odnogi</b> widać rSR′ w V1 i szeroki załamek S w I i V6.
+W <b>bloku lewej odnogi</b> widać głębokie wychylenie w V1 i szeroki załamek R w I i V6.
+Jeśli w V1 ostatnia część QRS jest dodatnia, blok dotyczy prawej odnogi, a jeśli ujemna, lewej.
+W bloku lewej odnogi odcinka ST nie ocenia się według zwykłych kryteriów. Jeśli występuje ból w klatce piersiowej, <b>natychmiast powiadom lekarza</b>.
+ST jest uniesiony w V1, V2, V3 i V4. Odpowiada to gałęzi przedniej zstępującej.
+ST jest uniesiony w II, III i aVF. Odpowiada to zwykle prawej tętnicy wieńcowej.
+ST jest uniesiony w I, aVL, V5 i V6. Odpowiada to gałęzi okalającej lub gałęzi diagonalnej.
+Przed
+Uderzenie serca przed zawałem.
+Minuty
+<b>Załamki T stają się wysokie i szerokie</b>. To pierwsza zmiana, ale trwa krótko i często nie udaje się jej zarejestrować. Jeśli ból jest typowy, powtórz EKG.
+Godziny
+Pojawia się <b>odcinek ST powyżej linii izoelektrycznej</b>. Mięsień jest niedokrwiony, ale można go jeszcze uratować, udrażniając tętnicę wieńcową.
+Dni
+Pojawiają się <b>głębokie załamki Q i ujemne załamki T</b>, a ST wraca do linii izoelektrycznej. Część mięśnia obumarła.
+Miesiące
+Często pozostaje <b>załamek Q</b>, który odpowiada bliźnie. Czasem się zmniejsza lub znika.
+<b>ST leży poniżej linii izoelektrycznej w sześciu lub więcej odprowadzeniach, a powyżej w aVR.</b> To rozległe niedokrwienie warstwy wewnętrznej, które może wynikać ze zwężenia pnia lewej tętnicy wieńcowej lub kilku tętnic wieńcowych.
+de Winter
+W V1-V6 odcinek ST zaczyna się <b>poniżej</b> linii izoelektrycznej i wznosi się aż do <b>wysokiego, symetrycznego załamka T</b>. Gałąź przednia zstępująca może być zamknięta, więc postępuje się jak w STEMI.
+Wellens
+W V2 i V3 <b>załamki T są głęboko ujemne albo dwufazowe</b>, często wtedy, gdy ból już ustąpił. Gałąź przednia zstępująca jest krytycznie zwężona i może się zamknąć w ciągu następnych dni. Próba wysiłkowa jest przeciwwskazana.
+Prąd uszkodzenia
+Komórka pozbawiona tlenu nie jest w stanie utrzymać potencjału spoczynkowego. Między strefą zdrową a niedokrwioną płynie więc prąd także wtedy, gdy zapis powinien być płaski. Jest to <b>prąd uszkodzenia</b>.
+W EKG przesuwa on odcinek ST. W tym przypadku zamknięta jest <b>gałąź przednia zstępująca</b>.
+Uniesienie i obniżenie ST
+Jeśli niedokrwienie obejmuje <b>całą grubość</b> ściany, prąd płynie w stronę elektrody położonej naprzeciw niej i <b>ST się unosi</b>. Zwykle tętnica wieńcowa jest zamknięta.
+Jeśli obejmuje <b>tylko warstwę wewnętrzną</b>, prąd płynie w kierunku od elektrod i <b>ST się obniża</b>. Przepływ w tętnicy wieńcowej jest zmniejszony, ale zachowany.
+Rodzaj niedokrwienia
+Pełnościenne
+Podwsierdziowe
+W V3 odcinek ST leży powyżej linii izoelektrycznej. To <b>STEMI</b> (zawał z uniesieniem odcinka ST), w tym przypadku ściany przedniej.
+W V5 odcinek ST leży poniżej linii izoelektrycznej. Jeśli we krwi wzrasta stężenie <b>troponiny</b>, uwalnianej z martwych komórek, jest to <b>NSTEMI</b>. NSTEMI może wystąpić także przy prawidłowym EKG.
+Progi uniesienia ST
+Przesunięcie mierzy się w <b>punkcie J</b>, względem linii izoelektrycznej, i musi ono występować w co najmniej <b>dwóch sąsiadujących odprowadzeniach</b>.
+Próg wynosi <b>1 mm</b> we wszystkich odprowadzeniach z wyjątkiem V2 i V3.
+W V2-V3 niewielkie uniesienie jest prawidłowe i próg jest wyższy. Wynosi <b>2 mm</b> u mężczyzn od 40. roku życia, <b>2,5 mm</b> u młodszych mężczyzn i <b>1,5 mm</b> u kobiet.
+W przypadku <b>obniżenia ST</b> wystarczy <b>pół milimetra</b>, również w dwóch sąsiadujących odprowadzeniach.
+Kiedy progi nie obowiązują
+Blok lewej odnogi i przerost lewej komory przesuwają ST także bez zawału, więc w tych przypadkach progów się nie stosuje. Uniesienie tuż poniżej progu u osoby z typowym bólem i tak trzeba natychmiast pokazać lekarzowi.
+Która ściana, która tętnica wieńcowa
+Odprowadzenia wskazują <b>lokalizację</b> zawału. Na niebiesko zaznaczono te z uniesieniem ST, a na czerwono przeciwstawne, z obniżeniem ST.
+Ściana
+<b>V1-V4</b> odpowiadają gałęzi przedniej zstępującej. To najrozleglejszy zawał.
+<b>II, III i aVF</b> odpowiadają zwykle prawej tętnicy wieńcowej, a czasem gałęzi okalającej. W aVL odcinek ST się obniża.
+<b>I, aVL, V5 i V6</b> odpowiadają gałęzi okalającej lub odgałęzieniu gałęzi przedniej zstępującej.
+przesunięcie ST naniesione na prawidłowe uderzenia, schemat
+Rozpoznaj lokalizację zawału
+Znajdź odprowadzenia z uniesieniem ST i sprawdź, czy sąsiadują ze sobą.
+Która ściana jest zajęta?
+Dodatkowe odprowadzenia
+<b>Prawa komora.</b> W zawale ściany dolnej przenieś V4 na prawą stronę, w miejsce symetryczne, aby zarejestrować <b>V4R</b>. Jeśli ST jest tam uniesiony o co najmniej 0,5 mm, zawał obejmuje także prawą komorę. W takim przypadku <b>należy unikać azotanów</b>, bo ciśnienie może znacznie spaść.
+<b>Ściana tylna.</b> Jeśli w V1-V3 odcinek ST jest obniżony, przyczyną może być zawał ściany tylnej. Zarejestruj <b>V7-V9</b>, na tej samej wysokości co V6, przesuwając się w stronę pleców.
+Ewolucja zawału
+Podczas zawału zapis zmienia się w ciągu minut, godzin i dni. To uderzenie serca przed zawałem. Która zmiana pojawia się zwykle jako pierwsza?
+Głębokie załamki Q
+Wysokie i szerokie załamki T
+Ujemne załamki T
+Wysokie i szerokie załamki T pojawiają się w pierwszych minutach. Głębokie załamki Q i ujemne załamki T występują później.
+Dlatego EKG trzeba powtarzać i porównywać z poprzednimi. Teraz prześledź kolejne etapy.
+Moment
+Typowy ból i prawidłowe EKG
+60-letni mężczyzna od godziny odczuwa ucisk w klatce piersiowej, który promieniuje do ręki. EKG jest prawidłowe. Co o tym sądzisz?
+To nie zawał
+Zawał nie jest wykluczony
+To napad lęku
+Prawidłowe EKG nie wystarcza, aby wykluczyć zawał.
+<b>Na oddziale.</b> EKG trzeba wykonać <b>i odczytać</b> w ciągu <b>10 minut</b>. Jeśli jest prawidłowe, ale ból się utrzymuje, powtarzaj je co 15-30 minut i porównuj. Potrzebne są też troponina, monitorowanie i dostęp żylny. Osoby starsze, kobiety i chorzy na cukrzycę mogą mieć inne objawy, takie jak duszność, nudności i poty.
+Inne przyczyny uniesienia ST
+Uniesienie ST może mieć inne przyczyny. W razie wątpliwości postępuje się jak w zawale, dopóki lekarz go nie wykluczy.
+<b>Zapalenie osierdzia.</b> ST jest uniesiony w prawie wszystkich odprowadzeniach i ma siodełkowaty kształt, a odcinek PQ jest obniżony. Ból nasila się w pozycji leżącej.
+<b>Wczesna repolaryzacja.</b> Występuje u młodych, zdrowych osób, a uniesienie jest niewielkie i nie zmienia się przez lata.
+<b>Blok lewej odnogi i przerost lewej komory.</b>
+<b>Tętniak po przebytym zawale.</b> Widać głębokie załamki Q, a uniesienie ST utrzymuje się miesiącami. W rozpoznaniu pomaga porównanie z poprzednim EKG.
+rozlane uniesienie ST, schemat
+Groźne obrazy bez typowego uniesienia ST
+Ból w klatce piersiowej ustąpił godzinę temu, ale w V2 i V3 załamek T wygląda teraz tak. Co o tym sądzisz?
+Niebezpieczeństwo minęło
+Tętnica wieńcowa może się jeszcze zamknąć
+To blizna po przebytym zawale
+Taki załamek T pojawia się właśnie wtedy, gdy ból ustąpił, ale w tętnicy wieńcowej nadal jest krytyczne zwężenie.
+Te trzy obrazy trzeba <b>natychmiast</b> pokazać lekarzowi, nawet jeśli nie wyglądają jak STEMI.
+Przypadek do odczytania
+66-letnia kobieta od 40 minut ma ból w klatce piersiowej i jest spocona.
+Gdzie ST leży powyżej linii izoelektrycznej?
+W żadnym
+Uniesienie jest wyraźne w V2-V4, a mniejsze w V1 i V5.
+Tylna
+V1-V4 leżą naprzeciw przegrody i ściany przedniej.
+Co robisz?
+Czekasz na wynik troponiny
+Powtarzasz EKG jutro
+Natychmiast powiadamiasz lekarza, to STEMI
+Nie czeka się na wynik troponiny. Im wcześniej udrożni się tętnicę wieńcową, tym mniej mięśnia obumrze.
+<b>Uniesienie ST</b> w dwóch sąsiadujących odprowadzeniach z bólem w klatce piersiowej traktuje się jako STEMI, dopóki się go nie wykluczy. Natychmiast powiadom lekarza.
+V1-V4 odpowiadają ścianie <b>przedniej</b>, II, III i aVF ścianie <b>dolnej</b>, a I, aVL, V5 i V6 ścianie <b>bocznej</b>.
+Zmiana przeciwstawna w odprowadzeniach leżących naprzeciw wzmacnia podejrzenie.
+Jeśli zawał dotyczy ściany dolnej, zarejestruj także <b>V4R</b>.
+EKG trzeba wykonać w ciągu 10 minut. <b>Jeśli jest prawidłowe, nie wyklucza zawału</b> i trzeba je powtórzyć.
+<b>Niskie stężenie potasu.</b> Załamek T się spłaszcza, po nim pojawia się kolejny załamek, <b>załamek U</b>, a ST się obniża. Istnieje ryzyko arytmii komorowych.
+<b>Wartość prawidłowa</b>, od około 3,5 do 5 mmol/L.
+<b>Wysokie stężenie potasu.</b> Załamek T staje się <b>wysoki, wąski i spiczasty</b>.
+Załamek P się spłaszcza, odstęp PQ się wydłuża, a <b>zespół QRS się poszerza</b>.
+QRS i załamek T zlewają się w <b>jedną szeroką falę</b>. Do zatrzymania krążenia może dojść w ciągu kilku minut.
+Komorowa
+Iglica występuje <b>tuż przed zespołem QRS</b>. QRS jest szeroki, bo impuls wychodzi z końcówki elektrody w komorze, a nie z włókien Purkiniego.
+Przedsionkowa
+Iglica występuje <b>tuż przed załamkiem P</b>. Potem impuls biegnie prawidłowo przez układ przewodzący i QRS jest wąski.
+Dwujamowa
+Widać <b>dwie iglice</b>, jedną przed załamkiem P i jedną przed zespołem QRS.
+Nieskuteczna
+<b>Po iglicy nie ma zespołu QRS.</b> Impuls stymulatora jest wysyłany, ale mięsień nie odpowiada. Natychmiast sprawdź pacjenta i tętno, a potem powiadom lekarza, bo elektroda stymulatora mogła się przemieścić.
+Zaburzone sterowanie
+Stymulator <b>nie wykrywa</b> własnych pobudzeń serca pacjenta i iglice pojawiają się przypadkowo: na zespole QRS, na załamku T lub w pauzach. Powiadom lekarza, bo impuls trafiający w załamek T może wywołać arytmię.
+Potas
+Potencjał spoczynkowy komórek zależy od potasu. Gdy zmienia się jego stężenie we krwi, zmienia się także zapis. Przesuwaj suwak, aby zobaczyć jak.
+Potas we krwi
+Obniż potas poniżej 3
+Podnieś potas powyżej 7
+zapis schematyczny, rzeczywista kolejność zmian może być inna
+Co robić przy wysokim stężeniu potasu
+Dializowany pacjent opuścił jedną dializę. Jest osłabiony, ma wysokie, spiczaste załamki T i szeroki QRS. Który lek od razu chroni serce?
+Lek moczopędny
+Wapń dożylnie
+Magnez
+Wapń w ciągu kilku minut stabilizuje błonę komórek mięśnia sercowego.
+Wapń <b>nie obniża stężenia potasu</b>. Do tego potrzebne są insulina z glukozą, salbutamol i często dializa. EKG może być prawie prawidłowe nawet przy bardzo wysokim stężeniu potasu, dlatego <b>od 6,5 mmol/L w górę jest to stan nagły, nawet jeśli zapis wygląda prawidłowo.</b> Jeśli próbka jest zhemolizowana, wynik może być fałszywie zawyżony. Powiadom lekarza i pobierz krew ponownie, ale jeśli EKG jest zmienione, nie czekaj na wynik.
+Długi QT
+Jeśli repolaryzacja trwa zbyt długo, może wystąpić <b>torsade de pointes</b>. Porównaj koniec załamka T z połową odstępu RR.
+Długi
+QT 380 ms przy 60 na minutę. Załamek T kończy się przed połową odstępu RR.
+QT 560 ms przy 60 na minutę. Załamek T kończy się za połową odstępu RR. Przy wartości <b>powyżej 500 ms</b> ryzyko jest duże.
+<b>Leki antyarytmiczne</b>: amiodaron, sotalol
+<b>Antybiotyki</b>: klarytromycyna, azytromycyna, lewofloksacyna, moksyfloksacyna
+<b>Inne</b>: haloperydol, metadon, ondansetron
+<b>Zaburzenia elektrolitowe</b>: niskie stężenie potasu, magnezu lub wapnia
+Kilka czynników ryzyka naraz
+Pacjentka od miesięcy przyjmuje amiodaron, a dziś zlecono jej klarytromycynę. Wymiotowała, potas wynosi 3,1, a QTc 510 ms. Co robisz?
+Podajesz lek, dawka jest właściwa
+Przed podaniem dzwonisz do lekarza
+Czekasz, aż przestanie wymiotować
+Czynniki ryzyka się sumują: dwa leki wydłużające QT, niskie stężenie potasu i QTc powyżej 500 ms.
+<b>Na oddziale.</b> Przed podaniem nowego leku wydłużającego QT sprawdź ostatnie EKG, stężenie potasu i pozostałe leki pacjenta.
+Stymulator serca
+Impuls stymulatora widać jako cienką pionową linię, nazywaną <b>iglicą</b>. Po każdej iglicy powinien wystąpić załamek P lub zespół QRS.
+Co dzieje się w tym zapisie?
+Stymulator działa prawidłowo
+Niektóre impulsy nie wywołują skurczu serca
+Impulsy trafiają w niewłaściwy moment
+Po niektórych iglicach brakuje zespołu QRS.
+Teraz porównaj ten zapis z innymi rodzajami stymulacji.
+Rodzaj stymulacji
+Gdy iglic nie widać
+Nowoczesne stymulatory używają bardzo małych impulsów, których monitor może nie pokazywać. Jeśli pacjent ma stymulator, a QRS jest szeroki i miarowy, sprawdź, czy w monitorze włączono wykrywanie impulsów stymulatora.
+QRS za wysokie lub za niskie
+Amplituda zespołu QRS zależy od ilości mięśnia oraz od tkanek między sercem a elektrodami.
+<b>Wysokie.</b> Typową przyczyną jest przerost lewej komory, często spowodowany nadciśnieniem. Powszechnie stosowane kryterium to suma S w V1 i R w V5 lub V6 równa co najmniej <b>35 mm</b>. U młodych, szczupłych osób może to być obraz prawidłowy.
+<b>Niskie.</b> Mają poniżej 5 mm we wszystkich odprowadzeniach kończynowych, na przykład z powodu otyłości, POChP lub płynu w osierdziu.
+<b>Niskie QRS, tachykardia i spadające ciśnienie</b> nasuwają podejrzenie <b>tamponady serca</b>. Natychmiast wezwij pomoc.
+Amplituda
+Wysoka
+Niska
+Prawidłowa amplituda.
+Zespoły QRS są wysokie w V5 i V6, z głębokim załamkiem S w V1.
+Zespoły QRS są niskie, ale ich kształt jest zachowany.
+zmienione amplitudy, schemat
+Rozpoznaj nieprawidłowość
+Spójrz na zapis i wybierz odpowiedź.
+Załamki T są wysokie, wąskie i spiczaste.
+Załamek T jest prawie płaski, a po nim występuje mały załamek U.
+Załamek T kończy się daleko za połową odstępu RR.
+Przed każdym szerokim QRS jest iglica.
+Nie ma załamków P, a bardzo szeroki QRS zlewa się z załamkiem T. To najcięższa postać zmian.
+Co rozpoznajesz?
+Wysoki potas
+Niski potas
+Długi QT
+Stymulator
+Przy <b>wysokim stężeniu potasu</b> załamki T są spiczaste, potem załamek P się spłaszcza, a QRS się poszerza. Wapń dożylnie chroni serce.
+Przy <b>niskim stężeniu potasu</b> załamek T jest płaski i pojawia się załamek U.
+Jeśli <b>QTc przekracza 500 ms</b>, sprawdź leki, potas i magnez oraz powiadom lekarza.
+U pacjenta ze <b>stymulatorem</b> po każdej iglicy powinien wystąpić załamek P lub zespół QRS.
+Bardzo nieprawidłowy wynik laboratoryjny jest ważny, nawet jeśli EKG wygląda prawidłowo.
+wysoki potas, zapis schematyczny
+Dziesięcioro pacjentów
+W każdym przypadku przeczytaj opis, obejrzyj zapis i odpowiedz na pytania po kolei.
+Jeśli masz wątpliwości co do któregoś przypadku, powtórz odpowiednią lekcję i spróbuj ponownie.
+Przypadek 1
+58-letni mężczyzna od godziny ma ból w klatce piersiowej i nudności. Ciśnienie wynosi 105/65.
+To trzy odprowadzenia dolne.
+Co dzieje się w odprowadzeniu przeciwstawnym?
+W aVL odcinek ST się obniża
+W aVL odcinek ST się unosi
+aVL jest prawidłowe
+To zmiana przeciwstawna, która potwierdza podejrzenie.
+Co rejestrujesz po powiadomieniu lekarza?
+EKG z prędkością 50 mm/s
+Tylko II na monitorze
+Pozwala sprawdzić, czy zawał obejmuje prawą komorę. Dopóki tego nie wiadomo, nie podaje się azotanów.
+Przypadek 2
+27-letnia kobieta ma kołatanie serca, które zaczęło się nagle podczas czytania. Jest przytomna, ciśnienie wynosi 118/70.
+wąski i miarowy
+szeroki i miarowy
+wąski i niemiarowy
+Częstość wynosi około 175 na minutę, rytm jest bardzo miarowy.
+Jaki rytm jest najbardziej prawdopodobny?
+Zaczął się nagle, jest miarowy i nie widać załamków P.
+Pacjentka jest stabilna. Co robi się najpierw?
+Kardiowersja elektryczna
+Manewry pobudzające nerw błędny
+Adrenalina
+Jeśli nie wystarczą, lekarz może zastosować adenozynę.
+Przypadek 3
+83-letnia kobieta przewróciła się w łazience po chwilowej utracie przytomności. Ciśnienie wynosi 95/50.
+są powiązane, stały PQ
+są niezależne
+Jedne i drugie są miarowe, ale odstęp PQ stale się zmienia.
+Żaden załamek P nie jest przewodzony. Komory biją w rytmie zastępczym.
+Co przygotowujesz?
+Stymulator zewnętrzny i monitor
+Beta-bloker
+Wypis ze szpitala
+Omdlenie jest objawem alarmowym. Trzeba też zweryfikować leki zwalniające pracę serca.
+Przypadek 4
+71-letni mężczyzna jest w drugiej dobie po operacji biodra. Mówi: „Czuję, jak serce mi trzepocze”. Ciśnienie wynosi 125/80.
+Odstępy RR są…
+równe
+niemiarowe, bez żadnego wzorca
+Wszystkie odstępy są różne.
+Rytm jest niemiarowy i bez załamków P.
+Co sprawdzasz oprócz powiadomienia lekarza?
+Potas, ból, gorączkę, nawodnienie, tlen
+Nic, w tym wieku to częste
+Po operacji często istnieje przyczyna, którą trzeba usunąć. Następnie lekarz rozważa kontrolę częstości i leczenie przeciwkrzepliwe.
+Przypadek 5
+Alarmuje monitor w sali 4. Pacjent nie reaguje i nie oddycha.
+Artefakt ruchowy
+Fale są chaotyczne, a pacjent nie reaguje, więc to nie artefakt.
+Wzywasz lekarza dyżurnego i czekasz
+Wzywasz pomoc, od razu RKO, defibrylator
+Szukasz dostępu żylnego
+Uciskaj klatkę piersiową bez przerw i wykonaj defibrylację, gdy tylko urządzenie będzie gotowe.
+Przypadek 6
+64-letni mężczyzna, który trzy lata temu przebył zawał, ma kołatanie serca i zawroty głowy. Reaguje, ciśnienie wynosi 80/45.
+Jest szeroki i miarowy, około 170 na minutę.
+Jak traktujesz ten rytm?
+Jako PSVT, bo pacjent jest przytomny
+Jako częstoskurcz komorowy, dopóki się go nie wykluczy
+Przytomny pacjent może mieć częstoskurcz komorowy, a przebyty zawał czyni go bardzo prawdopodobnym.
+Pacjent ma tętno, ale jest niestabilny. Co przygotowujesz?
+Synchronizowaną kardiowersję elektryczną
+Tylko obserwację
+Przy ciśnieniu 80/45 pacjent jest niestabilny. Natychmiast wezwij pomoc i przynieś defibrylator do łóżka pacjenta.
+Przypadek 7
+69-letnia dializowana kobieta opuściła ostatnią dializę. Ma osłabione nogi.
+Co zauważasz w zapisie?
+Wysokie, spiczaste T, szeroki QRS
+Płaskie T i załamek U
+Uniesienie ST tylko w jednej ścianie
+Załamek P też prawie zniknął.
+Co podejrzewasz?
+Zawał
+Niewydolność nerek i opuszczona dializa to typowa sytuacja.
+Jakiego leku spodziewasz się jako pierwszego zlecenia?
+Potas dożylnie
+Wapń dożylnie
+Azotany
+Od razu chroni serce. Potem potrzebne są insulina z glukozą, salbutamol i dializa. Natychmiast powiadom lekarza, nie czekając na wynik z laboratorium.
+Przypadek 8
+45-letnia kobieta leczona metadonem wymiotuje od dwóch dni. Przed chwilą na kilka sekund straciła przytomność.
+Jaki to szybki rytm?
+Zespoły QRS są szerokie, zmieniają amplitudę i obracają się wokół linii izoelektrycznej.
+Co było widać przed arytmią?
+Długi QT
+Długi PQ
+Metadon wydłuża QT, a wymioty obniżają stężenie potasu i magnezu.
+Jakiego leku się spodziewasz?
+Magnez dożylnie
+Amiodaron
+Digoksyna
+Amiodaron wydłuża QT i tutaj trzeba go unikać. Miej w pobliżu defibrylator, bo arytmia może nawrócić i przejść w migotanie komór.
+Przypadek 9
+35-letni mężczyzna ma zapalenie płuc, gorączkę 39,2 °C i szybki oddech. Ciśnienie wynosi 110/70.
+Czy przed każdym QRS jest załamek P?
+Załamek P jest prawidłowy, a odstęp PQ stały.
+Trzepotanie 2:1
+Częstość wynosi około 125 na minutę, z prawidłowymi załamkami P.
+Co się leczy?
+Rytm, za pomocą kardiowersji
+Przyczynę: gorączkę i zakażenie, do tego tlen i płyny
+Tachykardia jest odpowiedzią na gorączkę i zakażenie. Rosnąca częstość może też być pierwszym objawem sepsy.
+Przypadek 10
+50-letni mężczyzna ma kontrolne EKG przed operacją. Nie ma objawów. Zapis w I różni się od zapisu sprzed miesiąca.
+Jak wygląda zapis w I?
+W całości ujemny, łącznie z P
+P, QRS i T są ujemne.
+Jak wygląda zapis w aVR?
+Ujemny, jak zawsze
+Dodatni
+Zwykle jest ujemny. Odprowadzenia przedsercowe są prawidłowe.
+Dzwonisz do kardiologa z powodu zawału ściany bocznej
+Sprawdzasz przewody na rękach i powtarzasz EKG
+Elektrody na rękach są zamienione. Powtórz EKG i zgłoś błąd, aby nieprawidłowy zapis nie trafił do dokumentacji pacjenta.
+Kiedy natychmiast wzywać pomoc
+Aby wezwać pomoc, nie trzeba znać dokładnej nazwy rytmu. Wezwij ją natychmiast, gdy:
+pacjent <b>nie reaguje</b>, niezależnie od tego, co pokazuje monitor;
+rytm jest zbyt szybki lub zbyt wolny <b>i</b> występuje niskie ciśnienie, splątanie, ból w klatce piersiowej, omdlenie lub duszność;
+widać <b>tachykardię z szerokimi QRS</b>, nawet jeśli pacjent jest przytomny;
+<b>ST jest uniesiony</b> w dwóch sąsiadujących odprowadzeniach albo występuje typowy ból w klatce piersiowej, także przy prawidłowym EKG;
+widać <b>blok Mobitz 2 lub całkowity blok AV</b>;
+<b>QTc przekracza 500 ms</b>;
+<b>załamki T są spiczaste lub QRS się poszerza</b> u osoby, która może mieć wysokie stężenie potasu.
+Co dalej
+Wszystkie lekcje są ukończone.
+Aby nauczyć się czytać EKG, trzeba <b>dużo ćwiczyć</b>, zawsze trzymając się tej samej kolejności. W symulacji znajdziesz 21 rytmów. Otwórz jeden z nich, nie patrząc na nazwę, i spróbuj go opisać.
+Na oddziale odczytuj każde EKG, zanim spojrzysz na opis, a potem porównuj.
+Ograniczenia tych lekcji
+Lekcje służą do nauki, a nie do stawiania rozpoznań. W sprawie leków i dawek stosuj się do protokołów oddziału i zleceń lekarza. Rytmy są generowane przez model serca, więc prawdziwe EKG może być mniej czyste i mniej typowe.
+{0} z {1}
+I + III = II
+I i aVL
+II, III i aVF
+I, II i III
+I i III
+aVR i aVF
+Od V1 do V6
+<b>P i PQ</b>
+<b>T i QT</b>
+P i PQ
+T i QT
+II, III, aVF
+Zespół QRS jest…
+Załamki P i zespoły QRS…
+Tak
+Nie
+PQ
+PQ 160 ms
+PQ 260 ms
+PQ 90 ms
+W <b>{0}</b> biegun + leży pod kątem {1}.
+Pauza zatokowa

@@ -84,7 +84,7 @@ Tracciato e comandi
 Momento del battito
 Chiudi
 Dal cuore all’ECG: un battito in 3D
-Guarda un cuore in 3D attivarsi e contrarsi mentre l’ECG si scrive: venti ritmi, 12 derivazioni e una spiegazione per ogni momento del battito.
+Guarda un cuore in 3D attivarsi e contrarsi mentre l’ECG si scrive: 21 ritmi, 12 derivazioni e una spiegazione per ogni momento del battito.
 Riposo (tratto TP)
 Tutte le cellule sono polarizzate e nello stesso stato: nessuna differenza, nessun vettore. La linea piatta è lo zero di riferimento.
 Ventricoli rilassati: si riempiono piano, con le valvole atrioventricolari aperte.
@@ -184,7 +184,7 @@ Il focolaio è fisso e la P dopo l’extrasistole resta nascosta nella T.
 Tachicardia ventricolare monomorfa
 Un circuito o un focolaio in una parete del ventricolo sinistro, di solito vicino a una cicatrice, comanda il cuore a circa 170/min. Gli atri continuano per conto loro.
 QRS largo (oltre 120 ms), tutti uguali e regolari. Le P, quando si vedono, non hanno rapporto con i QRS. Volume e polso calano; il polso può mancare.
-La sorgente è un punto fisso nella parete inferolaterale; la cicatrice e il circuito non sono disegnati. Mancano i battiti di fusione e di cattura.
+La sorgente è un punto fisso all’apice del ventricolo sinistro; la cicatrice e il circuito non sono disegnati. Mancano i battiti di fusione e di cattura.
 Torsione di punta
 Il QT è lungo: le cellule si ripolarizzano tardi e in modo disomogeneo. Dopo una pausa, un’extrasistole cade sulla T e parte una tachicardia la cui sorgente si sposta giro dopo giro.
 Prima: QT lungo. Poi QRS larghi e rapidi, che cambiano ampiezza e sembrano torcersi attorno alla linea di base. Qui si ferma da sola, ma può diventare fibrillazione ventricolare.
@@ -345,3 +345,21 @@ Copia il link all’app
 Link copiato
 Altre app…
 Dettagli del modello
+ECG: from zero to hero
+Questo ritmo
+Fasi
+Fasi del battito
+Metti in pausa o scegli un momento per leggere che cosa succede.
+Momento precedente
+Momento successivo
+momento precedente e successivo
+{x} battiti al minuto
+Nessun battito efficace
+Scegli un ritmo
+Tema scuro
+Da dove vuoi cominciare?
+Lezioni guidate
+Venti lezioni brevi, da zero ai casi clinici.
+Simulazione
+Il cuore in 3D da esplorare liberamente: 21 ritmi e 12 derivazioni.
+Impara

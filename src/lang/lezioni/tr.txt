@@ -1,0 +1,1233 @@
++ kutbun konumu
+Okun yönü
+Birinci ok
+İkinci ok
+hastanın sağı
+hastanın solu
+şema
+Traseyi görmek için yanıtla
+üstte
+altta
+çizgide
+{0} küçük kare
+QRS büyütülmüş, ölçek dışı
+Üç doğru yanıt
+Yanıtlar
+Bir tane daha
+Doğru.
+Doğru değil.
+Doğru yanıt
+Senin yanıtın
+Sinyal nereden gelir
+İstirahatteki ve aktif hücreler
+Elektrot
+Neyi kaydeder ve neden tek başına yetmez
+Derivasyon
+İki kutup ve trasenin yönü
+İki nokta arasında ölçüm
+Kalp depolarize olurken derinin iki noktası arasında yaklaşık 1 milivoltluk (mV) küçük bir potansiyel farkı oluşur.
+EKG cihazı bu farkı bir pozitif kutup (<b>+</b>) ile bir negatif kutup (<b>−</b>) arasında ölçer. Bu kutup çiftine <b>derivasyon</b> denir.
+Konuyu basitleştirmek için burada yalnızca küçük bir kas parçası var. Sarı renkte aktivasyon cephesini, yani o anda depolarize olan hücreleri görüyorsun.
+Dalga + kutba doğru giderken
+Dalga − kutbun tarafından başlar ve + kutba doğru ilerler. Yaklaştığı sürece trase <b>izoelektrik hattın</b>, yani dalgalar arasındaki düz çizginin üstünde kalır.
+Bütün hücreler aktif olduğunda bölgeler arasında fark kalmaz ve trase izoelektrik hatta döner. Yani <b>düz bir çizgi</b>, o anda yükün değişmediğini gösterir. Bu, kasın tamamı aktifken de olabilir.
+Dalga + kutuptan uzaklaşırken
+Dalga öncekiyle aynı, ama iki kutbun yeri değiştirildi ve dalga artık + kutbun tarafından başlıyor. Trase nasıl olur?
+İzoelektrik hattın üstünde
+İzoelektrik hattın altında
+Düz
+Dalga + kutuptan uzaklaşır, bu yüzden trase izoelektrik hattın altına iner. Kas önceki gibi aktive oldu, yalnızca kutuplar değişti.
+Dalga dik yönde geçerken
+Şimdi iki kutup yanlarda duruyor ve dalga ikisine de eşit uzaklıkta, ortadan geçiyor. Trase nasıl olur?
+Neredeyse düz
+İki kutup hemen hemen aynı gerilimi kaydeder. Fark sıfıra yakın olduğundan trase neredeyse düz kalır.
+Gerçek bir EKG’de bu durumda sıklıkla yarısı çizginin üstünde, yarısı altında olan bifazik bir dalga görürsün. Bunun nedeni, atım sırasında aktivasyonun yön değiştirmesidir. Aktivasyon önce + kutba yaklaşır, sonra ondan uzaklaşır.
+Derivasyonu döndür
+<b>+</b> kutbu kasın çevresinde sürükle ve trasenin nasıl değiştiğine bak. Kastaki dalga hep aynı kalır.
+Dalganın en yüksek olduğu konumu bul
+Dalganın en derin olduğu konumu bul
+Dalganın neredeyse kaybolduğu bir konum bul
+Vücutta D2
+D2’de − kutup sağ kolda, + kutup sol bacaktadır. Ventriküller ağırlıklı olarak aşağıya ve sola, yani + kutba doğru aktive olur. Bu nedenle ventriküllere ait dalga grubu olan <b>QRS</b>, D2’de yüksek ve pozitiftir.
+10 elektrotla <b>12 derivasyon</b> elde edilir. Bunlar aynı atımı 12 farklı yönden kaydeder.
+aVR ile dene
+aVR’de + kutup sağ koldadır, ventriküller ise aşağıya ve sola doğru aktive olur. QRS nasıl olur?
+Ağırlıklı olarak pozitif
+Ağırlıklı olarak negatif
+Aktivasyon, + kutbun bulunduğu sağ koldan uzaklaşır. Bu nedenle aVR’de QRS ağırlıklı olarak negatiftir.
+<b>Klinikte.</b> QRS aVR’de pozitifse ve D1’de P dâhil bütün dalgalar negatifse hemen kol elektrotlarını kontrol et, çünkü büyük olasılıkla yerleri karışmıştır.
+Aklında kalsın
+Bir derivasyon, <b>iki kutup arasındaki potansiyel farkını</b> ölçer.
+Aktivasyon + kutba doğru giderse trase <b>yükselir</b>, + kutuptan uzaklaşırsa <b>alçalır</b>. Dik yönde geçerse <b>neredeyse düz</b> kalır ya da bifazik olur.
+12 derivasyon aynı atımı farklı yönlerden kaydeder.
+Bu şemanın sınırları
+Bu şemada hücrelerin hepsi aynı anda repolarize olur ve çizgi düz kalır. Gerçek kalpte repolarizasyon belli bir sırayla ilerler ve ileride göreceğin T dalgasını oluşturur.
+Vektör
+Kalpteki akımlar nasıl toplanır
+Her bölge için bir ok
+Bu, QRS’in ortasında durdurulmuş normal bir atım. Aktive olan her bölge, kendine ait yönü ve şiddeti olan küçük bir akım üretir. Bu akım bir <b>okla</b> gösterilebilir.
+Okun ucu aktivasyonun yönünü, uzunluğu akımın şiddetini gösterir.
+nokta, gösterilen anı işaret eder
+Zıt yönlü iki ok
+İki bölge aynı anda, aynı şiddette ve zıt yönlerde aktive oluyor. Deriye ne kadar sinyal ulaşır?
+İki katı
+Neredeyse hiç
+Yalnızca yakın olan bölgeninki
+İki akım birbirini götürür ve deriye neredeyse hiçbir şey ulaşmaz.
+Kalpte bu sürekli olur. Elektriksel aktivitenin büyük bölümü bu şekilde birbirini götürür ve EKG yalnızca geriye kalanı kaydeder.
+toplam sıfır
+İki okun toplamı
+İki turuncu ucu sürükle. Yeşil ok bunların toplamıdır, yani uzaktan kaydedilen şeydir.
+Toplamı olabildiğince uzun yap
+Toplamı neredeyse sıfıra indir
+Bütün kalbin toplamı
+Bunlar tek bir ana ait oklar, her birinin yönü farklı. Hepsini toplarsan geriye ne kalır?
+Neredeyse hiçbir şey, birbirlerini götürürler
+Tek bir ok
+Her ventrikül için bir ok
+Okların birçoğu birbirini götürür, ama hepsi değil. Geriye kalanların toplamı tek bir oktur.
+Bu ok <b>kardiyak vektördür</b> ve o anda bütün kalbin elektriksel aktivitesini temsil eder. Okları uç uca eklemek için sürgüyü kaydır. Vektör, ilk okun başlangıcından son okun ucuna uzanır.
+Okları uç uca ekle
+Neden sola yönelir
+Burada kesiti görülen sol ventrikülün duvarı daha kalındır, çünkü kanı bütün vücuda pompalaması gerekir. Kas kütlesi daha fazla olduğundan daha güçlü akımlar üretir ve bu akımlar toplamı kendi tarafına çeker.
+Bu nedenle QRS’in tepe noktasında normal vektör <b>sola ve aşağıya</b> yönelir.
+QRS boyunca vektörün izlediği yol
+Ventriküller aktive olurken vektörün yönü ve uzunluğu değişir, ucu bir halka çizer. Turun tamamı saniyenin yaklaşık onda biri kadar sürer.
+Başlangıçta iki ventrikül arasındaki duvar olan <b>septum</b> aktive olur ve vektör öne yönelir. Sonra <b>duvarlar</b> aktive olur ve vektör sola, aşağıya ve arkaya döner. En son <b>bazal bölgeler</b>, yani ventriküllerin kapaklara yakın kısmı aktive olur ve vektör yukarı yönelir.
+QRS’in anı
+Septum
+Duvarlar
+Bazaller
+Sağ ventrikül hipertrofisi
+Akciğerlerdeki basınç uzun süre yüksek kalırsa sağ ventrikül duvarı kalınlaşır. Vektör nereye kayar?
+Sağa
+Sola
+Yerinde kalır
+Sağda kas kütlesi artmıştır ve akımlar daha güçlüdür, bu yüzden toplam sağa kayar.
+EKG’de buna <b>sağ aks sapması</b> denir. İleride D1 ve aVF’ye bakarak onu tanımayı öğreneceksin.
+Kardiyak vektör, belli bir anda kalpteki <b>bütün akımların toplamıdır</b>.
+Zıt yönlü akımlar birbirini götürür ve EKG yalnızca geriye kalanı kaydeder.
+Normal kalpte sol ventrikül baskındır, bu yüzden ana vektör <b>sola ve aşağıya</b> yönelir.
+Vektör, kas kütlesinin arttığı tarafa kayar ve örneğin enfarktüsten sonra oluşan ölü bölgelerden uzaklaşır.
+İzdüşüm
+Vektörden traseye
+Vektörün izdüşümü
+Bir derivasyon, vektörün yalnızca <b>kendi ekseni boyunca</b> uzanan kısmını kaydeder. Bu kısma izdüşüm denir. Onu okun eksen üzerine düşen gölgesi gibi düşünebilirsin.
+İnce çizgi, sağ koldan (−) sol kola (+) uzanan D1 eksenidir. Kalın parça izdüşümdür. İzdüşüm + kutba doğru uzadığında trase yükselir.
+Vektörü hareket ettir
+Yeşil ucu sürükle, izdüşümün ve trasenin nasıl değiştiğini izle.
+Traseyi olabildiğince yükselt
+Oku kısaltmadan izdüşümü sıfırla
+Traseyi çizginin altına indir
+Hangi derivasyonda en yüksek?
+Aynı vektör üç derivasyon tarafından kaydediliyor. QRS hangisinde en yüksek olur?
+Vektör D2 eksenine paraleldir, bu yüzden D2’deki izdüşüm ok kadar uzundur. D1 ve D3’te yaklaşık yarısı kadardır.
+Bu iki yarıyı toplarsan D2’nin yüksekliğini bulursun, yani <b>D1 + D3 = D2</b>. Bu, atımın her anında geçerlidir. Nedenini Einthoven üçgeni dersinde göreceksin.
+QRS nasıl oluşur
+Bu, çok yavaşlatılmış normal bir atımın vektörü. Vektör dönerken D2 üzerindeki izdüşümü uzar, kısalır ve bir an için − tarafına geçer.
+Her an <b>trasenin yüksekliği izdüşümün uzunluğuna karşılık gelir</b>.
+Altı derivasyonda aynı atım
+Vektör en uzun olduğu anda aşağıya ve sola yönelir. QRS hangi derivasyonda en negatif olur?
+aVR’nin + kutbu sağ koldadır, yani vektörün ters tarafındadır. Bu yüzden izdüşüm − tarafına düşer.
+Şimdi diğer derivasyonlara bak ve QRS’in en yüksek olduğu derivasyonu bul.
+<b>D1</b>’de izdüşüm + kutba doğrudur, ama oktan kısadır.
+<b>D2</b>’de QRS en yüksektir, çünkü ekseni vektöre neredeyse paraleldir.
+<b>D3</b> pozitif ama alçaktır, çünkü ana vektör eksenine neredeyse diktir.
+<b>aVR</b> neredeyse tümüyle negatiftir.
+<b>aVL</b>, aynı nedenle D3 gibi alçaktır.
+<b>aVF</b> yüksektir, çünkü vektör ayaklara doğru yönelir.
+Traseden vektöre
+Pratikte genellikle traseden yola çıkılır ve vektörün yönü bulunur. Bu EKG’de QRS D1’de pozitif, aVF’de negatif. Vektör nereye yönelir?
+Sola ve yukarıya
+Sola ve aşağıya
+Sağa ve aşağıya
+D1 pozitifse vektör sola yönelir. aVF negatifse vektör ayaklardan uzaklaşır, yani yukarıya yönelir.
+Az önce <b>kalp eksenini (aks)</b> tahmin ettin. Burada D2 de negatif, yani aks −30°’nin ötesinde ve buna <b>sol aks sapması</b> denir. D2 pozitif olsaydı aks çoğu zaman yine normal sayılırdı.
+Alıştırma
+Oku, sence bu QRS’e karşılık gelen yöne sürükle. D1 ve aVF’deki işaret kadranı, yükseklik ise vektörün iki eksenden hangisine daha yakın olduğunu gösterir. D2 doğrulamaya yarar.
+Üç doğru yön
+Kontrol et
+Başka bir EKG
+Her derivasyon <b>vektörün kendi ekseni üzerindeki izdüşümünü</b> kaydeder.
+Vektör eksene paralelse dalga yüksek, dikse küçüktür; − kutba doğru giderse negatiftir.
+QRS’te pozitif ve negatif sivri dalgalar vardır, çünkü ventriküller aktive olurken <b>vektör yön değiştirir</b>.
+Vektörün hangi kadrana yöneldiğini bulmak için D1 ve aVF yeterlidir.
+Bu modelin sınırları
+Gerçek trase, elektroda yakın kas miktarından da etkilenir. Bu etki özellikle kalbe birkaç santimetre uzaklıktaki V1-V6’da önemlidir. Ekstremite derivasyonlarında izdüşüm modeli iyi sonuç verir.
+Einthoven üçgeni
+D1, D2, D3 ve aralarındaki ilişki
+Altı eksenli çember
+Prekordiyal derivasyonlar V1-V6
+Göğsün yatay düzlemi
+Elektrotların yerleştirilmesi
+Anatomik noktalar, karışıklıklar, artefaktlar
+EKG kâğıdı ve kalp hızı
+Kareler, milivolt, dakikadaki atım sayısı
+Dalgalar ve aralıklar
+P, PR, QRS, ST, T ve QT’nin normal değerleri
+Kalp ekseni (aks)
+Normal, sola sapmış, sağa sapmış
+Her EKG’yi okumak için bir yöntem
+Sırasıyla yapılacak kontroller
+Yavaş ritimler ve AV bloklar
+Uzun PR’den tam bloğa
+Dar QRS’li taşikardiler
+Sinüs, fibrilasyon, flutter, PSVT
+Geniş QRS ve arrest ritimleri
+Ventriküler taşikardi, torsades, VF
+V1 ve V6’da tanıma
+İskemi ve enfarktüs
+Etkilenen duvarı ve acil durumları tanıma
+Potasyum, QT, kalp pili
+Tanınması gereken diğer değişiklikler
+Klinik vakalar
+Değerlendirilecek on hasta
+Temel bilgiler
+12 derivasyon
+EKG okuma
+Değişiklikleri tanıma
+Doğru yön turuncu okun gösterdiği yöndür.
+Aks {0}, yani sağa sapmış.
+Aks {0}, yani sola sapmış.
+Aks {0}. aVF negatif olmasına rağmen normaldir, çünkü D2 hâlâ pozitiftir.
+Aks {0}, yani normal.
+Dersler
+Birinci imleç
+İkinci imleç
+Animasyonu sürdür
+Animasyonu durdur
+Keşfetmek için düğmelere bas
+Derivasyon
+Sonraki ders
+Derslere dön
+İleri
+EKG’yi sıfırdan öğren
+Kalp hücresinden 12 derivasyonlu EKG’yi okumaya, alıştırmalı yirmi kısa ders.
+Sürdür: {0}
+Devam et: {0}
+Başla
+Tamamlandı
+Çık
+Geri
+EKG okumayı sıfırdan öğren.
+Daveti gizle
+Okumayı tamamla
+Sonraki soru
+QRS: 160 ms, 4 küçük kare
+Hangi ritim?
+istirahat
+aktif
+toparlanıyor
+bir hücrenin potansiyeli, şema
+Önce elektriksel uyarı, sonra kasılma
+Her atımda kalp hücrelerinin elektrik yükü değişir ve hemen ardından hücreler kasılır.
+EKG <b>yalnızca elektriksel aktiviteyi</b> kaydeder. Aktif bölgeler sarı ve turuncu renktedir.
+İstirahatteki hücre
+Bu, kalp kasından küçük bir hücre grubu. İstirahatte hücrenin içi dışına göre yaklaşık <b>90 milivolt (mV)</b> negatiftir.
+Bu fark en çok, hücreden dışarı çıkarak içeriyi negatif bırakan <b>potasyuma</b> bağlıdır. Bu nedenle kandaki potasyum bozuklukları EKG’yi değiştirebilir.
+içi negatif
+dışı pozitif
+Burada ne görülüyor
+Bunlar kalp kasının hücreleri olan <b>kardiyomiyositlerdir</b>. Boyları milimetrenin yaklaşık onda biri kadardır ve dallanırlar, böylece her biri birkaç komşu hücreye bağlanır. Ortadaki koyu oval yapı çekirdektir.<br><br>Enine çizgiler, kasılma sırasında kısalan birimler olan <b>sarkomerlerdir</b>. Gerçekte çok daha sıktırlar, burada görülebilsinler diye aralıkları açılmıştır.
+Hücre aktive olduğunda ne olur
+Hücrenin bir atımını izlemek için sürgüyü kaydır.
+Hücre <b>aktive olurken</b> içeri sodyum girer ve bir iki milisaniye içinde hücrenin içi pozitif olur. Hücre <b>aktif kaldığı sürece</b> içeri kalsiyum girer ve hücrenin kasılmasını sağlar. Hücre <b>yeniden yüklenirken</b> dışarı potasyum çıkar ve hücrenin içi yeniden negatif olur.
+Hücrenin bir atımı
+Hücrenin aktive olduğu anı bul
+Yeniden yüklenmenin sonuna gel
+Teknik terimler
+Aktivasyona <b>depolarizasyon</b>, yeniden yüklenmeye <b>repolarizasyon</b> denir. Eğri, aksiyon potansiyelidir. Hücre aktif olduğu sürece yeni bir uyarıya yanıt veremez. Bu süreye refrakter dönem denir.
+Bütün hücreler istirahatte
+Kasın tamamı istirahatte ve bütün hücrelerin yükü aynı. Deriye ne kadar sinyal ulaşır?
+En yüksek düzeyde, çünkü hepsi yüklü
+Hiç
+Hücre sayısına bağlı
+Hücrelerin dışında yük her yerde aynıdır. İki nokta arasında fark yoksa akım geçmez ve elektrot hiçbir şey kaydetmez.
+Hücrelerin hepsi aktifken de aynı durum geçerlidir. Sinyal yalnızca aktif bir bölge istirahatteki bir bölgeye komşuysa oluşur.
+Uyarının yayılması
+Aktif bir hücre, iki hücrenin birbirine değdiği yerdeki koyu çizgiler olan <b>interkale diskler</b> aracılığıyla komşularını aktive eder. Aktif bölge ile istirahatteki bölge arasındaki sınıra <b>aktivasyon cephesi</b> denir. Burada sarı renktedir ve kas boyunca ilerler.
+Yeşil ok, cephedeki akımın yönünü ve şiddetini gösterir. EKG’nin kaydettiği akım budur.
+Hücreler, cephe geçtikten hemen sonra kasılır. Kasılma EKG’de görünmez.
+İleti sistemi
+Uyarı <b>sinoatriyal düğümden</b> çıkar, atriyumları geçer ve <b>atriyoventriküler düğüme</b> (AV düğüm) ulaşır. Burada yavaşlar, böylece ventriküllerin dolmak için zamanı olur.
+Sonra <b>His demetinden</b>, iki <b>daldan</b> ve <b>Purkinje liflerinden</b> geçer. Ventriküller saniyenin onda birinden kısa sürede aktive olur.
+AV düğüm
+Yanıt vermeyen hastada normal trase
+Monitörde düzenli bir ritim ve normal bir trase var, ama hasta yanıt vermiyor. İlk olarak neyi kontrol edersin?
+Elektrotları
+Solunumu ve nabzı
+Manşonla kan basıncını
+EKG, elektriksel uyarının kasa ulaştığını gösterir, ama kalbin kan pompalayıp pompalamadığını söylemez.
+<b>Klinikte.</b> Nabız olmadan görülen organize ritim kardiyak arresttir ve <b>nabızsız elektriksel aktivite</b> (NEA) adını alır. Yardım çağır ve göğüs basılarına başla.
+İstirahatte hücrelerin içi negatiftir. Aktive olduklarında (depolarizasyon) pozitif olur, sonra yeniden negatife döner (repolarizasyon).
+Sinyal, aktif bölgeler ile istirahatteki bölgelerin <b>sınırında</b> oluşur.
+Uyarı sırasıyla sinoatriyal düğüm, atriyumlar, AV düğüm, His demeti, dallar ve Purkinje liflerinden geçer.
+EKG elektriksel aktiviteyi gösterir ve <b>kalbin kan pompalayıp pompalamadığını söylemez</b>. Nabız hastada kontrol edilir.
+Elektrot ne işe yarar
+Vücut su ve tuz içerir, bu yüzden akımı iletir. Kalbin elektriksel aktivitesi deriye kadar ulaşır, ama çok zayıflamış olarak, yaklaşık <b>1 milivolt (mV)</b> düzeyinde.
+Elektrot, sinyali toplayıp kabloya ileten, iletken jelli bir yapışkan peddir. <b>Yalnızca kayıt yapar</b>, hastaya akım vermez.
+Ne kaydeder
+Disk, akımı ileten vücudu temsil eder. Ortada bir uçtan diğerine aktive olan küçük bir kas parçası, kenarda ise bir elektrot var.
+Dalga elektroda <b>yaklaşırken</b> elektrot pozitif bir gerilim kaydeder. Dalga <b>uzaklaşırken</b> negatif bir gerilim kaydeder.
+Elektrodu hareket ettir
+Elektrodu kasın çevresinde sürükle ve traseye bak.
+Dalganın vardığı tarafa yerleştir
+Dalganın başladığı tarafa yerleştir
+Uzaklığın etkisi
+Sinyal, uzaklık arttıkça hızla küçülür. Elektrodu kastan uzaklaştırmak için sürgüyü kaydır.
+<b>Klinikte.</b> Kalp ile elektrotlar arasında daha fazla yağ, daha fazla hava (KOAH) ya da perikartta sıvı varsa kalp sağlıklı olsa da trase düşük genlikli olabilir.
+Elektrodun uzaklığı
+Dalgayı yarıya indir
+Tek elektrot yeter mi?
+Monitöre, düzgün yapıştırılmış tek bir elektrot bağladın. Ne görürsün?
+Normal bir trase
+Daha düşük genlikli bir trase
+Kullanılabilir bir trase yok
+Monitör iki nokta arasındaki <b>potansiyel farkını</b> ölçer. Tek elektrotla karşılaştırma yapılacak ikinci nokta eksiktir.
+EKG’de ikinci nokta başka bir elektrottur ya da birkaç elektrodun ortalamasıdır.
+On elektrot, on iki derivasyon
+Tam bir EKG için 4’ü ekstremitelerde, 6’sı göğüste olmak üzere <b>10 elektrot</b> gerekir. <b>12 derivasyon</b> bu elektrotların birbiriyle karşılaştırılmasıyla elde edilir, yani 12 ayrı kabloya karşılık gelmez.
+Sağ bacak elektrodu (siyah) hiçbir derivasyona girmez. Cihaz onu parazitleri azaltmak için kullanır.
+Bölge
+Ekstremiteler
+Göğüs
+Ekstremite elektrotlarından altı derivasyon elde edilir: D1, D2, D3, aVR, aVL ve aVF.
+Göğüsteki altı elektrodun her biri, V1’den V6’ya kadar bir derivasyon verir. Burada <b>V3</b> eksenini görüyorsun. + kutup elektrottur. − kutup ise hesaplanan bir noktadır: iki kol ile sol bacağın ortalamasıdır ve yaklaşık göğsün ortasına düşer.
+Derinin hazırlanması
+EKG’ler çoğu zaman elektrotlar iyi temas etmediği için okunamaz. Elektrotları yapıştırmadan önce:
+deriyi kurula, yağlı ya da kremliyse temizle;
+kıllar teması engelliyorsa kısalt;
+jelin kurumadığını kontrol et, çünkü günlerdir açık duran paketteki elektrotlar iyi yapışmaz;
+kabloları gerilmeyecek şekilde yerleştir;
+hastadan gevşemesini ve kollarını rahatça bırakmasını iste.
+Elektrot çok küçük bir gerilimi kaydeder ve hastaya akım vermez.
+Dalga elektroda yaklaşırsa trase yükselir, uzaklaşırsa alçalır.
+Arada daha fazla yağ, hava ya da sıvı varsa <b>trasenin genliği düşer</b>.
+Her zaman iki nokta arasındaki <b>fark</b> ölçülür, bu yüzden tek elektrot yetmez.
+10 elektrotla 12 derivasyon elde edilir.
+sağ kol
+sol kol
+sol bacak
+Üç bipolar derivasyon
+İki kol ve sol bacak elektrotlarıyla üç çift oluşur. Bunlar, yirminci yüzyılın başında kullanılmaya başlanan ilk üç derivasyondur.
+<b>D1</b>: sağ koldan (−) sol kola (+).
+<b>D2</b>: sağ koldan (−) sol bacağa (+).
+<b>D3</b>: sol koldan (−) sol bacağa (+).
+Üçgen
+Willem Einthoven bu derivasyonları, merkezinde kalbin bulunduğu eşkenar bir üçgenin kenarları olarak gösterdi. Vücut bu biçimde değildir, ama yaklaşık bir model olarak iyi sonuç verir.
+Vektörün izdüşümü <b>aynı anda üç kenara birden</b> düşer ve her izdüşüm bir traseye karşılık gelir.
+Üç farklı yükseklik düşün. Sağ koldan sol kola 5, sol koldan bacağa 3 birim daha çıkarsan sağ koldan bacağa 8 birim çıkmış olursun.
+Gerilimlerde de durum aynıdır. Atımı herhangi bir noktada durdur ve toplamı kontrol et. Bu ilişki <b>her an geçerlidir</b>.
+Sayılarla bir örnek
+Aynı anda trase D1’de 6, D2’de 10 küçük kare yüksekliğinde. D3’te kaç küçük kare olur?
+4 küçük kare
+8 küçük kare
+16 küçük kare
+D1 + D3 = D2 ise D3 = D2 − D1, yani 10 − 6 = 4 küçük karedir.
+Cihaz da aynı hesabı yapar. İki derivasyonu ölçer ve <b>diğer dört ekstremite derivasyonunu hesaplar</b>. Bu nedenle yanlış yerleştirilmiş bir elektrot birden fazla derivasyonu bozar.
+İyi temas etmeyen elektrodu bulma
+İki derivasyon parazitli, biri temiz. Kontrol edilecek elektrot, <b>parazitli iki derivasyonun ortak elektrodudur</b>.
+Hangi elektrodu kontrol edersin?
+D1 ve D2’nin ikisi de sağ kol elektrodunu kullanır. D3 onu kullanmaz ve temiz kalır.
+D1 ve D3’ün ikisi de sol kol elektrodunu kullanır. D2 onu kullanmaz ve temiz kalır.
+D2 ve D3’ün ikisi de sol bacak elektrodunu kullanır. D1 onu kullanmaz ve temiz kalır.
+Servis monitörü
+Az kablolu monitörler genellikle, P dalgasının iyi görüldüğü ve QRS’in yüksek olduğu D2’yi gösterir. Bu derivasyon <b>ritmi</b> izlemeye uygundur.
+<b>Enfarktüs aramak için yeterli değildir</b>, çünkü D2 tek bir yönden kayıt yapar ve birçok duvar bunun dışında kalır. Hastanın göğüs ağrısı varsa 12 derivasyonlu EKG gerekir.
+<b>D1</b> sağ koldan sol kola, <b>D2</b> sağ koldan sol bacağa, <b>D3</b> sol koldan sol bacağa uzanır. İkinci sırada söylenen her zaman + kutuptur.
+Her an <b>D1 + D3 = D2</b>.
+Üç derivasyondan ikisi parazitliyse ortak elektrotlarını kontrol et.
+Monitör ritmi izlemek içindir. Enfarktüs aramak için 12 derivasyon gerekir.
+Artırılmış (augmente) derivasyonlar
+Aynı üç elektrotla üç derivasyon daha elde edilir. Bir elektrot <b>+</b> kutup, diğer ikisinin ortalaması <b>−</b> kutup olur.
+<b>aVR</b>’nin + kutbu sağ koldadır. R, İngilizce <i>right</i> (sağ) sözcüğünden gelir.
+<b>aVL</b>’nin + kutbu sol koldadır. L, İngilizce <i>left</i> (sol) sözcüğünden gelir.
+<b>aVF</b>’nin + kutbu sol bacaktadır. F, İngilizce <i>foot</i> (ayak) sözcüğünden gelir.
+“aV” ne demek
+V voltajı, a ise artırılmış (augmented) sözcüğünü simgeler. Bu derivasyonların sinyali normalde daha küçüktür, bu yüzden cihaz onu diğerleriyle karşılaştırılabilsin diye büyütür.
+Ekstremitelerin altı ekseni
+Altı ekstremite derivasyonu aynı düzlemde, frontal düzlemde yer alır. Eksenleri iki yöne uzatırsan komşu çizgiler arasında 30° olur.
+Sıfır noktası hastanın solunda, D1’dedir. <b>Aşağıya doğru açılar pozitiftir</b> ve ayaklara yönelen aVF 90°’dedir. aVF’den hemen önce gelen D2 kaç derecededir?
+Komşu çizgiler arasında 30° vardır. Bu nedenle 90°’deki aVF’den hemen önce 60°’de D2 bulunur.
+Şimdi diğer derivasyonları seç ve + kutbun nerede olduğuna bak.
+Altı derivasyonda bir vektör
+Yeşil ucu sürükle ve altı derivasyonun nasıl değiştiğini izle.
+En yüksek derivasyon aVF olsun
+D1’i neredeyse düz yap
+aVL’yi en yüksek değerine getir
+aVR’yi pozitif yap
+Komşu derivasyonlar
+Birbirine yakın olan derivasyonlar kalbin aynı bölgesini gösterir ve <b>komşu (kontigü)</b> derivasyonlar adını alır.
+Derivasyon grubu
+İnferior
+Lateral
+<b>D2, D3 ve aVF</b> diyaframa oturan inferior duvarı gösterir.
+<b>D1 ve aVL</b> lateral duvarın üst bölümünü gösterir.
+<b>aVR</b> yukarıdan ve sağdan kayıt yapar. Genellikle neredeyse tümüyle negatiftir, görünümü değişirse bildirilmelidir.
+Karşıt derivasyonlar
+Bir duvarda iskemi varsa onu gösteren derivasyonlar bir yönde, karşıt derivasyonlar ters yönde değişir. Hangi ekstremite derivasyonu D3’ün neredeyse karşısındadır?
+D3 120°’de, aVL −30°’dedir, yani aralarında 150° vardır.
+<b>Klinikte.</b> İnferior enfarktüste ST, D3’te yükselir ve aVL’de çöker. Çökme çoğu zaman yükselme belirginleşmeden önce ortaya çıkar. Buna <b>resiprokal değişiklik</b> denir ve enfarktüs dersinde yeniden karşına çıkacak.
+Derivasyonu tanı
+Kalp normal ve vektör sola, aşağıya yöneliyor.
+Hangi ekstremite derivasyonunda QRS neredeyse tümüyle negatiftir?
++ kutbu sağ üsttedir, yani vektörün ters tarafındadır.
+Hangi derivasyonlar inferior duvarı gösterir?
++ kutupları aşağıda, ayaklar yönündedir.
+Hangi derivasyonlar komşudur?
+Aralarında 30° vardır ve yüksek lateral duvarı gösterirler.
+Vektör doğrudan ayaklara yöneliyor. Hangi derivasyon neredeyse düzdür?
+D1’in ekseni yataydır, yani dikey bir vektöre diktir.
+<b>aVR</b> sağ koldan, <b>aVL</b> sol koldan, <b>aVF</b> ayaklardan kayıt yapar.
+D1, D2 ve D3 ile birlikte, aralarında 30° bulunan altı eksen oluştururlar.
+<b>D2, D3 ve aVF</b> inferior duvarı, <b>D1 ve aVL</b> yüksek lateral duvarı gösterir.
+D3 ve aVL gibi neredeyse karşıt derivasyonlarda ters yönlü değişiklikler görülür.
+sırt
+<b>V1 ve V2</b> sternumun iki yanındadır. Septumu ve kendilerine daha yakın olan sağ ventrikülü gösterirler.
+Anterior
+<b>V3 ve V4</b> sol ventrikülün anterior duvarını apekse kadar gösterir.
+Lateral
+<b>V5 ve V6</b> sol ventrikülün lateral duvarını gösterir.
+Ekstremite derivasyonlarının sınırları
+Altı ekstremite derivasyonunun hepsi frontal düzlemdedir. Vektör <b>öne</b>, göğüs ön yüzüne doğru yönelirse ne kaydederler?
+Oku sürgüyle döndür.
+Göğsün önüne doğru
+Oku tam öne getir
+Yatay düzlem
+Vektör öne yöneldiğinde D1, D2 ve aVF neredeyse düzleşir, çünkü eksenleri vektöre diktir. Göğsün ön yüzündeki V2 ise yüksek bir dalga kaydeder.
+V1’den V6’ya kadar olan <b>prekordiyal</b> derivasyonlar göğsün çevresinde yaklaşık yatay bir düzlemde dizilir. Burada göğüs, BT’deki gibi hastanın ayaklarından bakılarak gösterilmiştir. Göğsün ön yüzü yukarıdadır.
+Her prekordiyal derivasyon kendi elektrodunu iki kol ile sol bacağın ortalamasıyla karşılaştırır. + kutup her zaman <b>göğüsteki elektrottur</b>.
+Bu, göğsün sol yanındaki <b>V6</b>. Vektör elektroda doğru gider ve QRS pozitiftir. Sternumun sağındaki <b>V1</b>’de QRS nasıl olur?
+QRS’in tepe noktasında vektör V1’den uzaklaşır, bu yüzden QRS ağırlıklı olarak negatiftir.
+Şimdi V1’den V6’ya kadar derivasyonları sırayla seç ve QRS’in nasıl değiştiğini izle.
+<b>V1</b>’de negatif dalga olan S, pozitif dalga olan R’den büyüktür, çünkü sol ventrikülün vektörü elektrottan uzaklaşır.
+<b>V2</b>’de S en derin hâline ulaşır.
+<b>V3</b>’te R büyümüştür, ama S hâlâ biraz daha büyüktür.
+<b>V4</b>’te R, S’yi geçer.
+R’nin en yüksek olduğu derivasyon <b>V5</b>’tir, çünkü elektrot sol ventrikülün önündedir.
+<b>V6</b>’da R hâlâ yüksektir, ama elektrot daha uzakta olduğu için biraz daha küçüktür.
+R progresyonu
+V1’den V6’ya doğru R büyür, S küçülür. İkisinin eşitlendiği noktaya <b>geçiş bölgesi</b> denir ve genellikle V3 ya da V4’e denk gelir.
+R, V4’e kadar küçük kalırsa buna <b>zayıf R progresyonu</b> denir. Eski bir anterior enfarktüsü gösterebilir, ama çoğu zaman nedeni elektrotların fazla yukarıya yerleştirilmiş olmasıdır.
+Prekordiyal derivasyonların gösterdiği duvarlar
+Prekordiyal elektrotlar kalbe birkaç santimetre uzaklıktadır ve en çok önlerindeki kası kaydeder.
+Derivasyon çifti
+Hangi duvar?
+Hem ekstremite hem göğüs derivasyonlarını hesaba kat.
+V3 ve V4 anterior duvarın önündedir.
+İnferior
++ kutupları aşağıdadır.
+V5 ve V6 lateral duvarın alt bölümünü, D1 ve aVL üst bölümünü gösterir.
+V1 ve V2 sternumun iki yanında, septumun önündedir.
+İşaretli derivasyonlar hangi duvarı gösterir?
+Ekstremite derivasyonları frontal düzlemde, <b>prekordiyal derivasyonlar yatay düzlemde</b> kayıt yapar.
+V1’den V6’ya doğru R büyür ve genellikle V3 ya da V4’te S’yi geçer.
+<b>V1-V2</b> septumu, <b>V3-V4</b> anterior duvarı, <b>V5-V6</b> lateral duvarı gösterir.
+Prekordiyal elektrotlar tam yerine yerleştirilmelidir, çünkü birkaç santimetre bile traseyi değiştirmeye yeter.
+Dördüncü interkostal aralık, sternumun <b>sağ kenarı</b>.
+Dördüncü interkostal aralık, sternumun <b>sol kenarı</b>, V1 ile aynı hizada.
+Beşinci interkostal aralık, köprücük kemiğinin ortasından inen <b>midklaviküler hat</b>. V4, V3’ten önce yerleştirilir.
+V2 ile V4’ün <b>tam ortası</b>.
+<b>V4 ile aynı hizada</b>, koltuk altı kıvrımının başladığı ön aksiller hat üzerinde.
+<b>V4 ile aynı hizada</b>, koltuk altının ortasından geçen orta aksiller hat üzerinde.
+Temiz
+İzoelektrik hat sabit, dalgalar nettir.
+Titreme
+Parazitin kaynağı ürperme, üşüme, gerginlik ya da Parkinson nedeniyle <b>kasılan kaslardır</b>. Hastanın üzerini ört, kollarının ve bacaklarının iyice desteklenmesini sağla. Bu yetmezse ekstremite elektrotlarını gövdeye daha yakın bir yere al ve bunu kâğıda yaz.
+Kayma
+İzoelektrik hat <b>solunum, hareket ya da yetersiz temas</b> nedeniyle yükselip alçalır. Elektrotları düzelt ve hastanın hareketsiz kalmasını bekle.
+Şebeke
+Çizgi, <b>elektrik şebekesi paraziti</b> nedeniyle kalın ve düzenlidir. Saniyede 50 salınım vardır (bazı ülkelerde 60). Kabloları prizlerden ve cihazlardan uzaklaştır, sağ bacak elektrodunu kontrol et.
+Kopuk
+<b>Düz ya da çok büyük sıçramalar yapan bir çizgi</b>, bir elektrodun ya da kablonun çıktığını gösterir. Önce hastaya, sonra bağlantılara bak.
+Ekstremite elektrotları
+Avrupa’da ve birçok başka ülkede IEC standardının renkleri kullanılır. Hastaya karşıdan bakarken sağ kolundan başlayıp saat yönünde ilerlersen renkler sırasıyla <b>kırmızı, sarı, yeşil ve siyahtır</b>. Amerika Birleşik Devletleri’nde AHA kodu kullanılır; aynı sırayla beyaz, siyah, kırmızı ve yeşildir.
+Elektrotlar, kıl ve kasın daha az olduğu el ve ayak bileklerinin biraz üstüne yerleştirilir. Gövdeye yerleştirmen gerekirse bunu kâğıda yaz, çünkü trase değişir.
+<b>Kırmızı</b>: sağ kol
+<b>Sarı</b>: sol kol
+<b>Yeşil</b>: sol bacak
+<b>Siyah</b>: sağ bacak
+Prekordiyal elektrotların renkleri
+V1 kırmızı, V2 sarı, V3 yeşil, V4 kahverengi, V5 siyah, V6 mor. Dört renk ekstremitelerdekiyle aynıdır ve bazı cihazlarda başka renkler kullanılır, bu yüzden <b>her zaman kablonun üzerindeki yazıyı kontrol et</b>.
+Dördüncü interkostal aralığı bulma
+Bu, bütün prekordiyal elektrotlar için başlangıç noktasıdır ve aralıkları yanlış saymak çok sık yapılan bir hatadır.
+Parmağını sternum boyunca yukarıdan aşağıya, bir çıkıntı hissedene kadar kaydır. Burası <b>Louis açısıdır</b>. Yanında ikinci kaburga, onun hemen altında ikinci aralık bulunur. Oradan üçüncü, sonra <b>dördüncü</b> aralığa in.
+Louis açısı
+İkinci aralık
+Üçüncü aralık
+Dördüncü aralık
+Prekordiyal elektrotların sırası
+Önce V1 ve V2 yerleştirilir, sonra <b>V3’ten önce V4’ü</b> yerleştirmek daha uygundur. Neden?
+Çünkü V4 en önemli derivasyondur
+Çünkü V3, V2 ile V4’ün ortasına gelir
+Çünkü V3, V4’ün yerini kapatır
+V3, V2 ile V4’ün tam ortasına gelir. Bu yüzden yerini bulmak için V4’ün önceden yerleştirilmiş olması gerekir.
+V5 ve V6 en son, V4 ile aynı hizaya yerleştirilir. Nereye geldiğini görmek için bir elektrot seç.
+Hastanın memeleri büyükse
+V4, V5 ve V6’yı memenin <b>altına</b>, göğüs duvarına yerleştir. Önce izin iste ve ne yapacağını açıkla, sonra hastanın üzerini en kısa sürede ört.
+Elektrot yerleri alıştırması
+<b>{0}</b> nereye yerleştirilir?
+Dördüncü aralık, sternumun sağı
+Dördüncü aralık, sternumun solu
+V2 ile V4’ün ortası
+Beşinci aralık, midklaviküler hat
+V4 hizası, ön aksiller hat
+V4 hizası, orta aksiller hat
+Fazla yukarıda V1 ve V2
+V1 ve V2 sık sık ikinci ya da üçüncü aralığa yerleştirilir. EKG’de ne ortaya çıkabilir?
+Hiçbir şey, birkaç santimetre traseyi değiştirmez
+Hastalık gibi görünen bir değişiklik
+Yalnızca daha düşük genlikli bir trase
+V1’de sağ dal bloğundakine benzeyen ikinci bir sivri dalga görülebilir ya da eski bir enfarktüsteki gibi R az büyüyebilir.
+<b>Klinikte.</b> V1’de P tümüyle negatifse elektrot fazla yukarıda olabilir. EKG’yi tekrarlarken elektrotları aynı noktalara yerleştir, yoksa karşılaştırma güvenilir olmaz.
+Kol elektrotlarının karışması
+En sık görülen karışıklık budur. Sağ kol elektrodu sol kola, sol kol elektrodu sağ kola takılır. Hangi derivasyon ters döner?
+D1 iki kolu karşılaştırır, bu yüzden elektrotlar karışırsa + ve − de yer değiştirir.
+Aynı kalbin iki kaydını karşılaştır.
+Kayıt
+Doğru
+Karışmış
+D1 pozitif, aVR negatiftir.
+P dâhil <b>D1 ters dönmüştür</b>. D2 ile D3 birbiriyle yer değiştirmiştir, aVR ile aVL de öyle. Prekordiyal derivasyonlar hemen hemen aynıdır.
+Dekstrokardiden nasıl ayırt edilir
+Dekstrokardide kalp sağdadır ve prekordiyal derivasyonlar da anormaldir, R V1’den V6’ya doğru küçülür. Yalnızca kol elektrotları karışmışsa prekordiyal derivasyonlar normaldir.
+Artefaktları tanıma
+Bir artefakt aritmi gibi görünebilir. Burada çizgi kalın ve düzenli biçimde salınıyor. Parazit nereden geliyor?
+Hastanın kaslarından
+Elektrik şebekesinden
+Çıkmış bir elektrottan
+Salınım kas titremesi olamayacak kadar düzenlidir, yani kaynağı elektrik şebekesidir.
+Şimdi bunu diğer artefaktlarla karşılaştır.
+Artefakt türü
+Monitörde bir alarm
+Monitör alarm veriyor ve ventriküler fibrilasyona benzeyen hızlı, düzensiz dalgalar gösteriyor. Hasta dişlerini fırçalıyor ve sana selam veriyor. Ne yaparsın?
+Defibrilatörü alırım
+Elektrotları ve kabloları kontrol ederim
+Alarmı susturur, sonra dönerim
+Sana selam veren, uyanık bir hasta ventriküler fibrilasyonda değildir. Dalgalar hareket artefaktıdır.
+<b>Önce hastaya, sonra monitöre bak.</b> Hasta yanıt vermiyor ve normal solumuyorsa bu kardiyak arresttir. Yardım çağır ve göğüs basılarına başla.
+IEC renklerinde kırmızı sağ kola, sarı sol kola, yeşil sol bacağa, siyah sağ bacağa takılır.
+V1 ve V2, Louis açısından başlanarak bulunan <b>dördüncü interkostal aralığa</b> yerleştirilir.
+V4, V3’ten önce yerleştirilir. V5 ve V6, V4 ile aynı hizadadır.
+D1 tümüyle negatif, aVR pozitifse <b>kol elektrotlarının</b> karışıp karışmadığını kontrol et.
+Trase tuhaf görünüyorsa önce hastaya, sonra elektrotlara bak.
+Milimetrik kâğıt
+Kâğıt sabit hızla, <b>saniyede 25 milimetre</b> ilerler. Yatayda zaman, dikeyde dalgaların genliği ölçülür.
+Kâğıttaki birim
+1 küçük kare
+1 büyük kare
+5 büyük kare
+Bir küçük kare 1 mm’dir. Yatayda <b>40 ms</b> (0,04 saniye), dikeyde <b>0,1 mV</b> eder.
+Bir büyük kare 5 mm’dir. Yatayda <b>200 ms</b> (0,2 saniye), dikeyde <b>0,5 mV</b> eder.
+Beş büyük kare 25 mm’dir. Yatayda <b>bir saniye</b> eder.
+RR aralığı
+İki imleci art arda gelen iki R’nin tepesine sürükle. Aralarındaki uzaklığa <b>RR aralığı</b> denir.
+İmleçleri art arda gelen iki R’ye yerleştir
+Kalp hızını hesaplama
+Bir dakikada 300 büyük kare geçer. İki R arasındaki büyük kareleri say ve <b>300 : büyük kare sayısı</b> işlemini yap.
+Bu iki R arasında 4 büyük kare var. Dakikada kaç atım olur?
+300 : 4 = dakikada 75 atım.
+1, 2, 3, 4, 5 ve 6 büyük kareye karşılık gelen <b>300, 150, 100, 75, 60, 50</b> dizisini ezberlemek işini kolaylaştırır.
+şematik trase
+Kalp hızı alıştırması
+İlk R kalın bir çizginin üzerinde. Sonraki R’ye kadar büyük kareleri say.
+Dakikada kaç atım?
+İki R arasında {0} büyük kare var, yani 300 : {0} = {1}.
+Düzensiz ritimlerde kalp hızı
+RR aralıklarının hepsi farklıysa 300 kuralı işe yaramaz. <b>6 saniyedeki</b>, yani 30 büyük karedeki QRS’leri say ve 10 ile çarp.
+Bu, 6 saniyelik bir atriyal fibrilasyon kaydı. Kalp hızı kaçtır?
+70/dk
+110/dk
+150/dk
+11 QRS var, 11 × 10 = dakikada 110 atım.
+Alttaki uzun şerit genellikle 10 saniye sürer. Bu durumda bütün QRS’leri say ve 6 ile çarp.
+Cihazın ayarları
+Kâğıdın alt kenarında <b>25 mm/s, 10 mm/mV</b> yazar. Bu değerler farklıysa bütün ölçümler değişir.
+Bu kalbin hızı 70/dk. Kâğıt <b>50 mm/s</b> hızla ilerlerse ve kareleri her zamanki gibi sayarsan hangi hızı bulursun?
+35/dk
+140/dk
+Kâğıt iki kat hızlı ilerler. İki R arasında iki kat fazla kare olur ve kalp hızı yarısı kadar görünür.
+Diğer ayarları da dene.
+Ayar
+İki kat genlik
+Normal hız. İki R arasında 4 büyük kareden biraz fazlası var, yani dakikada 70 atım.
+Kâğıt iki kat hızlı ilerliyor. Dalgalar geniş, kalp hızı 35/dk gibi görünüyor.
+20 mm/mV’de dalgalar iki kat yüksektir ve hipertrofi izlenimi verebilir.
+Bir küçük kare <b>40 ms</b> ve 0,1 mV, bir büyük kare <b>200 ms</b> ve 0,5 mV eder.
+Ritim düzenliyse kalp hızı <b>300 : iki R arasındaki büyük kare sayısıdır</b>.
+Ritim düzensizse 6 saniyedeki QRS’leri say ve <b>10 ile</b> çarp ya da 10 saniyedekileri 6 ile çarp.
+60/dk’nın altına bradikardi, 100/dk’nın üstüne taşikardi denir. Her zaman hastayı değerlendir, çünkü bir sporcuda 45/dk normal olabilir.
+Ayarların 25 mm/s ve 10 mm/mV olduğunu kontrol et.
+Bir atımın üç dalgası
+<b>P</b> dalgası atriyumların aktivasyonuna, <b>QRS</b> ventriküllerin aktivasyonuna, <b>T</b> dalgası ventriküllerin yeniden yüklenmesine (repolarizasyon) karşılık gelir.
+Atriyumlar da repolarize olur, ama sinyal küçüktür ve QRS’in altında gizlenir.
+P dalgası
+Uyarı, sağ üstteki sinoatriyal düğümden çıkar ve aşağıya, sola doğru ilerler. Bu nedenle normal bir P <b>D2’de pozitif, aVR’de negatiftir</b>. Süresi 120 ms’den, yani 3 küçük kareden kısadır.
+Her QRS’ten önce bu özellikte bir P varsa uyarı sinoatriyal düğümden doğar ve ritme <b>sinüs ritmi</b> denir.
+PR aralığı
+<b>P’nin başından QRS’in başına</b> kadar ölçülür. Uyarının atriyumlardan ventriküllere ulaşması için geçen süredir ve en uzun bölümü AV düğümdeki yavaşlamadır.
+Normali <b>120-200 ms</b>, yani 3-5 küçük karedir.
+İmleçleri P’nin başına ve QRS’in başına yerleştir
+QRS süresi
+QRS’in ilk dalgasının başından son dalgasının sonuna kadar ölçülür. Burada trase büyütülmüştür.
+Normali <b>120 ms</b>’nin, yani 3 küçük karenin altındadır ve genellikle 70-100 ms arasındadır. Dar QRS, uyarının çok hızlı ileten His demeti ve Purkinje liflerinden geçtiğini gösterir.
+İmleçleri QRS’in başına ve sonuna yerleştir
+QRS dalgalarının adları
+Her pozitif dalgaya <b>R</b> denir. Negatif bir dalga R’den önce gelirse <b>Q</b>, sonra gelirse <b>S</b> adını alır. İkinci bir R, R′ olarak yazılır. Küçük harf küçük bir dalgayı gösterir, yani rS küçük r ve derin S demektir.
+ST segmenti
+QRS’ten sonra ventriküllerin tamamı aktiftir. Bölgeler arasında potansiyel farkı yoktur ve çizgi neredeyse düzdür. QRS’in bittiği noktaya <b>J noktası</b> denir.
+Normalde ST <b>izoelektrik hattadır</b>. Komşu iki derivasyonda 1 mm yükselir ya da yalnızca yarım milimetre bile çökerse iskemi olabilir. Göğüs ağrısı olan hastada ilk bakılacak bölüm burasıdır.
+T dalgası
+Ventriküllerin repolarizasyonuna karşılık gelir. Repolarizasyon depolarizasyondan yavaştır, bu nedenle T geniş ve yuvarlaktır. Genellikle <b>QRS ile aynı yöndedir</b>.
+aVR’de, sıklıkla V1’de de negatif olması normaldir. Komşu birkaç derivasyonda negatifse ya da yeni negatifleşmişse bildirilmelidir.
+T neden QRS ile aynı yöndedir
+Repolarizasyon depolarizasyonun tersi olan bir süreçtir, bu yüzden ters yönde bir dalga beklenir. Ancak en son aktive olan dış hücreler ilk olarak repolarize olur. Bu iki terslik birbirini dengeler ve T, QRS ile aynı yönde olur.
+QT aralığı
+QRS’in başından <b>T’nin sonuna</b> kadar ölçülür. Ventriküllerin depolarizasyonunu ve repolarizasyonunu kapsar.
+İmleçleri QRS’in başına ve T’nin sonuna yerleştir
+Düzeltilmiş QT (QTc)
+Kalp hızı arttığında QT kısalır. Farklı hızlardaki EKG’leri karşılaştırmak için <b>QTc</b>, yani dakikada 60 atıma karşılık gelen QT hesaplanır. Cihaz bu değeri yazdırır, ama kontrol edilmesi gerekir.
+Erkekte <b>450 ms</b>, kadında <b>460 ms</b> üzeri uzundur. <b>500 ms</b> üzerinde ciddi aritmi riski yüksektir ve hekime haber verilmelidir.
+Formül ve göz kararı tahmin
+En çok kullanılan formül Bazett formülüdür: QTc = QT bölü RR’nin karekökü. Süreler saniye cinsindendir. Çok yüksek ya da çok düşük hızlarda pek doğru sonuç vermez.<br><br>Göz kararı bakıldığında QT, RR’nin yarısından kısa olmalıdır. Bu kaba bir tahmindir. Düşük hızlarda uzun bir QT gözden kaçabilir, yüksek hızlarda ise normal bir QT uzun görünebilir.
+Normal değerler alıştırması
+Her ölçümü referans değerlerle karşılaştır.
+Dört doğru yanıt
+120 ile 200 ms arasında.
+200 ms’yi aşıyor. Uyarı, genellikle AV düğümde yavaşlamıştır.
+120 ms’nin altında. Uyarı aksesuar bir yol izlemiştir ya da sinoatriyal düğümden çıkmamıştır.
+120 ms’nin altında.
+120 ms’yi aşıyor, yani uyarı normal ileti sistemini izlememiştir.
+450 ms’nin altında.
+500 ms’nin üzerinde torsades de pointes riski yüksektir.
+Normal
+Çok kısa
+Çok uzun
+QRS
+şematik trase, 60/dk
+<b>P</b>, atriyumların aktivasyonu. D2’de pozitiftir, 120 ms’den kısa sürer.
+<b>PR</b>, 120-200 ms (3-5 küçük kare).
+<b>QRS</b>, ventriküllerin aktivasyonu. 120 ms’den (3 küçük kare) kısa sürer.
+<b>ST</b>, izoelektrik hattadır.
+<b>T</b>, ventriküllerin repolarizasyonu. Genellikle QRS ile aynı yöndedir.
+<b>QTc</b>, erkekte 450 ms’ye, kadında 460 ms’ye kadar normaldir. 500 ms’yi aşarsa hekime haber ver.
+Sola sapmış
+Sağa sapmış
+Ekstrem
+Kalp ekseni (aks) nedir
+<b>Aks</b>, QRS sırasında vektörün frontal düzlemdeki ortalama yönüdür. Bir ventrikül kalınlaşırsa, bir kas bölgesi ölürse ya da uyarı farklı bir yol izlerse değişir.
+Tahmin etmek için <b>D1 ve aVF</b>, kararsız kalınan durumlarda bir de D2 yeterlidir.
+D1 ve aVF ile aksı tahmin etme
+Oku sürükle ve D1 ile aVF’deki QRS’i izle.
+<b>İkisi de pozitifse</b> aks normaldir. <b>D1 pozitif, aVF negatifse</b> sola sapmış olabilir. <b>D1 negatif, aVF pozitifse</b> sağa sapmıştır. <b>İkisi de negatifse</b> aks ekstremdir.
+Normal bir aks bul
+Bir sol aks sapması bul
+Bir sağ aks sapması bul
+Ekstrem bir aks bul
+Kararsız kalınan durum
+D1 pozitif, aVF negatif. Normal aks <b>−30°</b>’ye kadar uzanır, yani burada hâlâ normal olabilir. Bunu anlamak için D2’ye bakılır. Aks nasıl?
+D2 pozitiftir, yani aks 0° ile −30° arasındadır ve hâlâ normaldir.
+<b>D2 negatifse aks sola sapmıştır.</b> D2’nin ekseni 60°’dedir ve −30° yönüne diktir. Bu sınır aşıldığında D2’de QRS negatif olur.
+Aks sapmasının nedenleri
+Vektör <b>kalınlaşan kasa doğru</b> kayar, <b>ölü kastan uzaklaşır</b>. İleti sisteminin bir kolu bloke olursa en son aktive olan bölgeye doğru kayar.
+Yön
+Sol
+Sağ
+<b>Sola, −30°’nin ötesine.</b> En sık neden sol anterior hemibloktur, yani sol dalın iki kolundan birinin bloğudur. Diğer nedenler inferior enfarktüs, sol dal bloğu, sol ventrikül hipertrofisi ve kalp pilidir.
+<b>Sağa, 90°’nin ötesine.</b> Nedenleri sağ ventrikül yüklenmesi (pulmoner emboli, KOAH), lateral enfarktüs ve sol posterior hemibloktur. Çocuklarda ve uzun boylu, zayıf birçok gençte normaldir. Bir günden diğerine ortaya çıktıysa önce kol elektrotlarının karışıp karışmadığını kontrol et.
+Aks alıştırması
+D1 ve aVF’ye, kararsız kalırsan D2’ye bak.
+Aks nasıl?
+D1 negatif, aVF pozitif. Aks {0}.
+D1 ve aVF negatif. Aks {0}.
+D1 ve aVF pozitif. Aks {0}.
+D1 pozitif, aVF negatif, D2 pozitif. Aks {0}.
+D1 pozitif, aVF ve D2 negatif. Aks {0}.
+Tam bir EKG’de aks
+Bu normal bir EKG. İşaretli derivasyonlara bak.
+D1 ağırlıklı olarak…
+pozitif
+negatif
+R, S’den çok daha yüksektir.
+aVF ağırlıklı olarak…
+Burada da R, S’den yüksektir.
+Öyleyse aks…
+D1 ve aVF pozitif, bu yüzden D2’yi kontrol etmek gerekmez.
+Normal aks <b>−30° ile +90°</b> arasındadır.
+D1 ve aVF pozitifse aks normaldir.
+D1 pozitif, aVF negatifse <b>D2</b>’ye bak. D2 pozitifse aks normaldir, negatifse sola sapmıştır.
+D1 negatif, aVF pozitifse aks sağa sapmıştır ya da kol elektrotları karışmıştır.
+<b>Önceki EKG’ye göre değişmiş</b> bir aks, öteden beri sapmış olan bir akstan daha önemlidir.
+Anterior
+Neden bir sıra izlemeli
+EKG’ye bakarken en belirgin değişikliği hemen fark edip gerisini ihmal etme eğilimi vardır. Her zaman aynı sırayı izlemek hiçbir şeyi atlamamaya yardımcı olur.
+<b>Traseden önce</b>: hasta, belirtiler, kalite
+<b>Hız ve ritim</b>
+<b>QRS</b>: geniş ya da dar
+<b>Aks</b>
+Önceki EKG ile <b>karşılaştırma</b>
+Traseden önce
+<b>Kimlik.</b> Adı, tarihi ve saati kontrol et, çünkü iki hastanın EKG’si karışabilir.
+<b>Belirtiler.</b> Ağrısı, nefes darlığı, çarpıntısı olup olmadığını ya da bayılıp bayılmadığını sor. Aynı trase bir hastada zararsız, başka birinde acil olabilir.
+<b>Kalite.</b> Kâğıtta 25 mm/s ve 10 mm/mV yazdığını, izoelektrik hattın temiz ve aVR’nin negatif olduğunu kontrol et.
+Hız ve ritim
+Alttaki uzun şeridi kullan.
+Kalp hızını 300 : büyük kare sayısı kuralıyla hesapla.
+RR aralıklarının eşit olup olmadığını kontrol et. Bir kâğıt parçasının kenarına üç R’yi işaretle ve kâğıdı şerit boyunca kaydır. İşaretler çakışıyorsa ritim düzenlidir.
+Her QRS’ten önce bir P, her P’den sonra bir QRS olduğunu, P’nin D2’de pozitif, aVR’de negatif olduğunu kontrol et.
+Öyleyse ritim <b>sinüs ritmidir</b>. Sonra PR’yi ölç, 3-5 küçük kare olmalıdır.
+QRS 3 küçük kare ya da daha uzunsa uyarı normal yolu izlememiştir. Nedenini anlamak için <b>V1 ve V6</b>’ya bak.
+Darsa R’nin V1’den V6’ya doğru büyüdüğünü kontrol et.
+Aks
+<b>On iki</b> derivasyonun hepsini grup grup kontrol et ve ST’nin izoelektrik hattın üstünde ya da altında olduğu yerleri ara.
+Bir grupta bulursan hemen karşıt derivasyonlara bak. Resiprokal değişiklik enfarktüs olasılığını artırır.
+D2, D3 ve aVF inferior duvarı gösterir.
+V1-V4 septumu ve anterior duvarı gösterir.
+D1, aVL, V5 ve V6 lateral duvarı gösterir.
+T’lerin QRS ile aynı yönde olduğunu, bir derivasyon grubunda çok yüksek ve sivri ya da negatif olmadığını kontrol et.
+Sonra kâğıttaki QTc’yi oku ve cihazın T’nin sonunu doğru belirlediğinden emin ol.
+Sonucu yazma
+En sonunda bulduklarını her zaman aynı sırayla özetle. Bu EKG için şöyle yazabilirsin:
+“Sinüs ritmi, 70/dk. PR 170 ms. QRS 85 ms. Aks normal. ST izoelektrik hatta. T’ler normal. QTc 400 ms. Öncekine göre değişiklik yok.”
+Cihaz kendi yorumunu da yazdırır, ama bu yorum <b>sıklıkla yanlıştır</b>. EKG’yi önce kendin oku, sonra cihazın yorumuyla karşılaştır.
+Değişiklik olan bir EKG
+Aynı sırayı izleyerek oku.
+Ritim…
+sinüs ritmi
+düzensiz, P yok
+yavaş, 50’nin altında
+Her QRS’ten önce bir P var, RR aralıkları eşit ve kalp hızı yaklaşık 70/dk.
+QRS… (V1’de, dalganın izoelektrik hatta döndüğü noktaya kadar hesaba kat)
+dar
+geniş
+Yaklaşık 160 ms, yani 4 küçük kare sürer. Dar olan ilk sivri dalgadan sonra, hâlâ QRS’e ait olan alçak ve yavaş ikinci bir bölüm vardır. Bu bölüm V1’de pozitif bir defleksiyon, D1’de geniş ve sığ bir S’dir.
+V1’de görülen…
+tek bir negatif dalga
+sivri bir dalga, ardından daha geniş ikinci bir dalga
+Bu iki pozitif dalga rSR′ olarak yazılır. İkincisi, geç aktive olan sağ ventriküle karşılık gelir.
+Öyleyse bu…
+sağ dal bloğu
+inferior enfarktüs
+normal bir EKG
+QRS geniş, V1’de rSR′, D1 ve V6’da geniş S var. Dal blokları dersinde yeniden karşına çıkacak.
+Sıra şöyledir: hasta ve kalite, ritim, P ve PR, QRS, aks, ST, T ve QT, karşılaştırma.
+Hemen bir değişiklik bulsan da okumayı her zaman tamamla, çünkü başkaları da olabilir.
+Karşılaştırmak için her zaman <b>önceki bir EKG</b> ara.
+Hastanın durumu kötüyse okumayı tamamlamadan önce yardım çağır.
+Mobitz 1
+Mobitz 2
+Tam AV blok
+Yavaş ritmin iki nedeni
+Bradikardinin iki nedeni olabilir. Ya <b>sinoatriyal düğüm az uyarı çıkarır</b> ya da atriyumlardan ventriküllere <b>uyarılar geçmez</b>.
+Bunları ayırt etmek için her P’den sonra bir QRS olup olmadığını kontrol et.
+Kalp hızı 60/dk’nın altındadır. P normal, PR sabittir ve her P’den sonra bir QRS gelir.
+Uykuda, sporcularda ve beta bloker, digoksin ya da verapamil ve diltiazem gibi kalsiyum kanal blokeri kullananlarda sıktır.
+AV blok, atriyoventriküler blok demektir. Birinci derecede bütün uyarılar ventriküllere ulaşır, ama <b>gecikerek</b>.
+PR 200 ms’yi (5 küçük kare) aşar ve <b>hep aynıdır</b>. Genellikle belirti vermez ve tedavi gerektirmez, ama nöbet tesliminde bildirilmelidir.
+AV düğüm:\nileti yavaşlamış
+Mobitz 1 (Wenckebach)
+PR <b>atımdan atıma uzar</b>, sonunda bir P’nin ardından QRS gelmez. Ardından döngü kısa bir PR ile yeniden başlar.
+Bozukluk AV düğümdedir. Genellikle iyi huyludur; uykuda, sporcularda ve düğümü yavaşlatan ilaçları kullananlarda görülür.
+AV düğüm:\nileti giderek yavaşlıyor
+PR <b>hep aynıdır</b> ve aniden bir P’nin ardından QRS gelmez.
+Blok AV düğümün altındadır ve <b>tehlikelidir</b>, çünkü her an tam bloğa dönüşebilir. Hemen hekime haber ver, hastayı monitörize et ve eksternal pacemaker’ı yakında bulundur.
+Blok buradan\naşağıda
+2:1 AV blok ve duraklamalar
+Bu iki tablo öncekilere girmez, ama monitörde karşına çıkabilir.
+Tablo
+2:1 AV blok
+<b>İki P’den biri</b> iletilir. Karşılaştırılacak art arda iki PR yoktur, bu yüzden Mobitz 1 ile Mobitz 2 ayırt edilemez. Tedbir olarak Mobitz 2 kabul et ve hekime haber ver.
+Birkaç saniye boyunca <b>ne P ne de QRS vardır</b>, çünkü sinoatriyal düğüm durmuştur ya da uyarısı atriyumlara ulaşmaz. Duraklama <b>3 saniyeyi aşarsa</b> ya da hasta bayılırsa hemen haber ver.
+3,6 saniye
+iletilmez
+Üçüncü derece AV blok
+Hiçbir uyarı atriyumlardan ventriküllere geçmez, her biri kendi ritmiyle atar. <b>P’ler ve QRS’ler düzenli ama birbirinden bağımsızdır</b> ve PR sürekli değişir.
+Ventriküller bir kaçış ritmi sayesinde atar. Bu ritim AV düğümün altındaki kavşaktan doğarsa hız 40-60/dk, QRS dardır. Ventriküllerden doğarsa hız <b>20-40/dk, QRS geniştir</b> ve ritim daha az güvenilirdir.
+AV düğüm:\ntam blok
+Yavaş ritmi tanı
+Bütün P’leri bul, sonra her birinin ardından QRS gelip gelmediğini ve PR’nin değişip değişmediğini kontrol et.
+Her P’den sonra bir QRS var ve PR normal. Ritim yalnızca yavaş.
+Bütün P’lerin ardından QRS geliyor, ama PR uzun ve sabit.
+PR giderek uzuyor, sonunda bir P’nin ardından QRS gelmiyor.
+PR bütün atımlarda aynı, sonra aniden bir P’nin ardından QRS gelmiyor.
+P’ler ve QRS’ler birbirinden bağımsız.
+Belirti veren bradikardi
+Monitörde hız 43/dk ve tam AV blok var. Hasta soluk ve konfüze, kan basıncı 75/40. İlk olarak ne yaparsın?
+EKG’yi bir saat sonra tekrarlarım
+Hemen yardım çağırır, eksternal pacemaker’ı hazırlarım
+İçecek verir, hastayı ayağa kaldırırım
+Düşük kan basıncı ve konfüzyon, kalp hızının dolaşımı sürdürmeye yetmediğini gösterir. Bu bir acil durumdur.
+<b>Klinikte.</b> Ciddiyet, hızdan çok hastaya bakılarak değerlendirilir. Alarm bulguları şok, bayılma, göğüs ağrısı ve ağır kalp yetersizliğidir. Atropin birçok bradikardide ilk ilaçtır, ama geniş QRS’li ileri bloklarda çoğu zaman etkisizdir ve pacemaker ile uyarıyı geciktirmemelidir.
+İlk olarak <b>her P’den sonra bir QRS olup olmadığını</b> kontrol et.
+Birinci derece AV blokta PR uzun ve sabittir, bütün uyarılar geçer. <b>Mobitz 1</b>’de PR giderek uzar, sonunda bir P iletilmez.
+<b>Mobitz 2</b>’de PR sabittir ve bir P aniden iletilmez. Hemen haber ver.
+<b>Üçüncü derece AV blokta</b> P’ler ve QRS’ler birbirinden bağımsızdır. Hemen haber ver.
+Hastanın hangi ilaçları kullandığını her zaman kontrol et.
+Atriyal flutter
+PSVT
+Dar QRS neyi gösterir
+QRS darsa uyarı ventriküllere normal ileti sisteminden ulaşır. Demek ki taşikardi <b>ventriküllerin üzerinden</b>, yani sinoatriyal düğümden, atriyumlardan ya da AV düğümden doğar.
+Sonra <b>düzenli olup olmadığını ve P dalgalarının bulunup bulunmadığını</b> kontrol et.
+Kalp hızı 100/dk’nın üzerinde ve düzenlidir, her QRS’ten önce normal bir P vardır. Hız kademeli olarak artar ve azalır.
+Kalbin başka bir duruma verdiği yanıttır, bu yüzden <b>nedeni aranmalıdır</b>. Ağrı, ateş, kanama, dehidratasyon, enfeksiyon, anksiyete ya da pulmoner emboli olabilir.
+Atriyumlarda elektriksel aktivite düzensizdir. P dalgaları yoktur, izoelektrik hat düzensiz biçimde salınır ve RR aralıklarının <b>hepsi farklıdır, belli bir düzeni yoktur</b>.
+En sık görülen sürekli aritmidir. Atriyumlar etkili biçimde kasılmaz, kan göllenir ve pıhtı oluşabilir. Bu nedenle <b>inme</b> riski artar ve hekim antikoagülan tedaviyi değerlendirir.
+Uyarı, sağ atriyumdaki bir devrede dakikada yaklaşık 300 kez döner. D2, D3 ve aVF’de <b>testere dişi</b> dalgalar görülür.
+Bu örnekte AV düğüm dört uyarıdan birini iletir.
+2:1 iletili flutter
+Devre aynıdır, ama AV düğüm iki uyarıdan birini iletir ve ventrikül hızı <b>150/dk</b> olur. Flutter dalgaları QRS’in ve T’nin üzerine biner, zor görülür.
+Hızı yaklaşık <b>150</b>/dk’da sabit kalan, dar QRS’li düzenli bir taşikardi, aksi kanıtlanana kadar flutter kabul edilmelidir.
+Paroksismal supraventriküler taşikardi, çoğunlukla AV düğümdeki küçük bir devreden doğar. <b>Aniden başlar ve aniden biter</b>, sıklıkla genç ve sağlıklı kişilerde görülür.
+Çok düzenlidir, hızı genellikle 150-220/dk’dır. P görülmez, çünkü QRS’in içine ya da hemen sonrasına düşer.
+AV düğüm:\ndevrenin yeri
+Nasıl sonlandırılır
+Hasta stabilse önce <b>vagal manevralar</b> uygulanır. Örneğin modifiye Valsalva manevrasında hasta yarı oturur durumda kuvvetle üfler, sonra sırtüstü yatırılıp bacakları kaldırılır. Bu yetmezse hekim <b>adenozin</b> kullanabilir: büyük bir venden çok hızlı bolus verilir ve hemen ardından sıvıyla yıkanır. Bu sırada EKG kaydı sürer ve defibrilatör yakında bulundurulur. Hastaya birkaç saniye boyunca kendini çok kötü hissedeceğini önceden söyle.<br><br>Önce <b>astımı</b> olup olmadığını sor, çünkü adenozin bronkospazmı tetikleyebilir. Adenozin, QRS’lerin geniş, çok hızlı ve düzensiz olduğu preeksitasyonlu atriyal fibrilasyonda da (Wolff-Parkinson-White sendromu) kullanılmaz.
+Taşikardiyi tanı
+Düzenli olup olmadığını, P’lerin bulunup bulunmadığını ve hızı kontrol et.
+Düzenli, her QRS’ten önce normal bir P var.
+RR aralıklarının hepsi farklı ve P’ler yok.
+QRS’ler arasında testere dişi dalgalar görülüyor.
+150/dk hızda düzenli, 2:1 iletili. İki flutter dalgasından biri gizli.
+Çok düzenli, yaklaşık 175/dk, görünür P yok.
+Stabiliteyi değerlendirme
+Hastada bunun gibi bir atriyal fibrilasyon var, ama hızı 160/dk. Hasta terli, göğsü ağrıyor ve kan basıncı 80/50. Stabil mi?
+Evet, atriyal fibrilasyon sık görülür
+Hayır, hemen hekim çağrılmalı
+Yaşına bağlı
+Düşük kan basıncı ve göğüs ağrısı instabilite bulgularıdır, bu yüzden hemen hekim çağrılmalıdır.
+İnstabilite bulguları <b>şok, bayılma, iskemik göğüs ağrısı ve ağır kalp yetersizliğidir</b>. Biri bile varsa <b>senkronize elektriksel kardiyoversiyon</b> hazırlanır. Sinüs taşikardisi istisnadır, onda altta yatan neden tedavi edilir.
+QRS darsa taşikardi <b>ventriküllerin üzerinden</b> doğar.
+Düzensizse ve P yoksa <b>atriyal fibrilasyondur</b>.
+Yaklaşık 150/dk hızda düzenliyse <b>flutterdan</b> şüphelen.
+Çok düzenliyse, aniden başladıysa ve görünür P yoksa büyük olasılıkla <b>PSVT</b>’dir.
+P’ler normalse <b>sinüs taşikardisidir</b>. Nedenini ara.
+Her zaman önce hastanın stabil olup olmadığını değerlendir.
+Ventriküler taşikardi
+Geniş QRS neyi gösterir
+Uyarı ventrikülün bir noktasından doğduğunda Purkinje liflerinden geçmez. <b>Hücreden hücreye</b>, çok daha yavaş yayılır; QRS geniş ve anormal biçimli olur.
+Uyarı ventriküllerin üzerinden doğduğu hâlde bir dal bloke olduğunda da QRS geniştir. Bu, sonraki dersin konusu.
+Erken gelen, <b>geniş, diğerlerinden farklı</b> ve öncesinde P olmayan bir atımdır. Ardından bir duraklama gelir ve hasta bir vuruntu ya da kalbinde “tekleme” hissedebilir.
+Tek tek görülenler, sağlıklı kalplerde bile çok sıktır. <b>Çok sayıda, ikişer ikişer, üç ya da daha fazlası art arda geliyorsa ya da göğüs ağrısı sırasında ortaya çıkıyorsa</b> bildirilmelidir. Potasyum ve magnezyumu kontrol et.
+Uyarı ventriküllerden doğar. QRS’ler geniş, hepsi aynı, düzenli ve hızlıdır. Nedeni sıklıkla bir enfarktüs skarıdır.
+Güvenlik açısından, hasta uyanık olsa ve konuşsa bile <b>geniş QRS’li düzenli bir taşikardi aksi kanıtlanana kadar ventriküler kabul edilmelidir</b>.
+Tanıyı destekleyen bulgular
+P’ler QRS’lerden bağımsızdır. Bazen dar bir atım (yakalama atımı) ya da ara biçimde bir atım (füzyon atımı) görülür. Bu bulguların olmaması ventriküler taşikardiyi dışlamaz.
+Yapılacak ilk şey
+Monitörde bu ritim beliriyor. İlk olarak ne yaparsın?
+Hastanın yanıt verip vermediğini ve soluyup solumadığını kontrol ederim
+Amiodaron hazırlarım
+12 derivasyonlu EKG çekerim
+Bütün tedavi hastanın durumuna bağlıdır.
+<b>Nabız yoksa</b> bu kardiyak arresttir. KPR’ye (göğüs basıları ve solunum) başlanır ve defibrilasyon yapılır.<br><b>Nabız var ama hasta stabil değilse</b> senkronize elektriksel kardiyoversiyon yapılır.<br><b>Nabız var ve hasta stabilse</b> hekimi çağır, 12 derivasyonlu EKG çek, damar yolu hazırla ve defibrilatörü yakında bulundur.
+Kardiyoversiyon ve defibrilasyon
+Aynı cihaz kullanılır, ama şok farklı bir anda verilir.
+Şok
+Kardiyoversiyon
+Defibrilasyon
+<b>Nabzı olan</b>, genellikle sedasyon uygulanmış hastaya yapılır. <b>SYNC</b> düğmesine basıldığında cihaz her QRS’i burada mavi görülen bir işaretle gösterir ve şoku o anda verir. Şok T’nin üzerine düşerse ventriküler fibrilasyona yol açabilir. Her şoktan önce işaretlerin hâlâ göründüğünü kontrol et.
+<b>Nabzı olmayan</b> hastaya, SYNC <b>kapalıyken</b> yapılır ve şok hemen verilir. SYNC açık olsaydı cihaz olmayan bir QRS’i arar ve şoku vermezdi.
+QRS’lerin genliğinin artıp azaldığı ve <b>izoelektrik hattın çevresinde dönüyor</b> gibi göründüğü bir ventriküler taşikardidir. İlaçlara ya da düşük potasyum ve magnezyuma bağlı olarak <b>QT uzun</b> olduğunda ortaya çıkar.
+Kendiliğinden durabilir ya da ventriküler fibrilasyona dönüşebilir. İntravenöz <b>magnezyum</b> (genellikle 2 g, protokole göre) verilerek, potasyum düzeltilerek ve QT’yi uzatan ilaçlar kesilerek tedavi edilir.
+Ventriküller koordineli biçimde kasılmaz ve kan pompalamaz. Dalgalar kaotiktir, QRS’ler ayırt edilemez ve <b>nabız yoktur</b>. Bu kardiyak arresttir.
+Hemen <b>KPR’ye başlamak ve en kısa sürede defibrilasyon yapmak</b> gerekir.
+Elektriksel aktivite yoktur. Bu kardiyak arresttir, ama <b>defibrilasyon yapılmaz</b>, çünkü şok, burada bulunmayan düzensiz bir aktiviteyi durdurmaya yarar. KPR yapılır ve adrenalin verilir.
+Hasta yanıt veriyorsa bir kablo çıkmıştır.
+Şok uygulanan ve uygulanmayan ritimler
+Hasta yanıt vermiyor ve nabzı yok. Monitöre bak.
+Bu ritme şok uygulanır mı?
+Evet, defibrilasyon
+Hayır, KPR ve adrenalin
+Bu ventriküler fibrilasyondur.
+Bu nabızsız ventriküler taşikardidir ve ventriküler fibrilasyon gibi tedavi edilir.
+Bu asistolidir ve şok etkili değildir.
+Nabız olmadan görülen organize ritim NEA’dır. Şok uygulanmaz, bu yüzden KPR yapılır ve neden aranır.
+Ritim organize ama nabız yok, yani NEA.
+Kardiyak arrestin geri döndürülebilir nedenleri
+4H ve 4T olarak hatırlanır. H’ler <b>hipoksi, hipovolemi, hipotermi, hipo- ya da hiperkalemi</b> ve diğer metabolik bozukluklardır. T’ler <b>tromboz</b> (koroner ya da pulmoner), kardiyak <b>tamponad</b>, <b>toksinler</b> ve <b>tansiyon</b> pnömotorakstır (İngilizce <i>tension</i>, basınç altında).
+Geniş QRS’li ritmi tanı
+Traseye bak ve ritmin adını seç.
+Ritim normal, geniş ve erken bir atım var.
+QRS’ler geniş, birbirinin aynı ve düzenli.
+QRS’lerin genliği izoelektrik hattın çevresinde artıp azalıyor.
+Dalgalar kaotik ve hiçbir QRS ayırt edilemiyor.
+Çizgi düz. Hemen hastayı ve kabloları kontrol et.
+Geniş QRS’li düzenli bir taşikardi <b>aksi kanıtlanana kadar ventrikülerdir</b>.
+Ventriküler fibrilasyon ve nabızsız ventriküler taşikardi <b>şok uygulanan</b> ritimlerdir.
+Asistoli ve NEA <b>şok uygulanmayan</b> ritimlerdir. KPR yapılır ve adrenalin verilir.
+Torsades de pointes uzun QT ile ilişkilidir. <b>Magnezyumu</b>, potasyumu ve ilaçları kontrol et.
+Önce hastaya, sonra monitöre bak.
+Sağ dal ve sol dal
+His demeti <b>sağ dal</b> ve <b>sol dal</b> olarak ikiye ayrılır. Normalde iki ventrikül birlikte aktive olur ve QRS dardır.
+Bir dal iletmezse onun ventrikülü <b>geç</b> aktive olur, çünkü uyarı diğer ventrikülden kas aracılığıyla gelir. QRS 120 ms ya da daha uzun sürer.
+Sol ventrikül normal, sağ ventrikül geç aktive olur. Bu nedenle QRS’in son bölümünde vektör <b>sağa yönelir</b>.
+<b>V1</b> sağdadır ve ikinci dalgayı pozitif olarak kaydeder, bu yüzden QRS’te iki tepe vardır. Bu biçim <b>rSR′</b> olarak yazılır, çünkü genellikle ikinci tepe daha yüksektir. Burada ise daha alçak ama daha geniştir. <b>V6</b>’da aynı dalga negatiftir ve <b>geniş bir S</b> oluşturur.
+Sağ dal:\nkesintili
+Önce sağ ventrikül, geç olarak da kas kütlesi daha fazla olan sol ventrikül aktive olur. QRS boyunca vektör <b>sola yönelir</b>.
+<b>V1</b>’de QRS geniş ve <b>negatiftir, derin bir dalga vardır</b>. <b>V6</b>’da sıklıkla çentikli, <b>geniş bir R</b> vardır ve başlangıçtaki küçük q yoktur.
+Sol dal:\nkesintili
+V1’de ayırt etme
+QRS genişse <b>V1’de QRS’in son bölümüne</b>, ST’den hemen öncesine bak.
+<b>Pozitifse</b> sağ, <b>negatifse</b> sol dal bloğudur. Bunu hatırlamak için direksiyonun solundaki sinyal kolunu düşün: sağa dönerken kol yukarı kaldırılır, sola dönerken aşağı indirilir.
+Blok
+V1’de QRS’in son bölümü <b>pozitif</b>.
+V1’de QRS’in son bölümü <b>negatif</b>.
+Dal bloğunu tanı
+Önce QRS süresini, sonra V1’i, en son V6’yı kontrol et.
+Ne görüyorsun?
+Normal QRS
+QRS dar.
+QRS geniş, V1’de iki tepe, V6’da geniş bir S var. İlk tepe dar, ama QRS ancak ikincisinden sonra bitiyor.
+QRS geniş, V1’de derin bir dalga, V6’da geniş bir R var.
+Klinik anlamı
+<b>Sağ dal bloğu</b> sağlıklı kişilerde de görülür. Nefes darlığıyla birlikte aniden ortaya çıkarsa <b>pulmoner emboliden</b> şüphelen. Göğüs ağrısı varsa sol dal bloğunda olduğu gibi hemen haber ver.
+<b>Sol dal bloğu</b> neredeyse her zaman hipertansif kalp hastalığı, iskemik kalp hastalığı ya da kapak hastalığı gibi bir kalp hastalığıyla birliktedir.
+Göğüs ağrısı ve sol dal bloğu
+Sol dal bloğunda ST ve T, QRS’in ters yönüne <b>zaten kaymıştır</b> ve bu durum bir enfarktüsü gizleyebilir. Hastanın şiddetli göğüs ağrısı var ve blok yıllardır biliniyor. Ne yaparsın?
+Acil bir şey yapmam, blok eski
+Hemen hekime haber veririm
+İkinci troponini beklerim
+Blok yıllardır biliniyor olsa da önemli olan belirtilerdir.
+Hekim, QRS ile aynı yöne kaymış bir ST’yi ya da orantısız bir kaymayı arayan <b>Sgarbossa kriterlerini</b> kullanabilir. Süren bir enfarktüs kuşkusunun güçlü olduğu sol dal bloğu acil durum olarak ele alınır.
+D1, V5 ve V6’da T genellikle negatiftir
+QRS 120 ms ya da daha uzun, yani en az 3 küçük karedir.
+<b>Sağ dal bloğunda</b> V1’de rSR′, D1 ve V6’da geniş bir S vardır.
+<b>Sol dal bloğunda</b> V1’de derin bir dalga, D1 ve V6’da geniş bir R vardır.
+V1’de QRS’in son bölümü pozitifse sağ, negatifse sol dal bloğudur.
+Sol dal bloğunda ST alışılmış kriterlerle değerlendirilmez. Göğüs ağrısı varsa <b>hemen haber ver</b>.
+ST V1, V2, V3 ve V4’te yükselmiş. Bunlar sol ön inen artere (LAD) karşılık gelir.
+ST D2, D3 ve aVF’de yükselmiş. Bunlar genellikle sağ koroner artere karşılık gelir.
+ST D1, aVL, V5 ve V6’da yükselmiş. Bunlar sirkumfleks artere ya da bir diyagonal dala karşılık gelir.
+Önce
+Enfarktüsten önceki atım.
+Dakikalar
+<b>T’ler yükselir ve genişler</b>. İlk bulgu budur, ama kısa sürer ve çoğu zaman kaydedilemez. Ağrı tipikse EKG’yi tekrarla.
+Saatler
+<b>ST elevasyonu</b> ortaya çıkar. Kas zarar görmektedir, ama koroner arter açılırsa hâlâ kurtarılabilir.
+Günler
+<b>Derin Q’lar ve negatif T’ler</b> ortaya çıkar, ST ise izoelektrik hatta doğru döner. Kasın bir bölümü ölmüştür.
+Aylar
+Genellikle skara karşılık gelen <b>Q</b> kalır. Bazen küçülür ya da kaybolur.
+<b>ST altı ya da daha fazla derivasyonda izoelektrik hattın altında, aVR’de ise üstündedir.</b> Bu, iç tabakanın yaygın iskemisidir; sol ana koroner arterdeki ya da birden fazla koroner arterdeki darlığa bağlı olabilir.
+de Winter
+V1-V6’da ST izoelektrik hattın <b>altından</b> başlar ve <b>yüksek, simetrik bir T</b>’ye doğru yükselir. Sol ön inen arter tıkalı olabilir, bu yüzden STEMI gibi tedavi edilir.
+Wellens
+V2 ve V3’te <b>T’ler derin negatif ya da bifaziktir</b>, bu tablo sıklıkla ağrı geçtikten sonra görülür. Sol ön inen arterde kritik darlık vardır ve damar sonraki günlerde tıkanabilir. Efor testi kontrendikedir.
+Hasar akımı
+Oksijensiz kalan hücre istirahat potansiyelini koruyamaz. Bu nedenle trasenin düz olması gereken anlarda bile sağlam bölge ile iskemik bölge arasında akım geçer. Buna <b>hasar akımı</b> denir.
+EKG’de ST segmentini kaydırır. Burada <b>sol ön inen arter</b> tıkalıdır.
+ST elevasyonu ve ST çökmesi
+İskemi duvarın <b>tüm kalınlığını</b> tutarsa akım, duvarın önündeki elektroda doğru gider ve <b>ST yükselir</b>. Genellikle koroner arter tıkalıdır.
+<b>Yalnızca iç tabakayı</b> tutarsa akım elektrotların ters yönüne gider ve <b>ST çöker</b>. Koroner arterdeki akım azalmıştır, ama vardır.
+İskemi türü
+Tüm kalınlık
+İç tabaka
+V3’te ST izoelektrik hattın üstündedir. Bu bir <b>STEMI</b>’dir (ST elevasyonlu miyokart enfarktüsü), burada anterior yerleşimlidir.
+V5’te ST izoelektrik hattın altındadır. Ölen hücrelerden salınan <b>troponin</b> kanda yükselirse bu bir <b>NSTEMI</b>’dir. NSTEMI, EKG normalken de olabilir.
+ST elevasyonu eşikleri
+Kayma, izoelektrik hatta göre <b>J noktasında</b> ölçülür ve en az <b>iki komşu derivasyonda</b> bulunmalıdır.
+Eşik, V2 ve V3 dışındaki bütün derivasyonlarda <b>1 mm</b>’dir.
+V2-V3’te hafif bir yükselme normaldir ve eşik daha yüksektir. 40 yaş ve üzeri erkeklerde <b>2 mm</b>, daha genç erkeklerde <b>2,5 mm</b>, kadınlarda <b>1,5 mm</b>’dir.
+<b>ST çökmesi</b> için yine iki komşu derivasyonda <b>yarım milimetre</b> yeterlidir.
+Eşiklerin geçerli olmadığı durumlar
+Sol dal bloğu ve sol ventrikül hipertrofisi, enfarktüs olmadan da ST’yi kaydırır, bu yüzden bu durumlarda eşikler uygulanmaz. Tipik ağrısı olan bir kişide eşiğin hemen altındaki bir yükselme yine de hemen hekime gösterilmelidir.
+Hangi duvar, hangi koroner arter
+Derivasyonlar enfarktüsün <b>yerini</b> gösterir. ST elevasyonu olanlar mavi, ST çökmesi olan karşıt derivasyonlar kırmızıdır.
+Duvar
+<b>V1-V4</b> sol ön inen artere karşılık gelir. En geniş enfarktüs budur.
+<b>D2, D3 ve aVF</b> genellikle sağ koroner artere, bazen sirkumfleks artere karşılık gelir. aVL’de ST çöker.
+<b>D1, aVL, V5 ve V6</b> sirkumfleks artere ya da sol ön inen arterin bir dalına karşılık gelir.
+normal atımlarda kaydırılmış ST, şema
+Enfarktüsün yerini tanı
+ST elevasyonu olan derivasyonları bul ve komşu olduklarını kontrol et.
+Hangi duvar etkilenmiş?
+Ek derivasyonlar
+<b>Sağ ventrikül.</b> İnferior enfarktüste <b>V4R</b> kaydetmek için V4’ü sağdaki simetrik noktaya taşı. ST en az 0,5 mm yükselmişse sağ ventrikül de etkilenmiştir. Bu durumda <b>nitratlardan kaçınılmalıdır</b>, çünkü kan basıncı çok düşebilir.
+<b>Posterior duvar.</b> V1-V3’te ST çökmesi varsa posterior duvar enfarktüsü olabilir. V6 ile aynı hizada, sırta doğru ilerleyerek <b>V7-V9</b>’u kaydet.
+Enfarktüsün evrimi
+Enfarktüs sırasında trase dakikalar, saatler ve günler içinde değişir. Bu, enfarktüsten önceki atım. Genellikle ilk olarak hangi değişiklik ortaya çıkar?
+Derin Q’lar
+Yüksek ve geniş T’ler
+Negatif T’ler
+Yüksek ve geniş T’ler ilk dakikalarda ortaya çıkar. Derin Q’lar ve negatif T’ler daha sonra gelir.
+Bu nedenle EKG tekrarlanmalı ve öncekilerle karşılaştırılmalıdır. Şimdi diziyi izle.
+An
+Tipik ağrı ve normal EKG
+60 yaşındaki bir erkeğin bir saattir koluna yayılan, göğüste baskı hissi var. EKG normal. Ne düşünürsün?
+Enfarktüs değildir
+Enfarktüs dışlanmış değildir
+Anksiyete atağıdır
+Normal bir EKG enfarktüsü dışlamak için yeterli değildir.
+<b>Klinikte.</b> EKG <b>10 dakika</b> içinde çekilmeli <b>ve değerlendirilmelidir</b>. Normalse ama ağrı sürüyorsa 15-30 dakikada bir tekrarla ve karşılaştır. Troponin, monitör ve damar yolu da gerekir. Yaşlılarda, kadınlarda ve diyabetlilerde nefes darlığı, bulantı ve terleme gibi farklı belirtiler olabilir.
+ST elevasyonunun diğer nedenleri
+ST elevasyonunun başka nedenleri de olabilir. Kuşku varsa hekim dışlayana kadar enfarktüs gibi ele alınır.
+<b>Perikardit.</b> ST neredeyse bütün derivasyonlarda eyer biçiminde yükselmiştir ve PR segmenti çökmüştür. Ağrı sırtüstü yatınca artar.
+<b>Erken repolarizasyon.</b> Sağlıklı gençlerde görülür, yükselme hafiftir ve yıllar içinde değişmez.
+<b>Sol dal bloğu ve sol ventrikül hipertrofisi.</b>
+<b>Eski enfarktüs sonrası anevrizma.</b> Derin Q’lar vardır ve ST aylarca yüksek kalır. Önceki bir EKG ile karşılaştırmak tanımaya yardımcı olur.
+yaygın ST elevasyonu, şema
+Tipik ST elevasyonu olmayan ağır tablolar
+Göğüs ağrısı bir saat önce geçti, ama V2 ve V3’te T bu hâle geldi. Ne düşünürsün?
+Tehlike geçmiştir
+Koroner arter hâlâ tıkanabilir
+Eski bir enfarktüsün skarıdır
+Bu T, tam da ağrı geçtiğinde ortaya çıkar, ama koroner arterde hâlâ kritik bir darlık vardır.
+Bu üç tablo, STEMI gibi görünmese de <b>hemen</b> hekime gösterilmelidir.
+Okunacak bir vaka
+66 yaşındaki bir kadının 40 dakikadır göğüs ağrısı var ve terliyor.
+ST nerede izoelektrik hattın üstünde?
+Hiçbirinde
+Yükselme V2-V4’te belirgin, V1 ve V5’te daha azdır.
+Posterior
+V1-V4 septumun ve anterior duvarın önündedir.
+Ne yaparsın?
+Troponini beklerim
+EKG’yi yarın tekrarlarım
+Hemen hekime haber veririm, bu STEMI
+Troponin sonucu beklenmez. Koroner arter ne kadar erken açılırsa o kadar az kas kaybedilir.
+Göğüs ağrısıyla birlikte iki komşu derivasyonda <b>ST elevasyonu</b>, aksi kanıtlanana kadar STEMI gibi ele alınır. Hemen haber ver.
+V1-V4 <b>anterior</b> duvara, D2, D3 ve aVF <b>inferior</b> duvara, D1, aVL, V5 ve V6 <b>lateral</b> duvara karşılık gelir.
+Karşıt derivasyonlardaki resiprokal değişiklik kuşkuyu güçlendirir.
+Enfarktüs inferiorsa <b>V4R</b>’yi de kaydet.
+EKG 10 dakika içinde çekilmelidir. <b>Normal olması enfarktüsü dışlamaz</b> ve EKG tekrarlanmalıdır.
+<b>Düşük potasyum.</b> T düzleşir, T’den sonra başka bir dalga, <b>U dalgası</b> ortaya çıkar ve ST çöker. Ventriküler aritmi riski vardır.
+<b>Normal değer</b>, yaklaşık 3,5 ile 5 mmol/L arası.
+<b>Yüksek potasyum.</b> T <b>yüksek, dar ve sivri</b> olur.
+P düzleşir, PR uzar ve <b>QRS genişler</b>.
+QRS ve T birleşerek <b>tek bir geniş dalga</b> oluşturur. Dakikalar içinde kardiyak arrest gelişebilir.
+Ventriküler
+Spike <b>QRS’ten hemen öncedir</b>. QRS geniştir, çünkü uyarı Purkinje liflerinden değil, ventriküldeki elektrodun ucundan başlar.
+Atriyal
+Spike <b>P’den hemen öncedir</b>. Ardından uyarı normal ileti sistemini izler ve QRS dardır.
+Çift odacıklı
+Biri P’den, biri QRS’ten önce olmak üzere <b>iki spike</b> vardır.
+Yakalama kaybı
+<b>Spike’ın ardından QRS gelmez.</b> Uyarı verilir, ama kas yanıt vermez. Hemen hastayı ve nabzı kontrol et, sonra hekime haber ver, çünkü elektrot yerinden oynamış olabilir.
+Algılama kaybı
+Kalp pili hastanın atımlarını <b>algılamaz</b> ve spike’lar rastgele, QRS’in ya da T’nin üzerine veya duraklamalara düşer. Hekime haber ver, çünkü T’nin üzerine düşen bir uyarı aritmi başlatabilir.
+Potasyum
+Hücrelerin istirahat potansiyeli potasyuma bağlıdır. Kandaki değeri değiştiğinde trase de değişir. Nasıl değiştiğini görmek için sürgüyü kaydır.
+Kandaki potasyum
+Potasyumu 3’ün altına indir
+Potasyumu 7’nin üstüne çıkar
+şematik trase, gerçek sıra değişebilir
+Yüksek potasyumda ne yapılır
+Diyalize giren bir hasta bir seansı kaçırmış. Güçsüz, T’leri yüksek ve sivri, QRS’i geniş. Hangi ilaç kalbi hemen korur?
+Diüretik
+İntravenöz kalsiyum
+Magnezyum
+Kalsiyum, kalp hücrelerinin membranını birkaç dakika içinde stabilize eder.
+Kalsiyum <b>potasyumu düşürmez</b>. Bunun için glukozla birlikte insülin, salbutamol ve sıklıkla diyaliz gerekir. Potasyum çok yüksekken bile EKG neredeyse normal olabilir, bu yüzden <b>6,5 mmol/L ve üzeri, trase normal görünse bile acildir.</b> Örnek hemolizliyse değer yalancı yüksek çıkabilir. Haber ver ve kan örneğini tekrar al, ama EKG bozuksa sonucu bekleme.
+Uzun QT
+Repolarizasyon çok uzun sürerse <b>torsades de pointes</b> ortaya çıkabilir. T’nin sonunu RR aralığının ortasıyla karşılaştır.
+Uzun
+60/dk hızda QT 380 ms. T, RR’nin yarısına gelmeden biter.
+60/dk hızda QT 560 ms. T, RR’nin yarısını geçtikten sonra biter. <b>500 ms’nin üzerinde</b> risk yüksektir.
+<b>Antiaritmikler</b>: amiodaron, sotalol
+<b>Antibiyotikler</b>: klaritromisin, azitromisin, levofloksasin, moksifloksasin
+<b>Diğerleri</b>: haloperidol, metadon, ondansetron
+<b>Elektrolit bozuklukları</b>: düşük potasyum, magnezyum ya da kalsiyum
+Birden fazla risk faktörü
+Bir kadın hasta aylardır amiodaron kullanıyor ve bugün kendisine klaritromisin reçete edildi. Kusmuş, potasyumu 3,1 ve QTc’si 510 ms. Ne yaparsın?
+İlacı veririm, doz doğru
+İlacı vermeden önce hekimi ararım
+Kusmasının geçmesini beklerim
+Riskler üst üste biner: QT’yi uzatan iki ilaç, düşük potasyum ve 500 ms’nin üzerinde bir QTc var.
+<b>Klinikte.</b> QT’yi uzatan yeni bir ilaç vermeden önce son EKG’yi, potasyumu ve hastanın kullandığı diğer ilaçları kontrol et.
+Kalp pili (pacemaker)
+Kalp pilinin uyarısı, <b>spike</b> denen ince bir dikey çizgi olarak görünür. Her spike’ın ardından bir dalga gelmelidir.
+Bu trasede ne oluyor?
+Kalp pili iyi çalışıyor
+Bazı uyarılar kalbi kasmıyor
+Uyarılar yanlış anda geliyor
+Bazı spike’lardan sonra QRS yok.
+Şimdi bunu diğer uyarı türleriyle karşılaştır.
+Uyarı türü
+Spike’lar görünmediğinde
+Modern kalp pilleri, monitörün göstermeyebileceği çok küçük uyarılar kullanır. Hastanın kalp pili varsa ve QRS geniş ve düzenliyse monitörde kalp pili uyarılarını tanıma özelliğinin açık olduğunu kontrol et.
+Çok yüksek ya da çok düşük QRS’ler
+QRS genliği, kas miktarına ve kalp ile elektrotlar arasındaki dokulara bağlıdır.
+<b>Yüksek.</b> Tipik neden, sıklıkla hipertansiyona bağlı sol ventrikül hipertrofisidir. Çok kullanılan bir kriter, V1’deki S ile V5 ya da V6’daki R toplamının <b>35 mm</b> ve üzerinde olmasıdır. Zayıf gençlerde normal olabilir.
+<b>Düşük.</b> QRS’ler bütün ekstremite derivasyonlarında 5 mm’nin altındadır. Obezite, KOAH ya da perikartta sıvı bunun nedenleri arasındadır.
+<b>Düşük genlikli QRS’ler, taşikardi ve düşen kan basıncı</b> <b>kardiyak tamponad</b> kuşkusu uyandırır. Hemen yardım çağır.
+Genlik
+Yüksek
+Düşük
+Genlik normal.
+V5 ve V6’da QRS’ler yüksek, V1’de derin bir S var.
+QRS’lerin genliği düşük, ama biçimleri korunmuş.
+genlikler değiştirilmiş, şema
+Değişikliği tanı
+Traseye bak ve yanıtı seç.
+T’ler yüksek, dar ve sivri.
+T neredeyse düz ve ardından küçük bir U dalgası geliyor.
+T, RR aralığının yarısını epeyce geçtikten sonra bitiyor.
+Her geniş QRS’ten önce bir spike var.
+P’ler yok ve çok geniş olan QRS, T ile birleşiyor. En ağır değişiklik budur.
+Hangisini tanıyorsun?
+Yüksek potasyum
+Düşük potasyum
+Uzun QT
+Kalp pili
+<b>Yüksek potasyumda</b> önce T’ler sivrileşir, sonra P düzleşir ve QRS genişler. İntravenöz kalsiyum kalbi korur.
+<b>Düşük potasyumda</b> T düzdür ve U dalgası ortaya çıkar.
+<b>QTc 500 ms’yi aşarsa</b> ilaçları, potasyumu ve magnezyumu kontrol et ve haber ver.
+<b>Kalp pili</b> olan hastada her spike’ın ardından bir dalga gelmelidir.
+Çok bozuk bir laboratuvar değeri, EKG normal görünse bile önemlidir.
+yüksek potasyum, şematik trase
+On hasta
+Her hasta için öyküyü oku, traseye bak ve soruları sırayla yanıtla.
+Bir vakada kararsız kalırsan ilgili dersi tekrar et, sonra yeniden dene.
+Vaka 1
+58 yaşındaki bir erkeğin bir saattir göğüs ağrısı ve bulantısı var. Kan basıncı 105/65.
+Bunlar üç inferior derivasyondur.
+Karşıt derivasyonda ne olur?
+aVL’de ST çöker
+aVL’de ST yükselir
+aVL normaldir
+Bu resiprokal bir değişikliktir ve kuşkuyu doğrular.
+Hekime haber verdikten sonra ne kaydedersin?
+50 mm/s hızda bir EKG
+Monitörde yalnızca D2
+Sağ ventrikülün etkilenip etkilenmediğini görmeye yarar. Bunu öğrenene kadar nitrat verilmez.
+Vaka 2
+27 yaşındaki bir kadının kitap okurken aniden çarpıntısı başlamış. Bilinci açık, kan basıncı 118/70.
+dar ve düzenli
+geniş ve düzenli
+dar ve düzensiz
+Hız yaklaşık 175/dk ve çok düzenli.
+En olası ritim hangisi?
+Aniden başlamış, düzenli ve görünür P yok.
+Hasta stabil. İlk olarak ne yapılır?
+Elektriksel kardiyoversiyon
+Vagal manevralar
+Adrenalin
+Yetmezse hekim adenozin kullanabilir.
+Vaka 3
+83 yaşındaki bir kadın, bir an için bilincini kaybedip banyoda düşmüş. Kan basıncı 95/50.
+birbirine bağlı, PR sabit
+birbirinden bağımsız
+İkisi de düzenli, ama PR sürekli değişiyor.
+Hiçbir P iletilmiyor. Ventriküller bir kaçış ritmiyle atıyor.
+Ne hazırlarsın?
+Eksternal pacemaker ve monitör
+Bir beta bloker
+Taburculuk belgesi
+Bayılma bir alarm bulgusudur. Kalbi yavaşlatan ilaçlar da gözden geçirilmelidir.
+Vaka 4
+71 yaşındaki bir erkek, kalça ameliyatının ikinci gününde. “Kalbim pır pır ediyor” diyor. Kan basıncı 125/80.
+RR aralıkları…
+eşit
+düzensiz, belli bir düzeni yok
+Aralıkların hepsi farklı.
+Düzensiz ve P dalgası yok.
+Hekime haber vermenin yanı sıra neyi kontrol edersin?
+Potasyum, ağrı, ateş, volüm durumu, oksijen
+Hiçbir şey, bu yaşta sık görülür
+Ameliyattan sonra çoğu zaman düzeltilmesi gereken bir neden vardır. Sonra hekim hız kontrolünü ve antikoagülan tedaviyi değerlendirir.
+Vaka 5
+4 numaralı odanın monitörü alarm veriyor. Hasta yanıt vermiyor ve solumuyor.
+Hareket artefaktı
+Dalgalar kaotik ve hasta yanıt vermiyor, yani bu bir artefakt değil.
+Nöbetçi hekimi arar ve beklerim
+Yardım çağırırım, hemen KPR, defibrilatör
+Damar yolu ararım
+Göğüs basılarını ara vermeden uygula ve cihaz hazır olur olmaz defibrilasyon yap.
+Vaka 6
+Üç yıl önce enfarktüs geçirmiş 64 yaşındaki bir erkeğin çarpıntısı ve baş dönmesi var. Yanıt veriyor, kan basıncı 80/45.
+Geniş ve düzenli, yaklaşık 170/dk.
+Bu ritmi ne olarak kabul edersin?
+PSVT, çünkü hasta uyanık
+Aksi kanıtlanana kadar ventriküler taşikardi
+Uyanık bir hastada da ventriküler taşikardi olabilir ve eski bir enfarktüs bunu çok olası kılar.
+Hastanın nabzı var ama stabil değil. Ne hazırlarsın?
+Senkronize elektriksel kardiyoversiyon
+Yalnızca gözlem
+Kan basıncı 80/45 olan hasta stabil değildir. Hemen yardım çağır ve defibrilatörü yatak başına getir.
+Vaka 7
+Diyalize giren 69 yaşındaki bir kadın son seansı kaçırmış. Bacaklarında güçsüzlük var.
+Trasede ne fark ediyorsun?
+Yüksek ve sivri T’ler, geniş QRS
+Düz T’ler ve U dalgası
+Tek bir duvarda ST elevasyonu
+P de neredeyse kaybolmuş.
+Neden şüphelenirsin?
+Enfarktüs
+Böbrek yetersizliği olan hastada kaçırılmış bir diyaliz seansı tipik durumdur.
+İlk olarak hangi ilacın istenmesini beklersin?
+İntravenöz potasyum
+İntravenöz kalsiyum
+Nitratlar
+Kalbi hemen korur. Ardından glukozla birlikte insülin, salbutamol ve diyaliz gerekir. Laboratuvarı beklemeden hemen haber ver.
+Vaka 8
+Metadon tedavisi gören 45 yaşındaki bir kadın iki gündür kusuyor. Az önce birkaç saniye bilincini kaybetti.
+Hızlı olan ritim hangisi?
+QRS’ler geniş, genlikleri değişiyor ve izoelektrik hattın çevresinde dönüyor.
+Aritmiden önce ne görülüyordu?
+Uzun QT
+Uzun PR
+Metadon QT’yi uzatır, kusma da potasyum ve magnezyumu düşürür.
+Hangi ilacı beklersin?
+İntravenöz magnezyum
+Amiodaron
+Digoksin
+Amiodaron QT’yi uzatır, burada ondan kaçınılmalıdır. Defibrilatörü yakında bulundur, çünkü aritmi yineleyebilir ve kötüleşebilir.
+Vaka 9
+35 yaşındaki bir erkeğin pnömonisi var, ateşi 39,2 °C ve solunumu hızlı. Kan basıncı 110/70.
+Her QRS’ten önce bir P var mı?
+Normal bir P var, PR sabit.
+2:1 flutter
+Hız yaklaşık 125/dk, P’ler normal.
+Ne tedavi edilir?
+Ritim, kardiyoversiyonla
+Neden: ateş, enfeksiyon, oksijen, sıvı
+Taşikardi, ateşe ve enfeksiyona verilen bir yanıttır. Artan kalp hızı sepsisin ilk bulgusu da olabilir.
+Vaka 10
+50 yaşındaki bir erkeğe ameliyat öncesi kontrol EKG’si çekiliyor. Belirtisi yok. D1, bir ay öncekinden farklı.
+D1 nasıl?
+P dâhil tümüyle negatif
+P, QRS ve T’nin hepsi negatif.
+aVR nasıl?
+Her zamanki gibi negatif
+Pozitif
+Genellikle negatiftir. Prekordiyal derivasyonlar normaldir.
+Lateral enfarktüs için kardiyoloğu ararım
+Kol kablolarını kontrol eder, EKG’yi tekrarlarım
+Kol elektrotları karışmış. EKG’yi tekrarla ve hatayı bildir, böylece yanlış trase hasta dosyasına girmez.
+Ne zaman hemen yardım çağırmalı
+Yardım istemek için ritmin tam adını bilmen gerekmez. Şu durumlarda hemen çağır:
+monitör ne gösterirse göstersin hasta <b>yanıt vermiyorsa</b>;
+ritim çok hızlı ya da çok yavaşsa <b>ve</b> düşük kan basıncı, konfüzyon, göğüs ağrısı, bayılma ya da nefes darlığı varsa;
+hasta uyanık olsa bile <b>geniş QRS’li taşikardi</b> varsa;
+iki komşu derivasyonda <b>ST elevasyonu</b> varsa ya da EKG normal olsa bile tipik göğüs ağrısı varsa;
+<b>Mobitz 2 ya da tam AV blok</b> varsa;
+<b>QTc 500 ms’yi aşıyorsa</b>;
+potasyumu yüksek olabilecek bir hastada <b>T’ler sivriyse ya da QRS genişliyorsa</b>.
+Nasıl devam etmeli
+Dersleri tamamladın.
+EKG okumayı öğrenmek için her zaman aynı sırayı izleyerek <b>çok alıştırma</b> yapmak gerekir. Simülasyonda 21 ritim var. Adına bakmadan birini aç ve onu tanımlamaya çalış.
+Klinikte her EKG’yi rapora bakmadan önce kendin oku, sonra karşılaştır.
+Bu derslerin sınırları
+Dersler öğrenmek içindir, tanı koymak için değildir. İlaçlar ve dozlar için servisin protokollerine ve hekim istemine uy. Ritimler bir kalp modeliyle üretilmiştir, bu yüzden gerçek bir EKG daha az temiz ve daha az tipik olabilir.
+{0} / {1}
+D1 + D3 = D2
+D1 ve aVL
+D2, D3 ve aVF
+D1, D2 ve D3
+D1 ve D3
+aVR ve aVF
+V1’den V6’ya
+<b>P ve PR</b>
+<b>T ve QT</b>
+P ve PR
+T ve QT
+D2, D3, aVF
+QRS…
+P ve QRS…
+Evet
+Hayır
+PR
+PR 160 ms
+PR 260 ms
+PR 90 ms
+<b>{0}</b> derivasyonunda + kutup {1} açısındadır.
+Sinüs duraklaması

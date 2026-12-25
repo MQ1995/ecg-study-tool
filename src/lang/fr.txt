@@ -84,7 +84,7 @@ Tracé et commandes
 Moment du battement
 Fermer
 Du cœur à l’ECG : un battement en 3D
-Regardez un cœur en 3D s’activer et se contracter pendant que l’ECG s’écrit : vingt rythmes, 12 dérivations et une explication pour chaque moment du battement.
+Regardez un cœur en 3D s’activer et se contracter pendant que l’ECG s’écrit : 21 rythmes, 12 dérivations et une explication pour chaque moment du battement.
 Repos (segment TP)
 Toutes les cellules sont polarisées et dans le même état : aucune différence, aucun vecteur. La ligne plate est le zéro de référence.
 Ventricules relâchés : ils se remplissent doucement, valves atrio-ventriculaires ouvertes.
@@ -184,7 +184,7 @@ Le foyer est fixe et l’onde P qui suit l’extrasystole reste cachée dans l�
 Tachycardie ventriculaire monomorphe
 Un circuit ou un foyer dans une paroi du ventricule gauche, d’habitude près d’une cicatrice, commande le cœur à environ 170/min. Les oreillettes continuent de leur côté.
 QRS larges (plus de 120 ms), tous identiques et réguliers. Les ondes P, quand on les voit, n’ont pas de rapport avec les QRS. Le volume et le pouls diminuent ; le pouls peut être absent.
-La source est un point fixe dans la paroi inféro-latérale ; la cicatrice et le circuit ne sont pas dessinés. Il manque les complexes de fusion et de capture.
+La source est un point fixe à la pointe du ventricule gauche ; la cicatrice et le circuit ne sont pas dessinés. Il manque les complexes de fusion et de capture.
 Torsades de pointes
 Le QT est long : les cellules se repolarisent tard et de façon hétérogène. Après une pause, une extrasystole tombe sur l’onde T et déclenche une tachycardie dont la source se déplace tour après tour.
 Avant : QT long. Puis des QRS larges et rapides, qui changent d’amplitude et semblent se tordre autour de la ligne de base. Ici, l’accès s’arrête tout seul, mais il peut dégénérer en fibrillation ventriculaire.
@@ -345,3 +345,21 @@ Copier le lien vers l’application
 Lien copié
 Autres applications…
 Détails du modèle
+ECG: from zero to hero
+Ce rythme
+Phases
+Phases du battement
+Mets en pause ou choisis un moment pour lire ce qui se passe.
+Moment précédent
+Moment suivant
+moment précédent et suivant
+{x} battements par minute
+Aucun battement efficace
+Choisis un rythme
+Thème sombre
+Par où voulez-vous commencer ?
+Leçons guidées
+Vingt leçons courtes, de zéro aux cas cliniques.
+Simulation
+Un cœur en 3D à explorer librement : 21 rythmes et 12 dérivations.
+Apprendre

@@ -1,0 +1,1233 @@
+Posizione del polo +
+Direzione della freccia
+Prima freccia
+Seconda freccia
+destra del paziente
+sinistra del paziente
+schema
+Rispondi per vedere il tracciato
+sopra
+sotto
+sulla linea
+{0} quadretti
+QRS ingrandito, fuori scala
+Tre risposte giuste
+Risposte
+Un altro
+Giusto.
+Non è così.
+Risposta corretta
+La tua risposta
+Da dove viene il segnale
+Cellule a riposo e cellule attive
+L’elettrodo
+Che cosa registra, e perché da solo non basta
+La derivazione
+I due poli e la direzione del tracciato
+La misura fra due punti
+Mentre il cuore si depolarizza, fra due punti della pelle compare una piccola differenza di potenziale, circa 1 millivolt (mV).
+L’elettrocardiografo la misura fra un polo positivo (<b>+</b>) e un polo negativo (<b>−</b>). La coppia di poli si chiama <b>derivazione</b>.
+Per semplificare, qui c’è solo un pezzetto di muscolo. In giallo vedi il fronte di attivazione, cioè le cellule che si stanno depolarizzando in quel momento.
+Quando l’onda va verso il +
+L’onda parte dal lato del − e va verso il +. Finché si avvicina, il tracciato sta sopra la <b>linea di base</b>, cioè la linea piatta fra un’onda e l’altra.
+Quando tutte le cellule sono attive non c’è più differenza fra una zona e l’altra e il tracciato torna sulla linea di base. <b>Una linea piatta</b> indica quindi che in quel momento la carica non sta cambiando, e può succedere anche con tutto il muscolo attivo.
+Quando l’onda si allontana dal +
+L’onda è uguale a prima, ma i due poli sono stati scambiati e ora parte dal lato del +. Come sarà il tracciato?
+Sopra la linea di base
+Sotto la linea di base
+Piatto
+L’onda si allontana dal +, quindi il tracciato scende sotto la linea di base. Il muscolo si è attivato come prima, sono cambiati solo i poli.
+Quando l’onda passa di traverso
+Ora i due poli stanno ai lati e l’onda passa in mezzo, alla stessa distanza da tutti e due. Come sarà il tracciato?
+Quasi piatto
+I due poli registrano quasi la stessa tensione, quindi la differenza è vicina a zero e il tracciato resta quasi piatto.
+In un ECG vero, in questi casi trovi spesso un’onda difasica, metà sopra e metà sotto la linea. Succede perché durante il battito l’attivazione cambia direzione, quindi prima si avvicina al + e poi si allontana.
+Gira la derivazione
+Trascina il polo <b>+</b> attorno al muscolo e guarda come cambia il tracciato. L’onda nel muscolo resta sempre uguale.
+Trova la posizione con l’onda più alta
+Trova la posizione con l’onda più profonda
+Trova una posizione in cui l’onda quasi sparisce
+D2 sul corpo
+In D2 il polo − è sul braccio destro e il + sulla gamba sinistra. I ventricoli si attivano soprattutto verso il basso e verso sinistra, quindi verso il +. Per questo in D2 il <b>QRS</b>, cioè il gruppo di onde dei ventricoli, è alto e positivo.
+Con 10 elettrodi si ottengono <b>12 derivazioni</b>, che registrano lo stesso battito da 12 direzioni diverse.
+Prova con aVR
+In aVR il + è sul braccio destro, mentre i ventricoli si attivano verso il basso e verso sinistra. Come sarà il QRS?
+Soprattutto positivo
+Soprattutto negativo
+L’attivazione si allontana dal braccio destro, dove si trova il +, quindi in aVR il QRS è soprattutto negativo.
+<b>In reparto.</b> Se il QRS è positivo in aVR e in D1 sono negative tutte le onde, compresa la P, controlla subito gli elettrodi delle braccia, perché probabilmente sono scambiati.
+Da ricordare
+Una derivazione misura la <b>differenza di potenziale fra due poli</b>.
+Se l’attivazione va verso il + il tracciato <b>sale</b>, se si allontana dal + <b>scende</b>. Se passa di traverso resta <b>quasi piatto</b> o diventa difasico.
+Le 12 derivazioni registrano lo stesso battito da direzioni diverse.
+I limiti di questo schema
+In questo schema le cellule si ripolarizzano tutte insieme e la linea resta piatta. Nel cuore vero la ripolarizzazione segue un suo ordine e produce l’onda T, che vedrai più avanti.
+Il vettore
+Come si sommano le correnti del cuore
+Una freccia per ogni zona
+Questo è un battito normale, fermato a metà del QRS. Ogni zona che si sta attivando genera una piccola corrente, con una sua direzione e una sua intensità, e si può rappresentare con una <b>freccia</b>.
+La punta indica la direzione dell’attivazione, la lunghezza indica l’intensità della corrente.
+il punto indica l’istante mostrato
+Due frecce opposte
+Due zone si attivano nello stesso momento, con la stessa intensità e in direzioni opposte. Quanto segnale arriva alla pelle?
+Il doppio
+Quasi niente
+Solo quello della zona più vicina
+Le due correnti si annullano e alla pelle non arriva quasi niente.
+Nel cuore succede di continuo. Gran parte dell’attività elettrica si annulla in questo modo e l’ECG registra solo la parte che resta.
+somma zero
+La somma di due frecce
+Trascina le due punte arancioni. La freccia verde è la loro somma, cioè quello che si registra da lontano.
+Ottieni la somma più lunga possibile
+Riduci la somma quasi a zero
+La somma di tutto il cuore
+Queste sono le frecce di un solo istante, ognuna con la sua direzione. Sommandole tutte, che cosa resta?
+Quasi niente, si annullano
+Una sola freccia
+Una freccia per ogni ventricolo
+Molte frecce si annullano fra loro, ma non tutte. La somma di quelle che restano è una sola freccia.
+Questa freccia è il <b>vettore cardiaco</b> e rappresenta l’attività elettrica di tutto il cuore in quell’istante. Sposta il cursore per mettere le frecce una dopo l’altra. Il vettore va dall’inizio della prima alla punta dell’ultima.
+Metti in fila le frecce
+Perché punta a sinistra
+Il ventricolo sinistro, qui visto in sezione, ha la parete più spessa perché deve spingere il sangue in tutto il corpo. Avendo più muscolo genera correnti più intense, che spostano la somma dalla sua parte.
+Per questo al picco del QRS il vettore normale punta <b>a sinistra e in basso</b>.
+Il percorso del vettore durante il QRS
+Mentre i ventricoli si attivano il vettore cambia direzione e lunghezza, e la sua punta descrive un anello. Il giro completo dura circa un decimo di secondo.
+All’inizio si attiva il <b>setto</b>, la parete fra i due ventricoli, e il vettore va in avanti. Poi si attivano le <b>pareti</b> e il vettore va a sinistra, in basso e indietro. Per ultime si attivano le <b>basi</b>, cioè la parte dei ventricoli vicina alle valvole, e il vettore va verso l’alto.
+Istante del QRS
+Setto
+Pareti
+Basi
+L’ipertrofia del ventricolo destro
+Se la pressione nei polmoni resta alta a lungo, la parete del ventricolo destro si ispessisce. Dove si sposta il vettore?
+Verso destra
+Verso sinistra
+Resta dov’era
+A destra c’è più muscolo e le correnti sono più intense, quindi la somma si sposta verso destra.
+Sull’ECG si chiama <b>deviazione assiale destra</b>. Più avanti imparerai a riconoscerla guardando D1 e aVF.
+Il vettore cardiaco è la <b>somma di tutte le correnti</b> del cuore in un certo istante.
+Le correnti opposte si annullano e l’ECG registra solo la parte che resta.
+Nel cuore normale il ventricolo sinistro prevale, quindi il vettore principale va <b>a sinistra e in basso</b>.
+Il vettore si sposta verso il lato in cui il muscolo aumenta e si allontana dalle zone morte, per esempio dopo un infarto.
+La proiezione
+Dal vettore al tracciato
+La proiezione del vettore
+Una derivazione registra solo la parte del vettore che si trova <b>lungo il suo asse</b>. Questa parte si chiama proiezione e puoi immaginarla come l’ombra della freccia sull’asse.
+La linea sottile è l’asse di D1, che va dal braccio destro (−) al braccio sinistro (+). Il tratto spesso è la proiezione. Quando si allunga verso il +, il tracciato sale.
+Muovi il vettore
+Trascina la punta verde e osserva come cambiano la proiezione e il tracciato.
+Porta il tracciato più in alto possibile
+Azzera la proiezione senza accorciare la freccia
+Porta il tracciato sotto la linea
+In quale derivazione è più alto?
+Lo stesso vettore viene registrato da tre derivazioni. In quale il QRS sarà più alto?
+Il vettore è parallelo all’asse di D2, quindi in D2 la proiezione è lunga quanto la freccia. In D1 e in D3 è circa la metà.
+Se sommi le due metà ottieni l’altezza di D2, quindi <b>D1 + D3 = D2</b>. Vale in ogni istante del battito, e nella lezione sul triangolo di Einthoven vedrai perché.
+Come si forma il QRS
+Questo è il vettore di un battito normale, molto rallentato. Mentre gira, la sua proiezione su D2 si allunga e si accorcia, e per un attimo passa dalla parte del −.
+In ogni istante <b>l’altezza del tracciato corrisponde alla lunghezza della proiezione</b>.
+Lo stesso battito in sei derivazioni
+Quando il vettore è più lungo punta in basso e a sinistra. In quale derivazione il QRS sarà più negativo?
+Il + di aVR è sul braccio destro, dalla parte opposta rispetto al vettore, quindi la proiezione cade verso il −.
+Ora guarda le altre derivazioni e cerca quella con il QRS più alto.
+In <b>D1</b> la proiezione va verso il +, ma è più corta della freccia.
+<b>D2</b> ha il QRS più alto perché il suo asse è quasi parallelo al vettore.
+<b>D3</b> è positiva ma bassa, perché il vettore principale è quasi perpendicolare al suo asse.
+<b>aVR</b> è quasi tutta negativa.
+<b>aVL</b> è bassa come D3, per lo stesso motivo.
+<b>aVF</b> è alta perché il vettore va verso i piedi.
+Dal tracciato al vettore
+Di solito si parte dal tracciato e si ricava la direzione del vettore. In questo ECG il QRS è positivo in D1 e negativo in aVF. Dove punta il vettore?
+A sinistra e in alto
+A sinistra e in basso
+A destra e in basso
+Se D1 è positiva il vettore va verso sinistra. Se aVF è negativa il vettore si allontana dai piedi, quindi va verso l’alto.
+Hai appena stimato l’<b>asse cardiaco</b>. Qui è negativa anche D2, quindi l’asse è oltre −30° e si parla di <b>deviazione assiale sinistra</b>. Se D2 fosse positiva, l’asse sarebbe di solito ancora normale.
+Esercizio
+Trascina la freccia nella direzione che secondo te ha questo QRS. Il segno in D1 e aVF indica il quadrante, l’altezza indica a quale dei due assi il vettore è più vicino. D2 serve da conferma.
+Tre direzioni giuste
+Controlla
+Un altro ECG
+Ogni derivazione registra la <b>proiezione del vettore sul proprio asse</b>.
+Se il vettore è parallelo all’asse l’onda è alta, se è perpendicolare è piccola, se va verso il − è negativa.
+Il QRS ha punte positive e negative perché <b>il vettore cambia direzione</b> mentre i ventricoli si attivano.
+D1 e aVF bastano per trovare il quadrante in cui punta il vettore.
+I limiti di questo modello
+Il tracciato vero dipende anche dalla quantità di muscolo vicina all’elettrodo. Questo conta soprattutto in V1-V6, che sono a pochi centimetri dal cuore. Per le derivazioni degli arti il modello della proiezione funziona bene.
+Il triangolo di Einthoven
+D1, D2, D3 e la relazione fra loro
+La ruota dei sei assi
+Le derivazioni precordiali V1-V6
+Il piano orizzontale del torace
+Mettere gli elettrodi
+Punti di repere, scambi, artefatti
+La carta e la frequenza
+Quadretti, millivolt, battiti al minuto
+Onde e intervalli
+I valori normali di P, PR, QRS, ST, T e QT
+L’asse cardiaco
+Normale, deviato a sinistra, deviato a destra
+Un metodo per leggere ogni ECG
+I controlli da fare, in ordine
+Ritmi lenti e blocchi AV
+Dal PR lungo al blocco completo
+Tachicardie a QRS stretto
+Sinusale, fibrillazione, flutter, TPSV
+QRS largo e ritmi di arresto
+Tachicardia ventricolare, torsione, FV
+Riconoscerli in V1 e V6
+Ischemia e infarto
+Riconoscere la parete colpita e le urgenze
+Potassio, QT, pacemaker
+Altre alterazioni da riconoscere
+Casi clinici
+Dieci pazienti da valutare
+Le basi
+Le 12 derivazioni
+Leggere un ECG
+Riconoscere le alterazioni
+La direzione corretta è quella della freccia arancione.
+L’asse è a {0}, quindi è deviato a destra.
+L’asse è a {0}, quindi è deviato a sinistra.
+L’asse è a {0}. È normale anche se aVF è negativa, perché D2 è ancora positiva.
+L’asse è a {0}, quindi è normale.
+Lezioni
+Primo cursore
+Secondo cursore
+Riprendi l’animazione
+Ferma l’animazione
+Premi i pulsanti per esplorare
+Derivazione
+Prossima lezione
+Alle lezioni
+Avanti
+Impara l’ECG da zero
+Venti lezioni brevi con esercizi, dalla cellula del cuore alla lettura di un ECG a 12 derivazioni.
+Riprendi: {0}
+Continua: {0}
+Comincia
+Completata
+Esci
+Indietro
+Impara a leggere l’ECG partendo da zero.
+Nascondi l’invito
+Completa la lettura
+Prossima domanda
+QRS: 160 ms, 4 quadretti
+Che ritmo è?
+riposo
+attiva
+si ricarica
+potenziale di una cellula, schema
+Prima l’impulso elettrico, poi la contrazione
+A ogni battito le cellule del cuore cambiano carica elettrica e subito dopo si contraggono.
+L’ECG registra <b>solo l’attività elettrica</b>. Le zone attive sono in giallo e arancione.
+La cellula a riposo
+Questo è un gruppetto di cellule del muscolo cardiaco. A riposo l’interno della cellula è negativo rispetto all’esterno, di circa <b>90 millivolt (mV)</b>.
+Questa differenza dipende soprattutto dal <b>potassio</b>, che esce dalla cellula e lascia l’interno negativo. Per questo un’alterazione del potassio nel sangue può modificare l’ECG.
+interno negativo
+esterno positivo
+Che cosa si vede qui
+Sono <b>cardiomiociti</b>, le cellule del muscolo cardiaco. Sono lunghi circa un decimo di millimetro e si ramificano, così ognuno è collegato a più cellule vicine. L’ovale scuro al centro è il nucleo.<br><br>Le righe trasversali sono i <b>sarcomeri</b>, le unità che si accorciano durante la contrazione. Nella realtà sono molto più fitte, qui sono state allargate per renderle visibili.
+Che cosa succede quando la cellula si attiva
+Muovi il cursore per seguire un battito della cellula.
+Quando la cellula <b>si attiva</b> entra sodio, e in un paio di millisecondi l’interno diventa positivo. Mentre <b>resta attiva</b> entra calcio, che la fa contrarre. Quando <b>si ricarica</b> esce potassio e l’interno torna negativo.
+Un battito della cellula
+Trova il momento in cui la cellula si attiva
+Arriva alla fine della ricarica
+I termini tecnici
+L’attivazione si chiama <b>depolarizzazione</b>, la ricarica <b>ripolarizzazione</b>. La curva è il potenziale d’azione. Finché è attiva, la cellula non può rispondere a un nuovo impulso. Questo intervallo si chiama periodo refrattario.
+Tutte le cellule a riposo
+Tutto il muscolo è a riposo e ogni cellula ha la stessa carica. Quanto segnale arriva alla pelle?
+Il massimo, perché sono tutte cariche
+Nessuno
+Dipende da quante cellule ci sono
+All’esterno delle cellule la carica è uguale dappertutto. Senza una differenza fra un punto e l’altro non passa corrente e l’elettrodo non registra niente.
+Lo stesso vale quando sono tutte attive. Il segnale si forma solo se una zona attiva confina con una a riposo.
+La propagazione dell’impulso
+Una cellula attiva fa attivare quelle vicine, attraverso i <b>dischi intercalari</b>, le linee scure dove due cellule si toccano. Il confine fra la zona attiva e quella a riposo si chiama <b>fronte di attivazione</b>, qui in giallo, e avanza lungo il muscolo.
+La freccia verde indica la direzione e l’intensità della corrente al fronte. È questa corrente che l’ECG registra.
+Le cellule si contraggono subito dopo il passaggio del fronte. La contrazione non compare sull’ECG.
+Il sistema di conduzione
+L’impulso parte dal <b>nodo senoatriale</b>, attraversa gli atri e arriva al <b>nodo atrioventricolare</b> (nodo AV). Qui rallenta, e i ventricoli hanno il tempo di riempirsi.
+Poi passa nel <b>fascio di His</b>, nelle due <b>branche</b> e nelle <b>fibre di Purkinje</b>, e i ventricoli si attivano in meno di un decimo di secondo.
+Nodo AV
+Un tracciato normale in un paziente che non risponde
+Il monitor mostra un ritmo regolare e un tracciato normale, ma il paziente non risponde. Che cosa controlli per prima cosa?
+Gli elettrodi
+Il respiro e il polso
+La pressione con il bracciale
+L’ECG mostra che al muscolo arriva l’impulso elettrico, ma non dice se il cuore sta pompando sangue.
+<b>In reparto.</b> Un ritmo organizzato senza polso è un arresto cardiaco e si chiama <b>attività elettrica senza polso</b> (PEA). Chiama aiuto e inizia le compressioni.
+A riposo l’interno delle cellule è negativo. Quando si attivano (depolarizzazione) diventa positivo, poi torna negativo (ripolarizzazione).
+Il segnale si forma <b>al confine</b> fra le zone attive e quelle a riposo.
+L’impulso passa in ordine da nodo senoatriale, atri, nodo AV, fascio di His, branche e fibre di Purkinje.
+L’ECG mostra l’attività elettrica e <b>non dice se il cuore pompa sangue</b>. Il polso si controlla sul paziente.
+A che cosa serve l’elettrodo
+Il corpo contiene acqua e sali, quindi conduce la corrente. L’attività elettrica del cuore arriva fino alla pelle, ma molto attenuata, circa <b>1 millivolt (mV)</b>.
+L’elettrodo è un adesivo con del gel conduttore che raccoglie il segnale e lo trasmette al cavo. <b>Registra soltanto</b> e non manda corrente al paziente.
+Che cosa registra
+Il disco rappresenta il corpo, che conduce la corrente. Al centro c’è un pezzetto di muscolo che si attiva da un lato all’altro, e sul bordo c’è un elettrodo.
+Quando l’onda <b>si avvicina</b> all’elettrodo, l’elettrodo registra una tensione positiva. Quando l’onda <b>si allontana</b>, ne registra una negativa.
+Sposta l’elettrodo
+Trascina l’elettrodo attorno al muscolo e guarda il tracciato.
+Mettilo dal lato in cui l’onda arriva
+Mettilo dal lato da cui l’onda parte
+L’effetto della distanza
+Il segnale si riduce rapidamente con la distanza. Sposta il cursore per allontanare l’elettrodo dal muscolo.
+<b>In reparto.</b> Il tracciato può essere basso anche se il cuore è sano, quando fra il cuore e gli elettrodi c’è più grasso, più aria (BPCO) o del liquido nel pericardio.
+Distanza dell’elettrodo
+Riduci l’onda alla metà
+Basta un solo elettrodo?
+Colleghi al monitor un solo elettrodo, applicato bene. Che cosa vedi?
+Un tracciato normale
+Un tracciato più basso
+Nessun tracciato utilizzabile
+Il monitor misura la <b>differenza di potenziale</b> fra due punti. Con un solo elettrodo manca il secondo punto per il confronto.
+Nell’ECG il secondo punto è un altro elettrodo, oppure la media di più elettrodi.
+Dieci elettrodi, dodici derivazioni
+Per un ECG completo servono <b>10 elettrodi</b>, 4 sugli arti e 6 sul torace. Le <b>12 derivazioni</b> si ottengono confrontando fra loro questi elettrodi, quindi non corrispondono a 12 cavi.
+L’elettrodo della gamba destra (nero) non entra in nessuna derivazione. Serve all’apparecchio per ridurre i disturbi.
+Zona
+Arti
+Torace
+Dagli elettrodi degli arti si ricavano sei derivazioni, cioè D1, D2, D3, aVR, aVL e aVF.
+Ognuno dei sei elettrodi del torace dà una derivazione, da V1 a V6. Qui vedi l’asse di <b>V3</b>. Il + è l’elettrodo, mentre il − è un punto calcolato, la media di braccia e gamba sinistra, che cade circa al centro del torace.
+Preparare la pelle
+Spesso un ECG è illeggibile perché gli elettrodi fanno male contatto. Prima di applicarli:
+asciuga la pelle e puliscila se è unta o se c’è della crema;
+se i peli impediscono il contatto, accorciali;
+controlla che il gel non sia secco, perché gli elettrodi di una busta aperta da giorni aderiscono male;
+sistema i cavi in modo che non tirino;
+chiedi al paziente di rilassarsi e di appoggiare le braccia.
+L’elettrodo registra una tensione molto piccola e non manda corrente al paziente.
+Se l’onda si avvicina all’elettrodo il tracciato sale, se si allontana scende.
+Con più grasso, aria o liquido in mezzo il <b>tracciato è più basso</b>.
+Si misura sempre una <b>differenza</b> fra due punti, quindi un solo elettrodo non basta.
+Con 10 elettrodi si ottengono 12 derivazioni.
+braccio destro
+braccio sinistro
+gamba sinistra
+Le tre derivazioni bipolari
+Con gli elettrodi delle due braccia e della gamba sinistra si formano tre coppie. Sono le prime tre derivazioni, introdotte all’inizio del Novecento.
+<b>D1</b>: dal braccio destro (−) al braccio sinistro (+).
+<b>D2</b>: dal braccio destro (−) alla gamba sinistra (+).
+<b>D3</b>: dal braccio sinistro (−) alla gamba sinistra (+).
+Il triangolo
+Willem Einthoven le rappresentò come i lati di un triangolo equilatero con il cuore al centro. Il corpo non ha questa forma, ma come approssimazione funziona bene.
+Il vettore si proietta <b>su tutti e tre i lati nello stesso momento</b>, e ogni proiezione corrisponde a un tracciato.
+Immagina tre altezze diverse. Se dal braccio destro al sinistro sali di 5, e dal braccio sinistro alla gamba sali di altri 3, dal braccio destro alla gamba sei salito di 8.
+Con le tensioni funziona allo stesso modo. Ferma il battito in un punto qualsiasi e controlla la somma, che <b>è valida in ogni istante</b>.
+Un esempio con i numeri
+Nello stesso istante il tracciato è a 6 quadretti in D1 e a 10 in D2. Quanti quadretti ci sono in D3?
+4 quadretti
+8 quadretti
+16 quadretti
+Se D1 + D3 = D2, allora D3 = D2 − D1, cioè 10 − 6 = 4 quadretti.
+L’apparecchio fa lo stesso calcolo. Misura due derivazioni e <b>ricava le altre quattro</b> degli arti. Per questo un elettrodo messo male altera più derivazioni.
+Trovare l’elettrodo che fa male contatto
+Due derivazioni sono disturbate e una è pulita. L’elettrodo da controllare è quello <b>in comune fra le due disturbate</b>.
+Quale elettrodo controlli?
+D1 e D2 usano entrambe l’elettrodo del braccio destro. D3 non lo usa e resta pulita.
+D1 e D3 usano entrambe l’elettrodo del braccio sinistro. D2 non lo usa e resta pulita.
+D2 e D3 usano entrambe l’elettrodo della gamba sinistra. D1 non lo usa e resta pulita.
+Il monitor di reparto
+I monitor con pochi cavi di solito mostrano D2, dove l’onda P si vede bene e il QRS è alto. È adatta a seguire il <b>ritmo</b>.
+<b>Non basta per cercare un infarto</b>, perché D2 registra da una sola direzione e molte pareti restano fuori. Se il paziente ha dolore al petto serve un ECG a 12 derivazioni.
+<b>D1</b> va dal braccio destro al braccio sinistro, <b>D2</b> dal braccio destro alla gamba sinistra, <b>D3</b> dal braccio sinistro alla gamba sinistra. Il secondo è sempre il polo +.
+<b>D1 + D3 = D2</b> in ogni istante.
+Se due derivazioni su tre sono disturbate, controlla l’elettrodo che hanno in comune.
+Il monitor serve a seguire il ritmo. Per cercare un infarto servono 12 derivazioni.
+Le derivazioni aumentate
+Con gli stessi tre elettrodi si ottengono altre tre derivazioni. Un elettrodo fa da polo <b>+</b> e la media degli altri due fa da polo <b>−</b>.
+<b>aVR</b> ha il + sul braccio destro. La R sta per <i>right</i>, destra.
+<b>aVL</b> ha il + sul braccio sinistro. La L sta per <i>left</i>, sinistra.
+<b>aVF</b> ha il + sulla gamba sinistra. La F sta per <i>foot</i>, piede.
+Che cosa significa «aV»
+V sta per voltaggio e a per aumentato. Il segnale di queste derivazioni sarebbe più piccolo, quindi l’apparecchio lo amplifica per poterlo confrontare con le altre.
+I sei assi degli arti
+Le sei derivazioni degli arti stanno sullo stesso piano, quello frontale. Se prolunghi gli assi da entrambi i lati, fra una linea e l’altra ci sono 30°.
+Lo zero è a sinistra del paziente, in corrispondenza di D1. Andando <b>verso il basso gli angoli sono positivi</b>, e aVF, che punta verso i piedi, è a 90°. A quanti gradi è D2, che viene subito prima di aVF?
+Fra una linea e l’altra ci sono 30°, quindi subito prima di aVF, che è a 90°, c’è D2 a 60°.
+Ora scegli le altre derivazioni e guarda dove si trova il +.
+Un vettore in sei derivazioni
+Trascina la punta verde e osserva come cambiano le sei derivazioni.
+Rendi aVF la più alta
+Rendi D1 quasi piatta
+Porta aVL al valore massimo
+Rendi positiva aVR
+Le derivazioni contigue
+Le derivazioni vicine fra loro esplorano la stessa zona del cuore e si chiamano <b>contigue</b>.
+Gruppo di derivazioni
+Inferiori
+Laterali
+<b>D2, D3 e aVF</b> esplorano la parete inferiore, quella appoggiata sul diaframma.
+<b>D1 e aVL</b> esplorano la parte alta della parete laterale.
+<b>aVR</b> registra dall’alto e da destra. Di solito è quasi tutta negativa, e se cambia aspetto va segnalato.
+Le derivazioni opposte
+Quando una parete è ischemica, le derivazioni che la esplorano cambiano in un verso e quelle opposte nel verso contrario. Quale derivazione degli arti è quasi opposta a D3?
+D3 è a 120° e aVL a −30°, quindi fra le due ci sono 150°.
+<b>In reparto.</b> In un infarto inferiore l’ST sale in D3 e scende in aVL, spesso prima ancora che il rialzo sia evidente. Si chiama <b>alterazione reciproca</b> e la ritroverai nella lezione sull’infarto.
+Riconosci la derivazione
+Il cuore è normale e il vettore punta in basso a sinistra.
+Quale derivazione degli arti ha il QRS quasi tutto negativo?
+Il suo + è in alto a destra, dalla parte opposta rispetto al vettore.
+Quali derivazioni esplorano la parete inferiore?
+Hanno il + in basso, verso i piedi.
+Quali derivazioni sono contigue?
+Sono a 30° l’una dall’altra ed esplorano la parete laterale alta.
+Il vettore punta dritto verso i piedi. Quale derivazione è quasi piatta?
+L’asse di D1 è orizzontale, quindi perpendicolare a un vettore verticale.
+<b>aVR</b> registra dal braccio destro, <b>aVL</b> dal sinistro, <b>aVF</b> dai piedi.
+Insieme a D1, D2 e D3 formano sei assi, distanti 30° l’uno dall’altro.
+<b>D2, D3 e aVF</b> esplorano la parete inferiore, <b>D1 e aVL</b> la parete laterale alta.
+Le derivazioni quasi opposte, come D3 e aVL, mostrano alterazioni opposte.
+schiena
+<b>V1 e V2</b> sono ai lati dello sterno. Esplorano il setto e, più vicino, il ventricolo destro.
+Anteriore
+<b>V3 e V4</b> esplorano la parete anteriore del ventricolo sinistro, fino all’apice.
+Laterale
+<b>V5 e V6</b> esplorano la parete laterale del ventricolo sinistro.
+I limiti delle derivazioni degli arti
+Le sei derivazioni degli arti stanno tutte sul piano frontale. Che cosa registrano se il vettore punta <b>in avanti</b>, verso il petto?
+Ruota la freccia con il cursore.
+Verso il petto
+Porta la freccia dritta in avanti
+Il piano orizzontale
+Quando il vettore punta in avanti, D1, D2 e aVF diventano quasi piatte perché i loro assi gli sono perpendicolari. V2, che è sul petto, registra invece un’onda alta.
+Le derivazioni <b>precordiali</b>, da V1 a V6, sono disposte attorno al torace su un piano circa orizzontale. Qui il torace è visto dai piedi del paziente, come in una TAC, con il petto in alto.
+Ogni precordiale confronta il proprio elettrodo con la media di braccia e gamba sinistra. Il + è sempre <b>l’elettrodo sul petto</b>.
+Questa è <b>V6</b>, sul lato sinistro del torace. Il vettore va verso l’elettrodo e il QRS è positivo. Come sarà il QRS in <b>V1</b>, a destra dello sterno?
+Al picco del QRS il vettore si allontana da V1, quindi il QRS è soprattutto negativo.
+Ora scorri le derivazioni da V1 a V6 e osserva come cambia il QRS.
+In <b>V1</b> l’onda negativa, la S, è più grande di quella positiva, la R, perché il vettore del ventricolo sinistro si allontana dall’elettrodo.
+In <b>V2</b> la S raggiunge la massima profondità.
+In <b>V3</b> la R è cresciuta, ma la S è ancora un po’ più grande.
+In <b>V4</b> la R supera la S.
+In <b>V5</b> la R è la più alta, perché l’elettrodo è davanti al ventricolo sinistro.
+In <b>V6</b> la R è ancora alta, ma un po’ meno perché l’elettrodo è più lontano.
+La progressione della R
+Da V1 a V6 la R cresce e la S si riduce. Il punto in cui si equivalgono si chiama <b>transizione</b> e di solito cade in V3 o V4.
+Se la R resta piccola fino a V4 si parla di <b>scarsa progressione della R</b>. Può indicare un vecchio infarto anteriore, ma spesso gli elettrodi sono stati messi troppo in alto.
+Le pareti viste dalle precordiali
+Gli elettrodi precordiali sono a pochi centimetri dal cuore e registrano soprattutto il muscolo che hanno davanti.
+Coppia di derivazioni
+Quale parete?
+Considera sia le derivazioni degli arti sia quelle del torace.
+V3 e V4 sono davanti alla parete anteriore.
+Inferiore
+Hanno il + in basso.
+V5 e V6 esplorano la parte bassa della parete laterale, D1 e aVL la parte alta.
+V1 e V2 sono ai lati dello sterno, davanti al setto.
+Quale parete esplorano le derivazioni evidenziate?
+Le derivazioni degli arti registrano sul piano frontale, le <b>precordiali su quello orizzontale</b>.
+Da V1 a V6 la R cresce, e di solito supera la S in V3 o V4.
+<b>V1-V2</b> esplorano il setto, <b>V3-V4</b> la parete anteriore, <b>V5-V6</b> quella laterale.
+Gli elettrodi precordiali vanno messi nel punto esatto, perché bastano pochi centimetri per cambiare il tracciato.
+Quarto spazio intercostale, <b>margine destro</b> dello sterno.
+Quarto spazio intercostale, <b>margine sinistro</b> dello sterno, alla stessa altezza di V1.
+Quinto spazio intercostale, sulla <b>linea emiclaveare</b>, che scende dal centro della clavicola. V4 va messo prima di V3.
+<b>A metà strada</b> fra V2 e V4.
+Alla <b>stessa altezza di V4</b>, sulla linea ascellare anteriore, dove inizia la piega dell’ascella.
+Alla <b>stessa altezza di V4</b>, sulla linea ascellare media, al centro dell’ascella.
+Pulito
+La linea di base è ferma e le onde sono nitide.
+Tremore
+Il disturbo viene dai <b>muscoli contratti</b>, per brividi, freddo, tensione o Parkinson. Copri il paziente e fagli appoggiare bene braccia e gambe. Se non basta, sposta gli elettrodi degli arti più vicino al tronco e scrivilo sul foglio.
+Deriva
+La linea di base sale e scende per il <b>respiro, il movimento o un contatto scarso</b>. Sistema gli elettrodi e aspetta che il paziente sia fermo.
+Rete
+La linea è spessa e regolare per un <b>disturbo della rete elettrica</b>, 50 oscillazioni al secondo (60 in alcuni Paesi). Allontana i cavi dalle prese e dagli apparecchi e controlla l’elettrodo della gamba destra.
+Staccato
+<b>Una linea piatta o con salti molto ampi</b> indica che un elettrodo o un cavo si è staccato. Guarda prima il paziente, poi i collegamenti.
+Gli elettrodi degli arti
+In Europa e in molti altri Paesi si usano i colori dello standard IEC. Partendo dal braccio destro del paziente e procedendo in senso orario, guardandolo di fronte, sono <b>rosso, giallo, verde e nero</b>. Negli Stati Uniti si usa il codice AHA, con bianco, nero, rosso e verde nello stesso ordine.
+Si applicano poco sopra i polsi e le caviglie, dove ci sono meno peli e meno muscolo. Se devi metterli sul tronco scrivilo sul foglio, perché il tracciato cambia.
+<b>Rosso</b>: braccio destro
+<b>Giallo</b>: braccio sinistro
+<b>Verde</b>: gamba sinistra
+<b>Nero</b>: gamba destra
+I colori delle precordiali
+V1 rosso, V2 giallo, V3 verde, V4 marrone, V5 nero, V6 viola. Quattro colori sono uguali a quelli degli arti e alcuni apparecchi ne usano altri, quindi <b>controlla sempre la sigla sul cavo</b>.
+Trovare il quarto spazio intercostale
+È il punto di riferimento per tutte le precordiali, e sbagliare il conteggio è un errore molto comune.
+Scorri con un dito lungo lo sterno, dall’alto verso il basso, finché senti un gradino. È l’<b>angolo di Louis</b>. Di lato c’è la seconda costa e subito sotto il secondo spazio. Da lì scendi al terzo e poi al <b>quarto</b>.
+Angolo di Louis
+Secondo spazio
+Terzo spazio
+Quarto spazio
+L’ordine delle precordiali
+Si comincia da V1 e V2, poi conviene mettere <b>V4 prima di V3</b>. Perché?
+Perché V4 è la derivazione più importante
+Perché V3 va a metà fra V2 e V4
+Perché V3 coprirebbe il punto di V4
+V3 va a metà strada fra V2 e V4, quindi per trovare il punto serve che V4 sia già al suo posto.
+V5 e V6 si mettono per ultimi, alla stessa altezza di V4. Scegli un elettrodo per vedere dove va.
+Se il paziente ha il seno voluminoso
+Metti V4, V5 e V6 <b>sotto</b> il seno, sulla parete del torace. Prima chiedi il permesso e spiega che cosa stai per fare, poi copri il paziente appena possibile.
+Esercizio sulle posizioni
+Dove metti <b>{0}</b>?
+Quarto spazio, a destra dello sterno
+Quarto spazio, a sinistra dello sterno
+A metà fra V2 e V4
+Quinto spazio, linea emiclaveare
+Altezza di V4, ascellare anteriore
+Altezza di V4, ascellare media
+V1 e V2 troppo in alto
+Capita spesso che V1 e V2 vengano messi nel secondo o nel terzo spazio. Che cosa può comparire sull’ECG?
+Niente, pochi centimetri non cambiano il tracciato
+Un’alterazione che sembra una malattia
+Solo un tracciato più basso
+In V1 può comparire una seconda punta, simile a quella del blocco di branca destra, oppure la R può crescere poco, come in un vecchio infarto.
+<b>In reparto.</b> Se in V1 la P è tutta negativa, l’elettrodo potrebbe essere troppo in alto. Quando ripeti un ECG rimetti gli elettrodi negli stessi punti, altrimenti il confronto non è affidabile.
+Elettrodi delle braccia scambiati
+È lo scambio più frequente. L’elettrodo del braccio destro finisce sul sinistro e viceversa. Quale derivazione si capovolge?
+D1 confronta le due braccia, quindi se gli elettrodi sono scambiati si invertono anche il + e il −.
+Confronta le due registrazioni dello stesso cuore.
+Registrazione
+Corretto
+Scambiato
+D1 è positiva e aVR è negativa.
+<b>D1 è capovolta</b>, compresa la P. D2 e D3 si sono scambiate fra loro, e così aVR e aVL. Le precordiali sono praticamente uguali.
+Come distinguerlo dalla destrocardia
+Nella destrocardia il cuore è a destra e sono anomale anche le precordiali, con la R che si riduce da V1 a V6. Se sono scambiate solo le braccia, le precordiali sono normali.
+Riconoscere gli artefatti
+Un artefatto può sembrare un’aritmia. Qui la linea è spessa e oscilla in modo regolare. Da dove viene il disturbo?
+Dai muscoli del paziente
+Dalla rete elettrica
+Da un elettrodo staccato
+L’oscillazione è troppo regolare per essere un tremore muscolare, quindi viene dalla rete elettrica.
+Ora confrontalo con gli altri artefatti.
+Tipo di artefatto
+Un allarme sul monitor
+Il monitor suona e mostra onde rapide e disordinate, che sembrano una fibrillazione ventricolare. Il paziente si sta lavando i denti e ti saluta. Che cosa fai?
+Prendi il defibrillatore
+Controlli elettrodi e cavi
+Silenzi l’allarme e torni dopo
+Un paziente sveglio che ti saluta non è in fibrillazione ventricolare. Le onde sono un artefatto da movimento.
+<b>Guarda prima il paziente, poi il monitor.</b> Se non risponde e non respira normalmente è un arresto cardiaco. Chiama aiuto e inizia le compressioni.
+Con i colori IEC, rosso sul braccio destro, giallo sul sinistro, verde sulla gamba sinistra, nero sulla destra.
+V1 e V2 vanno nel <b>quarto spazio intercostale</b>, che si trova partendo dall’angolo di Louis.
+V4 va messo prima di V3. V5 e V6 sono alla stessa altezza di V4.
+Se D1 è tutta negativa e aVR è positiva, controlla che gli <b>elettrodi delle braccia</b> non siano scambiati.
+Se il tracciato è strano, guarda prima il paziente e poi gli elettrodi.
+La carta millimetrata
+La carta scorre a velocità costante, <b>25 millimetri al secondo</b>. In orizzontale si misura il tempo, in verticale l’ampiezza delle onde.
+Elemento della carta
+1 quadretto
+1 quadrato
+5 quadrati
+Un quadretto misura 1 mm. In orizzontale vale <b>40 ms</b> (0,04 secondi), in verticale <b>0,1 mV</b>.
+Un quadrato misura 5 mm. In orizzontale vale <b>200 ms</b> (0,2 secondi), in verticale <b>0,5 mV</b>.
+Cinque quadrati misurano 25 mm. In orizzontale valgono <b>un secondo</b>.
+L’intervallo RR
+Trascina i due cursori sulla punta di due R vicine. La distanza fra loro si chiama <b>intervallo RR</b>.
+Metti i cursori su due R vicine
+Calcolare la frequenza
+In un minuto passano 300 quadrati grandi. Conta quanti quadrati ci sono fra due R e fai la divisione <b>300 : numero di quadrati</b>.
+Fra queste due R ci sono 4 quadrati. Quanti battiti al minuto?
+300 : 4 = 75 battiti al minuto.
+Conviene imparare a memoria la sequenza <b>300, 150, 100, 75, 60, 50</b>, che corrisponde a 1, 2, 3, 4, 5 e 6 quadrati.
+tracciato schematico
+Esercizio sulla frequenza
+La prima R cade su una riga spessa. Conta i quadrati fino alla R successiva.
+Quanti battiti al minuto?
+Fra due R ci sono {0} quadrati, quindi 300 : {0} = {1}.
+La frequenza nei ritmi irregolari
+Se gli intervalli RR sono tutti diversi, la regola del 300 non funziona. Conta i QRS in <b>6 secondi</b>, cioè in 30 quadrati, e moltiplica per 10.
+Questi sono 6 secondi di fibrillazione atriale. Qual è la frequenza?
+70 al minuto
+110 al minuto
+150 al minuto
+Ci sono 11 QRS, e 11 × 10 = 110 battiti al minuto.
+La striscia lunga in basso di solito dura 10 secondi. In quel caso conta tutti i QRS e moltiplica per 6.
+Le impostazioni dell’apparecchio
+In fondo al foglio trovi scritto <b>25 mm/s, 10 mm/mV</b>. Se questi valori sono diversi, tutte le misure cambiano.
+Questo cuore batte a 70 al minuto. Se la carta scorre a <b>50 mm/s</b> e conti i quadrati come al solito, quale frequenza ottieni?
+35 al minuto
+140 al minuto
+La carta scorre a velocità doppia, quindi fra due R ci sono il doppio dei quadrati e la frequenza sembra la metà.
+Prova anche le altre impostazioni.
+Impostazione
+Ampiezza doppia
+Velocità normale. Fra due R ci sono poco più di 4 quadrati, cioè 70 battiti al minuto.
+La carta scorre a velocità doppia. Le onde sembrano larghe e la frequenza sembra 35 al minuto.
+Con 20 mm/mV le onde sono alte il doppio e possono far pensare a un’ipertrofia.
+Un quadretto vale <b>40 ms</b> e 0,1 mV, un quadrato <b>200 ms</b> e 0,5 mV.
+Se il ritmo è regolare, la frequenza è <b>300 : quadrati grandi</b> fra due R.
+Se il ritmo è irregolare, conta i QRS in 6 secondi e moltiplica <b>× 10</b>, oppure in 10 secondi × 6.
+Sotto 60 al minuto si parla di bradicardia, sopra 100 di tachicardia. Valuta sempre il paziente, perché in un atleta 45 al minuto può essere normale.
+Controlla che le impostazioni siano 25 mm/s e 10 mm/mV.
+Le tre onde di un battito
+L’onda <b>P</b> corrisponde all’attivazione degli atri, il <b>QRS</b> all’attivazione dei ventricoli, l’onda <b>T</b> alla loro ricarica (ripolarizzazione).
+Anche gli atri si ripolarizzano, ma il segnale è piccolo e nascosto dal QRS.
+L’onda P
+L’impulso parte dal nodo senoatriale, in alto a destra, e scende verso sinistra. Per questo una P normale è <b>positiva in D2 e negativa in aVR</b>. Dura meno di 120 ms, cioè meno di 3 quadretti.
+Se una P con queste caratteristiche precede ogni QRS, l’impulso nasce dal nodo senoatriale e il ritmo si dice <b>sinusale</b>.
+L’intervallo PR
+Si misura <b>dall’inizio della P all’inizio del QRS</b>. È il tempo che l’impulso impiega per andare dagli atri ai ventricoli, e la parte più lunga è il rallentamento nel nodo AV.
+È normale fra <b>120 e 200 ms</b>, cioè da 3 a 5 quadretti.
+Metti i cursori all’inizio della P e all’inizio del QRS
+La durata del QRS
+Si misura dall’inizio della prima onda del QRS alla fine dell’ultima. Qui il tracciato è ingrandito.
+È normale sotto i <b>120 ms</b>, cioè meno di 3 quadretti, e di solito è fra 70 e 100 ms. Un QRS stretto indica che l’impulso è passato dal fascio di His e dalle fibre di Purkinje, che conducono molto velocemente.
+Metti i cursori all’inizio e alla fine del QRS
+I nomi delle onde del QRS
+Ogni onda positiva si chiama <b>R</b>. Un’onda negativa si chiama <b>Q</b> se viene prima della R e <b>S</b> se viene dopo. Una seconda R si scrive R′. Con la lettera minuscola si indica un’onda piccola, quindi rS significa r piccola e S profonda.
+Il tratto ST
+Dopo il QRS i ventricoli sono tutti attivi. Fra una zona e l’altra non c’è differenza di potenziale e la linea è quasi piatta. Il punto in cui finisce il QRS si chiama <b>punto J</b>.
+Normalmente l’ST è <b>sulla linea di base</b>. Se in due derivazioni contigue sale di 1 mm, o scende anche solo di mezzo millimetro, può esserci un’ischemia. Nei pazienti con dolore al petto è il primo tratto da guardare.
+L’onda T
+Corrisponde alla ripolarizzazione dei ventricoli, che è più lenta della depolarizzazione. Per questo la T è larga e arrotondata. Di solito ha <b>lo stesso segno del QRS</b>.
+È normale che sia negativa in aVR, e spesso anche in V1. Se è negativa in più derivazioni contigue, o se è diventata negativa da poco, va segnalata.
+Perché la T ha lo stesso segno del QRS
+La ripolarizzazione è il processo opposto alla depolarizzazione, quindi ci si aspetterebbe un’onda di segno opposto. Però le cellule esterne, che si attivano per ultime, si ripolarizzano per prime. Le due inversioni si compensano e la T ha lo stesso segno del QRS.
+L’intervallo QT
+Si misura dall’inizio del QRS alla <b>fine della T</b>. Comprende la depolarizzazione e la ripolarizzazione dei ventricoli.
+Metti i cursori all’inizio del QRS e alla fine della T
+Il QT corretto (QTc)
+Quando la frequenza aumenta il QT si accorcia. Per confrontare ECG con frequenze diverse si calcola il <b>QTc</b>, cioè il QT corrispondente a 60 battiti al minuto. L’apparecchio lo stampa, ma il valore va controllato.
+È lungo oltre <b>450 ms</b> nell’uomo e oltre <b>460 ms</b> nella donna. Sopra i <b>500 ms</b> il rischio di aritmie gravi è alto e bisogna avvisare il medico.
+La formula e la stima a occhio
+La formula più usata è quella di Bazett, QTc = QT diviso la radice quadrata di RR, con i tempi in secondi. A frequenze molto alte o molto basse è poco precisa.<br><br>A occhio, il QT dovrebbe essere più corto della metà di RR. È una stima approssimativa. A frequenze basse può non far notare un QT lungo, a frequenze alte può farlo sembrare lungo quando è normale.
+Esercizio sui valori normali
+Confronta ogni misura con i valori di riferimento.
+Quattro risposte giuste
+È fra 120 e 200 ms.
+Supera i 200 ms. L’impulso è rallentato, di solito nel nodo AV.
+È sotto i 120 ms. L’impulso ha seguito una via accessoria, oppure non è partito dal nodo senoatriale.
+È sotto i 120 ms.
+Supera i 120 ms, quindi l’impulso non ha seguito il normale sistema di conduzione.
+È sotto i 450 ms.
+Oltre i 500 ms il rischio di torsione di punta è alto.
+Normale
+Troppo corto
+Troppo lungo
+QRS
+tracciato schematico, 60 al minuto
+<b>P</b>, attivazione degli atri. Positiva in D2, dura meno di 120 ms.
+<b>PR</b>, da 120 a 200 ms (da 3 a 5 quadretti).
+<b>QRS</b>, attivazione dei ventricoli. Dura meno di 120 ms (3 quadretti).
+<b>ST</b>, sulla linea di base.
+<b>T</b>, ripolarizzazione dei ventricoli. Di solito ha lo stesso segno del QRS.
+<b>QTc</b>, fino a 450 ms nell’uomo e 460 ms nella donna. Oltre i 500 ms avvisa il medico.
+Deviato a sinistra
+Deviato a destra
+Estremo
+Che cos’è l’asse cardiaco
+L’<b>asse</b> è la direzione media del vettore durante il QRS, sul piano frontale. Cambia se un ventricolo si ispessisce, se una zona di muscolo muore o se l’impulso segue un percorso diverso.
+Per stimarlo bastano <b>D1 e aVF</b>, più D2 nei casi dubbi.
+Stimare l’asse con D1 e aVF
+Trascina la freccia e osserva il QRS in D1 e in aVF.
+Se sono <b>positive tutte e due</b> l’asse è normale. Con <b>D1 positiva e aVF negativa</b> può essere deviato a sinistra. Con <b>D1 negativa e aVF positiva</b> è deviato a destra. Se sono <b>negative tutte e due</b> l’asse è estremo.
+Trova un asse normale
+Trova una deviazione sinistra
+Trova una deviazione destra
+Trova un asse estremo
+Il caso dubbio
+D1 è positiva e aVF è negativa. L’asse normale arriva fino a <b>−30°</b>, quindi qui potrebbe essere ancora normale. Per capirlo si guarda D2. Com’è l’asse?
+D2 è positiva, quindi l’asse è fra 0° e −30° ed è ancora normale.
+<b>Se D2 è negativa, l’asse è deviato a sinistra.</b> L’asse di D2 è a 60°, perpendicolare alla direzione di −30°. Superato quel limite il QRS in D2 diventa negativo.
+Le cause di deviazione
+Il vettore si sposta <b>verso il muscolo ispessito</b> e <b>si allontana dal muscolo morto</b>. Se un ramo del sistema di conduzione è bloccato, si sposta verso la zona che si attiva per ultima.
+Direzione
+Sinistra
+Destra
+<b>A sinistra, oltre −30°.</b> La causa più comune è l’emiblocco anteriore sinistro, cioè il blocco di uno dei due rami della branca sinistra. Altre cause sono infarto inferiore, blocco di branca sinistra, ipertrofia del ventricolo sinistro e pacemaker.
+<b>A destra, oltre 90°.</b> Le cause sono sovraccarico del ventricolo destro (embolia polmonare, BPCO), infarto laterale ed emiblocco posteriore sinistro. È normale nei bambini e in molti giovani alti e magri. Se compare da un giorno all’altro, controlla prima che gli elettrodi delle braccia non siano scambiati.
+Esercizio sull’asse
+Guarda D1 e aVF, e D2 nei casi dubbi.
+Com’è l’asse?
+D1 è negativa e aVF è positiva. L’asse è a {0}.
+D1 e aVF sono negative. L’asse è a {0}.
+D1 e aVF sono positive. L’asse è a {0}.
+D1 è positiva, aVF è negativa e D2 è positiva. L’asse è a {0}.
+D1 è positiva, aVF e D2 sono negative. L’asse è a {0}.
+L’asse su un ECG completo
+Questo è un ECG normale. Guarda le derivazioni evidenziate.
+D1 è in prevalenza…
+positiva
+negativa
+La R è molto più alta della S.
+aVF è in prevalenza…
+Anche qui la R è più alta della S.
+Quindi l’asse è…
+D1 e aVF sono positive, quindi non serve controllare D2.
+L’asse normale va da <b>−30° a +90°</b>.
+Se D1 e aVF sono positive, l’asse è normale.
+Se D1 è positiva e aVF negativa, guarda <b>D2</b>. Se è positiva l’asse è normale, se è negativa è deviato a sinistra.
+Se D1 è negativa e aVF positiva, l’asse è deviato a destra o gli elettrodi delle braccia sono scambiati.
+Un asse <b>cambiato rispetto all’ECG precedente</b> è più importante di un asse deviato da sempre.
+Anteriori
+Perché seguire un ordine
+Quando si guarda un ECG si tende a notare subito l’alterazione più evidente e a trascurare il resto. Seguire sempre lo stesso ordine aiuta a non dimenticare niente.
+<b>Prima del tracciato</b>: paziente, sintomi, qualità
+<b>Frequenza e ritmo</b>
+<b>QRS</b>: largo o stretto
+<b>Asse</b>
+<b>Confronto</b> con l’ECG precedente
+Prima del tracciato
+<b>Identità.</b> Controlla nome, data e ora, perché può capitare di scambiare gli ECG di due pazienti.
+<b>Sintomi.</b> Chiedi se ha dolore, fiato corto, palpitazioni o se è svenuto. Lo stesso tracciato può essere innocuo in un paziente e urgente in un altro.
+<b>Qualità.</b> Controlla che ci sia scritto 25 mm/s e 10 mm/mV, che la linea di base sia pulita e che aVR sia negativa.
+Frequenza e ritmo
+Usa la striscia lunga in basso.
+Calcola la frequenza con la regola 300 : quadrati grandi.
+Controlla se gli intervalli RR sono uguali. Segna tre R sul bordo di un foglietto e spostalo lungo la striscia. Se i segni coincidono, il ritmo è regolare.
+Controlla che ci sia una P prima di ogni QRS e un QRS dopo ogni P, e che la P sia positiva in D2 e negativa in aVR.
+Se è così, il ritmo è <b>sinusale</b>. Poi misura il PR, che deve essere da 3 a 5 quadretti.
+Se il QRS dura 3 quadretti o più, l’impulso non ha seguito il percorso normale. Guarda <b>V1 e V6</b> per capire perché.
+Se è stretto, controlla che la R cresca da V1 a V6.
+Asse
+Controlla <b>tutte e dodici</b> le derivazioni, un gruppo alla volta, e cerca un ST sopra o sotto la linea di base.
+Se lo trovi in un gruppo, guarda subito le derivazioni opposte. Un’alterazione reciproca rende più probabile l’infarto.
+D2, D3 e aVF esplorano la parete inferiore.
+V1-V4 esplorano il setto e la parete anteriore.
+D1, aVL, V5 e V6 esplorano la parete laterale.
+Controlla che le T abbiano lo stesso segno del QRS, e che non siano molto alte e appuntite o negative in un gruppo di derivazioni.
+Poi leggi il QTc stampato e verifica che l’apparecchio abbia riconosciuto bene la fine della T.
+Scrivere la conclusione
+Alla fine riassumi quello che hai trovato, sempre nello stesso ordine. Per questo ECG puoi scrivere:
+«Ritmo sinusale, 70 al minuto. PR 170 ms. QRS 85 ms. Asse normale. ST sulla linea di base. T normali. QTc 400 ms. Invariato rispetto al precedente.»
+L’apparecchio stampa anche una sua interpretazione, che però <b>è spesso sbagliata</b>. Leggi prima l’ECG da solo e poi confrontala con la tua.
+Un ECG con un’alterazione
+Leggilo seguendo lo stesso ordine.
+Il ritmo è…
+sinusale
+irregolare, senza P
+lento, sotto 50
+C’è una P prima di ogni QRS, gli intervalli RR sono uguali e la frequenza è circa 70 al minuto.
+Il QRS è… (in V1, considera fino al punto in cui l’onda torna sulla linea di base)
+stretto
+largo
+Dura circa 160 ms, cioè 4 quadretti. Dopo la prima punta, che è stretta, c’è una seconda parte bassa e lenta che fa ancora parte del QRS. In V1 è una deflessione positiva, in D1 una S larga e poco profonda.
+In V1 vedi…
+una sola onda negativa
+una prima punta, poi una seconda più larga
+Le due punte positive si indicano con rSR′. La seconda corrisponde al ventricolo destro, che si attiva in ritardo.
+Quindi è…
+un blocco di branca destra
+un infarto inferiore
+un ECG normale
+Il QRS è largo, con rSR′ in V1 e S larga in D1 e V6. Lo ritroverai nella lezione sui blocchi di branca.
+L’ordine è paziente e qualità, ritmo, P e PR, QRS, asse, ST, T e QT, confronto.
+Completa sempre la lettura, anche se trovi subito un’alterazione, perché possono essercene altre.
+Cerca sempre un <b>ECG precedente</b> per il confronto.
+Se il paziente sta male, chiama aiuto prima di completare la lettura.
+Mobitz 1
+Mobitz 2
+BAV completo
+Le due cause di un ritmo lento
+Una bradicardia può avere due cause. O <b>il nodo senoatriale genera pochi impulsi</b>, o <b>gli impulsi non passano</b> dagli atri ai ventricoli.
+Per distinguerle controlla se dopo ogni P c’è un QRS.
+La frequenza è sotto 60 al minuto. La P è normale, il PR è costante e dopo ogni P c’è un QRS.
+È comune nel sonno, negli sportivi e in chi prende beta-bloccanti, digitale o calcio-antagonisti come verapamil e diltiazem.
+BAV sta per blocco atrioventricolare. Nel primo grado tutti gli impulsi arrivano ai ventricoli, ma <b>in ritardo</b>.
+Il PR supera i 200 ms (5 quadretti) ed è <b>sempre uguale</b>. Di solito non dà sintomi e non richiede terapia, ma va riportato in consegna.
+Nodo AV:\nconduzione rallentata
+Mobitz 1 (Wenckebach)
+Il PR <b>si allunga di battito in battito</b> finché una P non è seguita dal QRS. Poi il ciclo ricomincia con un PR corto.
+L’alterazione è nel nodo AV. Di solito è benigna e si vede nel sonno, negli atleti e con i farmaci che rallentano il nodo.
+Nodo AV:\nconduzione sempre più lenta
+Il PR è <b>sempre uguale</b> e all’improvviso una P non è seguita dal QRS.
+Il blocco è sotto il nodo AV ed <b>è pericoloso</b>, perché può diventare completo da un momento all’altro. Avvisa subito il medico, monitora il paziente e tieni vicino il pacemaker esterno.
+Blocco da qui\nin giù
+BAV 2:1 e pause
+Questi due quadri non rientrano nei precedenti, ma sul monitor capita di vederli.
+Quadro
+BAV 2:1
+Passa <b>una P su due</b>. Mancano due PR consecutivi da confrontare, quindi non si può distinguere fra Mobitz 1 e Mobitz 2. Per prudenza consideralo un Mobitz 2 e avvisa il medico.
+Per qualche secondo <b>non ci sono né P né QRS</b>, perché il nodo senoatriale si è fermato o il suo impulso non raggiunge gli atri. Se la pausa <b>supera i 3 secondi</b> o il paziente sviene, avvisa subito.
+3,6 secondi
+non passa
+BAV di III grado
+Nessun impulso passa dagli atri ai ventricoli, che battono ciascuno con il proprio ritmo. <b>Le P e i QRS sono regolari ma indipendenti</b>, e il PR cambia di continuo.
+I ventricoli battono grazie a un ritmo di scappamento. Se nasce nella giunzione, sotto il nodo AV, la frequenza è 40-60 e il QRS è stretto. Se nasce nei ventricoli, la frequenza è <b>20-40 e il QRS è largo</b>, e il ritmo è meno affidabile.
+Nodo AV:\nblocco completo
+Riconosci il ritmo lento
+Trova tutte le P, poi controlla se ognuna è seguita da un QRS e se il PR cambia.
+Dopo ogni P c’è un QRS e il PR è normale. Il ritmo è solo lento.
+Tutte le P sono seguite dal QRS, ma il PR è lungo e costante.
+Il PR si allunga finché una P non è seguita dal QRS.
+Il PR è uguale in tutti i battiti, poi all’improvviso una P non è seguita dal QRS.
+Le P e i QRS sono indipendenti.
+La bradicardia con sintomi
+Il monitor segna 43 al minuto, con un BAV completo. Il paziente è pallido e confuso, la pressione è 75/40. Che cosa fai per prima cosa?
+Ripeti l’ECG fra un’ora
+Chiami aiuto subito e prepari il pacemaker esterno
+Dai da bere e lo fai alzare
+La pressione bassa e la confusione indicano che la frequenza non basta a mantenere la circolazione. È un’emergenza.
+<b>In reparto.</b> La gravità si valuta sul paziente più che sulla frequenza. I segni di allarme sono shock, svenimento, dolore al petto e scompenso grave. L’atropina è il primo farmaco in molte bradicardie, ma nei blocchi avanzati con QRS largo è spesso inefficace e non deve ritardare la stimolazione con pacemaker.
+Controlla per prima cosa <b>se dopo ogni P c’è un QRS</b>.
+Nel BAV di I grado il PR è lungo e costante e passano tutti gli impulsi. Nel <b>Mobitz 1</b> il PR si allunga finché una P non passa.
+Nel <b>Mobitz 2</b> il PR è costante e una P non passa all’improvviso. Avvisa subito.
+Nel <b>BAV di III grado</b> le P e i QRS sono indipendenti. Avvisa subito.
+Controlla sempre quali farmaci prende il paziente.
+Flutter atriale
+TPSV
+Che cosa indica un QRS stretto
+Se il QRS è stretto, l’impulso arriva ai ventricoli dal normale sistema di conduzione. La tachicardia nasce quindi <b>sopra i ventricoli</b>, nel nodo senoatriale, negli atri o nel nodo AV.
+Poi controlla <b>se è regolare e se ci sono le onde P</b>.
+La frequenza supera 100 al minuto ed è regolare, con una P normale prima di ogni QRS. Aumenta e diminuisce gradualmente.
+È la risposta del cuore a un’altra condizione, quindi <b>va cercata la causa</b>. Può essere dolore, febbre, sanguinamento, disidratazione, infezione, ansia o embolia polmonare.
+Negli atri l’attività elettrica è disorganizzata. Mancano le onde P, la linea di base oscilla in modo irregolare e gli intervalli RR sono <b>tutti diversi, senza uno schema</b>.
+È l’aritmia persistente più comune. Gli atri non si contraggono in modo efficace, il sangue ristagna e può formare coaguli. Aumenta quindi il rischio di <b>ictus</b>, e il medico valuta la terapia anticoagulante.
+L’impulso percorre un circuito nell’atrio destro, circa 300 volte al minuto. In D2, D3 e aVF si vedono onde a <b>denti di sega</b>.
+In questo caso il nodo AV conduce un impulso su quattro.
+Il flutter con conduzione 2:1
+Il circuito è lo stesso, ma il nodo AV conduce un impulso su due e la frequenza dei ventricoli è <b>150 al minuto</b>. Le onde di flutter si sovrappongono al QRS e alla T e si vedono male.
+Una tachicardia regolare a QRS stretto, fissa a circa <b>150</b> al minuto, va considerata un flutter fino a prova contraria.
+La tachicardia parossistica sopraventricolare nasce da un piccolo circuito, il più delle volte nel nodo AV. <b>Inizia e finisce all’improvviso</b>, spesso in persone giovani e sane.
+È molto regolare, di solito fra 150 e 220 al minuto. La P non si vede perché cade dentro il QRS o subito dopo.
+Nodo AV:\nsede del circuito
+Come si interrompe
+Se il paziente è stabile si comincia dalle <b>manovre vagali</b>, per esempio la Valsalva modificata, in cui il paziente soffia forte da semiseduto e poi viene sdraiato con le gambe sollevate. Se non basta, il medico può usare l’<b>adenosina</b>, un bolo molto rapido in una vena grande seguito subito da un lavaggio, con l’ECG in registrazione e il defibrillatore vicino. Avvisa il paziente che per qualche secondo si sentirà molto male.<br><br>Prima chiedi se soffre di <b>asma</b>, perché l’adenosina può scatenare un broncospasmo. Non si usa nemmeno nella fibrillazione atriale con pre-eccitazione (sindrome di Wolff-Parkinson-White), in cui i QRS sono larghi, molto rapidi e irregolari.
+Riconosci la tachicardia
+Controlla se è regolare, se ci sono le P e qual è la frequenza.
+È regolare, con una P normale prima di ogni QRS.
+Gli intervalli RR sono tutti diversi e mancano le P.
+Fra un QRS e l’altro si vedono i denti di sega.
+È regolare a 150 al minuto, con conduzione 2:1. Un’onda di flutter su due è nascosta.
+È molto regolare, circa 175 al minuto, senza P visibili.
+Valutare la stabilità
+Il paziente ha una fibrillazione atriale come questa, ma a 160 al minuto. È sudato, ha dolore al petto e la pressione è 80/50. È stabile?
+Sì, la fibrillazione atriale è comune
+No, e va chiamato subito il medico
+Dipende dall’età
+La pressione bassa e il dolore al petto sono segni di instabilità, quindi bisogna chiamare subito il medico.
+I segni di instabilità sono <b>shock, svenimento, dolore al petto da ischemia e scompenso cardiaco grave</b>. Se ce n’è anche uno solo si prepara la <b>cardioversione elettrica sincronizzata</b>. Fa eccezione la tachicardia sinusale, in cui si cura la causa.
+Se il QRS è stretto, la tachicardia nasce <b>sopra i ventricoli</b>.
+Se è irregolare e senza P è una <b>fibrillazione atriale</b>.
+Se è regolare a circa 150 al minuto, sospetta un <b>flutter</b>.
+Se è molto regolare, inizia all’improvviso e non ha P visibili, è probabile una <b>TPSV</b>.
+Se le P sono normali è una <b>tachicardia sinusale</b>. Cerca la causa.
+Valuta sempre per prima cosa se il paziente è stabile.
+Tachicardia ventricolare
+Che cosa indica un QRS largo
+Quando l’impulso nasce in un punto del ventricolo non passa dalle fibre di Purkinje. Si propaga <b>da cellula a cellula</b>, molto più lentamente, e il QRS è largo e di forma anomala.
+Il QRS è largo anche quando l’impulso nasce sopra i ventricoli ma una branca è bloccata. Ne parla la prossima lezione.
+È un battito anticipato, <b>largo, diverso dagli altri</b> e senza una P davanti. È seguito da una pausa, e il paziente può avvertire un tonfo o un «battito mancato».
+Se sono isolate sono molto frequenti, anche nei cuori sani. Vanno segnalate se sono <b>molto numerose, a coppie, in gruppi di tre o più, o se compaiono durante un dolore al petto</b>. Controlla potassio e magnesio.
+L’impulso nasce nei ventricoli. I QRS sono larghi, tutti uguali, regolari e rapidi. Spesso la causa è la cicatrice di un infarto.
+Per sicurezza, <b>una tachicardia regolare a QRS largo va considerata ventricolare fino a prova contraria</b>, anche se il paziente è sveglio e parla.
+I segni che la confermano
+Le P sono indipendenti dai QRS. A volte compare un battito stretto (battito di cattura) o uno di forma intermedia (battito di fusione). Se questi segni mancano, la tachicardia ventricolare non è esclusa.
+La prima cosa da fare
+Sul monitor compare questo ritmo. Che cosa fai per prima cosa?
+Controlli se il paziente risponde e respira
+Prepari l’amiodarone
+Stampi un ECG a 12 derivazioni
+Tutto il trattamento dipende dalle condizioni del paziente.
+<b>Senza polso</b> è un arresto cardiaco. Si comincia la RCP (compressioni e ventilazioni) e si defibrilla.<br><b>Con polso ma instabile</b> si esegue la cardioversione elettrica sincronizzata.<br><b>Con polso e stabile</b> chiama il medico, registra un ECG a 12 derivazioni, prepara un accesso venoso e tieni vicino il defibrillatore.
+Cardioversione e defibrillazione
+Si usa lo stesso apparecchio, ma la scossa viene erogata in un momento diverso.
+Scossa
+Cardioversione
+Defibrillazione
+Si esegue su un paziente <b>con polso</b>, di solito sedato. Premendo <b>SYNC</b> l’apparecchio segna ogni QRS, qui in blu, ed eroga la scossa in quel momento. Se la scossa cadesse sulla T potrebbe provocare una fibrillazione ventricolare. Prima di ogni scossa controlla che i segni ci siano ancora.
+Si esegue su un paziente <b>senza polso</b>, con SYNC <b>disattivato</b> e scossa immediata. Se SYNC fosse attivo l’apparecchio cercherebbe un QRS che non c’è e non erogherebbe la scossa.
+È una tachicardia ventricolare in cui i QRS aumentano e diminuiscono di ampiezza e sembrano <b>ruotare attorno alla linea di base</b>. Compare quando il <b>QT è lungo</b>, per effetto di farmaci o per potassio e magnesio bassi.
+Può fermarsi da sola o diventare fibrillazione ventricolare. Si tratta con <b>magnesio</b> in vena (di solito 2 g, secondo protocollo), correggendo il potassio e sospendendo i farmaci che allungano il QT.
+I ventricoli non si contraggono in modo coordinato e non pompano sangue. Le onde sono caotiche, non si riconoscono i QRS e <b>il polso è assente</b>. È un arresto cardiaco.
+Bisogna iniziare subito la <b>RCP e defibrillare il prima possibile</b>.
+Non c’è attività elettrica. È un arresto cardiaco, ma <b>non si defibrilla</b>, perché la scossa serve a interrompere un’attività disordinata che qui manca. Si fanno RCP e adrenalina.
+Se invece il paziente risponde, si è staccato un cavo.
+Ritmi defibrillabili e non defibrillabili
+Il paziente non risponde e non ha polso. Guarda il monitor.
+Il ritmo è defibrillabile?
+Sì, defibrilla
+No, RCP e adrenalina
+È una fibrillazione ventricolare.
+È una tachicardia ventricolare senza polso, che si tratta come la fibrillazione ventricolare.
+È un’asistolia, e la scossa non è efficace.
+Un ritmo organizzato senza polso è una PEA. Non è defibrillabile, quindi si fa RCP e si cerca la causa.
+È un ritmo organizzato ma senza polso, cioè una PEA.
+Le cause reversibili di arresto
+Si ricordano come 4 I e 4 T. Le I sono <b>ipossia, ipovolemia, ipotermia, ipo- o iperpotassiemia</b> e altri squilibri metabolici. Le T sono <b>trombosi</b> (coronarica o polmonare), <b>tamponamento</b> cardiaco, <b>tossici</b> e pneumotorace <b>iperteso</b> (in inglese <i>tension</i>).
+Riconosci il ritmo a QRS largo
+Guarda il tracciato e scegli il nome del ritmo.
+Il ritmo è normale, con un battito largo e anticipato.
+I QRS sono larghi, uguali fra loro e regolari.
+L’ampiezza dei QRS aumenta e diminuisce attorno alla linea di base.
+Le onde sono caotiche e non si riconosce nessun QRS.
+La linea è piatta. Controlla subito il paziente e i cavi.
+Una tachicardia regolare a QRS largo è <b>ventricolare fino a prova contraria</b>.
+Sono <b>defibrillabili</b> la fibrillazione ventricolare e la tachicardia ventricolare senza polso.
+<b>Non sono defibrillabili</b> l’asistolia e la PEA. Si fanno RCP e adrenalina.
+La torsione di punta è legata a un QT lungo. Controlla <b>magnesio</b>, potassio e farmaci.
+Guarda prima il paziente, poi il monitor.
+Branca destra e branca sinistra
+Il fascio di His si divide in una <b>branca destra</b> e una <b>branca sinistra</b>. Normalmente i due ventricoli si attivano insieme e il QRS è stretto.
+Se una branca non conduce, il suo ventricolo si attiva <b>in ritardo</b>, perché l’impulso arriva dall’altro ventricolo attraverso il muscolo. Il QRS dura 120 ms o più.
+Il ventricolo sinistro si attiva normalmente, il destro in ritardo. Per questo nell’ultima parte del QRS il vettore <b>va verso destra</b>.
+<b>V1</b> è a destra e registra la seconda onda come positiva, quindi il QRS ha due punte. Questa forma si scrive <b>rSR′</b> perché di solito la seconda punta è la più alta, mentre qui è più bassa ma più larga. In <b>V6</b> la stessa onda è negativa e forma una <b>S larga</b>.
+Branca destra:\ninterrotta
+Il ventricolo destro si attiva per primo e il sinistro, che ha più muscolo, in ritardo. Per tutto il QRS il vettore <b>va verso sinistra</b>.
+In <b>V1</b> il QRS è largo e <b>negativo, con un’onda profonda</b>. In <b>V6</b> c’è una <b>R larga</b>, spesso con una tacca, e manca la piccola q iniziale.
+Branca sinistra:\ninterrotta
+Distinguerli in V1
+Se il QRS è largo, guarda <b>l’ultima parte del QRS in V1</b>, subito prima dell’ST.
+Se è <b>positiva</b> il blocco è destro, se è <b>negativa</b> è sinistro. Per ricordarlo si pensa alla leva delle frecce dell’auto, quella a sinistra del volante, che si alza per girare a destra e si abbassa per girare a sinistra.
+Blocco
+In V1 l’ultima parte del QRS è <b>positiva</b>.
+In V1 l’ultima parte del QRS è <b>negativa</b>.
+Riconosci il blocco di branca
+Controlla prima la durata del QRS, poi V1 e infine V6.
+Che cosa vedi?
+QRS normale
+Il QRS è stretto.
+Il QRS è largo, con due punte in V1 e una S larga in V6. La prima punta è stretta, ma il QRS finisce solo dopo la seconda.
+Il QRS è largo, con un’onda profonda in V1 e una R larga in V6.
+Il significato clinico
+Il <b>blocco di branca destra</b> si trova anche in persone sane. Se compare all’improvviso insieme al fiato corto, sospetta un’<b>embolia polmonare</b>. Se c’è dolore al petto avvisa subito, come per il blocco sinistro.
+Il <b>blocco di branca sinistra</b> è quasi sempre associato a una malattia del cuore, come cardiopatia ipertensiva, cardiopatia ischemica o valvulopatia.
+Dolore al petto e blocco di branca sinistra
+Nel blocco di branca sinistra ST e T sono <b>già spostati</b> in verso opposto al QRS, e questo può nascondere un infarto. Il paziente ha un forte dolore al petto e il blocco è noto da anni. Che cosa fai?
+Niente di urgente, il blocco è vecchio
+Avvisi subito il medico
+Aspetti la seconda troponina
+Contano i sintomi, anche se il blocco è noto da anni.
+Il medico può usare i <b>criteri di Sgarbossa</b>, che cercano un ST spostato nello stesso verso del QRS oppure uno spostamento sproporzionato. Un blocco di branca sinistra con forte sospetto di infarto in corso si tratta come un’emergenza.
+La T in D1, V5 e V6 di solito è negativa
+Il QRS dura 120 ms o più, cioè almeno 3 quadretti.
+Nel <b>blocco destro</b> c’è rSR′ in V1 e una S larga in D1 e V6.
+Nel <b>blocco sinistro</b> c’è un’onda profonda in V1 e una R larga in D1 e V6.
+Se in V1 l’ultima parte del QRS è positiva il blocco è destro, se è negativa è sinistro.
+Nel blocco di branca sinistra l’ST non si valuta con i criteri abituali. Se c’è dolore al petto <b>avvisa subito</b>.
+L’ST è sopra in V1, V2, V3 e V4. Corrispondono alla discendente anteriore.
+L’ST è sopra in D2, D3 e aVF. Corrispondono di solito alla coronaria destra.
+L’ST è sopra in D1, aVL, V5 e V6. Corrispondono alla circonflessa o a un ramo diagonale.
+Prima
+Il battito prima dell’infarto.
+Minuti
+Le <b>T diventano alte e larghe</b>. È il primo segno, ma dura poco e spesso non viene registrato. Se il dolore è tipico, ripeti l’ECG.
+Ore
+Compare l’<b>ST sopra la linea di base</b>. Il muscolo sta soffrendo ma si può ancora salvare riaprendo la coronaria.
+Giorni
+Compaiono <b>Q profonde e T negative</b>, mentre l’ST torna verso la linea di base. Una parte del muscolo è morta.
+Mesi
+Spesso resta la <b>Q</b>, che corrisponde alla cicatrice. A volte si riduce o scompare.
+<b>L’ST è sotto la linea di base in sei o più derivazioni e sopra in aVR.</b> È un’ischemia estesa dello strato interno, che può dipendere da una stenosi del tronco comune o di più coronarie.
+de Winter
+In V1-V6 l’ST parte <b>sotto</b> la linea di base e sale fino a una <b>T alta e simmetrica</b>. La discendente anteriore può essere chiusa, quindi si tratta come uno STEMI.
+Wellens
+In V2 e V3 le <b>T sono molto negative, oppure difasiche</b>, spesso quando il dolore è già passato. La discendente anteriore ha una stenosi critica e può chiudersi nei giorni seguenti. La prova da sforzo è controindicata.
+La corrente di lesione
+Una cellula senza ossigeno non riesce a mantenere il potenziale di riposo. Fra la zona sana e quella ischemica passa quindi corrente anche quando il tracciato dovrebbe essere piatto. Si chiama <b>corrente di lesione</b>.
+Sull’ECG sposta il tratto ST. In questo caso è chiusa la <b>discendente anteriore</b>.
+ST sopra e ST sotto
+Se l’ischemia interessa <b>tutto lo spessore</b> della parete, la corrente va verso l’elettrodo che le sta davanti e <b>l’ST sale</b>. Di solito la coronaria è chiusa.
+Se interessa <b>solo lo strato interno</b>, la corrente va in direzione opposta agli elettrodi e <b>l’ST scende</b>. Il flusso nella coronaria è ridotto ma presente.
+Tipo di ischemia
+Tutto spessore
+Strato interno
+In V3 l’ST è sopra la linea di base. È uno <b>STEMI</b> (infarto con sopraslivellamento dell’ST), in questo caso anteriore.
+In V5 l’ST è sotto la linea di base. Se nel sangue aumenta la <b>troponina</b>, rilasciata dalle cellule morte, è un <b>NSTEMI</b>. L’NSTEMI può esserci anche con un ECG normale.
+Le soglie del sopraslivellamento
+Lo spostamento si misura al <b>punto J</b>, rispetto alla linea di base, e deve essere presente in almeno <b>due derivazioni contigue</b>.
+La soglia è <b>1 mm</b> in tutte le derivazioni tranne V2 e V3.
+In V2-V3 un piccolo rialzo è normale e la soglia è più alta. È <b>2 mm</b> negli uomini dai 40 anni in su, <b>2,5 mm</b> negli uomini più giovani e <b>1,5 mm</b> nelle donne.
+Per l’<b>ST sotto</b> basta <b>mezzo millimetro</b>, sempre in due derivazioni contigue.
+Quando le soglie non valgono
+Il blocco di branca sinistra e l’ipertrofia del ventricolo sinistro spostano l’ST anche senza infarto, quindi in questi casi le soglie non si applicano. Un rialzo appena sotto la soglia, in una persona con dolore tipico, va comunque mostrato subito al medico.
+Quale parete, quale coronaria
+Le derivazioni indicano <b>la sede</b> dell’infarto. In blu quelle con l’ST sopra, in rosso quelle opposte, con l’ST sotto.
+Parete
+<b>V1-V4</b> corrispondono alla discendente anteriore. È l’infarto più esteso.
+<b>D2, D3 e aVF</b> corrispondono di solito alla coronaria destra, a volte alla circonflessa. In aVL l’ST scende.
+<b>D1, aVL, V5 e V6</b> corrispondono alla circonflessa o a un ramo della discendente anteriore.
+ST spostato sui battiti normali, schema
+Riconosci la sede dell’infarto
+Cerca le derivazioni con l’ST sopra e controlla che siano contigue.
+Quale parete è colpita?
+Le derivazioni aggiuntive
+<b>Ventricolo destro.</b> In un infarto inferiore sposta V4 a destra, nel punto simmetrico, per registrare <b>V4R</b>. Se l’ST è sopra di almeno 0,5 mm è colpito anche il ventricolo destro. In questo caso <b>i nitrati vanno evitati</b>, perché la pressione può scendere molto.
+<b>Parete posteriore.</b> Se in V1-V3 l’ST è sotto, può esserci un infarto della parete posteriore. Registra <b>V7-V9</b>, alla stessa altezza di V6, proseguendo verso la schiena.
+L’evoluzione dell’infarto
+Durante un infarto il tracciato cambia nel giro di minuti, ore e giorni. Questo è il battito prima dell’infarto. Quale alterazione compare di solito per prima?
+Q profonde
+T alte e larghe
+T negative
+Le T alte e larghe compaiono nei primi minuti. Le Q profonde e le T negative arrivano dopo.
+Per questo l’ECG va ripetuto e confrontato con i precedenti. Ora segui la sequenza.
+Momento
+Dolore tipico ed ECG normale
+Un uomo di 60 anni ha da un’ora un senso di peso al petto che si estende al braccio. L’ECG è normale. Che cosa pensi?
+Non è un infarto
+L’infarto non è escluso
+È un attacco d’ansia
+Un ECG normale non basta per escludere un infarto.
+<b>In reparto.</b> L’ECG va registrato <b>e letto</b> entro <b>10 minuti</b>. Se è normale ma il dolore continua, ripetilo ogni 15-30 minuti e confrontalo. Servono anche troponina, monitor e accesso venoso. Anziani, donne e diabetici possono avere sintomi diversi, come fiato corto, nausea e sudorazione.
+Altre cause di ST sopra
+Il sopraslivellamento dell’ST può avere altre cause. Nel dubbio si tratta come un infarto finché il medico non lo esclude.
+<b>Pericardite.</b> L’ST è sopra in quasi tutte le derivazioni, con una forma a sella, e il tratto PR è abbassato. Il dolore peggiora da sdraiati.
+<b>Ripolarizzazione precoce.</b> Si trova in giovani sani, con un rialzo piccolo e stabile negli anni.
+<b>Blocco di branca sinistra e ipertrofia del ventricolo sinistro.</b>
+<b>Aneurisma dopo un vecchio infarto.</b> Ci sono Q profonde e l’ST resta sopra per mesi. Il confronto con un ECG precedente aiuta a riconoscerlo.
+ST sopra diffuso, schema
+Quadri gravi senza il tipico ST sopra
+Il dolore al petto è passato da un’ora, ma in V2 e V3 la T è diventata così. Che cosa pensi?
+Il pericolo è passato
+La coronaria può ancora chiudersi
+È la cicatrice di un vecchio infarto
+Questa T compare proprio quando il dolore è passato, ma la coronaria ha ancora una stenosi critica.
+Questi tre quadri vanno mostrati <b>subito</b> al medico, anche se non hanno l’aspetto di uno STEMI.
+Un caso da leggere
+Una donna di 66 anni ha dolore al petto da 40 minuti ed è sudata.
+Dove l’ST è sopra la linea di base?
+In nessuna
+Il rialzo è evidente in V2-V4, più piccolo in V1 e V5.
+Posteriore
+V1-V4 sono davanti al setto e alla parete anteriore.
+Che cosa fai?
+Aspetti la troponina
+Ripeti l’ECG domani
+Avvisi subito il medico, è uno STEMI
+Non si aspetta il risultato della troponina. Prima si riapre la coronaria, meno muscolo si perde.
+Un <b>ST sopra</b> in due derivazioni contigue con dolore al petto si tratta come uno STEMI fino a prova contraria. Avvisa subito.
+V1-V4 corrispondono alla parete <b>anteriore</b>, D2, D3 e aVF all’<b>inferiore</b>, D1, aVL, V5 e V6 alla <b>laterale</b>.
+Un’alterazione reciproca nelle derivazioni opposte rafforza il sospetto.
+Se l’infarto è inferiore, registra anche <b>V4R</b>.
+L’ECG va fatto entro 10 minuti. <b>Se è normale l’infarto non è escluso</b> e va ripetuto.
+<b>Potassio basso.</b> La T si appiattisce, compare un’altra onda dopo la T, l’<b>onda U</b>, e l’ST scende. C’è il rischio di aritmie ventricolari.
+<b>Valore normale</b>, da 3,5 a 5 mmol/L circa.
+<b>Potassio alto.</b> La T diventa <b>alta, stretta e appuntita</b>.
+La P si appiattisce, il PR si allunga e il <b>QRS si allarga</b>.
+Il QRS e la T si fondono in un’<b>unica onda larga</b>. L’arresto cardiaco può arrivare in pochi minuti.
+Ventricolare
+Lo spike è <b>subito prima del QRS</b>. Il QRS è largo perché l’impulso parte dalla punta dell’elettrocatetere, nel ventricolo, e non dalle fibre di Purkinje.
+Atriale
+Lo spike è <b>subito prima della P</b>. Poi l’impulso segue il normale sistema di conduzione e il QRS è stretto.
+Bicamerale
+Ci sono <b>due spike</b>, uno prima della P e uno prima del QRS.
+Mancata cattura
+<b>Lo spike non è seguito dal QRS.</b> Lo stimolo viene erogato ma il muscolo non risponde. Controlla subito il paziente e il polso, poi avvisa il medico, perché l’elettrocatetere può essersi spostato.
+Mancato sensing
+Il pacemaker <b>non rileva</b> i battiti del paziente e gli spike cadono a caso, sul QRS, sulla T o nelle pause. Avvisa il medico, perché uno stimolo sulla T può scatenare un’aritmia.
+Il potassio
+Il potenziale di riposo delle cellule dipende dal potassio. Quando il suo valore nel sangue cambia, cambia anche il tracciato. Muovi il cursore per vedere come.
+Potassio nel sangue
+Porta il potassio sotto 3
+Porta il potassio sopra 7
+tracciato schematico, la sequenza reale può variare
+Che cosa fare con il potassio alto
+Un paziente in dialisi ha saltato una seduta. È debole, ha T alte e appuntite e il QRS largo. Quale farmaco protegge subito il cuore?
+Un diuretico
+Il calcio in vena
+Il magnesio
+Il calcio stabilizza la membrana delle cellule cardiache in pochi minuti.
+Il calcio <b>non abbassa il potassio</b>. Per quello servono insulina con glucosio, salbutamolo e spesso la dialisi. L’ECG può essere quasi normale anche con un potassio molto alto, quindi <b>da 6,5 mmol/L in su è un’urgenza anche se il tracciato sembra normale.</b> Se il campione è emolizzato il valore può risultare falsamente alto. Avvisa e ripeti il prelievo, ma se l’ECG è alterato non aspettare il risultato.
+Il QT lungo
+Se la ripolarizzazione dura troppo a lungo può comparire una <b>torsione di punta</b>. Confronta la fine della T con la metà dell’intervallo RR.
+Lungo
+QT 380 ms a 60 al minuto. La T finisce prima della metà di RR.
+QT 560 ms a 60 al minuto. La T finisce oltre la metà di RR. Con <b>più di 500 ms</b> il rischio è alto.
+<b>Antiaritmici</b>: amiodarone, sotalolo
+<b>Antibiotici</b>: claritromicina, azitromicina, levofloxacina, moxifloxacina
+<b>Altri</b>: aloperidolo, metadone, ondansetron
+<b>Squilibri elettrolitici</b>: potassio, magnesio o calcio bassi
+Più fattori di rischio insieme
+Una paziente prende amiodarone da mesi e oggi le è stata prescritta claritromicina. Ha vomitato, il potassio è 3,1 e il QTc è 510 ms. Che cosa fai?
+Somministri il farmaco, la dose è giusta
+Prima di somministrare chiami il medico
+Aspetti che smetta di vomitare
+I rischi si sommano, perché ci sono due farmaci che allungano il QT, il potassio basso e un QTc sopra i 500 ms.
+<b>In reparto.</b> Prima di somministrare un nuovo farmaco che allunga il QT, controlla l’ultimo ECG, il potassio e gli altri farmaci in terapia.
+Il pacemaker
+Lo stimolo del pacemaker appare come una linea verticale sottile, chiamata <b>spike</b>. Ogni spike deve essere seguito da un’onda.
+Che cosa succede in questo tracciato?
+Il pacemaker funziona bene
+Alcuni stimoli non fanno contrarre il cuore
+Gli stimoli cadono nel momento sbagliato
+Dopo alcuni spike manca il QRS.
+Ora confrontalo con gli altri tipi di stimolazione.
+Tipo di stimolazione
+Quando gli spike non si vedono
+I pacemaker moderni usano impulsi molto piccoli, che il monitor può non mostrare. Se il paziente ha un pacemaker e il QRS è largo e regolare, controlla che sul monitor sia attivo il riconoscimento degli impulsi.
+QRS troppo alti o troppo bassi
+L’ampiezza del QRS dipende dalla quantità di muscolo e dai tessuti fra il cuore e gli elettrodi.
+<b>Alti.</b> La causa tipica è l’ipertrofia del ventricolo sinistro, spesso da ipertensione. Un criterio molto usato è S in V1 più R in V5 o V6 da <b>35 mm</b> in su. Nei giovani magri può essere normale.
+<b>Bassi.</b> Sono sotto i 5 mm in tutte le derivazioni degli arti, per esempio per obesità, BPCO o liquido nel pericardio.
+<b>QRS bassi, tachicardia e pressione che scende</b> fanno sospettare un <b>tamponamento cardiaco</b>. Chiama subito.
+Ampiezza
+Alta
+Bassa
+Ampiezza normale.
+I QRS sono alti in V5 e V6, con una S profonda in V1.
+I QRS sono bassi, ma la forma è conservata.
+ampiezze modificate, schema
+Riconosci l’alterazione
+Guarda il tracciato e scegli la risposta.
+Le T sono alte, strette e appuntite.
+La T è quasi piatta ed è seguita da una piccola onda U.
+La T finisce ben oltre la metà dell’intervallo RR.
+C’è uno spike prima di ogni QRS largo.
+Le P mancano e il QRS, molto largo, si fonde con la T. È l’alterazione più grave.
+Che cosa riconosci?
+Potassio alto
+Potassio basso
+QT lungo
+Pacemaker
+Con il <b>potassio alto</b> le T sono appuntite, poi la P si appiattisce e il QRS si allarga. Il calcio in vena protegge il cuore.
+Con il <b>potassio basso</b> la T è piatta e compare l’onda U.
+Se il <b>QTc supera i 500 ms</b> controlla farmaci, potassio e magnesio, e avvisa.
+Con un <b>pacemaker</b>, ogni spike deve essere seguito da un’onda.
+Un valore di laboratorio molto alterato è importante anche se l’ECG sembra normale.
+potassio alto, tracciato schematico
+Dieci pazienti
+Per ognuno leggi la storia, guarda il tracciato e rispondi alle domande in ordine.
+Se hai dubbi su un caso, ripassa la lezione corrispondente e poi riprova.
+Caso 1
+Un uomo di 58 anni ha dolore al petto e nausea da un’ora. La pressione è 105/65.
+Sono le tre derivazioni inferiori.
+Che cosa succede nella derivazione opposta?
+In aVL l’ST scende
+In aVL l’ST sale
+aVL è normale
+È un’alterazione reciproca e conferma il sospetto.
+Dopo aver avvisato il medico, che cosa registri?
+Un ECG a 50 mm/s
+Solo D2 sul monitor
+Serve per vedere se è colpito il ventricolo destro. Finché non lo sai, non si danno nitrati.
+Caso 2
+Una donna di 27 anni ha palpitazioni iniziate all’improvviso mentre leggeva. È sveglia, la pressione è 118/70.
+stretto e regolare
+largo e regolare
+stretto e irregolare
+La frequenza è circa 175 al minuto, molto regolare.
+Qual è il ritmo più probabile?
+È iniziata all’improvviso, è regolare e non ha P visibili.
+La paziente è stabile. Che cosa si fa per prima cosa?
+Cardioversione elettrica
+Manovre vagali
+Adrenalina
+Se non bastano, il medico può usare l’adenosina.
+Caso 3
+Una donna di 83 anni è caduta in bagno dopo aver perso i sensi per un attimo. La pressione è 95/50.
+sono legati, PR fisso
+sono indipendenti
+Sono regolari entrambi, ma il PR cambia di continuo.
+Nessuna P viene condotta. I ventricoli battono con un ritmo di scappamento.
+Che cosa prepari?
+Pacemaker esterno e monitor
+Un beta-bloccante
+La lettera di dimissione
+Lo svenimento è un segno di allarme. Vanno rivisti anche i farmaci che rallentano il cuore.
+Caso 4
+Un uomo di 71 anni è al secondo giorno dopo un intervento all’anca. Dice «Sento il cuore che sfarfalla». La pressione è 125/80.
+Gli intervalli RR sono…
+uguali
+irregolari, senza uno schema
+Gli intervalli sono tutti diversi.
+È irregolare e senza onde P.
+Oltre ad avvisare il medico, che cosa controlli?
+Potassio, dolore, febbre, volemia, ossigeno
+Niente, è comune a quell’età
+Dopo un intervento spesso c’è una causa da correggere. Poi il medico valuta il controllo della frequenza e l’anticoagulante.
+Caso 5
+Suona il monitor della stanza 4. Il paziente non risponde e non respira.
+Artefatto da movimento
+Le onde sono caotiche e il paziente non risponde, quindi non è un artefatto.
+Chiami il medico di guardia e aspetti
+Chiami aiuto, RCP subito, defibrillatore
+Cerchi un accesso venoso
+Fai le compressioni senza interruzioni e defibrilla appena l’apparecchio è pronto.
+Caso 6
+Un uomo di 64 anni, che ha avuto un infarto tre anni fa, ha palpitazioni e capogiri. Risponde, la pressione è 80/45.
+È largo e regolare, circa 170 al minuto.
+Come consideri questo ritmo?
+Una TPSV, perché il paziente è sveglio
+Una tachicardia ventricolare fino a prova contraria
+Un paziente sveglio può avere una tachicardia ventricolare, e un vecchio infarto la rende molto probabile.
+Il paziente ha polso ma è instabile. Che cosa prepari?
+Cardioversione elettrica sincronizzata
+Solo osservazione
+Con una pressione di 80/45 il paziente è instabile. Chiama subito aiuto e porta il defibrillatore al letto.
+Caso 7
+Una donna di 69 anni in dialisi ha saltato l’ultima seduta. Ha le gambe deboli.
+Che cosa noti sul tracciato?
+T alte e appuntite, QRS largo
+T piatte e onda U
+ST sopra in una sola parete
+Anche la P è quasi scomparsa.
+Che cosa sospetti?
+Infarto
+L’insufficienza renale con una dialisi saltata è la situazione tipica.
+Quale farmaco ti aspetti che venga prescritto per primo?
+Potassio in vena
+Calcio in vena
+Nitrati
+Protegge subito il cuore. Poi servono insulina con glucosio, salbutamolo e dialisi. Avvisa subito, senza aspettare il laboratorio.
+Caso 8
+Una donna di 45 anni in terapia con metadone vomita da due giorni. Ha appena perso i sensi per qualche secondo.
+Che ritmo è quello rapido?
+I QRS sono larghi, cambiano ampiezza e ruotano attorno alla linea di base.
+Che cosa si vedeva prima dell’aritmia?
+Un QT lungo
+Un PR lungo
+Il metadone allunga il QT, e il vomito abbassa potassio e magnesio.
+Quale farmaco ti aspetti?
+Magnesio in vena
+Amiodarone
+Digitale
+L’amiodarone allunga il QT e qui va evitato. Tieni vicino il defibrillatore, perché l’aritmia può ricomparire e degenerare.
+Caso 9
+Un uomo di 35 anni ha una polmonite, con febbre a 39,2 °C e respiro rapido. La pressione è 110/70.
+C’è una P prima di ogni QRS?
+C’è una P normale, con PR costante.
+Flutter 2:1
+La frequenza è circa 125 al minuto, con P normali.
+Che cosa si tratta?
+Il ritmo, con una cardioversione
+La causa: febbre, infezione, ossigeno, liquidi
+La tachicardia è una risposta alla febbre e all’infezione. Una frequenza che aumenta può anche essere il primo segno di sepsi.
+Caso 10
+Un uomo di 50 anni fa un ECG di controllo prima di un intervento. Non ha sintomi. D1 è diversa rispetto a un mese fa.
+Com’è D1?
+Tutta negativa, compresa la P
+P, QRS e T sono tutti negativi.
+Com’è aVR?
+Negativa, come sempre
+Positiva
+Di solito è negativa. Le precordiali sono normali.
+Chiami il cardiologo per un infarto laterale
+Controlli i cavi delle braccia e ripeti l’ECG
+Gli elettrodi delle braccia sono scambiati. Ripeti l’ECG e segnala l’errore, così il tracciato sbagliato non viene archiviato in cartella.
+Quando chiamare subito
+Per chiedere aiuto non serve sapere il nome esatto del ritmo. Chiama subito in questi casi:
+il paziente <b>non risponde</b>, qualunque cosa mostri il monitor;
+il ritmo è troppo veloce o troppo lento <b>e</b> ci sono pressione bassa, confusione, dolore al petto, svenimento o fiato corto;
+c’è una <b>tachicardia a QRS largo</b>, anche se il paziente è sveglio;
+l’<b>ST è sopra</b> in due derivazioni contigue, o c’è un dolore al petto tipico anche con ECG normale;
+c’è un <b>Mobitz 2 o un BAV completo</b>;
+il <b>QTc supera i 500 ms</b>;
+le <b>T sono appuntite o il QRS si allarga</b> in chi può avere il potassio alto.
+Come continuare
+Hai completato le lezioni.
+Per imparare a leggere un ECG serve <b>molta pratica</b>, seguendo sempre lo stesso ordine. Nella simulazione trovi 21 ritmi. Aprine uno senza guardare il nome e prova a descriverlo.
+In reparto leggi ogni ECG prima di guardare il referto, poi confronta.
+I limiti di queste lezioni
+Le lezioni servono per studiare e non per fare diagnosi. Per farmaci e dosi segui i protocolli del reparto e la prescrizione medica. I ritmi sono generati da un modello del cuore, quindi un ECG vero può essere meno pulito e meno tipico.
+{0} di {1}
+D1 + D3 = D2
+D1 e aVL
+D2, D3 e aVF
+D1, D2 e D3
+D1 e D3
+aVR e aVF
+Da V1 a V6
+<b>P e PR</b>
+<b>T e QT</b>
+P e PR
+T e QT
+D2, D3, aVF
+Il QRS è…
+P e QRS…
+Sì
+No
+PR
+PR 160 ms
+PR 260 ms
+PR 90 ms
+In <b>{0}</b> il + è a {1}.
+Pausa sinusale

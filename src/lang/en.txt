@@ -84,7 +84,7 @@ Tracing and controls
 Moment in the beat
 Close
 From heart to ECG: a heartbeat in 3D
-Watch a 3D heart activate and contract while the ECG writes itself: twenty rhythms, 12 leads and an explanation for every moment of the beat.
+Watch a 3D heart activate and contract while the ECG writes itself: 21 rhythms, 12 leads and an explanation for every moment of the beat.
 Rest (TP segment)
 All cells are polarized and in the same state: no difference, no vector. The flat line is the reference zero.
 Ventricles relaxed: they fill slowly, with the atrioventricular valves open.
@@ -184,7 +184,7 @@ The focus is fixed, and the P wave after the premature beat stays hidden in the 
 Monomorphic ventricular tachycardia
 A circuit or a focus in a wall of the left ventricle, usually near a scar, drives the heart at about 170/min. The atria carry on independently.
 Wide QRS complexes (over 120 ms), all alike and regular. The P waves, when visible, are unrelated to the QRS. Volume and pulse fall; there may be no pulse.
-The source is a fixed point in the inferolateral wall; the scar and the circuit are not drawn. Fusion and capture beats are missing.
+The source is a fixed point at the apex of the left ventricle; the scar and the circuit are not drawn. Fusion and capture beats are missing.
 Torsades de pointes
 The QT is long: the cells repolarize late and unevenly. After a pause, a premature beat falls on the T wave and starts a tachycardia whose source shifts lap after lap.
 Before: long QT. Then wide, rapid QRS complexes that change amplitude and seem to twist around the baseline. Here it stops on its own, but it can turn into ventricular fibrillation.
@@ -345,3 +345,21 @@ Copy the link to the app
 Link copied
 Other apps…
 Model details
+ECG: from zero to hero
+This rhythm
+Phases
+Phases of the heartbeat
+Pause, or pick a moment, to read what is happening.
+Previous moment
+Next moment
+previous and next moment
+{x} beats per minute
+No effective heartbeat
+Choose a rhythm
+Dark theme
+Where would you like to start?
+Guided lessons
+Twenty short lessons, from zero to clinical cases.
+Simulation
+A 3D heart to explore freely: 21 rhythms and 12 leads.
+Learn

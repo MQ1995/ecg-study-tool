@@ -84,7 +84,7 @@ Kurve und Steuerung
 Zeitpunkt im Herzschlag
 Schließen
 Vom Herzen zum EKG: ein Herzschlag in 3D
-Sieh zu, wie ein 3D-Herz erregt wird und sich kontrahiert, während das EKG geschrieben wird: zwanzig Rhythmen, 12 Ableitungen und eine Erklärung zu jedem Moment des Herzschlags.
+Sieh zu, wie ein 3D-Herz erregt wird und sich kontrahiert, während das EKG geschrieben wird: 21 Rhythmen, 12 Ableitungen und eine Erklärung zu jedem Moment des Herzschlags.
 Ruhe (TP-Strecke)
 Alle Zellen sind polarisiert und im gleichen Zustand: keine Differenz, kein Vektor. Die flache Linie ist die Nulllinie.
 Kammern entspannt: Sie füllen sich langsam, die AV-Klappen sind offen.
@@ -184,7 +184,7 @@ Der Fokus ist fest, und die P-Welle nach der Extrasystole bleibt in der T-Welle 
 Monomorphe ventrikuläre Tachykardie
 Ein Erregungskreis oder Fokus in einer Wand der linken Kammer, meist nahe einer Narbe, treibt das Herz mit etwa 170/min an. Die Vorhöfe schlagen unabhängig weiter.
 Breite QRS-Komplexe (über 120 ms), alle gleich und regelmäßig. Die P-Wellen haben, wenn sichtbar, keinen Bezug zu den QRS-Komplexen. Volumen und Puls nehmen ab; der Puls kann fehlen.
-Die Quelle ist ein fester Punkt in der inferolateralen Wand; Narbe und Erregungskreis sind nicht gezeichnet. Fusionsschläge und Capture Beats fehlen.
+Die Quelle ist ein fester Punkt an der Spitze des linken Ventrikels; Narbe und Erregungskreis sind nicht gezeichnet. Fusionsschläge und Capture Beats fehlen.
 Torsade de pointes
 Die QT-Zeit ist lang: Die Zellen repolarisieren spät und ungleichmäßig. Nach einer Pause fällt eine Extrasystole auf die T-Welle und löst eine Tachykardie aus, deren Quelle Runde für Runde wandert.
 Vorher: lange QT-Zeit. Dann breite, schnelle QRS-Komplexe, die ihre Amplitude ändern und sich um die Grundlinie zu drehen scheinen. Hier endet sie von selbst, sie kann aber in Kammerflimmern übergehen.
@@ -345,3 +345,21 @@ Link zur App kopieren
 Link kopiert
 Andere Apps…
 Details zum Modell
+ECG: from zero to hero
+Dieser Rhythmus
+Phasen
+Phasen des Herzschlags
+Halte an oder wähle einen Moment, um zu lesen, was passiert.
+Vorheriger Moment
+Nächster Moment
+vorheriger und nächster Moment
+{x} Schläge pro Minute
+Kein wirksamer Herzschlag
+Wähle einen Rhythmus
+Dunkles Design
+Womit möchtest du anfangen?
+Geführte Lektionen
+Zwanzig kurze Lektionen, von null bis zu klinischen Fällen.
+Simulation
+Ein 3D-Herz zum freien Erkunden: 21 Rhythmen und 12 Ableitungen.
+Lernen

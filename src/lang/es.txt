@@ -84,7 +84,7 @@ Trazado y controles
 Momento del latido
 Cerrar
 Del corazón al ECG: un latido en 3D
-Mira cómo un corazón en 3D se activa y se contrae mientras se escribe el ECG: veinte ritmos, 12 derivaciones y una explicación para cada momento del latido.
+Mira cómo un corazón en 3D se activa y se contrae mientras se escribe el ECG: 21 ritmos, 12 derivaciones y una explicación para cada momento del latido.
 Reposo (segmento TP)
 Todas las células están polarizadas y en el mismo estado: ninguna diferencia, ningún vector. La línea plana es el cero de referencia.
 Ventrículos relajados: se llenan despacio, con las válvulas auriculoventriculares abiertas.
@@ -184,7 +184,7 @@ El foco es fijo y la P posterior a la extrasístole queda oculta en la T.
 Taquicardia ventricular monomorfa
 Un circuito o un foco en una pared del ventrículo izquierdo, normalmente cerca de una cicatriz, dirige el corazón a unos 170/min. Las aurículas siguen por su cuenta.
 QRS anchos (más de 120 ms), todos iguales y regulares. Las P, cuando se ven, no guardan relación con los QRS. El volumen y el pulso disminuyen; puede no haber pulso.
-El origen es un punto fijo en la pared inferolateral; la cicatriz y el circuito no están dibujados. Faltan los latidos de fusión y de captura.
+El origen es un punto fijo en la punta del ventrículo izquierdo; la cicatriz y el circuito no están dibujados. Faltan los latidos de fusión y de captura.
 Torsade de pointes
 El QT es largo: las células se repolarizan tarde y de forma no homogénea. Tras una pausa, una extrasístole cae sobre la T y arranca una taquicardia cuyo origen se desplaza vuelta a vuelta.
 Antes: QT largo. Después, QRS anchos y rápidos que cambian de amplitud y parecen retorcerse alrededor de la línea de base. Aquí se detiene sola, pero puede convertirse en fibrilación ventricular.
@@ -345,3 +345,21 @@ Copiar el enlace a la aplicación
 Enlace copiado
 Otras aplicaciones…
 Detalles del modelo
+ECG: from zero to hero
+Este ritmo
+Fases
+Fases del latido
+Pausa o elige un momento para leer qué ocurre.
+Momento anterior
+Momento siguiente
+momento anterior y siguiente
+{x} latidos por minuto
+Sin latido eficaz
+Elige un ritmo
+Tema oscuro
+¿Por dónde quieres empezar?
+Lecciones guiadas
+Veinte lecciones breves, desde cero hasta los casos clínicos.
+Simulación
+Un corazón en 3D para explorar libremente: 21 ritmos y 12 derivaciones.
+Aprender

@@ -84,7 +84,7 @@ Zapis i sterowanie
 Moment uderzenia serca
 Zamknij
 Od serca do EKG: uderzenie serca w 3D
-Zobacz, jak serce w 3D pobudza się i kurczy, podczas gdy zapisuje się EKG: dwadzieścia rytmów, 12 odprowadzeń i wyjaśnienie każdego momentu uderzenia serca.
+Zobacz, jak serce w 3D pobudza się i kurczy, podczas gdy zapisuje się EKG: 21 rytmów, 12 odprowadzeń i wyjaśnienie każdego momentu uderzenia serca.
 Spoczynek (odcinek TP)
 Wszystkie komórki są spolaryzowane i w tym samym stanie: brak różnicy, brak wektora. Płaska linia to zero odniesienia.
 Komory rozluźnione: napełniają się powoli przy otwartych zastawkach przedsionkowo-komorowych.
@@ -184,7 +184,7 @@ Ognisko jest stałe, a załamek P po pobudzeniu przedwczesnym pozostaje ukryty w
 Monomorficzny częstoskurcz komorowy
 Pętla lub ognisko w ścianie lewej komory, zwykle w pobliżu blizny, narzuca sercu rytm około 170/min. Przedsionki pracują dalej niezależnie.
 Szerokie zespoły QRS (ponad 120 ms), wszystkie jednakowe i miarowe. Załamki P, jeśli są widoczne, nie mają związku z QRS. Objętość wyrzutowa i tętno słabną; tętna może nie być.
-Źródło to stały punkt w ścianie dolno-bocznej; blizny i pętli nie narysowano. Brakuje pobudzeń zsumowanych i przechwyconych.
+Źródło to stały punkt w koniuszku lewej komory; blizny i pętli nie narysowano. Brakuje pobudzeń zsumowanych i przechwyconych.
 Torsade de pointes
 Odstęp QT jest długi: komórki repolaryzują się późno i niejednorodnie. Po przerwie pobudzenie przedwczesne trafia na załamek T i zaczyna się częstoskurcz, którego źródło przesuwa się z każdym okrążeniem.
 Najpierw: długi QT. Potem szerokie i szybkie zespoły QRS, które zmieniają amplitudę i zdają się skręcać wokół linii izoelektrycznej. Tutaj ustaje samoistnie, ale może przejść w migotanie komór.
@@ -345,3 +345,21 @@ Skopiuj link do aplikacji
 Link skopiowany
 Inne aplikacje…
 Szczegóły modelu
+ECG: from zero to hero
+Ten rytm
+Fazy
+Fazy uderzenia serca
+Zatrzymaj lub wybierz moment, aby przeczytać, co się dzieje.
+Poprzedni moment
+Następny moment
+poprzedni i następny moment
+{x} uderzeń na minutę
+Brak skutecznego uderzenia serca
+Wybierz rytm
+Ciemny motyw
+Od czego chcesz zacząć?
+Lekcje z przewodnikiem
+Dwadzieścia krótkich lekcji, od zera do przypadków klinicznych.
+Symulacja
+Serce w 3D do swobodnego odkrywania: 21 rytmów i 12 odprowadzeń.
+Nauka

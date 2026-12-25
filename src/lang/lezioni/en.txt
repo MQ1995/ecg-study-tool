@@ -1,0 +1,1233 @@
+Position of the + pole
+Direction of the arrow
+First arrow
+Second arrow
+patient’s right
+patient’s left
+diagram
+Answer to see the tracing
+above
+below
+on the line
+{0} small squares
+Enlarged QRS, not to scale
+Three correct answers
+Answers
+Another one
+Correct.
+That’s not right.
+Correct answer
+Your answer
+Where the signal comes from
+Resting cells and active cells
+The electrode
+What it records, and why one is not enough
+The lead
+The two poles and the direction of the tracing
+Measuring between two points
+While the heart depolarizes, a small potential difference of about 1 millivolt (mV) appears between two points on the skin.
+The electrocardiograph measures it between a positive pole (<b>+</b>) and a negative pole (<b>−</b>). The pair of poles is called a <b>lead</b>.
+To keep things simple, there is only a small piece of muscle here. The activation front is shown in yellow: these are the cells that are depolarizing at that moment.
+When the wave moves toward the +
+The wave starts on the − side and moves toward the +. As long as it is approaching, the tracing stays above the <b>baseline</b>, the flat line between one wave and the next.
+Once all the cells are active, there is no longer any difference between one area and another, and the tracing returns to the baseline. <b>A flat line</b> therefore means that the charge is not changing at that moment, which can also happen when all the muscle is active.
+When the wave moves away from the +
+The wave is the same as before, but the two poles have been swapped and it now starts on the + side. What will the tracing look like?
+Above the baseline
+Below the baseline
+Flat
+The wave is moving away from the +, so the tracing drops below the baseline. The muscle activated just as before; only the poles have changed.
+When the wave passes crosswise
+Now the two poles are at the sides and the wave passes between them, at the same distance from both. What will the tracing look like?
+Almost flat
+The two poles record almost the same voltage, so the difference is close to zero and the tracing stays almost flat.
+On a real ECG you will often see a biphasic wave in this situation, half above and half below the line. This happens because the direction of activation changes during the beat, so it first approaches the + and then moves away from it.
+Rotate the lead
+Drag the <b>+</b> pole around the muscle and watch how the tracing changes. The wave in the muscle always stays the same.
+Find the position with the tallest wave
+Find the position with the deepest wave
+Find a position where the wave almost disappears
+Lead II on the body
+In lead II the − pole is on the right arm and the + pole is on the left leg. The ventricles activate mainly downward and to the left, so toward the +. This is why the <b>QRS</b>, the group of waves produced by the ventricles, is tall and positive in lead II.
+With 10 electrodes you obtain <b>12 leads</b>, which record the same beat from 12 different directions.
+Try aVR
+In aVR the + is on the right arm, while the ventricles activate downward and to the left. What will the QRS look like?
+Mostly positive
+Mostly negative
+Activation moves away from the right arm, where the + is, so the QRS in aVR is mostly negative.
+<b>On the ward.</b> If the QRS is positive in aVR and all the waves in lead I are negative, including the P wave, check the arm electrodes immediately, because they have probably been swapped.
+Key points
+A lead measures the <b>potential difference between two poles</b>.
+If activation moves toward the +, the tracing <b>goes up</b>; if it moves away from the +, it <b>goes down</b>. If it passes crosswise, the tracing stays <b>almost flat</b> or becomes biphasic.
+The 12 leads record the same beat from different directions.
+Limits of this diagram
+In this diagram the cells all repolarize together and the line stays flat. In the real heart, repolarization follows an order of its own and produces the T wave, which you will see later.
+The vector
+How the currents of the heart add up
+One arrow for each area
+This is a normal beat, paused halfway through the QRS. Each area that is activating generates a small current with its own direction and strength, which can be drawn as an <b>arrow</b>.
+The tip shows the direction of activation, and the length shows the strength of the current.
+the dot marks the moment shown
+Two opposite arrows
+Two areas activate at the same moment, with the same strength and in opposite directions. How much signal reaches the skin?
+Twice as much
+Almost none
+Only that of the nearest area
+The two currents cancel out and almost nothing reaches the skin.
+This happens all the time in the heart. Much of the electrical activity cancels out in this way, and the ECG records only what is left.
+sum is zero
+The sum of two arrows
+Drag the two orange tips. The green arrow is their sum, which is what is recorded from a distance.
+Make the sum as long as possible
+Reduce the sum almost to zero
+The sum of the whole heart
+These are the arrows of a single instant, each with its own direction. If you add them all together, what is left?
+Almost nothing, they cancel out
+A single arrow
+One arrow for each ventricle
+Many of the arrows cancel each other out, but not all of them. The ones that are left add up to a single arrow.
+This arrow is the <b>cardiac vector</b> and represents the electrical activity of the whole heart at that instant. Move the slider to place the arrows one after another. The vector runs from the start of the first arrow to the tip of the last.
+Line up the arrows
+Why it points to the left
+The left ventricle, seen here in cross-section, has the thicker wall because it has to pump blood to the whole body. Having more muscle, it generates stronger currents, which pull the sum toward its side.
+This is why, at the peak of the QRS, the normal vector points <b>to the left and downward</b>.
+The path of the vector during the QRS
+As the ventricles activate, the vector changes direction and length, and its tip traces a loop. The whole loop takes about a tenth of a second.
+First the <b>septum</b>, the wall between the two ventricles, activates and the vector points forward. Then the <b>walls</b> activate and the vector points to the left, downward and backward. Last come the <b>bases</b>, the part of the ventricles near the valves, and the vector points upward.
+Moment in the QRS
+Septum
+Walls
+Bases
+Right ventricular hypertrophy
+If the pressure in the lungs stays high for a long time, the wall of the right ventricle thickens. Where does the vector shift?
+To the right
+To the left
+It stays where it was
+There is more muscle on the right and the currents are stronger, so the sum shifts to the right.
+On the ECG this is called <b>right axis deviation</b>. Later you will learn to recognize it by looking at leads I and aVF.
+The cardiac vector is the <b>sum of all the currents</b> in the heart at a given instant.
+Opposite currents cancel out, and the ECG records only what is left.
+In a normal heart the left ventricle dominates, so the main vector points <b>to the left and downward</b>.
+The vector shifts toward the side where there is more muscle and away from dead areas, for example after an infarction.
+Projection
+From the vector to the tracing
+The projection of the vector
+A lead records only the part of the vector that lies <b>along its axis</b>. This part is called the projection, and you can picture it as the shadow of the arrow on the axis.
+The thin line is the axis of lead I, which runs from the right arm (−) to the left arm (+). The thick segment is the projection. When it extends toward the +, the tracing goes up.
+Move the vector
+Drag the green tip and watch how the projection and the tracing change.
+Make the tracing go as high as possible
+Bring the projection to zero without shortening the arrow
+Make the tracing go below the line
+In which lead is it tallest?
+Three leads record the same vector. In which one will the QRS be tallest?
+The vector is parallel to the axis of lead II, so in lead II the projection is as long as the arrow. In leads I and III it is about half as long.
+Adding the two halves gives the height in lead II, so <b>I + III = II</b>. This holds at every instant of the beat, and you will see why in the lesson on Einthoven’s triangle.
+How the QRS is formed
+This is the vector of a normal beat, greatly slowed down. As it turns, its projection onto lead II lengthens and shortens, and for a moment it falls on the − side.
+At every instant, <b>the height of the tracing matches the length of the projection</b>.
+The same beat in six leads
+When the vector is longest, it points downward and to the left. In which lead will the QRS be most negative?
+The + of aVR is on the right arm, on the opposite side from the vector, so the projection falls toward the −.
+Now look at the other leads and find the one with the tallest QRS.
+In <b>lead I</b> the projection points toward the +, but it is shorter than the arrow.
+<b>Lead II</b> has the tallest QRS because its axis is almost parallel to the vector.
+<b>Lead III</b> is positive but small, because the main vector is almost perpendicular to its axis.
+<b>aVR</b> is almost entirely negative.
+<b>aVL</b> is small like lead III, for the same reason.
+<b>aVF</b> is tall because the vector points toward the feet.
+From the tracing to the vector
+In practice you start from the tracing and work out the direction of the vector. On this ECG the QRS is positive in lead I and negative in aVF. Where does the vector point?
+To the left and upward
+To the left and downward
+To the right and downward
+If lead I is positive, the vector points to the left. If aVF is negative, the vector points away from the feet, so upward.
+You have just estimated the <b>cardiac axis</b>. Here lead II is negative too, so the axis is beyond −30° and this is called <b>left axis deviation</b>. If lead II were positive, the axis would usually still be normal.
+Exercise
+Drag the arrow in the direction you think this QRS has. The sign in I and aVF gives the quadrant, and the height tells you which of the two axes the vector is closer to. Use lead II to confirm.
+Three correct directions
+Check
+Another ECG
+Each lead records the <b>projection of the vector onto its own axis</b>.
+If the vector is parallel to the axis, the wave is tall; if it is perpendicular, the wave is small; if it points toward the −, the wave is negative.
+The QRS has positive and negative peaks because <b>the vector changes direction</b> while the ventricles activate.
+Leads I and aVF are enough to find the quadrant the vector points to.
+Limits of this model
+The real tracing also depends on how much muscle is close to the electrode. This matters most in V1-V6, which are a few centimeters from the heart. For the limb leads the projection model works well.
+Einthoven’s triangle
+Leads I, II and III and how they are related
+The wheel of the six axes
+The chest leads V1-V6
+The horizontal plane of the chest
+Placing the electrodes
+Landmarks, swapped electrodes, artifacts
+ECG paper and heart rate
+Squares, millivolts, beats per minute
+Waves and intervals
+Normal values for P, PR, QRS, ST, T and QT
+The cardiac axis
+Normal, left deviation, right deviation
+A method for reading any ECG
+What to check, in order
+Slow rhythms and AV blocks
+From a long PR to complete block
+Narrow-complex tachycardias
+Sinus tachycardia, fibrillation, flutter, PSVT
+Wide QRS and cardiac arrest rhythms
+Ventricular tachycardia, torsades, VF
+Recognizing them in V1 and V6
+Ischemia and infarction
+Recognizing the affected wall and the emergencies
+Potassium, QT, pacemakers
+Other changes to recognize
+Clinical cases
+Ten patients to assess
+The basics
+The 12 leads
+Reading an ECG
+Recognizing abnormalities
+The orange arrow shows the correct direction.
+The axis is at {0}, so it is deviated to the right.
+The axis is at {0}, so it is deviated to the left.
+The axis is at {0}. It is normal even though aVF is negative, because lead II is still positive.
+The axis is at {0}, so it is normal.
+Lessons
+First cursor
+Second cursor
+Resume the animation
+Pause the animation
+Press the buttons to explore
+Lead
+Next lesson
+Back to lessons
+Next
+Learn the ECG from zero
+Twenty short lessons with exercises, from the heart cell to reading a 12-lead ECG.
+Resume: {0}
+Continue: {0}
+Start
+Completed
+Exit
+Back
+Learn to read the ECG, starting from zero.
+Hide this suggestion
+Complete the reading
+Next question
+QRS: 160 ms, 4 small squares
+Which rhythm is it?
+rest
+active
+recharging
+potential of one cell, diagram
+First the electrical impulse, then the contraction
+With every beat, the cells of the heart change their electrical charge and contract immediately afterward.
+The ECG records <b>only the electrical activity</b>. The active areas are shown in yellow and orange.
+The cell at rest
+This is a small group of heart muscle cells. At rest, the inside of the cell is negative compared with the outside, by about <b>90 millivolts (mV)</b>.
+This difference depends mainly on <b>potassium</b>, which leaves the cell and makes the inside negative. That is why an abnormal potassium level in the blood can change the ECG.
+negative inside
+positive outside
+What you see here
+These are <b>cardiomyocytes</b>, the cells of the heart muscle. They are about a tenth of a millimeter long and they branch, so each one is connected to several neighboring cells. The dark oval in the center is the nucleus.<br><br>The crosswise stripes are the <b>sarcomeres</b>, the units that shorten during contraction. In reality they are much closer together; here they have been spaced out to make them visible.
+What happens when the cell activates
+Move the slider to follow one beat of the cell.
+When the cell <b>activates</b>, sodium enters and the inside becomes positive within a couple of milliseconds. While it <b>stays active</b>, calcium enters and makes it contract. When it <b>recharges</b>, potassium leaves and the inside becomes negative again.
+One beat of the cell
+Find the moment when the cell activates
+Reach the end of recharging
+The technical terms
+Activation is called <b>depolarization</b>, and recharging is called <b>repolarization</b>. The curve is the action potential. While it is active, a cell cannot respond to a new impulse. This interval is called the refractory period.
+All the cells at rest
+All the muscle is at rest and every cell has the same charge. How much signal reaches the skin?
+The maximum, because they are all charged
+None
+It depends on how many cells there are
+On the outside of the cells the charge is the same everywhere. Without a difference between one point and another, no current flows and the electrode records nothing.
+The same is true when all the cells are active. A signal forms only where an active area borders on a resting one.
+How the impulse spreads
+An active cell activates its neighbors through the <b>intercalated discs</b>, the dark lines where two cells touch. The boundary between the active area and the resting area is called the <b>activation front</b>, shown here in yellow, and it advances along the muscle.
+The green arrow shows the direction and strength of the current at the front. This is the current that the ECG records.
+The cells contract just after the front has passed. The contraction does not appear on the ECG.
+The conduction system
+The impulse starts in the <b>sinoatrial node</b>, crosses the atria and reaches the <b>atrioventricular node</b> (AV node). Here it slows down, which gives the ventricles time to fill.
+It then travels through the <b>bundle of His</b>, the two <b>bundle branches</b> and the <b>Purkinje fibers</b>, and the ventricles activate in less than a tenth of a second.
+AV node
+A normal tracing in an unresponsive patient
+The monitor shows a regular rhythm and a normal tracing, but the patient does not respond. What do you check first?
+The electrodes
+Breathing and pulse
+Blood pressure with the cuff
+The ECG shows that the electrical impulse is reaching the muscle, but it does not tell you whether the heart is pumping blood.
+<b>On the ward.</b> An organized rhythm without a pulse is a cardiac arrest and is called <b>pulseless electrical activity</b> (PEA). Call for help and start chest compressions.
+At rest, the inside of the cells is negative. When they activate (depolarization) it becomes positive, then it becomes negative again (repolarization).
+The signal forms <b>at the boundary</b> between active and resting areas.
+The impulse passes in order through the sinoatrial node, atria, AV node, bundle of His, bundle branches and Purkinje fibers.
+The ECG shows electrical activity and <b>does not tell you whether the heart is pumping blood</b>. The pulse has to be checked on the patient.
+What the electrode is for
+The body contains water and salts, so it conducts current. The electrical activity of the heart reaches the skin, but it is greatly weakened, to about <b>1 millivolt (mV)</b>.
+The electrode is an adhesive patch with conductive gel that picks up the signal and passes it to the cable. <b>It only records</b> and does not send any current into the patient.
+What it records
+The disc represents the body, which conducts current. In the center there is a small piece of muscle that activates from one side to the other, and on the edge there is an electrode.
+When the wave <b>approaches</b> the electrode, the electrode records a positive voltage. When the wave <b>moves away</b>, it records a negative one.
+Move the electrode
+Drag the electrode around the muscle and watch the tracing.
+Place it on the side where the wave arrives
+Place it on the side where the wave starts
+The effect of distance
+The signal weakens quickly with distance. Move the slider to take the electrode farther from the muscle.
+<b>On the ward.</b> The tracing can be small even if the heart is healthy, when there is more fat, more air (COPD) or fluid in the pericardium between the heart and the electrodes.
+Distance of the electrode
+Reduce the wave to half
+Is one electrode enough?
+You connect a single, properly applied electrode to the monitor. What do you see?
+A normal tracing
+A smaller tracing
+No usable tracing
+The monitor measures the <b>potential difference</b> between two points. With only one electrode, there is no second point to compare with.
+On the ECG the second point is another electrode, or the average of several electrodes.
+Ten electrodes, twelve leads
+A full ECG needs <b>10 electrodes</b>, 4 on the limbs and 6 on the chest. The <b>12 leads</b> are obtained by comparing these electrodes with each other, so they do not correspond to 12 cables.
+The right leg electrode (black) is not part of any lead. The machine uses it to reduce interference.
+Area
+Limbs
+Chest
+The limb electrodes provide six leads: I, II, III, aVR, aVL and aVF.
+Each of the six chest electrodes provides one lead, from V1 to V6. Here you see the axis of <b>V3</b>. The + is the electrode, while the − is a calculated point, the average of both arms and the left leg, which falls roughly at the center of the chest.
+Preparing the skin
+An ECG is often unreadable because the electrodes make poor contact. Before applying them:
+dry the skin, and clean it if it is greasy or has cream on it;
+if hair prevents good contact, clip it;
+check that the gel is not dry, because electrodes from a pack opened days ago stick poorly;
+arrange the cables so that they do not pull;
+ask the patient to relax and rest their arms.
+The electrode records a very small voltage and does not send any current into the patient.
+If the wave approaches the electrode, the tracing goes up; if it moves away, the tracing goes down.
+With more fat, air or fluid in between, the <b>tracing is smaller</b>.
+What is measured is always a <b>difference</b> between two points, so one electrode is not enough.
+10 electrodes give 12 leads.
+right arm
+left arm
+left leg
+The three bipolar leads
+The electrodes on the two arms and the left leg form three pairs. These are the first three leads, introduced in the early twentieth century.
+<b>Lead I</b>: from the right arm (−) to the left arm (+).
+<b>Lead II</b>: from the right arm (−) to the left leg (+).
+<b>Lead III</b>: from the left arm (−) to the left leg (+).
+The triangle
+Willem Einthoven represented them as the sides of an equilateral triangle with the heart at the center. The body does not have this shape, but it works well as an approximation.
+The vector is projected <b>onto all three sides at the same time</b>, and each projection corresponds to a tracing.
+Imagine three different heights. If you climb 5 from the right arm to the left arm, and another 3 from the left arm to the leg, you have climbed 8 from the right arm to the leg.
+Voltages work in the same way. Pause the beat at any point and check the sum, which <b>holds at every instant</b>.
+An example with numbers
+At the same instant the tracing is at 6 small squares in lead I and at 10 in lead II. How many small squares is it in lead III?
+4 small squares
+8 small squares
+16 small squares
+If I + III = II, then III = II − I, so 10 − 6 = 4 small squares.
+The machine does the same calculation. It measures two leads and <b>derives the other four</b> limb leads. That is why one badly placed electrode alters several leads.
+Finding the electrode with poor contact
+Two leads show interference and one is clean. The electrode to check is the one <b>shared by the two noisy leads</b>.
+Which electrode do you check?
+Leads I and II both use the right arm electrode. Lead III does not use it and stays clean.
+Leads I and III both use the left arm electrode. Lead II does not use it and stays clean.
+Leads II and III both use the left leg electrode. Lead I does not use it and stays clean.
+The ward monitor
+Monitors with few cables usually show lead II, where the P wave is easy to see and the QRS is tall. It is suitable for following the <b>rhythm</b>.
+<b>It is not enough to detect an infarction</b>, because lead II records from a single direction and many walls are left out. If the patient has chest pain, a 12-lead ECG is needed.
+<b>Lead I</b> runs from the right arm to the left arm, <b>lead II</b> from the right arm to the left leg, <b>lead III</b> from the left arm to the left leg. The second one is always the + pole.
+<b>I + III = II</b> at every instant.
+If two of the three leads show interference, check the electrode they share.
+The monitor is for following the rhythm. To look for an infarction you need 12 leads.
+The augmented leads
+The same three electrodes provide three more leads. One electrode acts as the <b>+</b> pole and the average of the other two acts as the <b>−</b> pole.
+<b>aVR</b> has its + on the right arm. The R stands for <i>right</i>.
+<b>aVL</b> has its + on the left arm. The L stands for <i>left</i>.
+<b>aVF</b> has its + on the left leg. The F stands for <i>foot</i>.
+What “aV” means
+V stands for voltage and a for augmented. The signal in these leads would be smaller, so the machine amplifies it to make it comparable with the others.
+The six limb axes
+The six limb leads lie in the same plane, the frontal plane. If you extend the axes on both sides, there are 30° between one line and the next.
+Zero is on the patient’s left, where lead I points. Going <b>downward the angles are positive</b>, and aVF, which points toward the feet, is at 90°. At how many degrees is lead II, which comes just before aVF?
+There are 30° between one line and the next, so just before aVF, at 90°, comes lead II at 60°.
+Now choose the other leads and see where the + is.
+One vector in six leads
+Drag the green tip and watch how the six leads change.
+Make aVF the tallest
+Make lead I almost flat
+Bring aVL to its maximum
+Make aVR positive
+Contiguous leads
+Neighboring leads look at the same area of the heart and are called <b>contiguous</b>.
+Lead group
+Inferior
+Lateral
+<b>II, III and aVF</b> look at the inferior wall, the one resting on the diaphragm.
+<b>I and aVL</b> look at the upper part of the lateral wall.
+<b>aVR</b> records from above and from the right. It is usually almost entirely negative, and any change in its appearance should be reported.
+Opposite leads
+When a wall is ischemic, the leads that look at it change in one direction and the opposite leads change the other way. Which limb lead is almost opposite to lead III?
+Lead III is at 120° and aVL at −30°, so they are 150° apart.
+<b>On the ward.</b> In an inferior infarction the ST rises in lead III and falls in aVL, often before the elevation is even obvious. This is called a <b>reciprocal change</b>, and you will meet it again in the lesson on infarction.
+Recognize the lead
+The heart is normal and the vector points downward and to the left.
+Which limb lead has an almost entirely negative QRS?
+Its + is at the upper right, on the opposite side from the vector.
+Which leads look at the inferior wall?
+Their + is at the bottom, toward the feet.
+Which leads are contiguous?
+They are 30° apart and look at the high lateral wall.
+The vector points straight toward the feet. Which lead is almost flat?
+The axis of lead I is horizontal, so it is perpendicular to a vertical vector.
+<b>aVR</b> records from the right arm, <b>aVL</b> from the left arm, <b>aVF</b> from the feet.
+Together with leads I, II and III they form six axes, 30° apart.
+<b>II, III and aVF</b> look at the inferior wall, <b>I and aVL</b> at the high lateral wall.
+Leads that are almost opposite, such as III and aVL, show opposite changes.
+back
+<b>V1 and V2</b> are on either side of the sternum. They look at the septum and at the right ventricle, which is closer to them.
+Anterior
+<b>V3 and V4</b> look at the anterior wall of the left ventricle, as far as the apex.
+Lateral
+<b>V5 and V6</b> look at the lateral wall of the left ventricle.
+What the limb leads cannot show
+The six limb leads all lie in the frontal plane. What do they record if the vector points <b>forward</b>, toward the front of the chest?
+Rotate the arrow with the slider.
+Toward the chest
+Point the arrow straight forward
+The horizontal plane
+When the vector points forward, I, II and aVF become almost flat because their axes are perpendicular to it. V2, which is on the front of the chest, records a tall wave instead.
+The <b>chest (precordial) leads</b>, from V1 to V6, are arranged around the chest in a roughly horizontal plane. Here the chest is seen from the patient’s feet, as on a CT scan, with the front of the chest at the top.
+Each chest lead compares its own electrode with the average of both arms and the left leg. The + is always <b>the electrode on the chest</b>.
+This is <b>V6</b>, on the left side of the chest. The vector points toward the electrode and the QRS is positive. What will the QRS look like in <b>V1</b>, to the right of the sternum?
+At the peak of the QRS the vector points away from V1, so the QRS is mostly negative.
+Now go through the leads from V1 to V6 and see how the QRS changes.
+In <b>V1</b> the negative wave, the S, is larger than the positive one, the R, because the vector of the left ventricle points away from the electrode.
+In <b>V2</b> the S reaches its greatest depth.
+In <b>V3</b> the R has grown, but the S is still slightly larger.
+In <b>V4</b> the R is larger than the S.
+In <b>V5</b> the R is the tallest, because the electrode is in front of the left ventricle.
+In <b>V6</b> the R is still tall, but a little less so because the electrode is farther away.
+R wave progression
+From V1 to V6 the R grows and the S shrinks. The point where they are equal is called the <b>transition</b> and is usually in V3 or V4.
+If the R stays small as far as V4, this is called <b>poor R wave progression</b>. It can indicate an old anterior infarction, but often the electrodes have been placed too high.
+The walls seen by the chest leads
+The chest electrodes are a few centimeters from the heart and record mainly the muscle in front of them.
+Pair of leads
+Which wall?
+Consider both the limb leads and the chest leads.
+V3 and V4 are in front of the anterior wall.
+Inferior
+Their + is at the bottom.
+V5 and V6 look at the lower part of the lateral wall, I and aVL at the upper part.
+V1 and V2 are on either side of the sternum, in front of the septum.
+Which wall do the highlighted leads look at?
+The limb leads record in the frontal plane, the <b>chest leads in the horizontal plane</b>.
+From V1 to V6 the R grows, and it usually becomes larger than the S in V3 or V4.
+<b>V1-V2</b> look at the septum, <b>V3-V4</b> at the anterior wall, <b>V5-V6</b> at the lateral wall.
+The chest electrodes must be placed at the exact point, because a few centimeters are enough to change the tracing.
+Fourth intercostal space, <b>right edge</b> of the sternum.
+Fourth intercostal space, <b>left edge</b> of the sternum, at the same level as V1.
+Fifth intercostal space, on the <b>midclavicular line</b>, which runs down from the middle of the collarbone. V4 is placed before V3.
+<b>Halfway</b> between V2 and V4.
+At the <b>same level as V4</b>, on the anterior axillary line, where the fold of the armpit begins.
+At the <b>same level as V4</b>, on the midaxillary line, in the middle of the armpit.
+Clean
+The baseline is steady and the waves are sharp.
+Tremor
+The interference comes from <b>tense muscles</b>, due to shivering, cold, tension or Parkinson’s disease. Cover the patient and have them rest their arms and legs fully. If that is not enough, move the limb electrodes closer to the trunk and note it on the ECG.
+Drift
+The baseline rises and falls because of <b>breathing, movement or poor contact</b>. Fix the electrodes and wait until the patient is still.
+Mains
+The line is thick and regular because of <b>mains interference</b>, 50 oscillations per second (60 in some countries). Move the cables away from sockets and equipment, and check the right leg electrode.
+Detached
+<b>A flat line or one with very large jumps</b> means that an electrode or a cable has come off. Look at the patient first, then at the connections.
+The limb electrodes
+Europe and many other countries use the colors of the IEC standard. Starting from the patient’s right arm and going clockwise as you face the patient, they are <b>red, yellow, green and black</b>. The United States uses the AHA code, with white, black, red and green in the same order.
+They are applied just above the wrists and ankles, where there is less hair and less muscle. If you have to place them on the trunk, note it on the ECG, because the tracing changes.
+<b>Red</b>: right arm
+<b>Yellow</b>: left arm
+<b>Green</b>: left leg
+<b>Black</b>: right leg
+The colors of the chest leads
+V1 red, V2 yellow, V3 green, V4 brown, V5 black, V6 violet. Four of these colors are the same as those of the limb leads, and some machines use different ones, so <b>always check the label on the cable</b>.
+Finding the fourth intercostal space
+This is the reference point for all the chest electrodes, and miscounting is a very common mistake.
+Run a finger down the sternum from the top until you feel a ridge. This is the <b>angle of Louis</b>. Beside it is the second rib, and just below that is the second space. From there, move down to the third and then to the <b>fourth</b>.
+Angle of Louis
+Second space
+Third space
+Fourth space
+The order of the chest electrodes
+You start with V1 and V2, and then it is best to place <b>V4 before V3</b>. Why?
+Because V4 is the most important lead
+Because V3 goes halfway between V2 and V4
+Because V3 would cover the site of V4
+V3 goes halfway between V2 and V4, so V4 has to be in place before you can find the point.
+V5 and V6 are placed last, at the same level as V4. Choose an electrode to see where it goes.
+If the patient has large breasts
+Place V4, V5 and V6 <b>under</b> the breast, on the chest wall. First ask for permission and explain what you are about to do, then cover the patient as soon as possible.
+Electrode position exercise
+Where do you place <b>{0}</b>?
+Fourth space, right of the sternum
+Fourth space, left of the sternum
+Halfway between V2 and V4
+Fifth space, midclavicular line
+Level of V4, anterior axillary line
+Level of V4, midaxillary line
+V1 and V2 too high
+V1 and V2 are often placed in the second or third space. What can appear on the ECG?
+Nothing, a few centimeters do not change the tracing
+A change that looks like a disease
+Only a smaller tracing
+A second peak can appear in V1, similar to that of right bundle branch block, or the R may grow poorly, as in an old infarction.
+<b>On the ward.</b> If the P wave in V1 is entirely negative, the electrode may be too high. When you repeat an ECG, put the electrodes back in the same places, otherwise the comparison is not reliable.
+Swapped arm electrodes
+This is the most frequent swap. The right arm electrode ends up on the left arm and vice versa. Which lead turns upside down?
+Lead I compares the two arms, so if the electrodes are swapped, the + and the − are reversed too.
+Compare the two recordings of the same heart.
+Recording
+Correct
+Swapped
+Lead I is positive and aVR is negative.
+<b>Lead I is upside down</b>, including the P wave. Leads II and III have changed places, and so have aVR and aVL. The chest leads are practically the same.
+How to tell it apart from dextrocardia
+In dextrocardia the heart is on the right and the chest leads are abnormal too, with the R getting smaller from V1 to V6. If only the arm electrodes are swapped, the chest leads are normal.
+Recognizing artifacts
+An artifact can look like an arrhythmia. Here the line is thick and oscillates regularly. Where does the interference come from?
+From the patient’s muscles
+From the mains supply
+From a detached electrode
+The oscillation is too regular to be muscle tremor, so it comes from the mains supply.
+Now compare it with the other artifacts.
+Type of artifact
+An alarm on the monitor
+The monitor alarm goes off and shows rapid, disorganized waves that look like ventricular fibrillation. The patient is brushing their teeth and waves at you. What do you do?
+Get the defibrillator
+Check the electrodes and cables
+Silence the alarm and come back later
+A patient who is awake and waving at you is not in ventricular fibrillation. The waves are a movement artifact.
+<b>Look at the patient first, then at the monitor.</b> If the patient does not respond and is not breathing normally, it is a cardiac arrest. Call for help and start chest compressions.
+With the IEC colors, red goes on the right arm, yellow on the left arm, green on the left leg, black on the right leg.
+V1 and V2 go in the <b>fourth intercostal space</b>, which you find starting from the angle of Louis.
+V4 is placed before V3. V5 and V6 are at the same level as V4.
+If lead I is entirely negative and aVR is positive, check that the <b>arm electrodes</b> have not been swapped.
+If the tracing looks strange, check the patient first and then the electrodes.
+ECG paper
+The paper runs at a constant speed, <b>25 millimeters per second</b>. Time is measured horizontally, and the amplitude of the waves vertically.
+Part of the grid
+1 small square
+1 large square
+5 large squares
+A small square measures 1 mm. Horizontally it is worth <b>40 ms</b> (0.04 seconds), vertically <b>0.1 mV</b>.
+A large square measures 5 mm. Horizontally it is worth <b>200 ms</b> (0.2 seconds), vertically <b>0.5 mV</b>.
+Five large squares measure 25 mm. Horizontally they are worth <b>one second</b>.
+The RR interval
+Drag the two cursors to the peaks of two neighboring R waves. The distance between them is called the <b>RR interval</b>.
+Place the cursors on two neighboring R waves
+Calculating the heart rate
+There are 300 large squares in one minute. Count the large squares between two R waves and divide: <b>300 ÷ number of large squares</b>.
+There are 4 large squares between these two R waves. How many beats per minute?
+300 ÷ 4 = 75 beats per minute.
+It is worth memorizing the sequence <b>300, 150, 100, 75, 60, 50</b>, which corresponds to 1, 2, 3, 4, 5 and 6 large squares.
+schematic tracing
+Heart rate exercise
+The first R wave falls on a thick line. Count the large squares to the next R wave.
+How many beats per minute?
+There are {0} large squares between two R waves, so 300 ÷ {0} = {1}.
+Heart rate in irregular rhythms
+If the RR intervals are all different, the rule of 300 does not work. Count the QRS complexes in <b>6 seconds</b>, which is 30 large squares, and multiply by 10.
+These are 6 seconds of atrial fibrillation. What is the rate?
+70 per minute
+110 per minute
+150 per minute
+There are 11 QRS complexes, and 11 × 10 = 110 beats per minute.
+The long strip at the bottom usually lasts 10 seconds. In that case, count all the QRS complexes and multiply by 6.
+The machine settings
+At the bottom of the ECG you will find <b>25 mm/s, 10 mm/mV</b>. If these values are different, all the measurements change.
+This heart is beating at 70 per minute. If the paper runs at <b>50 mm/s</b> and you count the large squares as usual, what rate do you get?
+35 per minute
+140 per minute
+The paper runs twice as fast, so there are twice as many large squares between two R waves and the rate appears to be half.
+Try the other settings too.
+Setting
+Double amplitude
+Normal speed. There are just over 4 large squares between two R waves, which is 70 beats per minute.
+The paper runs at double speed. The waves look wide and the rate appears to be 35 per minute.
+At 20 mm/mV the waves are twice as tall and can be mistaken for hypertrophy.
+A small square is worth <b>40 ms</b> and 0.1 mV, a large square <b>200 ms</b> and 0.5 mV.
+If the rhythm is regular, the rate is <b>300 ÷ large squares</b> between two R waves.
+If the rhythm is irregular, count the QRS complexes in 6 seconds and multiply <b>× 10</b>, or in 10 seconds × 6.
+A rate below 60 per minute is called bradycardia, and above 100 tachycardia. Always assess the patient, because 45 per minute can be normal in an athlete.
+Check that the settings are 25 mm/s and 10 mm/mV.
+The three waves of a beat
+The <b>P</b> wave corresponds to activation of the atria, the <b>QRS</b> to activation of the ventricles, and the <b>T</b> wave to their recharging (repolarization).
+The atria repolarize too, but the signal is small and hidden by the QRS.
+The P wave
+The impulse starts in the sinoatrial node, at the upper right, and travels down to the left. This is why a normal P wave is <b>positive in lead II and negative in aVR</b>. It lasts less than 120 ms, which is less than 3 small squares.
+If a P wave with these features precedes every QRS, the impulse arises in the sinoatrial node and the rhythm is called <b>sinus rhythm</b>.
+The PR interval
+It is measured <b>from the start of the P wave to the start of the QRS</b>. It is the time the impulse takes to travel from the atria to the ventricles, and most of it is the delay in the AV node.
+It is normally between <b>120 and 200 ms</b>, or 3 to 5 small squares.
+Place the cursors at the start of the P wave and the start of the QRS
+QRS duration
+It is measured from the start of the first wave of the QRS to the end of the last one. The tracing is enlarged here.
+It is normal below <b>120 ms</b>, or less than 3 small squares, and is usually between 70 and 100 ms. A narrow QRS means that the impulse has traveled through the bundle of His and the Purkinje fibers, which conduct very fast.
+Place the cursors at the start and end of the QRS
+Naming the waves of the QRS
+Every positive wave is called <b>R</b>. A negative wave is called <b>Q</b> if it comes before the R and <b>S</b> if it comes after. A second R is written R′. A lowercase letter indicates a small wave, so rS means a small r and a deep S.
+The ST segment
+After the QRS the ventricles are fully activated. There is no potential difference between one area and another, and the line is almost flat. The point where the QRS ends is called the <b>J point</b>.
+The ST segment is normally <b>on the baseline</b>. If it rises by 1 mm in two contiguous leads, or falls by as little as half a millimeter, there may be ischemia. In patients with chest pain it is the first segment to look at.
+The T wave
+It corresponds to repolarization of the ventricles, which is slower than depolarization. This is why the T wave is wide and rounded. It usually has <b>the same polarity as the QRS</b>.
+It is normal for it to be negative in aVR, and often in V1 too. If it is negative in several contiguous leads, or has recently become negative, it should be reported.
+Why the T wave has the same polarity as the QRS
+Repolarization is the reverse of depolarization, so you would expect a wave of opposite polarity. However, the outer cells, which activate last, repolarize first. The two reversals cancel out and the T wave has the same polarity as the QRS.
+The QT interval
+It is measured from the start of the QRS to the <b>end of the T wave</b>. It includes depolarization and repolarization of the ventricles.
+Place the cursors at the start of the QRS and the end of the T wave
+Corrected QT (QTc)
+When the heart rate increases, the QT gets shorter. To compare ECGs with different rates, the <b>QTc</b> is calculated, which is the QT that would correspond to 60 beats per minute. The machine prints it, but the value should be checked.
+It is prolonged above <b>450 ms</b> in men and above <b>460 ms</b> in women. Above <b>500 ms</b> the risk of serious arrhythmias is high and the doctor must be informed.
+The formula and the quick estimate
+The most widely used formula is Bazett’s: QTc = QT divided by the square root of RR, with times in seconds. It is not very accurate at very high or very low rates.<br><br>As a quick estimate, the QT should be shorter than half the RR. This is only approximate. At slow rates it can miss a long QT, and at fast rates it can make a normal QT look long.
+Normal values exercise
+Compare each measurement with the reference values.
+Four correct answers
+It is between 120 and 200 ms.
+It is over 200 ms. The impulse is delayed, usually in the AV node.
+It is below 120 ms. The impulse has followed an accessory pathway, or did not start in the sinoatrial node.
+It is below 120 ms.
+It is over 120 ms, so the impulse has not followed the normal conduction system.
+It is below 450 ms.
+Above 500 ms the risk of torsades de pointes is high.
+Normal
+Too short
+Too long
+QRS
+schematic tracing, 60 per minute
+<b>P</b>, activation of the atria. Positive in lead II, lasts less than 120 ms.
+<b>PR</b>, from 120 to 200 ms (3 to 5 small squares).
+<b>QRS</b>, activation of the ventricles. Lasts less than 120 ms (3 small squares).
+<b>ST</b>, on the baseline.
+<b>T</b>, repolarization of the ventricles. Usually has the same polarity as the QRS.
+<b>QTc</b>, up to 450 ms in men and 460 ms in women. Above 500 ms, inform the doctor.
+Left deviation
+Right deviation
+Extreme
+What the cardiac axis is
+The <b>axis</b> is the average direction of the vector during the QRS, in the frontal plane. It changes if a ventricle thickens, if an area of muscle dies or if the impulse follows a different path.
+To estimate it you only need <b>leads I and aVF</b>, plus lead II in doubtful cases.
+Estimating the axis with leads I and aVF
+Drag the arrow and watch the QRS in leads I and aVF.
+If <b>both are positive</b>, the axis is normal. With <b>I positive and aVF negative</b>, there may be left axis deviation. With <b>I negative and aVF positive</b>, there is right axis deviation. If <b>both are negative</b>, the axis is extreme.
+Find a normal axis
+Find a left deviation
+Find a right deviation
+Find an extreme axis
+The doubtful case
+Lead I is positive and aVF is negative. The normal axis extends to <b>−30°</b>, so this one could still be normal. To find out, look at lead II. What is the axis?
+Lead II is positive, so the axis is between 0° and −30° and is still normal.
+<b>If lead II is negative, there is left axis deviation.</b> The axis of lead II is at 60°, perpendicular to the direction of −30°. Beyond that limit, the QRS in lead II becomes negative.
+Causes of axis deviation
+The vector shifts <b>toward thickened muscle</b> and <b>away from dead muscle</b>. If a branch of the conduction system is blocked, it shifts toward the area that activates last.
+Direction
+Left
+Right
+<b>To the left, beyond −30°.</b> The most common cause is left anterior fascicular block, in which one of the two divisions of the left bundle branch is blocked. Other causes are inferior infarction, left bundle branch block, left ventricular hypertrophy and pacemakers.
+<b>To the right, beyond 90°.</b> The causes are right ventricular overload (pulmonary embolism, COPD), lateral infarction and left posterior fascicular block. It is normal in children and in many tall, thin young people. If it appears from one day to the next, first check that the arm electrodes have not been swapped.
+Axis exercise
+Look at leads I and aVF, and at lead II in doubtful cases.
+What is the axis?
+Lead I is negative and aVF is positive. The axis is at {0}.
+Leads I and aVF are negative. The axis is at {0}.
+Leads I and aVF are positive. The axis is at {0}.
+Lead I is positive, aVF is negative and lead II is positive. The axis is at {0}.
+Lead I is positive, aVF and lead II are negative. The axis is at {0}.
+The axis on a full ECG
+This is a normal ECG. Look at the highlighted leads.
+Lead I is mainly…
+positive
+negative
+The R is much taller than the S.
+aVF is mainly…
+Here too the R is taller than the S.
+So the axis is…
+Leads I and aVF are positive, so there is no need to check lead II.
+The normal axis ranges from <b>−30° to +90°</b>.
+If leads I and aVF are positive, the axis is normal.
+If lead I is positive and aVF negative, look at <b>lead II</b>. If it is positive, the axis is normal; if it is negative, there is left axis deviation.
+If lead I is negative and aVF positive, there is right axis deviation or the arm electrodes have been swapped.
+An axis that has <b>changed since the previous ECG</b> matters more than one that has always been deviated.
+Anterior
+Why follow an order
+When looking at an ECG, people tend to notice the most obvious abnormality at once and overlook the rest. Always following the same order helps you not to miss anything.
+<b>Before the tracing</b>: patient, symptoms, quality
+<b>Rate and rhythm</b>
+<b>QRS</b>: wide or narrow
+<b>Axis</b>
+<b>Comparison</b> with the previous ECG
+Before the tracing
+<b>Identity.</b> Check name, date and time, because the ECGs of two patients can get mixed up.
+<b>Symptoms.</b> Ask about pain, shortness of breath, palpitations or fainting. The same tracing can be harmless in one patient and urgent in another.
+<b>Quality.</b> Check that it says 25 mm/s and 10 mm/mV, that the baseline is clean and that aVR is negative.
+Rate and rhythm
+Use the long strip at the bottom.
+Calculate the rate with the rule 300 ÷ large squares.
+Check whether the RR intervals are equal. Mark three R waves on the edge of a piece of paper and slide it along the strip. If the marks line up, the rhythm is regular.
+Check that there is a P wave before every QRS and a QRS after every P wave, and that the P wave is positive in lead II and negative in aVR.
+If so, it is <b>sinus</b> rhythm. Then measure the PR interval, which should be 3 to 5 small squares.
+If the QRS lasts 3 small squares or more, the impulse has not followed the normal path. Look at <b>V1 and V6</b> to find out why.
+If it is narrow, check that the R grows from V1 to V6.
+Axis
+Check <b>all twelve</b> leads, one group at a time, and look for an ST segment above or below the baseline.
+If you find it in one group, look at the opposite leads straight away. A reciprocal change makes infarction more likely.
+II, III and aVF look at the inferior wall.
+V1-V4 look at the septum and the anterior wall.
+I, aVL, V5 and V6 look at the lateral wall.
+Check that the T waves have the same polarity as the QRS, and that they are not very tall and peaked, or negative in one group of leads.
+Then read the printed QTc and verify that the machine has identified the end of the T wave correctly.
+Writing the conclusion
+At the end, summarize what you have found, always in the same order. For this ECG you could write:
+“Sinus rhythm, 70 per minute. PR 170 ms. QRS 85 ms. Normal axis. ST on the baseline. Normal T waves. QTc 400 ms. Unchanged from the previous ECG.”
+The machine also prints its own interpretation, but it <b>is often wrong</b>. Read the ECG yourself first, then compare its interpretation with yours.
+An ECG with an abnormality
+Read it following the same order.
+The rhythm is…
+sinus
+irregular, without P waves
+slow, below 50
+There is a P wave before every QRS, the RR intervals are equal and the rate is about 70 per minute.
+The QRS is… (in V1, measure up to the point where the wave returns to the baseline)
+narrow
+wide
+It lasts about 160 ms, or 4 small squares. After the first peak, which is narrow, there is a second part, low and slow, that still belongs to the QRS. In V1 it is a positive deflection, in lead I a wide, shallow S.
+In V1 you see…
+a single negative wave
+a first peak, then a second, wider one
+The two positive peaks are written rSR′. The second corresponds to the right ventricle, which activates late.
+So it is…
+a right bundle branch block
+an inferior infarction
+a normal ECG
+The QRS is wide, with rSR′ in V1 and a wide S in leads I and V6. You will meet it again in the lesson on bundle branch blocks.
+The order is patient and quality, rhythm, P and PR, QRS, axis, ST, T and QT, comparison.
+Always complete the reading, even if you find an abnormality straight away, because there may be others.
+Always look for a <b>previous ECG</b> to compare with.
+If the patient is unwell, call for help before completing the reading.
+Mobitz 1
+Mobitz 2
+Complete AV block
+The two causes of a slow rhythm
+Bradycardia can have two causes. Either <b>the sinoatrial node generates too few impulses</b>, or <b>the impulses do not get through</b> from the atria to the ventricles.
+To tell them apart, check whether every P wave is followed by a QRS.
+The rate is below 60 per minute. The P wave is normal, the PR is constant and every P wave is followed by a QRS.
+It is common during sleep, in athletes and in people taking beta-blockers, digoxin or calcium channel blockers such as verapamil and diltiazem.
+AV block stands for atrioventricular block. In first-degree block all the impulses reach the ventricles, but <b>they arrive late</b>.
+The PR is longer than 200 ms (5 small squares) and is <b>always the same</b>. It usually causes no symptoms and needs no treatment, but it should be reported at handover.
+AV node:\nslowed conduction
+Mobitz 1 (Wenckebach)
+The PR <b>gets longer from beat to beat</b> until a P wave is not followed by a QRS. Then the cycle starts again with a short PR.
+The problem is in the AV node. It is usually benign and is seen during sleep, in athletes and with drugs that slow the node.
+AV node:\nconduction slows progressively
+The PR is <b>always the same</b>, and suddenly a P wave is not followed by a QRS.
+The block is below the AV node and <b>is dangerous</b>, because it can become complete at any moment. Inform the doctor immediately, monitor the patient and keep the external pacemaker close by.
+Blocked from here\ndownward
+2:1 AV block and pauses
+These two patterns do not fit the previous categories, but you may see them on the monitor.
+Pattern
+2:1 AV block
+Only <b>every second P wave</b> gets through. There are no two consecutive PR intervals to compare, so Mobitz 1 and Mobitz 2 cannot be told apart. To be safe, treat it as Mobitz 2 and inform the doctor.
+For a few seconds <b>there are no P waves and no QRS complexes</b>, because the sinoatrial node has stopped or its impulse does not reach the atria. If the pause <b>lasts more than 3 seconds</b> or the patient faints, inform the doctor immediately.
+3.6 seconds
+blocked
+Third-degree AV block
+No impulse passes from the atria to the ventricles, so they beat with separate rhythms. <b>The P waves and the QRS complexes are regular but independent</b>, and the PR changes constantly.
+The ventricles beat thanks to an escape rhythm. If it arises in the junction, below the AV node, the rate is 40-60 and the QRS is narrow. If it arises in the ventricles, the rate is <b>20-40 and the QRS is wide</b>, and the rhythm is less reliable.
+AV node:\ncomplete block
+Recognize the slow rhythm
+Find all the P waves, then check whether each one is followed by a QRS and whether the PR changes.
+Every P wave is followed by a QRS and the PR is normal. The rhythm is just slow.
+All the P waves are followed by a QRS, but the PR is long and constant.
+The PR gets longer until a P wave is not followed by a QRS.
+The PR is the same in every beat, then suddenly a P wave is not followed by a QRS.
+The P waves and the QRS complexes are independent.
+Bradycardia with symptoms
+The monitor shows 43 per minute, with complete AV block. The patient is pale and confused, and the blood pressure is 75/40. What do you do first?
+Repeat the ECG in an hour
+Call for help at once and prepare the external pacemaker
+Give them a drink and help them stand up
+The low blood pressure and the confusion show that the heart rate is not enough to maintain the circulation. This is an emergency.
+<b>On the ward.</b> Severity is judged from the patient more than from the heart rate. The warning signs are shock, fainting, chest pain and severe heart failure. Atropine is the first drug in many bradycardias, but in advanced blocks with a wide QRS it is often ineffective and must not delay pacing.
+First of all, check <b>whether every P wave is followed by a QRS</b>.
+In first-degree AV block the PR is long and constant and every impulse gets through. In <b>Mobitz 1</b> the PR gets longer until a P wave is blocked.
+In <b>Mobitz 2</b> the PR is constant and a P wave is suddenly blocked. Inform the doctor immediately.
+In <b>third-degree AV block</b> the P waves and the QRS complexes are independent. Inform the doctor immediately.
+Always check which drugs the patient is taking.
+Atrial flutter
+PSVT
+What a narrow QRS means
+If the QRS is narrow, the impulse reaches the ventricles through the normal conduction system. The tachycardia therefore arises <b>above the ventricles</b>, in the sinoatrial node, the atria or the AV node.
+Then check <b>whether it is regular and whether there are P waves</b>.
+The rate is above 100 per minute and regular, with a normal P wave before every QRS. It speeds up and slows down gradually.
+It is the heart’s response to another condition, so <b>the cause must be found</b>. It may be pain, fever, bleeding, dehydration, infection, anxiety or pulmonary embolism.
+The electrical activity in the atria is disorganized. There are no P waves, the baseline oscillates irregularly and the RR intervals are <b>all different, with no pattern</b>.
+It is the most common sustained arrhythmia. The atria do not contract effectively, and the blood stagnates and can form clots. This increases the risk of <b>stroke</b>, so the doctor considers anticoagulant therapy.
+The impulse travels around a circuit in the right atrium, about 300 times per minute. In II, III and aVF you see <b>sawtooth</b> waves.
+In this case the AV node conducts one impulse in four.
+Flutter with 2:1 conduction
+The circuit is the same, but the AV node conducts every second impulse and the ventricular rate is <b>150 per minute</b>. The flutter waves overlap with the QRS and the T wave and are hard to see.
+A regular narrow-complex tachycardia fixed at about <b>150</b> per minute should be considered flutter until proven otherwise.
+Paroxysmal supraventricular tachycardia arises from a small circuit, most often in the AV node. <b>It starts and stops suddenly</b>, often in young, healthy people.
+It is very regular, usually between 150 and 220 per minute. The P wave cannot be seen because it falls inside the QRS or just after it.
+AV node:\nsite of the circuit
+How it is stopped
+If the patient is stable, the first step is <b>vagal maneuvers</b>, for example the modified Valsalva, in which the patient blows hard while semi-recumbent and is then laid flat with the legs raised. If that is not enough, the doctor may use <b>adenosine</b>, given as a very rapid bolus into a large vein followed immediately by a flush, with the ECG recording and the defibrillator close by. Warn the patient that they will feel very unwell for a few seconds.<br><br>First ask whether they have <b>asthma</b>, because adenosine can trigger bronchospasm. It must also not be used in atrial fibrillation with pre-excitation (Wolff-Parkinson-White syndrome), in which the QRS complexes are wide, very fast and irregular.
+Recognize the tachycardia
+Check whether it is regular, whether there are P waves and what the rate is.
+It is regular, with a normal P wave before every QRS.
+The RR intervals are all different and there are no P waves.
+Sawtooth waves can be seen between one QRS and the next.
+It is regular at 150 per minute, with 2:1 conduction. Every second flutter wave is hidden.
+It is very regular, about 175 per minute, with no visible P waves.
+Assessing stability
+The patient has atrial fibrillation like this, but at 160 per minute. They are sweating, have chest pain, and the blood pressure is 80/50. Are they stable?
+Yes, atrial fibrillation is common
+No, the doctor must be called immediately
+It depends on their age
+Low blood pressure and chest pain are signs of instability, so the doctor must be called immediately.
+The signs of instability are <b>shock, fainting, ischemic chest pain and severe heart failure</b>. If even one is present, prepare for <b>synchronized electrical cardioversion</b>. The exception is sinus tachycardia, in which the cause is treated.
+If the QRS is narrow, the tachycardia arises <b>above the ventricles</b>.
+If it is irregular and has no P waves, it is <b>atrial fibrillation</b>.
+If it is regular at about 150 per minute, suspect <b>flutter</b>.
+If it is very regular, starts suddenly and has no visible P waves, it is probably <b>PSVT</b>.
+If the P waves are normal, it is <b>sinus tachycardia</b>. Look for the cause.
+Always assess first whether the patient is stable.
+Ventricular tachycardia
+What a wide QRS means
+When the impulse arises at a point in the ventricle, it does not travel through the Purkinje fibers. It spreads <b>from cell to cell</b>, much more slowly, and the QRS is wide and abnormal in shape.
+The QRS is also wide when the impulse arises above the ventricles but a bundle branch is blocked. This is covered in the next lesson.
+It is an early beat, <b>wide, different from the others</b> and with no P wave before it. It is followed by a pause, and the patient may feel a thump or a “skipped beat”.
+Isolated ones are very common, even in healthy hearts. They should be reported if they are <b>very numerous, in pairs, in runs of three or more, or if they appear during chest pain</b>. Check potassium and magnesium.
+The impulse arises in the ventricles. The QRS complexes are wide, all alike, regular and fast. The cause is often the scar of an infarction.
+To be safe, <b>a regular wide-complex tachycardia should be considered ventricular until proven otherwise</b>, even if the patient is awake and talking.
+Signs that confirm it
+The P waves are independent of the QRS complexes. Sometimes a narrow beat (capture beat) or one with an intermediate shape (fusion beat) appears. If these signs are absent, ventricular tachycardia is not ruled out.
+The first thing to do
+This rhythm appears on the monitor. What do you do first?
+Check whether the patient responds and is breathing
+Prepare amiodarone
+Print a 12-lead ECG
+All treatment depends on the patient’s condition.
+<b>Without a pulse</b>, it is a cardiac arrest. Start CPR (compressions and ventilations) and defibrillate.<br><b>With a pulse but unstable</b>, synchronized electrical cardioversion is performed.<br><b>With a pulse and stable</b>, call the doctor, record a 12-lead ECG, prepare venous access and keep the defibrillator close by.
+Cardioversion and defibrillation
+The same device is used, but the shock is delivered at a different moment.
+Shock
+Cardioversion
+Defibrillation
+It is performed on a patient <b>with a pulse</b>, usually sedated. When you press <b>SYNC</b>, the device marks every QRS, shown here in blue, and delivers the shock at that moment. A shock falling on the T wave could cause ventricular fibrillation. Before each shock, check that the markers are still there.
+It is performed on a patient <b>without a pulse</b>, with SYNC <b>off</b> and an immediate shock. If SYNC were on, the device would look for a QRS that is not there and would not deliver the shock.
+This is a ventricular tachycardia in which the QRS complexes grow and shrink in amplitude and seem to <b>twist around the baseline</b>. It occurs when the <b>QT is long</b>, because of drugs or low potassium and magnesium.
+It can stop on its own or turn into ventricular fibrillation. It is treated with intravenous <b>magnesium</b> (usually 2 g, according to protocol), correcting potassium and stopping the drugs that prolong the QT.
+The ventricles do not contract in a coordinated way and pump no blood. The waves are chaotic, no QRS complexes can be recognized and <b>there is no pulse</b>. This is a cardiac arrest.
+Start <b>CPR immediately and defibrillate as soon as possible</b>.
+There is no electrical activity. This is a cardiac arrest, but <b>do not defibrillate</b>, because the shock serves to stop disorganized activity, which is absent here. Give CPR and adrenaline (epinephrine).
+If the patient does respond, a cable has come off.
+Shockable and non-shockable rhythms
+The patient does not respond and has no pulse. Look at the monitor.
+Is the rhythm shockable?
+Yes, defibrillate
+No, CPR and adrenaline
+This is ventricular fibrillation.
+This is pulseless ventricular tachycardia, which is treated like ventricular fibrillation.
+This is asystole, and a shock is not effective.
+An organized rhythm without a pulse is PEA. It is not shockable, so CPR is given and the cause is sought.
+This is an organized rhythm without a pulse, which is PEA.
+The reversible causes of cardiac arrest
+They are remembered as the 4 Hs and 4 Ts. The Hs are <b>hypoxia, hypovolemia, hypothermia, hypo- or hyperkalemia</b> and other metabolic disorders. The Ts are <b>thrombosis</b> (coronary or pulmonary), cardiac <b>tamponade</b>, <b>toxins</b> and <b><i>tension</i></b> pneumothorax.
+Recognize the wide QRS rhythm
+Look at the tracing and choose the name of the rhythm.
+The rhythm is normal, with one wide, early beat.
+The QRS complexes are wide, all alike and regular.
+The amplitude of the QRS complexes grows and shrinks around the baseline.
+The waves are chaotic and no QRS can be recognized.
+The line is flat. Check the patient and the cables immediately.
+A regular wide-complex tachycardia is <b>ventricular until proven otherwise</b>.
+The <b>shockable</b> rhythms are ventricular fibrillation and pulseless ventricular tachycardia.
+Asystole and PEA <b>are not shockable</b>. Give CPR and adrenaline.
+Torsades de pointes is linked to a long QT. Check <b>magnesium</b>, potassium and drugs.
+Look at the patient first, then at the monitor.
+Right and left bundle branches
+The bundle of His divides into a <b>right bundle branch</b> and a <b>left bundle branch</b>. Normally the two ventricles activate together and the QRS is narrow.
+If a branch does not conduct, its ventricle activates <b>late</b>, because the impulse arrives from the other ventricle through the muscle. The QRS lasts 120 ms or more.
+The left ventricle activates normally, the right one late. This is why the vector <b>points to the right</b> in the last part of the QRS.
+<b>V1</b> is on the right and records the second wave as positive, so the QRS has two peaks. This shape is written <b>rSR′</b> because the second peak is usually the taller one, while here it is lower but wider. In <b>V6</b> the same wave is negative and forms a <b>wide S</b>.
+Right bundle branch:\ninterrupted
+The right ventricle activates first and the left one, which has more muscle, activates late. The vector <b>points to the left</b> throughout the QRS.
+In <b>V1</b> the QRS is wide and <b>negative, with a deep wave</b>. In <b>V6</b> there is a <b>wide R</b>, often notched, and the small initial q is missing.
+Left bundle branch:\ninterrupted
+Telling them apart in V1
+If the QRS is wide, look at <b>the last part of the QRS in V1</b>, just before the ST segment.
+If it is <b>positive</b>, the block is on the right; if it is <b>negative</b>, it is on the left. To remember this, think of a car’s turn signal lever, the one to the left of the steering wheel, which goes up to turn right and down to turn left.
+Block
+In V1 the last part of the QRS is <b>positive</b>.
+In V1 the last part of the QRS is <b>negative</b>.
+Recognize the bundle branch block
+First check the duration of the QRS, then V1 and finally V6.
+What do you see?
+Normal QRS
+The QRS is narrow.
+The QRS is wide, with two peaks in V1 and a wide S in V6. The first peak is narrow, but the QRS ends only after the second.
+The QRS is wide, with a deep wave in V1 and a wide R in V6.
+Clinical significance
+<b>Right bundle branch block</b> is also found in healthy people. If it appears suddenly together with shortness of breath, suspect a <b>pulmonary embolism</b>. If there is chest pain, inform the doctor immediately, as for left bundle branch block.
+<b>Left bundle branch block</b> is almost always associated with heart disease, such as hypertensive heart disease, ischemic heart disease or valve disease.
+Chest pain and left bundle branch block
+In left bundle branch block the ST and T are <b>already displaced</b> in the direction opposite to the QRS, and this can hide an infarction. The patient has severe chest pain and the block has been known for years. What do you do?
+Nothing urgent, the block is old
+Inform the doctor immediately
+Wait for the second troponin
+The symptoms are what count, even if the block has been known for years.
+The doctor may use the <b>Sgarbossa criteria</b>, which look for an ST displaced in the same direction as the QRS or a disproportionate displacement. A left bundle branch block with a strong suspicion of ongoing infarction is treated as an emergency.
+The T wave in I, V5 and V6 is usually negative
+The QRS lasts 120 ms or more, which is at least 3 small squares.
+In <b>right bundle branch block</b> there is rSR′ in V1 and a wide S in leads I and V6.
+In <b>left bundle branch block</b> there is a deep wave in V1 and a wide R in leads I and V6.
+If the last part of the QRS in V1 is positive, the block is on the right; if it is negative, it is on the left.
+In left bundle branch block the usual criteria do not apply to the ST segment. If there is chest pain, <b>inform the doctor immediately</b>.
+The ST is above the line in V1, V2, V3 and V4. These correspond to the left anterior descending artery.
+The ST is above the line in II, III and aVF. These usually correspond to the right coronary artery.
+The ST is above the line in I, aVL, V5 and V6. These correspond to the circumflex artery or a diagonal branch.
+Before
+The beat before the infarction.
+Minutes
+The <b>T waves become tall and wide</b>. This is the first sign, but it does not last long and is often not recorded. If the pain is typical, repeat the ECG.
+Hours
+The <b>ST rises above the baseline</b>. The muscle is injured but can still be saved by reopening the coronary artery.
+Days
+<b>Deep Q waves and negative T waves</b> appear, while the ST returns toward the baseline. Part of the muscle has died.
+Months
+The <b>Q wave</b> often remains and corresponds to the scar. Sometimes it shrinks or disappears.
+<b>The ST is below the baseline in six or more leads and above it in aVR.</b> This is extensive ischemia of the inner layer, which may be due to a stenosis of the left main coronary artery or of several coronary arteries.
+de Winter
+In V1-V6 the ST starts <b>below</b> the baseline and slopes up into a <b>tall, symmetrical T wave</b>. The left anterior descending artery may be occluded, so it is treated like a STEMI.
+Wellens
+In V2 and V3 the <b>T waves are deeply negative or biphasic</b>, often when the pain has already gone. The left anterior descending artery has a critical stenosis and may become occluded in the following days. Exercise stress testing is contraindicated.
+The injury current
+A cell without oxygen cannot maintain its resting potential. Current therefore flows between the healthy area and the ischemic area even when the tracing should be flat. This is called the <b>injury current</b>.
+On the ECG it displaces the ST segment. In this case the <b>left anterior descending artery</b> is occluded.
+ST above and ST below the line
+If ischemia involves <b>the full thickness</b> of the wall, the current flows toward the electrode facing it and <b>the ST rises</b>. The coronary artery is usually occluded.
+If it involves <b>only the inner layer</b>, the current flows away from the electrodes and <b>the ST falls</b>. Flow in the coronary artery is reduced but still present.
+Type of ischemia
+Full thickness
+Inner layer
+In V3 the ST is above the baseline. This is a <b>STEMI</b> (ST-elevation myocardial infarction), in this case anterior.
+In V5 the ST is below the baseline. If the blood level of <b>troponin</b>, released by dead cells, rises, it is an <b>NSTEMI</b>. An NSTEMI can also occur with a normal ECG.
+Thresholds for ST elevation
+The displacement is measured at the <b>J point</b>, relative to the baseline, and must be present in at least <b>two contiguous leads</b>.
+The threshold is <b>1 mm</b> in all leads except V2 and V3.
+In V2-V3 a slight elevation is normal and the threshold is higher. It is <b>2 mm</b> in men aged 40 and over, <b>2.5 mm</b> in younger men and <b>1.5 mm</b> in women.
+For <b>ST depression</b>, <b>half a millimeter</b> is enough, again in two contiguous leads.
+When the thresholds do not apply
+Left bundle branch block and left ventricular hypertrophy displace the ST even without an infarction, so the thresholds do not apply in these cases. An elevation just below the threshold in a person with typical pain should still be shown to the doctor immediately.
+Which wall, which coronary artery
+The leads show <b>the location</b> of the infarction. The leads with the ST above the line are in blue; the opposite leads, with the ST below the line, are in red.
+Wall
+<b>V1-V4</b> correspond to the left anterior descending artery. This is the most extensive infarction.
+<b>II, III and aVF</b> usually correspond to the right coronary artery, sometimes to the circumflex artery. In aVL the ST falls.
+<b>I, aVL, V5 and V6</b> correspond to the circumflex artery or to a branch of the left anterior descending artery.
+ST displaced on normal beats, diagram
+Recognize the location of the infarction
+Look for the leads with the ST above the line and check that they are contiguous.
+Which wall is affected?
+Additional leads
+<b>Right ventricle.</b> In an inferior infarction, move V4 to the mirror-image position on the right to record <b>V4R</b>. If the ST is at least 0.5 mm above the line, the right ventricle is affected too. In this case <b>nitrates should be avoided</b>, because the blood pressure can drop sharply.
+<b>Posterior wall.</b> If the ST is below the line in V1-V3, there may be an infarction of the posterior wall. Record <b>V7-V9</b>, at the same level as V6, continuing toward the back.
+How an infarction evolves
+During an infarction the tracing changes over minutes, hours and days. This is the beat before the infarction. Which change usually appears first?
+Deep Q waves
+Tall, wide T waves
+Negative T waves
+Tall, wide T waves appear in the first few minutes. Deep Q waves and negative T waves come later.
+This is why the ECG should be repeated and compared with previous ones. Now follow the sequence.
+Time
+Typical pain and a normal ECG
+A 60-year-old man has had a feeling of pressure in his chest, spreading to his arm, for an hour. The ECG is normal. What do you think?
+It is not an infarction
+An infarction is not ruled out
+It is an anxiety attack
+A normal ECG is not enough to rule out an infarction.
+<b>On the ward.</b> The ECG must be recorded <b>and read</b> within <b>10 minutes</b>. If it is normal but the pain continues, repeat it every 15-30 minutes and compare. Troponin, monitoring and venous access are also needed. Older people, women and people with diabetes may have different symptoms, such as shortness of breath, nausea and sweating.
+Other causes of ST elevation
+ST elevation can have other causes. If in doubt, it is treated as an infarction until the doctor rules it out.
+<b>Pericarditis.</b> The ST is above the line in almost all leads, with a saddle shape, and the PR segment is depressed. The pain is worse when lying down.
+<b>Early repolarization.</b> It is found in healthy young people, with a small elevation that stays stable over the years.
+<b>Left bundle branch block and left ventricular hypertrophy.</b>
+<b>Aneurysm after an old infarction.</b> There are deep Q waves and the ST stays above the line for months. Comparison with a previous ECG helps to recognize it.
+Widespread ST elevation, diagram
+Serious patterns without typical ST elevation
+The chest pain went away an hour ago, but in V2 and V3 the T wave now looks like this. What do you think?
+The danger has passed
+The artery can still become occluded
+It is the scar of an old infarction
+This T wave appears precisely when the pain has gone, but the coronary artery still has a critical stenosis.
+These three patterns must be shown to the doctor <b>immediately</b>, even though they do not look like a STEMI.
+A case to read
+A 66-year-old woman has had chest pain for 40 minutes and is sweating.
+Where is the ST above the baseline?
+In none
+The elevation is clear in V2-V4, smaller in V1 and V5.
+Posterior
+V1-V4 are in front of the septum and the anterior wall.
+What do you do?
+Wait for the troponin
+Repeat the ECG tomorrow
+Inform the doctor immediately, it is a STEMI
+Do not wait for the troponin result. The sooner the coronary artery is reopened, the less muscle is lost.
+<b>ST elevation</b> in two contiguous leads with chest pain is treated as a STEMI until proven otherwise. Inform the doctor immediately.
+V1-V4 correspond to the <b>anterior</b> wall, II, III and aVF to the <b>inferior</b> wall, I, aVL, V5 and V6 to the <b>lateral</b> wall.
+A reciprocal change in the opposite leads strengthens the suspicion.
+If the infarction is inferior, also record <b>V4R</b>.
+The ECG must be done within 10 minutes. <b>If it is normal, an infarction is not ruled out</b> and the ECG must be repeated.
+<b>Low potassium.</b> The T wave flattens, another wave, the <b>U wave</b>, appears after it, and the ST falls. There is a risk of ventricular arrhythmias.
+<b>Normal value</b>, about 3.5 to 5 mmol/L.
+<b>High potassium.</b> The T wave becomes <b>tall, narrow and peaked</b>.
+The P wave flattens, the PR gets longer and the <b>QRS widens</b>.
+The QRS and the T wave merge into a <b>single wide wave</b>. Cardiac arrest can follow within minutes.
+Ventricular
+The spike is <b>just before the QRS</b>. The QRS is wide because the impulse starts from the tip of the pacing lead, in the ventricle, and not from the Purkinje fibers.
+Atrial
+The spike is <b>just before the P wave</b>. The impulse then follows the normal conduction system and the QRS is narrow.
+Dual-chamber
+There are <b>two spikes</b>, one before the P wave and one before the QRS.
+Failure to capture
+<b>The spike is not followed by a QRS.</b> The stimulus is delivered but the muscle does not respond. Check the patient and the pulse immediately, then inform the doctor, because the pacing lead may have moved.
+Failure to sense
+The pacemaker <b>does not detect</b> the patient’s own beats and the spikes fall at random, on the QRS, on the T wave or in the pauses. Inform the doctor, because a stimulus on the T wave can trigger an arrhythmia.
+Potassium
+The resting potential of the cells depends on potassium. When its level in the blood changes, the tracing changes too. Move the slider to see how.
+Potassium in the blood
+Bring the potassium below 3
+Bring the potassium above 7
+schematic tracing, the real sequence may vary
+What to do when potassium is high
+A dialysis patient has missed a session. They are weak, with tall, peaked T waves and a wide QRS. Which drug protects the heart right away?
+A diuretic
+Intravenous calcium
+Magnesium
+Calcium stabilizes the membrane of the heart cells within minutes.
+Calcium <b>does not lower potassium</b>. That requires insulin with glucose, salbutamol (albuterol) and often dialysis. The ECG can be almost normal even with a very high potassium, so <b>a level of 6.5 mmol/L or more is an emergency even if the tracing looks normal.</b> If the sample is hemolyzed, the value may be falsely high. Inform the doctor and repeat the blood sample, but if the ECG is abnormal do not wait for the result.
+Long QT
+If repolarization takes too long, <b>torsades de pointes</b> can occur. Compare the end of the T wave with the midpoint of the RR interval.
+Long
+QT 380 ms at 60 per minute. The T wave ends before the midpoint of the RR.
+QT 560 ms at 60 per minute. The T wave ends beyond the midpoint of the RR. With <b>more than 500 ms</b> the risk is high.
+<b>Antiarrhythmics</b>: amiodarone, sotalol
+<b>Antibiotics</b>: clarithromycin, azithromycin, levofloxacin, moxifloxacin
+<b>Others</b>: haloperidol, methadone, ondansetron
+<b>Electrolyte disorders</b>: low potassium, magnesium or calcium
+Several risk factors together
+A patient has been taking amiodarone for months, and today she was prescribed clarithromycin. She has been vomiting, her potassium is 3.1 and her QTc is 510 ms. What do you do?
+Give the drug, the dose is correct
+Call the doctor before giving it
+Wait until she stops vomiting
+The risks add up: two drugs that prolong the QT, low potassium and a QTc above 500 ms.
+<b>On the ward.</b> Before giving a new drug that prolongs the QT, check the latest ECG, the potassium and the patient’s other medications.
+The pacemaker
+The pacemaker stimulus appears as a thin vertical line called a <b>spike</b>. Every spike must be followed by a wave.
+What is happening in this tracing?
+The pacemaker is working well
+Some stimuli do not make the heart contract
+The stimuli fall at the wrong moment
+Some spikes are not followed by a QRS.
+Now compare it with the other types of pacing.
+Type of pacing
+When the spikes are not visible
+Modern pacemakers use very small impulses, which the monitor may not show. If the patient has a pacemaker and the QRS is wide and regular, check that the pacemaker detection setting on the monitor is active.
+QRS too tall or too small
+The amplitude of the QRS depends on the amount of muscle and on the tissues between the heart and the electrodes.
+<b>Tall.</b> The typical cause is left ventricular hypertrophy, often due to high blood pressure. A widely used criterion is S in V1 plus R in V5 or V6 of <b>35 mm</b> or more. It can be normal in thin young people.
+<b>Small.</b> They are under 5 mm in all the limb leads, for example because of obesity, COPD or fluid in the pericardium.
+<b>Small QRS complexes, tachycardia and falling blood pressure</b> suggest <b>cardiac tamponade</b>. Call for help immediately.
+Amplitude
+High
+Low
+Normal amplitude.
+The QRS complexes are tall in V5 and V6, with a deep S in V1.
+The QRS complexes are small, but their shape is preserved.
+modified amplitudes, diagram
+Recognize the abnormality
+Look at the tracing and choose the answer.
+The T waves are tall, narrow and peaked.
+The T wave is almost flat and is followed by a small U wave.
+The T wave ends well beyond the midpoint of the RR interval.
+There is a spike before every wide QRS.
+There are no P waves, and the very wide QRS merges with the T wave. This is the most serious change.
+What do you recognize?
+High potassium
+Low potassium
+Long QT
+Pacemaker
+With <b>high potassium</b> the T waves are peaked, then the P wave flattens and the QRS widens. Intravenous calcium protects the heart.
+With <b>low potassium</b> the T wave is flat and the U wave appears.
+If the <b>QTc is above 500 ms</b>, check drugs, potassium and magnesium, and inform the doctor.
+With a <b>pacemaker</b>, every spike must be followed by a wave.
+A very abnormal laboratory value matters even if the ECG looks normal.
+high potassium, schematic tracing
+Ten patients
+For each one, read the history, look at the tracing and answer the questions in order.
+If you are unsure about a case, review the corresponding lesson and then try again.
+Case 1
+A 58-year-old man has had chest pain and nausea for an hour. His blood pressure is 105/65.
+These are the three inferior leads.
+What happens in the opposite lead?
+In aVL the ST falls
+In aVL the ST rises
+aVL is normal
+This is a reciprocal change and it supports the suspicion.
+After informing the doctor, what do you record?
+An ECG at 50 mm/s
+Only lead II on the monitor
+It shows whether the right ventricle is affected. Until you know, nitrates are not given.
+Case 2
+A 27-year-old woman has palpitations that started suddenly while she was reading. She is awake, and her blood pressure is 118/70.
+narrow and regular
+wide and regular
+narrow and irregular
+The rate is about 175 per minute, very regular.
+What is the most likely rhythm?
+It started suddenly, it is regular and it has no visible P waves.
+The patient is stable. What is done first?
+Electrical cardioversion
+Vagal maneuvers
+Adrenaline
+If they are not enough, the doctor may use adenosine.
+Case 3
+An 83-year-old woman fell in the bathroom after losing consciousness for a moment. Her blood pressure is 95/50.
+are linked, with a fixed PR
+are independent
+Both are regular, but the PR changes constantly.
+No P wave is conducted. The ventricles beat with an escape rhythm.
+What do you prepare?
+External pacemaker and monitor
+A beta-blocker
+The discharge letter
+Fainting is a warning sign. The drugs that slow the heart must also be reviewed.
+Case 4
+A 71-year-old man is on the second day after hip surgery. He says, “I can feel my heart fluttering.” His blood pressure is 125/80.
+The RR intervals are…
+equal
+irregular, with no pattern
+The intervals are all different.
+It is irregular and has no P waves.
+Besides informing the doctor, what do you check?
+Potassium, pain, fever, volume status, oxygen
+Nothing, it is common at that age
+After surgery there is often a cause to correct. The doctor then considers rate control and anticoagulation.
+Case 5
+The monitor in room 4 sounds an alarm. The patient does not respond and is not breathing.
+Movement artifact
+The waves are chaotic and the patient does not respond, so it is not an artifact.
+Call the doctor on duty and wait
+Call for help, CPR at once, defibrillator
+Look for venous access
+Give compressions without interruption and defibrillate as soon as the device is ready.
+Case 6
+A 64-year-old man who had an infarction three years ago has palpitations and dizziness. He responds, and his blood pressure is 80/45.
+It is wide and regular, about 170 per minute.
+How do you regard this rhythm?
+As PSVT, because the patient is awake
+As ventricular tachycardia until proven otherwise
+A patient who is awake can have ventricular tachycardia, and an old infarction makes it very likely.
+The patient has a pulse but is unstable. What do you prepare?
+Synchronized electrical cardioversion
+Observation only
+With a blood pressure of 80/45 the patient is unstable. Call for help immediately and bring the defibrillator to the bedside.
+Case 7
+A 69-year-old woman on dialysis missed her last session. Her legs are weak.
+What do you notice on the tracing?
+Tall, peaked T waves, wide QRS
+Flat T waves and a U wave
+ST elevation in a single wall
+The P wave has almost disappeared too.
+What do you suspect?
+Infarction
+Kidney failure with a missed dialysis session is the typical situation.
+Which drug do you expect to be prescribed first?
+Intravenous potassium
+Intravenous calcium
+Nitrates
+It protects the heart right away. Insulin with glucose, salbutamol and dialysis are needed next. Inform the doctor immediately, without waiting for the laboratory.
+Case 8
+A 45-year-old woman being treated with methadone has been vomiting for two days. She has just lost consciousness for a few seconds.
+What is the fast rhythm?
+The QRS complexes are wide, change amplitude and twist around the baseline.
+What could be seen before the arrhythmia?
+A long QT
+A long PR
+Methadone prolongs the QT, and vomiting lowers potassium and magnesium.
+Which drug do you expect?
+Intravenous magnesium
+Amiodarone
+Digoxin
+Amiodarone prolongs the QT and must be avoided here. Keep the defibrillator close by, because the arrhythmia can recur and deteriorate.
+Case 9
+A 35-year-old man has pneumonia, with a fever of 39.2 °C and rapid breathing. His blood pressure is 110/70.
+Is there a P wave before every QRS?
+There is a normal P wave, with a constant PR.
+2:1 flutter
+The rate is about 125 per minute, with normal P waves.
+What should be treated?
+The rhythm, with cardioversion
+The cause: fever, infection, oxygen, fluids
+The tachycardia is a response to the fever and the infection. A rising heart rate can also be the first sign of sepsis.
+Case 10
+A 50-year-old man has a routine ECG before an operation. He has no symptoms. Lead I looks different from a month ago.
+What does lead I look like?
+Entirely negative, including the P wave
+The P wave, QRS and T wave are all negative.
+What does aVR look like?
+Negative, as always
+Positive
+It is usually negative. The chest leads are normal.
+Call the cardiologist about a lateral infarction
+Check the arm cables and repeat the ECG
+The arm electrodes are swapped. Repeat the ECG and report the error, so that the wrong tracing is not filed in the patient’s record.
+When to call for help immediately
+You do not need to know the exact name of the rhythm to ask for help. Call immediately if:
+the patient <b>does not respond</b>, whatever the monitor shows;
+the rhythm is too fast or too slow <b>and</b> there is low blood pressure, confusion, chest pain, fainting or shortness of breath;
+there is a <b>wide-complex tachycardia</b>, even if the patient is awake;
+the <b>ST is above the line</b> in two contiguous leads, or there is typical chest pain even with a normal ECG;
+there is a <b>Mobitz 2 or complete AV block</b>;
+the <b>QTc is above 500 ms</b>;
+the <b>T waves are peaked or the QRS is widening</b> in a patient who may have high potassium.
+What to do next
+You have completed the lessons.
+Learning to read an ECG takes <b>a lot of practice</b>, always following the same order. The simulation contains 21 rhythms. Open one without looking at its name and try to describe it.
+On the ward, read every ECG before looking at the report, then compare.
+Limits of these lessons
+The lessons are for studying, not for making diagnoses. For drugs and doses, follow your ward’s protocols and the doctor’s prescription. The rhythms are generated by a model of the heart, so a real ECG may be less clean and less typical.
+{0} of {1}
+I + III = II
+I and aVL
+II, III and aVF
+I, II and III
+I and III
+aVR and aVF
+From V1 to V6
+<b>P and PR</b>
+<b>T and QT</b>
+P and PR
+T and QT
+II, III, aVF
+The QRS is…
+The P waves and QRS complexes…
+Yes
+No
+PR
+PR 160 ms
+PR 260 ms
+PR 90 ms
+In <b>{0}</b> the + is at {1}.
+Sinus pause

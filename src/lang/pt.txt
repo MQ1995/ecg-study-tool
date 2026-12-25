@@ -84,7 +84,7 @@ Traçado e controles
 Momento do batimento
 Fechar
 Do coração ao ECG: um batimento em 3D
-Veja um coração em 3D se ativar e se contrair enquanto o ECG é escrito: vinte ritmos, 12 derivações e uma explicação para cada momento do batimento.
+Veja um coração em 3D se ativar e se contrair enquanto o ECG é escrito: 21 ritmos, 12 derivações e uma explicação para cada momento do batimento.
 Repouso (segmento TP)
 Todas as células estão polarizadas e no mesmo estado: nenhuma diferença, nenhum vetor. A linha reta é o zero de referência.
 Ventrículos relaxados: enchem-se devagar, com as valvas atrioventriculares abertas.
@@ -184,7 +184,7 @@ O foco é fixo e a P depois da extrassístole fica escondida na T.
 Taquicardia ventricular monomórfica
 Um circuito ou um foco em uma parede do ventrículo esquerdo, em geral perto de uma cicatriz, comanda o coração a cerca de 170/min. Os átrios continuam por conta própria.
 QRS largos (acima de 120 ms), todos iguais e regulares. As P, quando aparecem, não têm relação com os QRS. Volume e pulso caem; o pulso pode estar ausente.
-A origem é um ponto fixo na parede inferolateral; a cicatriz e o circuito não são desenhados. Faltam os batimentos de fusão e de captura.
+A origem é um ponto fixo no ápice do ventrículo esquerdo; a cicatriz e o circuito não são desenhados. Faltam os batimentos de fusão e de captura.
 Torsades de pointes
 O QT é longo: as células se repolarizam tarde e de modo heterogêneo. Depois de uma pausa, uma extrassístole cai sobre a T e começa uma taquicardia cuja origem se desloca volta após volta.
 Antes: QT longo. Depois, QRS largos e rápidos, que mudam de amplitude e parecem se torcer em torno da linha de base. Aqui ela para sozinha, mas pode se transformar em fibrilação ventricular.
@@ -345,3 +345,21 @@ Copiar o link do aplicativo
 Link copiado
 Outros aplicativos…
 Detalhes do modelo
+ECG: from zero to hero
+Este ritmo
+Fases
+Fases do batimento
+Pause ou escolha um momento para ler o que acontece.
+Momento anterior
+Próximo momento
+momento anterior e próximo
+{x} batimentos por minuto
+Sem batimento eficaz
+Escolha um ritmo
+Tema escuro
+Por onde você quer começar?
+Aulas guiadas
+Vinte aulas curtas, do zero aos casos clínicos.
+Simulação
+Um coração em 3D para explorar livremente: 21 ritmos e 12 derivações.
+Aprender

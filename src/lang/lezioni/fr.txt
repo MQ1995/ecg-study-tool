@@ -1,0 +1,1233 @@
+Position du pôle +
+Direction de la flèche
+Première flèche
+Deuxième flèche
+droite du patient
+gauche du patient
+schéma
+Répondez pour voir le tracé
+au-dessus
+au-dessous
+sur la ligne
+{0} petits carreaux
+QRS agrandi, hors échelle
+Trois bonnes réponses
+Réponses
+Un autre
+Exact.
+Ce n’est pas ça.
+Bonne réponse
+Votre réponse
+D’où vient le signal
+Cellules au repos et cellules activées
+L’électrode
+Ce qu’elle enregistre, et pourquoi une seule ne suffit pas
+La dérivation
+Les deux pôles et le sens du tracé
+La mesure entre deux points
+Pendant que le cœur se dépolarise, une petite différence de potentiel apparaît entre deux points de la peau, environ 1 millivolt (mV).
+L’électrocardiographe la mesure entre un pôle positif (<b>+</b>) et un pôle négatif (<b>−</b>). Cette paire de pôles s’appelle une <b>dérivation</b>.
+Pour simplifier, il n’y a ici qu’un petit morceau de muscle. En jaune, vous voyez le front d’activation, c’est-à-dire les cellules qui sont en train de se dépolariser.
+Quand l’onde va vers le +
+L’onde part du côté du − et va vers le +. Tant qu’elle s’approche, le tracé reste au-dessus de la <b>ligne de base</b>, c’est-à-dire la ligne plate entre une onde et la suivante.
+Quand toutes les cellules sont activées, il n’y a plus de différence d’une zone à l’autre et le tracé revient sur la ligne de base. <b>Une ligne plate</b> indique donc qu’à ce moment-là la charge ne change pas, ce qui peut arriver même quand tout le muscle est activé.
+Quand l’onde s’éloigne du +
+L’onde est la même que tout à l’heure, mais les deux pôles ont été inversés et elle part maintenant du côté du +. Comment sera le tracé ?
+Au-dessus de la ligne de base
+Au-dessous de la ligne de base
+Plat
+L’onde s’éloigne du +, donc le tracé descend au-dessous de la ligne de base. Le muscle s’est activé comme avant, seuls les pôles ont changé.
+Quand l’onde passe en travers
+Les deux pôles sont maintenant sur les côtés et l’onde passe entre eux, à égale distance de l’un et de l’autre. Comment sera le tracé ?
+Presque plat
+Les deux pôles enregistrent presque la même tension : la différence est proche de zéro et le tracé reste presque plat.
+Sur un vrai ECG, on trouve souvent dans ce cas une onde diphasique, moitié au-dessus et moitié au-dessous de la ligne. En effet, l’activation change de direction au cours du battement : elle s’approche d’abord du +, puis s’en éloigne.
+Faites tourner la dérivation
+Faites glisser le pôle <b>+</b> autour du muscle et regardez comment le tracé change. L’onde dans le muscle reste toujours la même.
+Trouvez la position où l’onde est la plus haute
+Trouvez la position où l’onde est la plus profonde
+Trouvez une position où l’onde disparaît presque
+D2 sur le corps
+En D2, le pôle − est sur le bras droit et le + sur la jambe gauche. Les ventricules s’activent surtout vers le bas et vers la gauche, donc vers le +. C’est pourquoi, en D2, le <b>QRS</b>, c’est-à-dire le groupe d’ondes des ventricules, est ample et positif.
+Avec 10 électrodes, on obtient <b>12 dérivations</b>, qui enregistrent le même battement depuis 12 directions différentes.
+Essayez avec aVR
+En aVR, le + est sur le bras droit, alors que les ventricules s’activent vers le bas et vers la gauche. Comment sera le QRS ?
+Surtout positif
+Surtout négatif
+L’activation s’éloigne du bras droit, où se trouve le +, donc en aVR le QRS est surtout négatif.
+<b>En pratique clinique.</b> Si le QRS est positif en aVR et que toutes les ondes sont négatives en D1, y compris l’onde P, vérifiez tout de suite les électrodes des bras : elles sont probablement inversées.
+À retenir
+Une dérivation mesure la <b>différence de potentiel entre deux pôles</b>.
+Si l’activation va vers le +, le tracé <b>monte</b> ; si elle s’éloigne du +, il <b>descend</b>. Si elle passe en travers, il reste <b>presque plat</b> ou devient diphasique.
+Les 12 dérivations enregistrent le même battement depuis des directions différentes.
+Les limites de ce schéma
+Dans ce schéma, les cellules se repolarisent toutes ensemble et la ligne reste plate. Dans le vrai cœur, la repolarisation suit un certain ordre et produit l’onde T, que vous verrez plus loin.
+Le vecteur
+Comment s’additionnent les courants du cœur
+Une flèche pour chaque zone
+Voici un battement normal, arrêté au milieu du QRS. Chaque zone en cours d’activation génère un petit courant, avec sa direction et son intensité, que l’on peut représenter par une <b>flèche</b>.
+La pointe indique la direction de l’activation, la longueur indique l’intensité du courant.
+le point indique l’instant affiché
+Deux flèches opposées
+Deux zones s’activent au même moment, avec la même intensité et dans des directions opposées. Quelle quantité de signal arrive à la peau ?
+Le double
+Presque rien
+Seulement celui de la zone la plus proche
+Les deux courants s’annulent et presque rien n’arrive à la peau.
+Dans le cœur, cela se produit sans cesse. Une grande partie de l’activité électrique s’annule de cette façon et l’ECG n’enregistre que ce qui reste.
+somme nulle
+La somme de deux flèches
+Faites glisser les deux pointes orange. La flèche verte est leur somme, c’est-à-dire ce que l’on enregistre à distance.
+Obtenez la somme la plus longue possible
+Réduisez la somme presque à zéro
+La somme de tout le cœur
+Voici les flèches d’un seul instant, chacune avec sa direction. Si on les additionne toutes, que reste-t-il ?
+Presque rien, elles s’annulent
+Une seule flèche
+Une flèche pour chaque ventricule
+Beaucoup de flèches s’annulent entre elles, mais pas toutes. La somme de celles qui restent est une seule flèche.
+Cette flèche est le <b>vecteur cardiaque</b> et représente l’activité électrique de tout le cœur à cet instant. Déplacez le curseur pour mettre les flèches bout à bout. Le vecteur va de l’origine de la première à la pointe de la dernière.
+Mettez les flèches bout à bout
+Pourquoi il pointe vers la gauche
+Le ventricule gauche, vu ici en coupe, a la paroi la plus épaisse parce qu’il doit propulser le sang dans tout le corps. Comme il a plus de muscle, il génère des courants plus intenses, qui déplacent la somme de son côté.
+C’est pourquoi, au pic du QRS, le vecteur normal pointe <b>vers la gauche et vers le bas</b>.
+Le trajet du vecteur pendant le QRS
+Pendant que les ventricules s’activent, le vecteur change de direction et de longueur, et sa pointe décrit une boucle. Le tour complet dure environ un dixième de seconde.
+Le <b>septum</b>, la paroi entre les deux ventricules, s’active d’abord, et le vecteur va vers l’avant. Les <b>parois</b> s’activent ensuite, et le vecteur va vers la gauche, vers le bas et vers l’arrière. Les <b>bases</b>, c’est-à-dire la partie des ventricules proche des valves, s’activent en dernier, et le vecteur va vers le haut.
+Instant du QRS
+Septum
+Parois
+Bases
+L’hypertrophie du ventricule droit
+Si la pression dans les poumons reste longtemps élevée, la paroi du ventricule droit s’épaissit. Où le vecteur se déplace-t-il ?
+Vers la droite
+Vers la gauche
+Il ne bouge pas
+À droite, il y a plus de muscle et les courants sont plus intenses, donc la somme se déplace vers la droite.
+Sur l’ECG, cela s’appelle une <b>déviation axiale droite</b>. Plus loin, vous apprendrez à la reconnaître en regardant D1 et aVF.
+Le vecteur cardiaque est la <b>somme de tous les courants</b> du cœur à un instant donné.
+Les courants opposés s’annulent et l’ECG n’enregistre que ce qui reste.
+Dans le cœur normal, le ventricule gauche prédomine, donc le vecteur principal va <b>vers la gauche et vers le bas</b>.
+Le vecteur se déplace vers le côté où le muscle augmente et s’éloigne des zones mortes, par exemple après un infarctus.
+La projection
+Du vecteur au tracé
+La projection du vecteur
+Une dérivation n’enregistre que la partie du vecteur située <b>le long de son axe</b>. Cette partie s’appelle la projection ; vous pouvez l’imaginer comme l’ombre de la flèche sur l’axe.
+La ligne fine est l’axe de D1, qui va du bras droit (−) au bras gauche (+). Le trait épais est la projection. Quand elle s’allonge vers le +, le tracé monte.
+Déplacez le vecteur
+Faites glisser la pointe verte et observez comment changent la projection et le tracé.
+Amenez le tracé le plus haut possible
+Annulez la projection sans raccourcir la flèche
+Amenez le tracé au-dessous de la ligne
+Dans quelle dérivation est-il le plus haut ?
+Le même vecteur est enregistré par trois dérivations. Dans laquelle le QRS sera-t-il le plus haut ?
+Le vecteur est parallèle à l’axe de D2, donc en D2 la projection est aussi longue que la flèche. En D1 et en D3, elle en fait environ la moitié.
+Si vous additionnez les deux moitiés, vous obtenez la hauteur de D2, donc <b>D1 + D3 = D2</b>. C’est vrai à chaque instant du battement, et la leçon sur le triangle d’Einthoven vous montrera pourquoi.
+Comment se forme le QRS
+Voici le vecteur d’un battement normal, très ralenti. Pendant qu’il tourne, sa projection sur D2 s’allonge et se raccourcit, et passe un bref instant du côté du −.
+À chaque instant, <b>la hauteur du tracé correspond à la longueur de la projection</b>.
+Le même battement dans six dérivations
+Quand il est le plus long, le vecteur pointe vers le bas et vers la gauche. Dans quelle dérivation le QRS sera-t-il le plus négatif ?
+Le + d’aVR est sur le bras droit, du côté opposé au vecteur, donc la projection tombe vers le −.
+Regardez maintenant les autres dérivations et cherchez celle où le QRS est le plus haut.
+En <b>D1</b>, la projection va vers le +, mais elle est plus courte que la flèche.
+<b>D2</b> a le QRS le plus haut, car son axe est presque parallèle au vecteur.
+<b>D3</b> est positive mais peu ample, car le vecteur principal est presque perpendiculaire à son axe.
+<b>aVR</b> est presque entièrement négative.
+<b>aVL</b> est peu ample comme D3, pour la même raison.
+<b>aVF</b> est ample, car le vecteur va vers les pieds.
+Du tracé au vecteur
+D’habitude, on part du tracé et on en déduit la direction du vecteur. Sur cet ECG, le QRS est positif en D1 et négatif en aVF. Où pointe le vecteur ?
+Vers la gauche et vers le haut
+Vers la gauche et vers le bas
+Vers la droite et vers le bas
+Si D1 est positive, le vecteur va vers la gauche. Si aVF est négative, le vecteur s’éloigne des pieds, donc il va vers le haut.
+Vous venez d’estimer l’<b>axe du cœur</b>. Ici, D2 est négative elle aussi : l’axe est au-delà de −30° et on parle de <b>déviation axiale gauche</b>. Si D2 était positive, l’axe serait d’habitude encore normal.
+Exercice
+Faites glisser la flèche dans la direction qui correspond, selon vous, à ce QRS. Le signe en D1 et aVF indique le quadrant, la hauteur indique duquel des deux axes le vecteur est le plus proche. D2 sert de confirmation.
+Trois directions justes
+Vérifier
+Un autre ECG
+Chaque dérivation enregistre la <b>projection du vecteur sur son propre axe</b>.
+Si le vecteur est parallèle à l’axe, l’onde est ample ; s’il est perpendiculaire, elle est petite ; s’il va vers le −, elle est négative.
+Le QRS a des pointes positives et négatives parce que <b>le vecteur change de direction</b> pendant que les ventricules s’activent.
+D1 et aVF suffisent pour trouver le quadrant vers lequel pointe le vecteur.
+Les limites de ce modèle
+Le vrai tracé dépend aussi de la quantité de muscle proche de l’électrode. Cela compte surtout en V1-V6, qui sont à quelques centimètres du cœur. Pour les dérivations des membres, le modèle de la projection fonctionne bien.
+Le triangle d’Einthoven
+D1, D2, D3 et la relation qui les lie
+La roue des six axes
+Les dérivations précordiales V1-V6
+Le plan horizontal du thorax
+Poser les électrodes
+Repères anatomiques, inversions, artéfacts
+Le papier et la fréquence
+Carreaux, millivolts, battements par minute
+Ondes et intervalles
+Les valeurs normales de P, PR, QRS, ST, T et QT
+L’axe du cœur
+Normal, dévié à gauche, dévié à droite
+Une méthode pour lire chaque ECG
+Les vérifications à faire, dans l’ordre
+Rythmes lents et blocs AV
+Du PR long au bloc complet
+Tachycardies à QRS fins
+Sinusale, fibrillation, flutter, TSVP
+QRS larges et rythmes d’arrêt cardiaque
+Tachycardie ventriculaire, torsades, FV
+Les reconnaître en V1 et V6
+Ischémie et infarctus
+Reconnaître la paroi atteinte et les urgences
+Potassium, QT, pacemaker
+Autres anomalies à reconnaître
+Cas cliniques
+Dix patients à évaluer
+Les bases
+Les 12 dérivations
+Lire un ECG
+Reconnaître les anomalies
+La bonne direction est celle de la flèche orange.
+L’axe est à {0}, donc dévié à droite.
+L’axe est à {0}, donc dévié à gauche.
+L’axe est à {0}. Il est normal même si aVF est négative, car D2 est encore positive.
+L’axe est à {0}, donc normal.
+Leçons
+Premier curseur
+Deuxième curseur
+Reprendre l’animation
+Arrêter l’animation
+Appuyez sur les boutons pour explorer
+Dérivation
+Leçon suivante
+Retour aux leçons
+Suivant
+Apprendre l’ECG en partant de zéro
+Vingt leçons courtes avec des exercices, de la cellule cardiaque à la lecture d’un ECG à 12 dérivations.
+Reprendre : {0}
+Continuer : {0}
+Commencer
+Terminée
+Quitter
+Retour
+Apprenez à lire l’ECG en partant de zéro.
+Masquer l’invitation
+Terminez la lecture
+Question suivante
+QRS : 160 ms, 4 petits carreaux
+Quel est ce rythme ?
+repos
+active
+se recharge
+potentiel d’une cellule, schéma
+D’abord l’impulsion électrique, puis la contraction
+À chaque battement, les cellules du cœur changent de charge électrique et se contractent aussitôt après.
+L’ECG n’enregistre <b>que l’activité électrique</b>. Les zones activées sont en jaune et en orange.
+La cellule au repos
+Voici un petit groupe de cellules du muscle cardiaque. Au repos, l’intérieur de la cellule est négatif par rapport à l’extérieur, d’environ <b>90 millivolts (mV)</b>.
+Cette différence dépend surtout du <b>potassium</b>, qui sort de la cellule et laisse l’intérieur négatif. C’est pourquoi une anomalie du potassium dans le sang peut modifier l’ECG.
+intérieur négatif
+extérieur positif
+Ce que l’on voit ici
+Ce sont des <b>cardiomyocytes</b>, les cellules du muscle cardiaque. Ils mesurent environ un dixième de millimètre de long et se ramifient, si bien que chacun est relié à plusieurs cellules voisines. L’ovale sombre au centre est le noyau.<br><br>Les stries transversales sont les <b>sarcomères</b>, les unités qui se raccourcissent pendant la contraction. En réalité, elles sont beaucoup plus serrées ; elles ont été espacées ici pour être visibles.
+Ce qui se passe quand la cellule s’active
+Déplacez le curseur pour suivre un battement de la cellule.
+Quand la cellule <b>s’active</b>, du sodium entre et, en deux millisecondes environ, l’intérieur devient positif. Pendant qu’elle <b>reste active</b>, du calcium entre et la fait se contracter. Quand elle <b>se recharge</b>, du potassium sort et l’intérieur redevient négatif.
+Un battement de la cellule
+Trouvez le moment où la cellule s’active
+Allez jusqu’à la fin de la recharge
+Les termes techniques
+L’activation s’appelle <b>dépolarisation</b>, la recharge <b>repolarisation</b>. La courbe est le potentiel d’action. Tant que la cellule est active, elle ne peut pas répondre à une nouvelle impulsion. Cet intervalle s’appelle la période réfractaire.
+Toutes les cellules au repos
+Tout le muscle est au repos et chaque cellule a la même charge. Quelle quantité de signal arrive à la peau ?
+Le maximum, car elles sont toutes chargées
+Aucun signal
+Cela dépend du nombre de cellules
+À l’extérieur des cellules, la charge est la même partout. Sans différence d’un point à l’autre, aucun courant ne passe et l’électrode n’enregistre rien.
+C’est la même chose quand elles sont toutes activées. Le signal ne se forme que si une zone activée touche une zone au repos.
+La propagation de l’impulsion
+Une cellule activée active ses voisines à travers les <b>disques intercalaires</b>, les lignes sombres où deux cellules se touchent. La limite entre la zone activée et la zone au repos s’appelle le <b>front d’activation</b>, ici en jaune, qui avance le long du muscle.
+La flèche verte indique la direction et l’intensité du courant au niveau du front. C’est ce courant que l’ECG enregistre.
+Les cellules se contractent juste après le passage du front. La contraction n’apparaît pas sur l’ECG.
+Le système de conduction
+L’impulsion part du <b>nœud sinusal</b>, traverse les oreillettes et arrive au <b>nœud atrioventriculaire</b> (nœud AV). Là, elle ralentit, ce qui laisse aux ventricules le temps de se remplir.
+Elle passe ensuite dans le <b>faisceau de His</b>, dans ses deux <b>branches</b> et dans les <b>fibres de Purkinje</b>, et les ventricules s’activent en moins d’un dixième de seconde.
+Nœud AV
+Un tracé normal chez un patient qui ne répond pas
+Le moniteur affiche un rythme régulier et un tracé normal, mais le patient ne répond pas. Que vérifiez-vous en premier ?
+Les électrodes
+La respiration et le pouls
+La pression artérielle au brassard
+L’ECG montre que l’impulsion électrique arrive au muscle, mais il ne dit pas si le cœur est en train de pomper du sang.
+<b>En pratique clinique.</b> Un rythme organisé sans pouls est un arrêt cardiaque et s’appelle <b>activité électrique sans pouls</b> (AESP). Appelez à l’aide et commencez les compressions.
+Au repos, l’intérieur des cellules est négatif. Quand elles s’activent (dépolarisation), il devient positif, puis il redevient négatif (repolarisation).
+Le signal se forme <b>à la limite</b> entre les zones activées et les zones au repos.
+L’impulsion passe dans l’ordre par le nœud sinusal, les oreillettes, le nœud AV, le faisceau de His, ses branches et les fibres de Purkinje.
+L’ECG montre l’activité électrique et <b>ne dit pas si le cœur pompe du sang</b>. Le pouls se vérifie sur le patient.
+À quoi sert l’électrode
+Le corps contient de l’eau et des sels, donc il conduit le courant. L’activité électrique du cœur arrive jusqu’à la peau, mais très atténuée, environ <b>1 millivolt (mV)</b>.
+L’électrode est un adhésif enduit d’un gel conducteur, qui recueille le signal et le transmet au câble. <b>Elle ne fait qu’enregistrer</b> et n’envoie pas de courant au patient.
+Ce qu’elle enregistre
+Le disque représente le corps, qui conduit le courant. Au centre se trouve un petit morceau de muscle qui s’active d’un côté à l’autre, et sur le bord une électrode.
+Quand l’onde <b>s’approche</b> de l’électrode, celle-ci enregistre une tension positive. Quand l’onde <b>s’éloigne</b>, elle enregistre une tension négative.
+Déplacez l’électrode
+Faites glisser l’électrode autour du muscle et regardez le tracé.
+Placez-la du côté où l’onde arrive
+Placez-la du côté d’où l’onde part
+L’effet de la distance
+Le signal diminue rapidement avec la distance. Déplacez le curseur pour éloigner l’électrode du muscle.
+<b>En pratique clinique.</b> Le tracé peut être peu ample même si le cœur est sain, quand il y a entre le cœur et les électrodes plus de graisse, plus d’air (BPCO) ou du liquide dans le péricarde.
+Distance de l’électrode
+Réduisez l’onde de moitié
+Une seule électrode suffit-elle ?
+Vous branchez au moniteur une seule électrode, bien collée. Que voyez-vous ?
+Un tracé normal
+Un tracé moins ample
+Aucun tracé exploitable
+Le moniteur mesure la <b>différence de potentiel</b> entre deux points. Avec une seule électrode, il manque le deuxième point pour la comparaison.
+Sur l’ECG, le deuxième point est une autre électrode, ou bien la moyenne de plusieurs électrodes.
+Dix électrodes, douze dérivations
+Pour un ECG complet, il faut <b>10 électrodes</b>, 4 sur les membres et 6 sur le thorax. Les <b>12 dérivations</b> s’obtiennent en comparant ces électrodes entre elles : elles ne correspondent donc pas à 12 câbles.
+L’électrode de la jambe droite (noire) n’entre dans aucune dérivation. Elle sert à l’appareil pour réduire les parasites.
+Zone
+Membres
+Thorax
+Les électrodes des membres donnent six dérivations : D1, D2, D3, aVR, aVL et aVF.
+Chacune des six électrodes du thorax donne une dérivation, de V1 à V6. Vous voyez ici l’axe de <b>V3</b>. Le + est l’électrode, tandis que le − est un point calculé, la moyenne des bras et de la jambe gauche, qui se situe à peu près au centre du thorax.
+Préparer la peau
+Un ECG est souvent illisible parce que les électrodes font mauvais contact. Avant de les poser :
+séchez la peau et nettoyez-la si elle est grasse ou s’il y a de la crème ;
+si les poils empêchent le contact, raccourcissez-les ;
+vérifiez que le gel n’est pas sec, car les électrodes d’un sachet ouvert depuis plusieurs jours adhèrent mal ;
+disposez les câbles de façon qu’ils ne tirent pas ;
+demandez au patient de se détendre et de laisser reposer ses bras.
+L’électrode enregistre une tension très faible et n’envoie pas de courant au patient.
+Si l’onde s’approche de l’électrode, le tracé monte ; si elle s’en éloigne, il descend.
+Quand il y a plus de graisse, d’air ou de liquide entre les deux, le <b>tracé est moins ample</b>.
+On mesure toujours une <b>différence</b> entre deux points, donc une seule électrode ne suffit pas.
+Avec 10 électrodes, on obtient 12 dérivations.
+bras droit
+bras gauche
+jambe gauche
+Les trois dérivations bipolaires
+Avec les électrodes des deux bras et de la jambe gauche, on forme trois paires. Ce sont les trois premières dérivations, introduites au début du XXe siècle.
+<b>D1</b> : du bras droit (−) au bras gauche (+).
+<b>D2</b> : du bras droit (−) à la jambe gauche (+).
+<b>D3</b> : du bras gauche (−) à la jambe gauche (+).
+Le triangle
+Willem Einthoven les a représentées comme les côtés d’un triangle équilatéral avec le cœur au centre. Le corps n’a pas cette forme, mais l’approximation fonctionne bien.
+Le vecteur se projette <b>sur les trois côtés au même moment</b>, et chaque projection correspond à un tracé.
+Imaginez trois hauteurs différentes. Si vous montez de 5 du bras droit au bras gauche, puis encore de 3 du bras gauche à la jambe, vous êtes monté de 8 du bras droit à la jambe.
+Avec les tensions, c’est pareil. Arrêtez le battement à n’importe quel moment et vérifiez la somme : <b>elle est valable à chaque instant</b>.
+Un exemple avec des chiffres
+Au même instant, le tracé est à 6 petits carreaux en D1 et à 10 en D2. Combien y a-t-il de petits carreaux en D3 ?
+4 petits carreaux
+8 petits carreaux
+16 petits carreaux
+Si D1 + D3 = D2, alors D3 = D2 − D1, soit 10 − 6 = 4 petits carreaux.
+L’appareil fait le même calcul. Il mesure deux dérivations et <b>en déduit les quatre autres</b> dérivations des membres. C’est pourquoi une électrode mal posée modifie plusieurs dérivations.
+Trouver l’électrode qui fait mauvais contact
+Deux dérivations sont parasitées et une est propre. L’électrode à vérifier est celle qui est <b>commune aux deux dérivations parasitées</b>.
+Quelle électrode vérifiez-vous ?
+D1 et D2 utilisent toutes les deux l’électrode du bras droit. D3 ne l’utilise pas et reste propre.
+D1 et D3 utilisent toutes les deux l’électrode du bras gauche. D2 ne l’utilise pas et reste propre.
+D2 et D3 utilisent toutes les deux l’électrode de la jambe gauche. D1 ne l’utilise pas et reste propre.
+Le moniteur du service
+Les moniteurs à peu de câbles affichent d’habitude D2, où l’onde P se voit bien et où le QRS est ample. Elle convient pour surveiller le <b>rythme</b>.
+<b>Elle ne suffit pas pour rechercher un infarctus</b>, car D2 enregistre depuis une seule direction et beaucoup de parois lui échappent. Si le patient a une douleur thoracique, il faut un ECG à 12 dérivations.
+<b>D1</b> va du bras droit au bras gauche, <b>D2</b> du bras droit à la jambe gauche, <b>D3</b> du bras gauche à la jambe gauche. Le second est toujours le pôle +.
+<b>D1 + D3 = D2</b> à chaque instant.
+Si deux dérivations sur trois sont parasitées, vérifiez l’électrode qu’elles ont en commun.
+Le moniteur sert à surveiller le rythme. Pour rechercher un infarctus, il faut 12 dérivations.
+Les dérivations augmentées
+Avec les trois mêmes électrodes, on obtient trois autres dérivations. Une électrode sert de pôle <b>+</b> et la moyenne des deux autres sert de pôle <b>−</b>.
+<b>aVR</b> a le + sur le bras droit. Le R vient de l’anglais <i>right</i>, droite.
+<b>aVL</b> a le + sur le bras gauche. Le L vient de l’anglais <i>left</i>, gauche.
+<b>aVF</b> a le + sur la jambe gauche. Le F vient de l’anglais <i>foot</i>, pied.
+Que signifie « aV » ?
+V signifie voltage et a signifie augmenté. Le signal de ces dérivations serait plus petit, donc l’appareil l’amplifie pour pouvoir le comparer aux autres.
+Les six axes des membres
+Les six dérivations des membres sont dans un même plan, le plan frontal. Si l’on prolonge les axes des deux côtés, il y a 30° entre une ligne et la suivante.
+Le zéro est à gauche du patient, au niveau de D1. <b>Vers le bas, les angles sont positifs</b>, et aVF, qui pointe vers les pieds, est à 90°. À combien de degrés se trouve D2, qui vient juste avant aVF ?
+Il y a 30° entre une ligne et la suivante, donc juste avant aVF, qui est à 90°, se trouve D2, à 60°.
+Choisissez maintenant les autres dérivations et regardez où se trouve le +.
+Un vecteur dans six dérivations
+Faites glisser la pointe verte et observez comment changent les six dérivations.
+Faites d’aVF la plus haute
+Rendez D1 presque plate
+Amenez aVL à sa valeur maximale
+Rendez aVR positive
+Les dérivations contiguës
+Les dérivations voisines explorent la même zone du cœur et sont dites <b>contiguës</b>.
+Groupe de dérivations
+Inférieures
+Latérales
+<b>D2, D3 et aVF</b> explorent la paroi inférieure, celle qui repose sur le diaphragme.
+<b>D1 et aVL</b> explorent la partie haute de la paroi latérale.
+<b>aVR</b> enregistre d’en haut et de la droite. Elle est d’habitude presque entièrement négative ; si son aspect change, il faut le signaler.
+Les dérivations opposées
+Quand une paroi est ischémique, les dérivations qui l’explorent changent dans un sens et les dérivations opposées dans l’autre. Quelle dérivation des membres est presque opposée à D3 ?
+D3 est à 120° et aVL à −30°, il y a donc 150° entre les deux.
+<b>En pratique clinique.</b> Dans un infarctus inférieur, le segment ST monte en D3 et descend en aVL, souvent avant même que le sus-décalage soit évident. C’est ce qu’on appelle le <b>miroir</b> ; vous le retrouverez dans la leçon sur l’infarctus.
+Reconnaissez la dérivation
+Le cœur est normal et le vecteur pointe vers le bas et vers la gauche.
+Quelle dérivation des membres a un QRS presque entièrement négatif ?
+Son + est en haut à droite, du côté opposé au vecteur.
+Quelles dérivations explorent la paroi inférieure ?
+Elles ont le + en bas, vers les pieds.
+Quelles dérivations sont contiguës ?
+Elles sont à 30° l’une de l’autre et explorent la paroi latérale haute.
+Le vecteur pointe droit vers les pieds. Quelle dérivation est presque plate ?
+L’axe de D1 est horizontal, donc perpendiculaire à un vecteur vertical.
+<b>aVR</b> enregistre depuis le bras droit, <b>aVL</b> depuis le bras gauche, <b>aVF</b> depuis les pieds.
+Avec D1, D2 et D3, elles forment six axes, espacés de 30°.
+<b>D2, D3 et aVF</b> explorent la paroi inférieure, <b>D1 et aVL</b> la paroi latérale haute.
+Les dérivations presque opposées, comme D3 et aVL, montrent des modifications opposées.
+dos
+<b>V1 et V2</b> sont de part et d’autre du sternum. Elles explorent le septum et, plus près, le ventricule droit.
+Antérieure
+<b>V3 et V4</b> explorent la paroi antérieure du ventricule gauche, jusqu’à l’apex.
+Latérale
+<b>V5 et V6</b> explorent la paroi latérale du ventricule gauche.
+Les limites des dérivations des membres
+Les six dérivations des membres sont toutes dans le plan frontal. Qu’enregistrent-elles si le vecteur pointe <b>vers l’avant</b>, vers la poitrine ?
+Faites tourner la flèche avec le curseur.
+Vers la poitrine
+Amenez la flèche droit vers l’avant
+Le plan horizontal
+Quand le vecteur pointe vers l’avant, D1, D2 et aVF deviennent presque plates, car leurs axes lui sont perpendiculaires. V2, qui est sur la poitrine, enregistre au contraire une onde ample.
+Les dérivations <b>précordiales</b>, de V1 à V6, sont disposées autour du thorax dans un plan à peu près horizontal. Le thorax est vu ici depuis les pieds du patient, comme au scanner, avec la poitrine en haut.
+Chaque précordiale compare sa propre électrode à la moyenne des bras et de la jambe gauche. Le + est toujours <b>l’électrode sur la poitrine</b>.
+Voici <b>V6</b>, sur le côté gauche du thorax. Le vecteur va vers l’électrode et le QRS est positif. Comment sera le QRS en <b>V1</b>, à droite du sternum ?
+Au pic du QRS, le vecteur s’éloigne de V1, donc le QRS est surtout négatif.
+Parcourez maintenant les dérivations de V1 à V6 et observez comment change le QRS.
+En <b>V1</b>, l’onde négative, S, est plus grande que l’onde positive, R, car le vecteur du ventricule gauche s’éloigne de l’électrode.
+En <b>V2</b>, l’onde S atteint sa profondeur maximale.
+En <b>V3</b>, l’onde R a grandi, mais l’onde S est encore un peu plus grande.
+En <b>V4</b>, l’onde R dépasse l’onde S.
+En <b>V5</b>, l’onde R est la plus haute, car l’électrode est devant le ventricule gauche.
+En <b>V6</b>, l’onde R est encore haute, mais un peu moins, car l’électrode est plus éloignée.
+La progression de l’onde R
+De V1 à V6, l’onde R grandit et l’onde S diminue. Le point où elles s’équilibrent s’appelle la <b>transition</b> et se situe d’habitude en V3 ou V4.
+Si l’onde R reste petite jusqu’à V4, on parle de <b>mauvaise progression de l’onde R</b>. Cela peut indiquer un infarctus antérieur ancien, mais souvent les électrodes ont été posées trop haut.
+Les parois vues par les précordiales
+Les électrodes précordiales sont à quelques centimètres du cœur et enregistrent surtout le muscle situé devant elles.
+Paire de dérivations
+Quelle paroi ?
+Tenez compte à la fois des dérivations des membres et de celles du thorax.
+V3 et V4 sont devant la paroi antérieure.
+Inférieure
+Elles ont le + en bas.
+V5 et V6 explorent la partie basse de la paroi latérale, D1 et aVL la partie haute.
+V1 et V2 sont de part et d’autre du sternum, devant le septum.
+Quelle paroi les dérivations surlignées explorent-elles ?
+Les dérivations des membres enregistrent dans le plan frontal, les <b>précordiales dans le plan horizontal</b>.
+De V1 à V6, l’onde R grandit, et elle dépasse d’habitude l’onde S en V3 ou V4.
+<b>V1-V2</b> explorent le septum, <b>V3-V4</b> la paroi antérieure, <b>V5-V6</b> la paroi latérale.
+Les électrodes précordiales doivent être posées au point exact, car quelques centimètres suffisent à modifier le tracé.
+Quatrième espace intercostal, <b>bord droit</b> du sternum.
+Quatrième espace intercostal, <b>bord gauche</b> du sternum, à la même hauteur que V1.
+Cinquième espace intercostal, sur la <b>ligne médio-claviculaire</b>, qui descend du milieu de la clavicule. V4 se pose avant V3.
+<b>À mi-distance</b> entre V2 et V4.
+À la <b>même hauteur que V4</b>, sur la ligne axillaire antérieure, là où commence le pli de l’aisselle.
+À la <b>même hauteur que V4</b>, sur la ligne axillaire moyenne, au milieu de l’aisselle.
+Propre
+La ligne de base est stable et les ondes sont nettes.
+Tremblement
+Le parasitage vient des <b>muscles contractés</b>, à cause de frissons, du froid, de crispation ou d’une maladie de Parkinson. Couvrez le patient et faites-lui bien poser les bras et les jambes. Si cela ne suffit pas, rapprochez du tronc les électrodes des membres et notez-le sur le tracé.
+Dérive
+La ligne de base monte et descend à cause de <b>la respiration, des mouvements ou d’un mauvais contact</b>. Refixez les électrodes et attendez que le patient soit immobile.
+Secteur
+La ligne est épaisse et régulière à cause d’un <b>parasitage par le secteur électrique</b>, 50 oscillations par seconde (60 dans certains pays). Éloignez les câbles des prises et des appareils et vérifiez l’électrode de la jambe droite.
+Débranché
+<b>Une ligne plate ou avec des sauts très amples</b> indique qu’une électrode ou un câble s’est détaché. Regardez d’abord le patient, puis les branchements.
+Les électrodes des membres
+En Europe et dans beaucoup d’autres pays, on utilise les couleurs de la norme IEC. En partant du bras droit du patient et en tournant dans le sens horaire, quand on le regarde de face, l’ordre est <b>rouge, jaune, vert et noir</b>. Aux États-Unis, on utilise le code AHA, avec blanc, noir, rouge et vert dans le même ordre.
+Elles se posent un peu au-dessus des poignets et des chevilles, là où il y a moins de poils et moins de muscle. Si vous devez les poser sur le tronc, notez-le sur le tracé, car celui-ci change.
+<b>Rouge</b> : bras droit
+<b>Jaune</b> : bras gauche
+<b>Vert</b> : jambe gauche
+<b>Noir</b> : jambe droite
+Les couleurs des précordiales
+V1 rouge, V2 jaune, V3 vert, V4 marron, V5 noir, V6 violet. Quatre couleurs sont les mêmes que celles des membres et certains appareils en utilisent d’autres, donc <b>vérifiez toujours le repère inscrit sur le câble</b>.
+Trouver le quatrième espace intercostal
+C’est le point de repère pour toutes les précordiales, et se tromper en comptant est une erreur très fréquente.
+Faites glisser un doigt le long du sternum, de haut en bas, jusqu’à sentir un ressaut. C’est l’<b>angle de Louis</b>. Sur le côté se trouve la deuxième côte et, juste au-dessous, le deuxième espace. De là, descendez au troisième, puis au <b>quatrième</b>.
+Angle de Louis
+Deuxième espace
+Troisième espace
+Quatrième espace
+L’ordre des précordiales
+On commence par V1 et V2, puis il vaut mieux poser <b>V4 avant V3</b>. Pourquoi ?
+Parce que V4 est la dérivation la plus importante
+Parce que V3 se place entre V2 et V4
+Parce que V3 couvrirait l’emplacement de V4
+V3 se pose à mi-distance entre V2 et V4 : pour trouver son emplacement, il faut que V4 soit déjà en place.
+V5 et V6 se posent en dernier, à la même hauteur que V4. Choisissez une électrode pour voir où elle va.
+Si la poitrine est volumineuse
+Posez V4, V5 et V6 <b>sous</b> le sein, sur la paroi du thorax. Demandez d’abord l’autorisation et expliquez ce que vous allez faire, puis recouvrez la personne dès que possible.
+Exercice sur les emplacements
+Où posez-vous <b>{0}</b> ?
+Quatrième espace, à droite du sternum
+Quatrième espace, à gauche du sternum
+À mi-distance entre V2 et V4
+Cinquième espace, ligne médio-claviculaire
+Hauteur de V4, axillaire antérieure
+Hauteur de V4, axillaire moyenne
+V1 et V2 trop haut
+Il arrive souvent que V1 et V2 soient posées dans le deuxième ou le troisième espace. Que peut-on voir apparaître sur l’ECG ?
+Rien, quelques centimètres ne changent pas le tracé
+Une anomalie qui ressemble à une maladie
+Seulement un tracé moins ample
+On peut voir apparaître en V1 une deuxième pointe, semblable à celle du bloc de branche droit, ou bien une faible progression de l’onde R, comme dans un infarctus ancien.
+<b>En pratique clinique.</b> Si l’onde P est entièrement négative en V1, l’électrode est peut-être trop haut. Quand vous refaites un ECG, reposez les électrodes aux mêmes endroits, sinon la comparaison n’est pas fiable.
+Électrodes des bras inversées
+C’est l’inversion la plus fréquente. L’électrode du bras droit se retrouve sur le bras gauche et vice versa. Quelle dérivation s’inverse ?
+D1 compare les deux bras, donc si les électrodes sont inversées, le + et le − le sont aussi.
+Comparez les deux enregistrements du même cœur.
+Enregistrement
+Correct
+Inversé
+D1 est positive et aVR est négative.
+<b>D1 est inversée</b>, y compris l’onde P. D2 et D3 ont échangé leurs places, tout comme aVR et aVL. Les précordiales sont pratiquement identiques.
+Comment la distinguer de la dextrocardie
+Dans la dextrocardie, le cœur est à droite et les précordiales sont elles aussi anormales, avec une onde R qui diminue de V1 à V6. Si seules les électrodes des bras sont inversées, les précordiales sont normales.
+Reconnaître les artéfacts
+Un artéfact peut ressembler à une arythmie. Ici, la ligne est épaisse et oscille de façon régulière. D’où vient le parasitage ?
+Des muscles du patient
+Du secteur électrique
+D’une électrode détachée
+L’oscillation est trop régulière pour être un tremblement musculaire : elle vient donc du secteur électrique.
+Comparez maintenant avec les autres artéfacts.
+Type d’artéfact
+Une alarme sur le moniteur
+Le moniteur sonne et affiche des ondes rapides et désordonnées, qui ressemblent à une fibrillation ventriculaire. Le patient est en train de se brosser les dents et vous salue. Que faites-vous ?
+Vous prenez le défibrillateur
+Vous vérifiez les électrodes et les câbles
+Vous coupez l’alarme et revenez plus tard
+Un patient réveillé qui vous salue n’est pas en fibrillation ventriculaire. Les ondes sont un artéfact de mouvement.
+<b>Regardez d’abord le patient, puis le moniteur.</b> S’il ne répond pas et ne respire pas normalement, c’est un arrêt cardiaque. Appelez à l’aide et commencez les compressions.
+Avec les couleurs IEC : rouge sur le bras droit, jaune sur le bras gauche, vert sur la jambe gauche, noir sur la jambe droite.
+V1 et V2 se posent dans le <b>quatrième espace intercostal</b>, que l’on trouve en partant de l’angle de Louis.
+V4 se pose avant V3. V5 et V6 sont à la même hauteur que V4.
+Si D1 est entièrement négative et aVR positive, vérifiez que les <b>électrodes des bras</b> ne sont pas inversées.
+Si le tracé est bizarre, regardez d’abord le patient, puis les électrodes.
+Le papier millimétré
+Le papier défile à vitesse constante, <b>25 millimètres par seconde</b>. À l’horizontale, on mesure le temps ; à la verticale, l’amplitude des ondes.
+Élément du papier
+1 petit carreau
+1 grand carreau
+5 grands carreaux
+Un petit carreau mesure 1 mm. À l’horizontale, il vaut <b>40 ms</b> (0,04 seconde) ; à la verticale, <b>0,1 mV</b>.
+Un grand carreau mesure 5 mm. À l’horizontale, il vaut <b>200 ms</b> (0,2 seconde) ; à la verticale, <b>0,5 mV</b>.
+Cinq grands carreaux mesurent 25 mm. À l’horizontale, ils valent <b>une seconde</b>.
+L’intervalle RR
+Faites glisser les deux curseurs sur la pointe de deux ondes R voisines. La distance entre elles s’appelle l’<b>intervalle RR</b>.
+Placez les curseurs sur deux ondes R voisines
+Calculer la fréquence
+En une minute, 300 grands carreaux défilent. Comptez combien il y en a entre deux ondes R et faites la division <b>300 : nombre de grands carreaux</b>.
+Entre ces deux ondes R, il y a 4 grands carreaux. Combien de battements par minute ?
+300 : 4 = 75 battements par minute.
+Il est utile d’apprendre par cœur la suite <b>300, 150, 100, 75, 60, 50</b>, qui correspond à 1, 2, 3, 4, 5 et 6 grands carreaux.
+tracé schématique
+Exercice sur la fréquence
+La première onde R tombe sur une ligne épaisse. Comptez les grands carreaux jusqu’à l’onde R suivante.
+Combien de battements par minute ?
+Entre deux ondes R, il y a {0} grands carreaux, donc 300 : {0} = {1}.
+La fréquence dans les rythmes irréguliers
+Si les intervalles RR sont tous différents, la règle des 300 ne marche pas. Comptez les QRS sur <b>6 secondes</b>, soit 30 grands carreaux, et multipliez par 10.
+Voici 6 secondes de fibrillation atriale. Quelle est la fréquence ?
+70 par minute
+110 par minute
+150 par minute
+Il y a 11 QRS, et 11 × 10 = 110 battements par minute.
+La bande longue en bas du tracé dure d’habitude 10 secondes. Dans ce cas, comptez tous les QRS et multipliez par 6.
+Les réglages de l’appareil
+En bas de la feuille est inscrit <b>25 mm/s, 10 mm/mV</b>. Si ces valeurs sont différentes, toutes les mesures changent.
+Ce cœur bat à 70 par minute. Si le papier défile à <b>50 mm/s</b> et que vous comptez les carreaux comme d’habitude, quelle fréquence obtenez-vous ?
+35 par minute
+140 par minute
+Le papier défile deux fois plus vite, donc il y a deux fois plus de carreaux entre deux ondes R et la fréquence semble réduite de moitié.
+Essayez aussi les autres réglages.
+Réglage
+Amplitude double
+Vitesse normale. Entre deux ondes R, il y a un peu plus de 4 grands carreaux, soit 70 battements par minute.
+Le papier défile deux fois plus vite. Les ondes semblent larges et la fréquence semble être de 35 par minute.
+À 20 mm/mV, les ondes sont deux fois plus hautes et peuvent faire penser à une hypertrophie.
+Un petit carreau vaut <b>40 ms</b> et 0,1 mV, un grand carreau <b>200 ms</b> et 0,5 mV.
+Si le rythme est régulier, la fréquence est <b>300 : nombre de grands carreaux</b> entre deux ondes R.
+Si le rythme est irrégulier, comptez les QRS sur 6 secondes et multipliez <b>× 10</b>, ou bien sur 10 secondes × 6.
+Au-dessous de 60 par minute, on parle de bradycardie ; au-dessus de 100, de tachycardie. Évaluez toujours le patient, car chez un athlète 45 par minute peut être normal.
+Vérifiez que les réglages sont 25 mm/s et 10 mm/mV.
+Les trois ondes d’un battement
+L’onde <b>P</b> correspond à l’activation des oreillettes, le <b>QRS</b> à l’activation des ventricules, l’onde <b>T</b> à leur recharge (repolarisation).
+Les oreillettes se repolarisent elles aussi, mais le signal est petit et caché par le QRS.
+L’onde P
+L’impulsion part du nœud sinusal, en haut à droite, et descend vers la gauche. C’est pourquoi une onde P normale est <b>positive en D2 et négative en aVR</b>. Elle dure moins de 120 ms, soit moins de 3 petits carreaux.
+Si une onde P ayant ces caractéristiques précède chaque QRS, l’impulsion naît dans le nœud sinusal et le rythme est dit <b>sinusal</b>.
+L’intervalle PR
+Il se mesure <b>du début de l’onde P au début du QRS</b>. C’est le temps que met l’impulsion pour aller des oreillettes aux ventricules, dont la plus grande partie correspond au ralentissement dans le nœud AV.
+Il est normal entre <b>120 et 200 ms</b>, soit de 3 à 5 petits carreaux.
+Placez les curseurs au début de l’onde P et au début du QRS
+La durée du QRS
+Elle se mesure du début de la première onde du QRS à la fin de la dernière. Ici, le tracé est agrandi.
+Elle est normale au-dessous de <b>120 ms</b>, soit moins de 3 petits carreaux, et se situe d’habitude entre 70 et 100 ms. Un QRS fin indique que l’impulsion est passée par le faisceau de His et les fibres de Purkinje, qui conduisent très vite.
+Placez les curseurs au début et à la fin du QRS
+Les noms des ondes du QRS
+Chaque onde positive s’appelle <b>R</b>. Une onde négative s’appelle <b>Q</b> si elle vient avant l’onde R et <b>S</b> si elle vient après. Une deuxième onde R s’écrit R′. La lettre minuscule désigne une petite onde : rS signifie donc petite onde r et onde S profonde.
+Le segment ST
+Après le QRS, les ventricules sont entièrement activés. Il n’y a pas de différence de potentiel d’une zone à l’autre et la ligne est presque plate. Le point où finit le QRS s’appelle le <b>point J</b>.
+Normalement, le segment ST est <b>sur la ligne de base</b>. S’il monte de 1 mm dans deux dérivations contiguës, ou s’il descend ne serait-ce que d’un demi-millimètre, il peut y avoir une ischémie. Chez les patients qui ont une douleur thoracique, c’est le premier segment à regarder.
+L’onde T
+Elle correspond à la repolarisation des ventricules, plus lente que la dépolarisation. C’est pourquoi l’onde T est large et arrondie. Elle a d’habitude <b>le même signe que le QRS</b>.
+Il est normal qu’elle soit négative en aVR, et souvent aussi en V1. Si elle est négative dans plusieurs dérivations contiguës, ou si elle est devenue négative récemment, il faut le signaler.
+Pourquoi l’onde T a le même signe que le QRS
+La repolarisation est le processus inverse de la dépolarisation, on s’attendrait donc à une onde de signe opposé. Mais les cellules externes, qui s’activent en dernier, se repolarisent en premier. Les deux inversions se compensent et l’onde T a le même signe que le QRS.
+L’intervalle QT
+Il se mesure du début du QRS à la <b>fin de l’onde T</b>. Il comprend la dépolarisation et la repolarisation des ventricules.
+Placez les curseurs au début du QRS et à la fin de l’onde T
+Le QT corrigé (QTc)
+Quand la fréquence augmente, le QT se raccourcit. Pour comparer des ECG de fréquences différentes, on calcule le <b>QTc</b>, c’est-à-dire le QT correspondant à 60 battements par minute. L’appareil l’imprime, mais il faut vérifier cette valeur.
+Il est long au-delà de <b>450 ms</b> chez l’homme et de <b>460 ms</b> chez la femme. Au-dessus de <b>500 ms</b>, le risque d’arythmies graves est élevé et il faut prévenir le médecin.
+La formule et l’estimation à l’œil
+La formule la plus utilisée est celle de Bazett, QTc = QT divisé par la racine carrée de RR, avec les temps en secondes. Elle est peu précise aux fréquences très élevées ou très basses.<br><br>À l’œil, le QT devrait être plus court que la moitié de RR. C’est une estimation approximative. Aux fréquences basses, elle peut laisser passer un QT long ; aux fréquences élevées, elle peut le faire paraître long alors qu’il est normal.
+Exercice sur les valeurs normales
+Comparez chaque mesure aux valeurs de référence.
+Quatre bonnes réponses
+Il est entre 120 et 200 ms.
+Il dépasse 200 ms. L’impulsion est ralentie, d’habitude dans le nœud AV.
+Il est inférieur à 120 ms. L’impulsion a suivi une voie accessoire, ou bien elle n’est pas partie du nœud sinusal.
+Il est inférieur à 120 ms.
+Il dépasse 120 ms, donc l’impulsion n’a pas suivi le système de conduction normal.
+Il est inférieur à 450 ms.
+Au-delà de 500 ms, le risque de torsades de pointes est élevé.
+Normal
+Trop court
+Trop long
+QRS
+tracé schématique, 60 par minute
+<b>P</b>, activation des oreillettes. Positive en D2, dure moins de 120 ms.
+<b>PR</b>, de 120 à 200 ms (de 3 à 5 petits carreaux).
+<b>QRS</b>, activation des ventricules. Dure moins de 120 ms (3 petits carreaux).
+<b>ST</b>, sur la ligne de base.
+<b>T</b>, repolarisation des ventricules. A d’habitude le même signe que le QRS.
+<b>QTc</b>, jusqu’à 450 ms chez l’homme et 460 ms chez la femme. Au-delà de 500 ms, prévenez le médecin.
+Dévié à gauche
+Dévié à droite
+Extrême
+Qu’est-ce que l’axe du cœur ?
+L’<b>axe</b> est la direction moyenne du vecteur pendant le QRS, dans le plan frontal. Il change si un ventricule s’épaissit, si une zone de muscle meurt ou si l’impulsion suit un trajet différent.
+Pour l’estimer, <b>D1 et aVF</b> suffisent, avec D2 dans les cas douteux.
+Estimer l’axe avec D1 et aVF
+Faites glisser la flèche et observez le QRS en D1 et en aVF.
+S’ils sont <b>positifs tous les deux</b>, l’axe est normal. Avec <b>D1 positive et aVF négative</b>, il peut être dévié à gauche. Avec <b>D1 négative et aVF positive</b>, il est dévié à droite. S’ils sont <b>négatifs tous les deux</b>, l’axe est extrême.
+Trouvez un axe normal
+Trouvez une déviation gauche
+Trouvez une déviation droite
+Trouvez un axe extrême
+Le cas douteux
+D1 est positive et aVF est négative. L’axe normal va jusqu’à <b>−30°</b>, il pourrait donc être encore normal ici. Pour le savoir, on regarde D2. Comment est l’axe ?
+D2 est positive, donc l’axe est entre 0° et −30° et il est encore normal.
+<b>Si D2 est négative, l’axe est dévié à gauche.</b> L’axe de D2 est à 60°, perpendiculaire à la direction de −30°. Une fois cette limite dépassée, le QRS devient négatif en D2.
+Les causes de déviation
+Le vecteur se déplace <b>vers le muscle épaissi</b> et <b>s’éloigne du muscle mort</b>. Si une partie du système de conduction est bloquée, il se déplace vers la zone qui s’active en dernier.
+Direction
+Gauche
+Droite
+<b>À gauche, au-delà de −30°.</b> La cause la plus fréquente est l’hémibloc antérieur gauche, c’est-à-dire le bloc de l’un des deux faisceaux de la branche gauche. Les autres causes sont l’infarctus inférieur, le bloc de branche gauche, l’hypertrophie du ventricule gauche et le pacemaker.
+<b>À droite, au-delà de 90°.</b> Les causes sont la surcharge du ventricule droit (embolie pulmonaire, BPCO), l’infarctus latéral et l’hémibloc postérieur gauche. C’est normal chez les enfants et chez beaucoup de jeunes grands et minces. Si la déviation apparaît d’un jour à l’autre, vérifiez d’abord que les électrodes des bras ne sont pas inversées.
+Exercice sur l’axe
+Regardez D1 et aVF, et D2 dans les cas douteux.
+Comment est l’axe ?
+D1 est négative et aVF est positive. L’axe est à {0}.
+D1 et aVF sont négatives. L’axe est à {0}.
+D1 et aVF sont positives. L’axe est à {0}.
+D1 est positive, aVF est négative et D2 est positive. L’axe est à {0}.
+D1 est positive, aVF et D2 sont négatives. L’axe est à {0}.
+L’axe sur un ECG complet
+Voici un ECG normal. Regardez les dérivations surlignées.
+D1 est surtout…
+positive
+négative
+L’onde R est beaucoup plus haute que l’onde S.
+aVF est surtout…
+Ici aussi, l’onde R est plus haute que l’onde S.
+L’axe est donc…
+D1 et aVF sont positives, il n’est donc pas nécessaire de vérifier D2.
+L’axe normal va de <b>−30° à +90°</b>.
+Si D1 et aVF sont positives, l’axe est normal.
+Si D1 est positive et aVF négative, regardez <b>D2</b>. Si elle est positive, l’axe est normal ; si elle est négative, il est dévié à gauche.
+Si D1 est négative et aVF positive, l’axe est dévié à droite ou les électrodes des bras sont inversées.
+Un axe qui a <b>changé par rapport à l’ECG précédent</b> est plus important qu’un axe dévié depuis toujours.
+Antérieures
+Pourquoi suivre un ordre
+Quand on regarde un ECG, on a tendance à remarquer tout de suite l’anomalie la plus évidente et à négliger le reste. Suivre toujours le même ordre aide à ne rien oublier.
+<b>Avant le tracé</b> : patient, symptômes, qualité
+<b>Fréquence et rythme</b>
+<b>QRS</b> : large ou fin
+<b>Axe</b>
+<b>Comparaison</b> avec l’ECG précédent
+Avant le tracé
+<b>Identité.</b> Vérifiez le nom, la date et l’heure, car il peut arriver que l’on confonde les ECG de deux patients.
+<b>Symptômes.</b> Demandez au patient s’il a une douleur, un essoufflement, des palpitations ou s’il a perdu connaissance. Le même tracé peut être anodin chez un patient et urgent chez un autre.
+<b>Qualité.</b> Vérifiez que 25 mm/s et 10 mm/mV sont bien inscrits, que la ligne de base est propre et qu’aVR est négative.
+Fréquence et rythme
+Utilisez la bande longue en bas.
+Calculez la fréquence avec la règle 300 : nombre de grands carreaux.
+Vérifiez si les intervalles RR sont égaux. Marquez trois ondes R sur le bord d’une feuille et faites-la glisser le long de la bande. Si les repères coïncident, le rythme est régulier.
+Vérifiez qu’il y a une onde P avant chaque QRS et un QRS après chaque onde P, et que l’onde P est positive en D2 et négative en aVR.
+Si c’est le cas, le rythme est <b>sinusal</b>. Mesurez ensuite le PR, qui doit faire de 3 à 5 petits carreaux.
+Si le QRS dure 3 petits carreaux ou plus, l’impulsion n’a pas suivi le trajet normal. Regardez <b>V1 et V6</b> pour comprendre pourquoi.
+S’il est fin, vérifiez que l’onde R grandit de V1 à V6.
+Axe
+Vérifiez <b>les douze</b> dérivations, un groupe à la fois, et cherchez un segment ST au-dessus ou au-dessous de la ligne de base.
+Si vous en trouvez un dans un groupe, regardez tout de suite les dérivations opposées. Un miroir rend l’infarctus plus probable.
+D2, D3 et aVF explorent la paroi inférieure.
+V1-V4 explorent le septum et la paroi antérieure.
+D1, aVL, V5 et V6 explorent la paroi latérale.
+Vérifiez que les ondes T ont le même signe que le QRS, et qu’elles ne sont ni très hautes et pointues, ni négatives dans un groupe de dérivations.
+Lisez ensuite le QTc imprimé et vérifiez que l’appareil a bien repéré la fin de l’onde T.
+Rédiger la conclusion
+À la fin, résumez ce que vous avez trouvé, toujours dans le même ordre. Pour cet ECG, vous pouvez écrire :
+« Rythme sinusal, 70 par minute. PR 170 ms. QRS 85 ms. Axe normal. ST sur la ligne de base. Ondes T normales. QTc 400 ms. Inchangé par rapport au précédent. »
+L’appareil imprime aussi sa propre interprétation, mais celle-ci <b>est souvent fausse</b>. Lisez d’abord l’ECG vous-même, puis comparez-la avec la vôtre.
+Un ECG avec une anomalie
+Lisez-le en suivant le même ordre.
+Le rythme est…
+sinusal
+irrégulier, sans onde P
+lent, moins de 50
+Il y a une onde P avant chaque QRS, les intervalles RR sont égaux et la fréquence est d’environ 70 par minute.
+Le QRS est… (en V1, allez jusqu’au point où l’onde revient sur la ligne de base)
+fin
+large
+Il dure environ 160 ms, soit 4 petits carreaux. Après la première pointe, qui est étroite, vient une seconde partie, basse et lente, qui fait encore partie du QRS. En V1, c’est une déflexion positive ; en D1, une onde S large et peu profonde.
+En V1, vous voyez…
+une seule onde négative
+une première pointe, puis une seconde plus large
+Les deux pointes positives se notent rSR′. La seconde correspond au ventricule droit, qui s’active en retard.
+C’est donc…
+un bloc de branche droit
+un infarctus inférieur
+un ECG normal
+Le QRS est large, avec un aspect rSR′ en V1 et une onde S large en D1 et V6. Vous le retrouverez dans la leçon sur les blocs de branche.
+L’ordre est : patient et qualité, rythme, P et PR, QRS, axe, ST, T et QT, comparaison.
+Terminez toujours la lecture, même si vous trouvez tout de suite une anomalie, car il peut y en avoir d’autres.
+Cherchez toujours un <b>ECG précédent</b> pour comparer.
+Si le patient va mal, appelez à l’aide avant de terminer la lecture.
+Mobitz 1
+Mobitz 2
+BAV complet
+Les deux causes d’un rythme lent
+Une bradycardie peut avoir deux causes. Soit <b>le nœud sinusal génère peu d’impulsions</b>, soit <b>les impulsions ne passent pas</b> des oreillettes aux ventricules.
+Pour les distinguer, vérifiez si chaque onde P est suivie d’un QRS.
+La fréquence est inférieure à 60 par minute. L’onde P est normale, le PR est constant et chaque onde P est suivie d’un QRS.
+Elle est fréquente pendant le sommeil, chez les sportifs et chez les personnes qui prennent des bêtabloquants, des digitaliques ou des inhibiteurs calciques comme le vérapamil et le diltiazem.
+BAV signifie bloc atrioventriculaire. Dans le premier degré, toutes les impulsions arrivent aux ventricules, mais <b>en retard</b>.
+Le PR dépasse 200 ms (5 petits carreaux) et il est <b>toujours identique</b>. D’habitude, il ne donne pas de symptômes et ne nécessite pas de traitement, mais il faut le signaler dans les transmissions.
+Nœud AV :\nconduction ralentie
+Mobitz 1 (Wenckebach)
+Le PR <b>s’allonge de battement en battement</b> jusqu’à ce qu’une onde P ne soit pas suivie d’un QRS. Puis le cycle recommence avec un PR court.
+L’anomalie est dans le nœud AV. Elle est d’habitude bénigne et se voit pendant le sommeil, chez les athlètes et avec les médicaments qui ralentissent le nœud.
+Nœud AV :\nconduction de plus en plus lente
+Le PR est <b>toujours identique</b> et soudain une onde P n’est pas suivie d’un QRS.
+Le bloc est situé sous le nœud AV et <b>il est dangereux</b>, car il peut devenir complet d’un moment à l’autre. Prévenez tout de suite le médecin, surveillez le patient sous scope et gardez le pacemaker externe à proximité.
+Bloc d’ici\nvers le bas
+BAV 2:1 et pauses
+Ces deux tableaux n’entrent pas dans les catégories précédentes, mais on les voit parfois sur le moniteur.
+Tableau
+BAV 2:1
+<b>Une onde P sur deux</b> passe. Il manque deux PR consécutifs à comparer, on ne peut donc pas distinguer un Mobitz 1 d’un Mobitz 2. Par prudence, considérez-le comme un Mobitz 2 et prévenez le médecin.
+Pendant quelques secondes, il n’y a <b>ni onde P ni QRS</b>, parce que le nœud sinusal s’est arrêté ou que son impulsion n’atteint pas les oreillettes. Si la pause <b>dépasse 3 secondes</b> ou si le patient perd connaissance, prévenez tout de suite.
+3,6 secondes
+ne passe pas
+BAV du troisième degré
+Aucune impulsion ne passe des oreillettes aux ventricules, qui battent chacun à leur propre rythme. <b>Les ondes P et les QRS sont réguliers mais indépendants</b>, et le PR change sans cesse.
+Les ventricules battent grâce à un rythme d’échappement. S’il naît dans la jonction, sous le nœud AV, la fréquence est de 40-60 et le QRS est fin. S’il naît dans les ventricules, la fréquence est de <b>20-40 et le QRS est large</b>, et le rythme est moins fiable.
+Nœud AV :\nbloc complet
+Reconnaissez le rythme lent
+Repérez toutes les ondes P, puis vérifiez si chacune est suivie d’un QRS et si le PR change.
+Chaque onde P est suivie d’un QRS et le PR est normal. Le rythme est simplement lent.
+Toutes les ondes P sont suivies d’un QRS, mais le PR est long et constant.
+Le PR s’allonge jusqu’à ce qu’une onde P ne soit pas suivie d’un QRS.
+Le PR est identique à chaque battement, puis soudain une onde P n’est pas suivie d’un QRS.
+Les ondes P et les QRS sont indépendants.
+La bradycardie avec symptômes
+Le moniteur indique 43 par minute, avec un BAV complet. Le patient est pâle et confus, la pression artérielle est à 75/40. Que faites-vous en premier ?
+Vous refaites l’ECG dans une heure
+Vous appelez tout de suite à l’aide et préparez le pacemaker externe
+Vous lui donnez à boire et l’aidez à se lever
+La pression basse et la confusion indiquent que la fréquence ne suffit pas à maintenir la circulation. C’est une urgence.
+<b>En pratique clinique.</b> La gravité s’évalue sur le patient plus que sur la fréquence. Les signes d’alarme sont l’état de choc, la syncope, la douleur thoracique et l’insuffisance cardiaque sévère. L’atropine est le premier médicament dans beaucoup de bradycardies, mais dans les blocs avancés à QRS larges elle est souvent inefficace et ne doit pas retarder la stimulation cardiaque.
+Vérifiez en premier <b>si chaque onde P est suivie d’un QRS</b>.
+Dans le BAV du premier degré, le PR est long et constant et toutes les impulsions passent. Dans le <b>Mobitz 1</b>, le PR s’allonge jusqu’à ce qu’une onde P ne passe pas.
+Dans le <b>Mobitz 2</b>, le PR est constant et soudain une onde P ne passe pas. Prévenez tout de suite.
+Dans le <b>BAV du troisième degré</b>, les ondes P et les QRS sont indépendants. Prévenez tout de suite.
+Vérifiez toujours quels médicaments prend le patient.
+Flutter atrial
+TSVP
+Ce qu’indique un QRS fin
+Si le QRS est fin, l’impulsion arrive aux ventricules par le système de conduction normal. La tachycardie naît donc <b>au-dessus des ventricules</b>, dans le nœud sinusal, les oreillettes ou le nœud AV.
+Vérifiez ensuite <b>si elle est régulière et s’il y a des ondes P</b>.
+La fréquence dépasse 100 par minute et elle est régulière, avec une onde P normale avant chaque QRS. Elle augmente et diminue progressivement.
+C’est la réponse du cœur à une autre situation, donc <b>il faut en chercher la cause</b>. Il peut s’agir d’une douleur, d’une fièvre, d’un saignement, d’une déshydratation, d’une infection, d’anxiété ou d’une embolie pulmonaire.
+Dans les oreillettes, l’activité électrique est désorganisée. Les ondes P sont absentes, la ligne de base oscille de façon irrégulière et les intervalles RR sont <b>tous différents, sans aucun schéma</b>.
+C’est l’arythmie soutenue la plus fréquente. Les oreillettes ne se contractent pas efficacement, le sang stagne et peut former des caillots. Le risque d’<b>AVC</b> augmente donc, et le médecin évalue l’indication d’un traitement anticoagulant.
+L’impulsion parcourt un circuit dans l’oreillette droite, environ 300 fois par minute. En D2, D3 et aVF, on voit des ondes en <b>dents de scie</b>.
+Dans ce cas, le nœud AV conduit une impulsion sur quatre.
+Le flutter avec conduction 2:1
+Le circuit est le même, mais le nœud AV conduit une impulsion sur deux et la fréquence des ventricules est de <b>150 par minute</b>. Les ondes de flutter se superposent au QRS et à l’onde T et se voient mal.
+Une tachycardie régulière à QRS fins, fixe à environ <b>150</b> par minute, doit être considérée comme un flutter jusqu’à preuve du contraire.
+La tachycardie supraventriculaire paroxystique naît d’un petit circuit, le plus souvent dans le nœud AV. <b>Elle commence et se termine brusquement</b>, souvent chez des personnes jeunes et en bonne santé.
+Elle est très régulière, d’habitude entre 150 et 220 par minute. L’onde P ne se voit pas, car elle tombe dans le QRS ou juste après.
+Nœud AV :\nsiège du circuit
+Comment l’interrompre
+Si le patient est stable, on commence par les <b>manœuvres vagales</b>, par exemple la manœuvre de Valsalva modifiée : le patient souffle fort en position demi-assise, puis on l’allonge avec les jambes surélevées. Si cela ne suffit pas, le médecin peut utiliser l’<b>adénosine</b>, un bolus très rapide dans une grosse veine, suivi aussitôt d’un rinçage, avec l’ECG en cours d’enregistrement et le défibrillateur à proximité. Avertissez le patient qu’il se sentira très mal pendant quelques secondes.<br><br>Demandez-lui d’abord s’il a de l’<b>asthme</b>, car l’adénosine peut déclencher un bronchospasme. On ne l’utilise pas non plus dans la fibrillation atriale avec préexcitation (syndrome de Wolff-Parkinson-White), où les QRS sont larges, très rapides et irréguliers.
+Reconnaissez la tachycardie
+Vérifiez si elle est régulière, s’il y a des ondes P et quelle est la fréquence.
+Elle est régulière, avec une onde P normale avant chaque QRS.
+Les intervalles RR sont tous différents et les ondes P sont absentes.
+Entre un QRS et le suivant, on voit les dents de scie.
+Elle est régulière à 150 par minute, avec une conduction 2:1. Une onde de flutter sur deux est cachée.
+Elle est très régulière, environ 175 par minute, sans ondes P visibles.
+Évaluer la stabilité
+Le patient a une fibrillation atriale comme celle-ci, mais à 160 par minute. Il est en sueur, il a une douleur thoracique et sa pression artérielle est à 80/50. Est-il stable ?
+Oui, la fibrillation atriale est fréquente
+Non, il faut appeler tout de suite le médecin
+Cela dépend de l’âge
+La pression basse et la douleur thoracique sont des signes d’instabilité : il faut donc appeler tout de suite le médecin.
+Les signes d’instabilité sont <b>l’état de choc, la syncope, la douleur thoracique ischémique et l’insuffisance cardiaque sévère</b>. Même s’il n’y en a qu’un seul, on prépare la <b>cardioversion électrique synchronisée</b>. La tachycardie sinusale fait exception : on en traite la cause.
+Si le QRS est fin, la tachycardie naît <b>au-dessus des ventricules</b>.
+Si elle est irrégulière et sans onde P, c’est une <b>fibrillation atriale</b>.
+Si elle est régulière à environ 150 par minute, pensez à un <b>flutter</b>.
+Si elle est très régulière, commence brusquement et n’a pas d’onde P visible, c’est probablement une <b>TSVP</b>.
+Si les ondes P sont normales, c’est une <b>tachycardie sinusale</b>. Cherchez la cause.
+Évaluez toujours en premier si le patient est stable.
+Tachycardie ventriculaire
+Ce qu’indique un QRS large
+Quand l’impulsion naît en un point du ventricule, elle ne passe pas par les fibres de Purkinje. Elle se propage <b>de cellule en cellule</b>, beaucoup plus lentement, et le QRS est large et de forme anormale.
+Le QRS est large aussi quand l’impulsion naît au-dessus des ventricules mais qu’une branche est bloquée. La prochaine leçon en parle.
+C’est un battement prématuré, <b>large, différent des autres</b> et sans onde P avant lui. Il est suivi d’une pause, et le patient peut ressentir un coup dans la poitrine ou un « battement manqué ».
+Isolées, les extrasystoles ventriculaires sont très fréquentes, même dans les cœurs sains. Il faut les signaler si elles sont <b>très nombreuses, en doublets, par salves de trois ou plus, ou si elles apparaissent pendant une douleur thoracique</b>. Vérifiez le potassium et le magnésium.
+L’impulsion naît dans les ventricules. Les QRS sont larges, tous identiques, réguliers et rapides. La cause est souvent la cicatrice d’un infarctus.
+Par sécurité, <b>une tachycardie régulière à QRS larges doit être considérée comme ventriculaire jusqu’à preuve du contraire</b>, même si le patient est réveillé et parle.
+Les signes qui la confirment
+Les ondes P sont indépendantes des QRS. Il apparaît parfois un battement fin (complexe de capture) ou un battement de forme intermédiaire (complexe de fusion). L’absence de ces signes n’exclut pas une tachycardie ventriculaire.
+La première chose à faire
+Ce rythme apparaît sur le moniteur. Que faites-vous en premier ?
+Vous vérifiez si le patient répond et respire
+Vous préparez l’amiodarone
+Vous imprimez un ECG à 12 dérivations
+Tout le traitement dépend de l’état du patient.
+<b>Sans pouls</b>, c’est un arrêt cardiaque. On commence la RCP (compressions et insufflations) et on défibrille.<br><b>Avec pouls mais instable</b>, on réalise une cardioversion électrique synchronisée.<br><b>Avec pouls et stable</b>, appelez le médecin, enregistrez un ECG à 12 dérivations, préparez une voie veineuse et gardez le défibrillateur à proximité.
+Cardioversion et défibrillation
+On utilise le même appareil, mais le choc est délivré à un moment différent.
+Choc
+Cardioversion
+Défibrillation
+Elle se fait chez un patient <b>avec pouls</b>, d’habitude sédaté. Quand on appuie sur <b>SYNC</b>, l’appareil marque chaque QRS, ici en bleu, et délivre le choc à ce moment-là. Si le choc tombait sur l’onde T, il pourrait provoquer une fibrillation ventriculaire. Avant chaque choc, vérifiez que les repères sont toujours là.
+Elle se fait chez un patient <b>sans pouls</b>, avec SYNC <b>désactivé</b> et un choc immédiat. Si SYNC était activé, l’appareil chercherait un QRS qui n’existe pas et ne délivrerait pas le choc.
+C’est une tachycardie ventriculaire dont les QRS augmentent et diminuent d’amplitude et semblent <b>tourner autour de la ligne de base</b>. Elle apparaît quand le <b>QT est long</b>, à cause de médicaments ou d’un potassium et d’un magnésium bas.
+Elle peut s’arrêter toute seule ou évoluer vers une fibrillation ventriculaire. On la traite par du <b>magnésium</b> intraveineux (d’habitude 2 g, selon le protocole), en corrigeant le potassium et en arrêtant les médicaments qui allongent le QT.
+Les ventricules ne se contractent pas de façon coordonnée et ne pompent pas de sang. Les ondes sont chaotiques, on ne reconnaît pas les QRS et <b>le pouls est absent</b>. C’est un arrêt cardiaque.
+Il faut commencer tout de suite la <b>RCP et défibriller le plus tôt possible</b>.
+Il n’y a pas d’activité électrique. C’est un arrêt cardiaque, mais <b>on ne défibrille pas</b>, car le choc sert à interrompre une activité désordonnée qui est absente ici. On fait une RCP et on administre de l’adrénaline.
+Si en revanche le patient répond, c’est qu’un câble s’est détaché.
+Rythmes choquables et non choquables
+Le patient ne répond pas et n’a pas de pouls. Regardez le moniteur.
+Le rythme est-il choquable ?
+Oui, défibriller
+Non, RCP et adrénaline
+C’est une fibrillation ventriculaire.
+C’est une tachycardie ventriculaire sans pouls, qui se traite comme la fibrillation ventriculaire.
+C’est une asystolie, et le choc n’est pas efficace.
+Un rythme organisé sans pouls est une AESP. Il n’est pas choquable : on fait donc une RCP et on cherche la cause.
+C’est un rythme organisé mais sans pouls, donc une AESP.
+Les causes réversibles d’arrêt cardiaque
+On les retient avec la règle des 4 H et 4 T. Les H sont <b>hypoxie, hypovolémie, hypothermie, hypo- ou hyperkaliémie</b> et autres troubles métaboliques. Les T sont <b>thrombose</b> (coronaire ou pulmonaire), <b>tamponnade</b> cardiaque, <b>toxiques</b> et pneumothorax <b>compressif</b> (en anglais <i>tension pneumothorax</i>).
+Reconnaissez le rythme à QRS larges
+Regardez le tracé et choisissez le nom du rythme.
+Le rythme est normal, avec un battement large et prématuré.
+Les QRS sont larges, identiques entre eux et réguliers.
+L’amplitude des QRS augmente et diminue autour de la ligne de base.
+Les ondes sont chaotiques et on ne reconnaît aucun QRS.
+La ligne est plate. Vérifiez tout de suite le patient et les câbles.
+Une tachycardie régulière à QRS larges est <b>ventriculaire jusqu’à preuve du contraire</b>.
+La fibrillation ventriculaire et la tachycardie ventriculaire sans pouls sont <b>choquables</b>.
+L’asystolie et l’AESP <b>ne sont pas choquables</b>. On fait une RCP et on administre de l’adrénaline.
+Les torsades de pointes sont liées à un QT long. Vérifiez <b>le magnésium</b>, le potassium et les médicaments.
+Regardez d’abord le patient, puis le moniteur.
+Branche droite et branche gauche
+Le faisceau de His se divise en une <b>branche droite</b> et une <b>branche gauche</b>. Normalement, les deux ventricules s’activent ensemble et le QRS est fin.
+Si une branche ne conduit pas, son ventricule s’active <b>en retard</b>, car l’impulsion lui arrive de l’autre ventricule à travers le muscle. Le QRS dure 120 ms ou plus.
+Le ventricule gauche s’active normalement, le droit en retard. C’est pourquoi, dans la dernière partie du QRS, le vecteur <b>va vers la droite</b>.
+<b>V1</b> est à droite et enregistre la seconde onde comme positive, donc le QRS a deux pointes. Cette forme s’écrit <b>rSR′</b>, car la seconde pointe est d’habitude la plus haute, alors qu’ici elle est plus basse mais plus large. En <b>V6</b>, la même onde est négative et forme une <b>onde S large</b>.
+Branche droite :\ninterrompue
+Le ventricule droit s’active en premier et le gauche, qui a plus de muscle, en retard. Pendant tout le QRS, le vecteur <b>va vers la gauche</b>.
+En <b>V1</b>, le QRS est large et <b>négatif, avec une onde profonde</b>. En <b>V6</b>, il y a une <b>onde R large</b>, souvent crochetée, et la petite onde q initiale est absente.
+Branche gauche :\ninterrompue
+Les distinguer en V1
+Si le QRS est large, regardez <b>la dernière partie du QRS en V1</b>, juste avant le segment ST.
+Si elle est <b>positive</b>, le bloc est droit ; si elle est <b>négative</b>, il est gauche. Pour s’en souvenir, on pense à la commande des clignotants de la voiture, à gauche du volant : on la lève pour tourner à droite et on la baisse pour tourner à gauche.
+Bloc
+En V1, la dernière partie du QRS est <b>positive</b>.
+En V1, la dernière partie du QRS est <b>négative</b>.
+Reconnaissez le bloc de branche
+Vérifiez d’abord la durée du QRS, puis V1 et enfin V6.
+Que voyez-vous ?
+QRS normal
+Le QRS est fin.
+Le QRS est large, avec deux pointes en V1 et une onde S large en V6. La première pointe est étroite, mais le QRS ne se termine qu’après la seconde.
+Le QRS est large, avec une onde profonde en V1 et une onde R large en V6.
+La signification clinique
+Le <b>bloc de branche droit</b> se rencontre aussi chez des personnes en bonne santé. S’il apparaît brusquement avec un essoufflement, pensez à une <b>embolie pulmonaire</b>. En cas de douleur thoracique, prévenez tout de suite, comme pour le bloc gauche.
+Le <b>bloc de branche gauche</b> est presque toujours associé à une maladie du cœur, comme une cardiopathie hypertensive, une cardiopathie ischémique ou une valvulopathie.
+Douleur thoracique et bloc de branche gauche
+Dans le bloc de branche gauche, le ST et l’onde T sont <b>déjà décalés</b> dans le sens opposé au QRS, ce qui peut cacher un infarctus. Le patient a une forte douleur thoracique et le bloc est connu depuis des années. Que faites-vous ?
+Rien d’urgent, le bloc est ancien
+Vous prévenez tout de suite le médecin
+Vous attendez la deuxième troponine
+Ce sont les symptômes qui comptent, même si le bloc est connu depuis des années.
+Le médecin peut utiliser les <b>critères de Sgarbossa</b>, qui recherchent un ST décalé dans le même sens que le QRS ou un décalage disproportionné. Un bloc de branche gauche avec une forte suspicion d’infarctus en cours se traite comme une urgence.
+L’onde T en D1, V5 et V6 est d’habitude négative
+Le QRS dure 120 ms ou plus, soit au moins 3 petits carreaux.
+Dans le <b>bloc droit</b>, il y a un aspect rSR′ en V1 et une onde S large en D1 et V6.
+Dans le <b>bloc gauche</b>, il y a une onde profonde en V1 et une onde R large en D1 et V6.
+Si la dernière partie du QRS est positive en V1, le bloc est droit ; si elle est négative, il est gauche.
+Dans le bloc de branche gauche, le ST ne s’évalue pas avec les critères habituels. En cas de douleur thoracique, <b>prévenez tout de suite</b>.
+Le ST est au-dessus en V1, V2, V3 et V4. Ces dérivations correspondent à l’interventriculaire antérieure.
+Le ST est au-dessus en D2, D3 et aVF. Ces dérivations correspondent d’habitude à la coronaire droite.
+Le ST est au-dessus en D1, aVL, V5 et V6. Ces dérivations correspondent à la circonflexe ou à une branche diagonale.
+Avant
+Le battement avant l’infarctus.
+Minutes
+Les <b>ondes T deviennent hautes et larges</b>. C’est le premier signe, mais il dure peu et souvent on ne l’enregistre pas. Si la douleur est typique, refaites l’ECG.
+Heures
+Le <b>ST passe au-dessus de la ligne de base</b>. Le muscle souffre, mais on peut encore le sauver en rouvrant la coronaire.
+Jours
+Des <b>ondes Q profondes et des ondes T négatives</b> apparaissent, tandis que le ST revient vers la ligne de base. Une partie du muscle est morte.
+Mois
+Il reste souvent l’<b>onde Q</b>, qui correspond à la cicatrice. Parfois elle diminue ou disparaît.
+<b>Le ST est au-dessous de la ligne de base dans six dérivations ou plus et au-dessus en aVR.</b> C’est une ischémie étendue de la couche interne, qui peut être due à une sténose du tronc commun ou de plusieurs coronaires.
+de Winter
+En V1-V6, le ST part <b>au-dessous</b> de la ligne de base et monte jusqu’à une <b>onde T haute et symétrique</b>. L’interventriculaire antérieure peut être bouchée, ce tableau se traite donc comme un STEMI.
+Wellens
+En V2 et V3, les <b>ondes T sont très négatives, ou bien diphasiques</b>, souvent quand la douleur est déjà passée. L’interventriculaire antérieure a une sténose critique et peut se boucher dans les jours suivants. L’épreuve d’effort est contre-indiquée.
+Le courant de lésion
+Une cellule privée d’oxygène n’arrive pas à maintenir son potentiel de repos. Un courant passe donc entre la zone saine et la zone ischémique, même quand le tracé devrait être plat. C’est le <b>courant de lésion</b>.
+Sur l’ECG, il décale le segment ST. Ici, c’est l’<b>interventriculaire antérieure</b> qui est bouchée.
+ST au-dessus et ST au-dessous
+Si l’ischémie touche <b>toute l’épaisseur</b> de la paroi, le courant va vers l’électrode qui lui fait face et <b>le ST monte</b>. D’habitude, la coronaire est bouchée.
+Si elle ne touche que <b>la couche interne</b>, le courant va dans la direction opposée aux électrodes et <b>le ST descend</b>. Le débit dans la coronaire est réduit mais présent.
+Type d’ischémie
+Toute l’épaisseur
+Couche interne
+En V3, le ST est au-dessus de la ligne de base. C’est un <b>STEMI</b> (infarctus avec sus-décalage du segment ST, ou SCA ST+), ici antérieur.
+En V5, le ST est au-dessous de la ligne de base. Si la <b>troponine</b>, libérée par les cellules mortes, augmente dans le sang, c’est un <b>NSTEMI</b>. Un NSTEMI peut exister même avec un ECG normal.
+Les seuils du sus-décalage
+Le décalage se mesure au <b>point J</b>, par rapport à la ligne de base, et doit être présent dans au moins <b>deux dérivations contiguës</b>.
+Le seuil est de <b>1 mm</b> dans toutes les dérivations sauf V2 et V3.
+En V2-V3, un petit sus-décalage est normal et le seuil est plus élevé. Il est de <b>2 mm</b> chez les hommes à partir de 40 ans, de <b>2,5 mm</b> chez les hommes plus jeunes et de <b>1,5 mm</b> chez les femmes.
+Pour le <b>ST au-dessous</b>, il suffit d’un <b>demi-millimètre</b>, toujours dans deux dérivations contiguës.
+Quand les seuils ne sont pas valables
+Le bloc de branche gauche et l’hypertrophie du ventricule gauche décalent le ST même sans infarctus, donc les seuils ne s’appliquent pas dans ces cas. Un sus-décalage juste au-dessous du seuil, chez une personne qui a une douleur typique, doit quand même être montré tout de suite au médecin.
+Quelle paroi, quelle coronaire
+Les dérivations indiquent <b>la localisation</b> de l’infarctus. En bleu, celles où le ST est au-dessus ; en rouge, les dérivations opposées, où le ST est au-dessous.
+Paroi
+<b>V1-V4</b> correspondent à l’interventriculaire antérieure. C’est l’infarctus le plus étendu.
+<b>D2, D3 et aVF</b> correspondent d’habitude à la coronaire droite, parfois à la circonflexe. En aVL, le ST descend.
+<b>D1, aVL, V5 et V6</b> correspondent à la circonflexe ou à une branche de l’interventriculaire antérieure.
+ST décalé sur des battements normaux, schéma
+Reconnaissez la localisation de l’infarctus
+Cherchez les dérivations où le ST est au-dessus et vérifiez qu’elles sont contiguës.
+Quelle paroi est touchée ?
+Les dérivations supplémentaires
+<b>Ventricule droit.</b> Dans un infarctus inférieur, déplacez V4 à droite, au point symétrique, pour enregistrer <b>V4R</b>. Si le ST est au-dessus d’au moins 0,5 mm, le ventricule droit est touché lui aussi. Dans ce cas, <b>il faut éviter les dérivés nitrés</b>, car la pression artérielle peut chuter fortement.
+<b>Paroi postérieure.</b> Si le ST est au-dessous en V1-V3, il peut s’agir d’un infarctus de la paroi postérieure. Enregistrez <b>V7-V9</b>, à la même hauteur que V6, en continuant vers le dos.
+L’évolution de l’infarctus
+Pendant un infarctus, le tracé change au fil des minutes, des heures et des jours. Voici le battement avant l’infarctus. Quelle anomalie apparaît d’habitude en premier ?
+Ondes Q profondes
+Ondes T hautes et larges
+Ondes T négatives
+Les ondes T hautes et larges apparaissent dans les premières minutes. Les ondes Q profondes et les ondes T négatives viennent plus tard.
+C’est pourquoi il faut répéter l’ECG et le comparer aux précédents. Suivez maintenant la séquence.
+Moment
+Douleur typique et ECG normal
+Un homme de 60 ans ressent depuis une heure un poids dans la poitrine qui s’étend au bras. L’ECG est normal. Qu’en pensez-vous ?
+Ce n’est pas un infarctus
+L’infarctus n’est pas exclu
+C’est une crise d’angoisse
+Un ECG normal ne suffit pas à exclure un infarctus.
+<b>En pratique clinique.</b> L’ECG doit être enregistré <b>et lu</b> dans les <b>10 minutes</b>. S’il est normal mais que la douleur persiste, répétez-le toutes les 15-30 minutes et comparez. Il faut aussi doser la troponine, brancher le moniteur et poser une voie veineuse. Les personnes âgées, les femmes et les diabétiques peuvent avoir des symptômes différents, comme un essoufflement, des nausées et des sueurs.
+Autres causes de ST au-dessus
+Le sus-décalage du ST peut avoir d’autres causes. Dans le doute, on traite comme un infarctus tant que le médecin ne l’a pas exclu.
+<b>Péricardite.</b> Le ST est au-dessus dans presque toutes les dérivations, avec une forme en selle, et le segment PQ est abaissé. La douleur s’aggrave en position allongée.
+<b>Repolarisation précoce.</b> Elle se voit chez des sujets jeunes et sains, avec un sus-décalage petit et stable au fil des ans.
+<b>Bloc de branche gauche et hypertrophie du ventricule gauche.</b>
+<b>Anévrisme après un infarctus ancien.</b> Il y a des ondes Q profondes et le ST reste au-dessus pendant des mois. La comparaison avec un ECG précédent aide à le reconnaître.
+ST au-dessus diffus, schéma
+Tableaux graves sans le ST+ typique
+La douleur thoracique est passée depuis une heure, mais en V2 et V3 l’onde T a pris cet aspect. Qu’en pensez-vous ?
+Le danger est passé
+La coronaire peut encore se boucher
+C’est la cicatrice d’un infarctus ancien
+Cette onde T apparaît justement quand la douleur est passée, mais la coronaire a encore une sténose critique.
+Ces trois tableaux doivent être montrés <b>tout de suite</b> au médecin, même s’ils n’ont pas l’aspect d’un STEMI.
+Un cas à lire
+Une femme de 66 ans a une douleur thoracique depuis 40 minutes et elle est en sueur.
+Où le ST est-il au-dessus de la ligne de base ?
+Dans aucune
+Le sus-décalage est évident en V2-V4, plus petit en V1 et V5.
+Postérieure
+V1-V4 sont devant le septum et la paroi antérieure.
+Que faites-vous ?
+Vous attendez la troponine
+Vous refaites l’ECG demain
+Vous prévenez tout de suite le médecin, c’est un STEMI
+On n’attend pas le résultat de la troponine. Plus on rouvre tôt la coronaire, moins on perd de muscle.
+Un <b>ST au-dessus</b> dans deux dérivations contiguës avec une douleur thoracique se traite comme un STEMI jusqu’à preuve du contraire. Prévenez tout de suite.
+V1-V4 correspondent à la paroi <b>antérieure</b>, D2, D3 et aVF à la paroi <b>inférieure</b>, D1, aVL, V5 et V6 à la paroi <b>latérale</b>.
+Un miroir dans les dérivations opposées renforce la suspicion.
+Si l’infarctus est inférieur, enregistrez aussi <b>V4R</b>.
+L’ECG doit être fait dans les 10 minutes. <b>S’il est normal, l’infarctus n’est pas exclu</b> et il faut le répéter.
+<b>Potassium bas.</b> L’onde T s’aplatit, une autre onde apparaît après elle, l’<b>onde U</b>, et le ST descend. Il y a un risque d’arythmies ventriculaires.
+<b>Valeur normale</b>, de 3,5 à 5 mmol/L environ.
+<b>Potassium élevé.</b> L’onde T devient <b>haute, étroite et pointue</b>.
+L’onde P s’aplatit, le PR s’allonge et le <b>QRS s’élargit</b>.
+Le QRS et l’onde T fusionnent en une <b>seule onde large</b>. L’arrêt cardiaque peut survenir en quelques minutes.
+Ventriculaire
+Le spike est <b>juste avant le QRS</b>. Le QRS est large, car l’impulsion part de l’extrémité de la sonde, dans le ventricule, et non des fibres de Purkinje.
+Atriale
+Le spike est <b>juste avant l’onde P</b>. L’impulsion suit ensuite le système de conduction normal et le QRS est fin.
+Double chambre
+Il y a <b>deux spikes</b>, un avant l’onde P et un avant le QRS.
+Défaut de capture
+<b>Le spike n’est pas suivi d’un QRS.</b> Le stimulus est délivré mais le muscle ne répond pas. Vérifiez tout de suite l’état du patient et son pouls, puis prévenez le médecin, car la sonde s’est peut-être déplacée.
+Défaut de détection
+Le pacemaker <b>ne détecte pas</b> les battements du patient et les spikes tombent au hasard, sur le QRS, sur l’onde T ou dans les pauses. Prévenez le médecin, car un stimulus sur l’onde T peut déclencher une arythmie.
+Le potassium
+Le potentiel de repos des cellules dépend du potassium. Quand sa valeur dans le sang change, le tracé change aussi. Déplacez le curseur pour voir comment.
+Potassium dans le sang
+Amenez le potassium au-dessous de 3
+Amenez le potassium au-dessus de 7
+tracé schématique, la séquence réelle peut varier
+Que faire quand le potassium est élevé
+Un patient dialysé a manqué une séance. Il est faible, il a des ondes T hautes et pointues et un QRS large. Quel médicament protège tout de suite le cœur ?
+Un diurétique
+Le calcium intraveineux
+Le magnésium
+Le calcium stabilise la membrane des cellules cardiaques en quelques minutes.
+Le calcium <b>ne fait pas baisser le potassium</b>. Pour cela, il faut de l’insuline avec du glucose, du salbutamol et souvent une dialyse. L’ECG peut être presque normal même avec un potassium très élevé, donc <b>à partir de 6,5 mmol/L, c’est une urgence même si le tracé semble normal.</b> Si l’échantillon est hémolysé, la valeur peut être faussement élevée. Prévenez et refaites le prélèvement, mais si l’ECG est anormal, n’attendez pas le résultat.
+Le QT long
+Si la repolarisation dure trop longtemps, des <b>torsades de pointes</b> peuvent apparaître. Comparez la fin de l’onde T avec la moitié de l’intervalle RR.
+Long
+QT 380 ms à 60 par minute. L’onde T se termine avant la moitié de RR.
+QT 560 ms à 60 par minute. L’onde T se termine après la moitié de RR. Avec <b>plus de 500 ms</b>, le risque est élevé.
+<b>Antiarythmiques</b> : amiodarone, sotalol
+<b>Antibiotiques</b> : clarithromycine, azithromycine, lévofloxacine, moxifloxacine
+<b>Autres</b> : halopéridol, méthadone, ondansétron
+<b>Troubles électrolytiques</b> : potassium, magnésium ou calcium bas
+Plusieurs facteurs de risque à la fois
+Une patiente prend de l’amiodarone depuis des mois et on lui a prescrit aujourd’hui de la clarithromycine. Elle a vomi, son potassium est à 3,1 et son QTc à 510 ms. Que faites-vous ?
+Vous administrez le médicament, la dose est correcte
+Vous appelez le médecin avant de l’administrer
+Vous attendez qu’elle ne vomisse plus
+Les risques s’additionnent : deux médicaments qui allongent le QT, un potassium bas et un QTc supérieur à 500 ms.
+<b>En pratique clinique.</b> Avant d’administrer un nouveau médicament qui allonge le QT, vérifiez le dernier ECG, le potassium et les autres médicaments en cours.
+Le pacemaker
+Le stimulus du pacemaker apparaît comme une fine ligne verticale, appelée <b>spike</b>. Chaque spike doit être suivi d’une onde.
+Que se passe-t-il sur ce tracé ?
+Le pacemaker fonctionne bien
+Certains stimuli ne font pas se contracter le cœur
+Les stimuli tombent au mauvais moment
+Après certains spikes, il manque le QRS.
+Comparez maintenant avec les autres types de stimulation.
+Type de stimulation
+Quand les spikes ne se voient pas
+Les pacemakers modernes utilisent des impulsions très faibles, que le moniteur peut ne pas afficher. Si le patient a un pacemaker et que le QRS est large et régulier, vérifiez que la détection des impulsions est activée sur le moniteur.
+QRS trop amples ou trop petits
+L’amplitude du QRS dépend de la quantité de muscle et des tissus situés entre le cœur et les électrodes.
+<b>Amples.</b> La cause typique est l’hypertrophie du ventricule gauche, souvent due à une hypertension. Un critère très utilisé est S en V1 plus R en V5 ou V6 de <b>35 mm</b> ou plus. Chez les jeunes minces, cela peut être normal.
+<b>Petits.</b> Ils sont inférieurs à 5 mm dans toutes les dérivations des membres, par exemple en cas d’obésité, de BPCO ou de liquide dans le péricarde.
+<b>Des QRS petits, une tachycardie et une pression artérielle qui baisse</b> font suspecter une <b>tamponnade cardiaque</b>. Appelez tout de suite.
+Amplitude
+Ample
+Faible
+Amplitude normale.
+Les QRS sont amples en V5 et V6, avec une onde S profonde en V1.
+Les QRS sont petits, mais leur forme est conservée.
+amplitudes modifiées, schéma
+Reconnaissez l’anomalie
+Regardez le tracé et choisissez la réponse.
+Les ondes T sont hautes, étroites et pointues.
+L’onde T est presque plate et elle est suivie d’une petite onde U.
+L’onde T se termine bien après la moitié de l’intervalle RR.
+Il y a un spike avant chaque QRS large.
+Les ondes P sont absentes et le QRS, très large, fusionne avec l’onde T. C’est l’anomalie la plus grave.
+Que reconnaissez-vous ?
+Potassium élevé
+Potassium bas
+QT long
+Pacemaker
+Quand le <b>potassium est élevé</b>, les ondes T sont pointues, puis l’onde P s’aplatit et le QRS s’élargit. Le calcium intraveineux protège le cœur.
+Quand le <b>potassium est bas</b>, l’onde T est plate et l’onde U apparaît.
+Si le <b>QTc dépasse 500 ms</b>, vérifiez les médicaments, le potassium et le magnésium, et prévenez.
+Avec un <b>pacemaker</b>, chaque spike doit être suivi d’une onde.
+Une valeur de laboratoire très anormale est importante même si l’ECG semble normal.
+potassium élevé, tracé schématique
+Dix patients
+Pour chacun, lisez l’histoire, regardez le tracé et répondez aux questions dans l’ordre.
+Si vous avez des doutes sur un cas, revoyez la leçon correspondante, puis réessayez.
+Cas 1
+Un homme de 58 ans a une douleur thoracique et des nausées depuis une heure. Sa pression artérielle est à 105/65.
+Ce sont les trois dérivations inférieures.
+Que se passe-t-il dans la dérivation opposée ?
+En aVL, le ST descend
+En aVL, le ST monte
+aVL est normale
+C’est un miroir, qui confirme la suspicion.
+Après avoir prévenu le médecin, qu’enregistrez-vous ?
+Un ECG à 50 mm/s
+Seulement D2 sur le moniteur
+Elle sert à voir si le ventricule droit est touché. Tant que vous ne le savez pas, on ne donne pas de dérivés nitrés.
+Cas 2
+Une femme de 27 ans a des palpitations apparues brusquement pendant qu’elle lisait. Elle est consciente, sa pression artérielle est à 118/70.
+fin et régulier
+large et régulier
+fin et irrégulier
+La fréquence est d’environ 175 par minute, très régulière.
+Quel est le rythme le plus probable ?
+Elle a commencé brusquement, elle est régulière et n’a pas d’onde P visible.
+La patiente est stable. Que fait-on en premier ?
+Cardioversion électrique
+Manœuvres vagales
+Adrénaline
+Si elles ne suffisent pas, le médecin peut utiliser l’adénosine.
+Cas 3
+Une femme de 83 ans est tombée dans la salle de bains après avoir perdu connaissance un instant. Sa pression artérielle est à 95/50.
+sont liés, PR fixe
+sont indépendants
+Les deux sont réguliers, mais le PR change sans cesse.
+Aucune onde P n’est conduite. Les ventricules battent avec un rythme d’échappement.
+Que préparez-vous ?
+Pacemaker externe et moniteur
+Un bêtabloquant
+Le courrier de sortie
+La syncope est un signe d’alarme. Il faut aussi revoir les médicaments qui ralentissent le cœur.
+Cas 4
+Un homme de 71 ans est au deuxième jour après une opération de la hanche. Il dit : « Je sens mon cœur qui papillonne ». Sa pression artérielle est à 125/80.
+Les intervalles RR sont…
+égaux
+irréguliers, sans schéma
+Les intervalles sont tous différents.
+Elle est irrégulière et sans ondes P.
+En plus de prévenir le médecin, que vérifiez-vous ?
+Potassium, douleur, fièvre, volémie, oxygène
+Rien, c’est fréquent à cet âge
+Après une opération, il y a souvent une cause à corriger. Le médecin évalue ensuite le contrôle de la fréquence et l’anticoagulant.
+Cas 5
+Le moniteur de la chambre 4 sonne. Le patient ne répond pas et ne respire pas.
+Artéfact de mouvement
+Les ondes sont chaotiques et le patient ne répond pas, ce n’est donc pas un artéfact.
+Vous appelez le médecin de garde et attendez
+Vous appelez à l’aide, RCP immédiate, défibrillateur
+Vous cherchez une voie veineuse
+Faites les compressions sans interruption et défibrillez dès que l’appareil est prêt.
+Cas 6
+Un homme de 64 ans, qui a eu un infarctus il y a trois ans, a des palpitations et des vertiges. Il répond, sa pression artérielle est à 80/45.
+Il est large et régulier, environ 170 par minute.
+Comment considérez-vous ce rythme ?
+Une TSVP, car le patient est réveillé
+Une tachycardie ventriculaire jusqu’à preuve du contraire
+Un patient réveillé peut avoir une tachycardie ventriculaire, et un infarctus ancien la rend très probable.
+Le patient a un pouls mais il est instable. Que préparez-vous ?
+Cardioversion électrique synchronisée
+Surveillance seule
+Avec une pression artérielle de 80/45, le patient est instable. Appelez tout de suite à l’aide et apportez le défibrillateur au lit.
+Cas 7
+Une femme de 69 ans dialysée a manqué sa dernière séance. Elle a les jambes faibles.
+Que remarquez-vous sur le tracé ?
+Ondes T hautes et pointues, QRS large
+Ondes T plates et onde U
+ST au-dessus dans une seule paroi
+L’onde P a presque disparu elle aussi.
+Que suspectez-vous ?
+Infarctus
+L’insuffisance rénale avec une séance de dialyse manquée est la situation typique.
+Quel médicament vous attendez-vous à voir prescrit en premier ?
+Potassium intraveineux
+Calcium intraveineux
+Dérivés nitrés
+Il protège tout de suite le cœur. Il faut ensuite de l’insuline avec du glucose, du salbutamol et une dialyse. Prévenez tout de suite, sans attendre le laboratoire.
+Cas 8
+Une femme de 45 ans traitée par méthadone vomit depuis deux jours. Elle vient de perdre connaissance pendant quelques secondes.
+Quel est ce rythme rapide ?
+Les QRS sont larges, changent d’amplitude et tournent autour de la ligne de base.
+Que voyait-on avant l’arythmie ?
+Un QT long
+Un PR long
+La méthadone allonge le QT, et les vomissements font baisser le potassium et le magnésium.
+À quel médicament vous attendez-vous ?
+Magnésium intraveineux
+Amiodarone
+Digitaliques
+L’amiodarone allonge le QT et doit être évitée ici. Gardez le défibrillateur à proximité, car l’arythmie peut réapparaître et dégénérer.
+Cas 9
+Un homme de 35 ans a une pneumonie, avec une fièvre à 39,2 °C et une respiration rapide. Sa pression artérielle est à 110/70.
+Y a-t-il une onde P avant chaque QRS ?
+Il y a une onde P normale, avec un PR constant.
+Flutter 2:1
+La fréquence est d’environ 125 par minute, avec des ondes P normales.
+Que faut-il traiter ?
+Le rythme, par une cardioversion
+La cause : fièvre, infection, oxygène, hydratation
+La tachycardie est une réponse à la fièvre et à l’infection. Une fréquence qui augmente peut aussi être le premier signe d’un sepsis.
+Cas 10
+Un homme de 50 ans passe un ECG de contrôle avant une opération. Il n’a pas de symptômes. D1 n’a plus le même aspect qu’il y a un mois.
+Comment est D1 ?
+Entièrement négative, y compris l’onde P
+L’onde P, le QRS et l’onde T sont tous négatifs.
+Comment est aVR ?
+Négative, comme toujours
+Positive
+D’habitude, elle est négative. Les précordiales sont normales.
+Vous appelez le cardiologue pour un infarctus latéral
+Vous vérifiez les câbles des bras et refaites l’ECG
+Les électrodes des bras sont inversées. Refaites l’ECG et signalez l’erreur, pour que le tracé erroné ne soit pas archivé dans le dossier.
+Quand appeler tout de suite
+Pour demander de l’aide, il n’est pas nécessaire de connaître le nom exact du rythme. Appelez tout de suite dans ces cas :
+le patient <b>ne répond pas</b>, quoi qu’affiche le moniteur ;
+le rythme est trop rapide ou trop lent <b>et</b> il y a une pression basse, une confusion, une douleur thoracique, une syncope ou un essoufflement ;
+il y a une <b>tachycardie à QRS larges</b>, même si le patient est réveillé ;
+le <b>ST est au-dessus</b> dans deux dérivations contiguës, ou il y a une douleur thoracique typique même avec un ECG normal ;
+il y a un <b>Mobitz 2 ou un BAV complet</b> ;
+le <b>QTc dépasse 500 ms</b> ;
+les <b>ondes T sont pointues ou le QRS s’élargit</b> chez une personne qui peut avoir un potassium élevé.
+Comment continuer
+Vous avez terminé les leçons.
+Pour apprendre à lire un ECG, il faut <b>beaucoup de pratique</b>, en suivant toujours le même ordre. Dans la simulation, vous trouverez 21 rythmes. Ouvrez-en un sans regarder son nom et essayez de le décrire.
+Dans le service, lisez chaque ECG avant de regarder le compte rendu, puis comparez.
+Les limites de ces leçons
+Les leçons servent à étudier, pas à poser un diagnostic. Pour les médicaments et les doses, suivez les protocoles du service et la prescription médicale. Les rythmes sont générés par un modèle du cœur, donc un vrai ECG peut être moins propre et moins typique.
+{0} sur {1}
+D1 + D3 = D2
+D1 et aVL
+D2, D3 et aVF
+D1, D2 et D3
+D1 et D3
+aVR et aVF
+De V1 à V6
+<b>P et PR</b>
+<b>T et QT</b>
+P et PR
+T et QT
+D2, D3, aVF
+Le QRS est…
+Les P et les QRS…
+Oui
+Non
+PR
+PR 160 ms
+PR 260 ms
+PR 90 ms
+En <b>{0}</b>, le + est à {1}.
+Pause sinusale

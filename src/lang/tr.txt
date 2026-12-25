@@ -84,7 +84,7 @@ Trase ve kontroller
 Atımın anı
 Kapat
 Kalpten EKG’ye: 3D bir kalp atımı
-EKG yazılırken 3D bir kalbin aktive olup kasılmasını izleyin: yirmi ritim, 12 derivasyon ve atımın her anı için bir açıklama.
+EKG yazılırken 3D bir kalbin aktive olup kasılmasını izleyin: 21 ritim, 12 derivasyon ve atımın her anı için bir açıklama.
 İstirahat (TP segmenti)
 Bütün hücreler polarize ve aynı durumdadır: fark yok, vektör yok. Düz çizgi referans sıfırıdır.
 Ventriküller gevşektir: atriyoventriküler kapaklar açıkken yavaşça dolarlar.
@@ -184,7 +184,7 @@ Odak sabittir ve ekstrasistolden sonraki P, T’nin içinde gizli kalır.
 Monomorfik ventriküler taşikardi
 Sol ventrikülün bir duvarındaki, genellikle bir skarın yakınındaki devre ya da odak, kalbi yaklaşık 170/dk hızla yönetir. Atriyumlar bağımsız olarak devam eder.
 Geniş QRS (120 ms’den uzun), hepsi aynı ve düzenli. P’ler görüldüğünde QRS’lerle ilişkisizdir. Hacim ve nabız azalır; nabız alınamayabilir.
-Kaynak, inferolateral duvarda sabit bir noktadır; skar ve devre çizilmemiştir. Füzyon ve yakalama atımları yoktur.
+Kaynak, sol ventrikülün apeksinde sabit bir noktadır; skar ve devre çizilmemiştir. Füzyon ve yakalama atımları yoktur.
 Torsades de pointes
 QT uzundur: hücreler geç ve homojen olmayan biçimde repolarize olur. Bir duraklamadan sonra ekstrasistol T’nin üzerine düşer ve kaynağı her turda yer değiştiren bir taşikardi başlar.
 Önce: uzun QT. Sonra genliği değişen ve izoelektrik hat çevresinde bükülüyor gibi görünen geniş ve hızlı QRS’ler. Burada kendiliğinden durur, ama ventriküler fibrilasyona dönüşebilir.
@@ -345,3 +345,21 @@ Uygulamanın bağlantısını kopyala
 Bağlantı kopyalandı
 Diğer uygulamalar…
 Modelin ayrıntıları
+ECG: from zero to hero
+Bu ritim
+Evreler
+Kalp atımının evreleri
+Ne olduğunu okumak için duraklat veya bir an seç.
+Önceki an
+Sonraki an
+önceki ve sonraki an
+Dakikada {x} atım
+Etkili kalp atımı yok
+Bir ritim seç
+Koyu tema
+Nereden başlamak istersin?
+Rehberli dersler
+Sıfırdan klinik vakalara yirmi kısa ders.
+Simülasyon
+Özgürce keşfedebileceğin 3D bir kalp: 21 ritim ve 12 derivasyon.
+Öğren
