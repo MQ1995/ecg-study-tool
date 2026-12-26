@@ -127,6 +127,7 @@ Como se forma o QRS
 Este é o vetor de um batimento normal, em câmera muito lenta. Enquanto ele gira, sua projeção sobre D2 se alonga e se encurta, e por um instante passa para o lado do −.
 Em cada instante, <b>a altura do traçado corresponde ao comprimento da projeção</b>.
 O mesmo batimento em seis derivações
+O nome de cada derivação está escrito do lado do seu <b>+</b>.
 Quando o vetor está mais longo, ele aponta para baixo e para a esquerda. Em qual derivação o QRS será mais negativo?
 O + de aVR fica no braço direito, do lado oposto ao do vetor, por isso a projeção cai para o lado do −.
 Agora observe as outras derivações e procure a que tem o QRS mais alto.

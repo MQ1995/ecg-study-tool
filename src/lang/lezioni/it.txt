@@ -127,6 +127,7 @@ Come si forma il QRS
 Questo è il vettore di un battito normale, molto rallentato. Mentre gira, la sua proiezione su D2 si allunga e si accorcia, e per un attimo passa dalla parte del −.
 In ogni istante <b>l’altezza del tracciato corrisponde alla lunghezza della proiezione</b>.
 Lo stesso battito in sei derivazioni
+Il nome di ogni derivazione è scritto dalla parte del suo <b>+</b>.
 Quando il vettore è più lungo punta in basso e a sinistra. In quale derivazione il QRS sarà più negativo?
 Il + di aVR è sul braccio destro, dalla parte opposta rispetto al vettore, quindi la proiezione cade verso il −.
 Ora guarda le altre derivazioni e cerca quella con il QRS più alto.

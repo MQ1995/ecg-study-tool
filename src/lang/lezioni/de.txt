@@ -127,6 +127,7 @@ Wie der QRS entsteht
 Das ist der Vektor eines normalen Herzschlags, stark verlangsamt. Während er sich dreht, wird seine Projektion auf II länger und kürzer und liegt für einen Moment auf der Seite des −.
 In jedem Augenblick <b>entspricht die Höhe der Kurve der Länge der Projektion</b>.
 Derselbe Herzschlag in sechs Ableitungen
+Der Name jeder Ableitung steht auf der Seite ihres <b>+</b>.
 Wenn der Vektor am längsten ist, zeigt er nach links unten. In welcher Ableitung ist der QRS am stärksten negativ?
 Das + von aVR liegt am rechten Arm, auf der dem Vektor gegenüberliegenden Seite. Die Projektion fällt deshalb in Richtung −.
 Sieh dir jetzt die anderen Ableitungen an und suche die mit dem höchsten QRS.

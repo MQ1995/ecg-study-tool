@@ -127,6 +127,7 @@ Comment se forme le QRS
 Voici le vecteur d’un battement normal, très ralenti. Pendant qu’il tourne, sa projection sur D2 s’allonge et se raccourcit, et passe un bref instant du côté du −.
 À chaque instant, <b>la hauteur du tracé correspond à la longueur de la projection</b>.
 Le même battement dans six dérivations
+Le nom de chaque dérivation est écrit du côté de son <b>+</b>.
 Quand il est le plus long, le vecteur pointe vers le bas et vers la gauche. Dans quelle dérivation le QRS sera-t-il le plus négatif ?
 Le + d’aVR est sur le bras droit, du côté opposé au vecteur, donc la projection tombe vers le −.
 Regardez maintenant les autres dérivations et cherchez celle où le QRS est le plus haut.

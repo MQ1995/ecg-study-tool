@@ -127,6 +127,7 @@ Cómo se forma el QRS
 Este es el vector de un latido normal, muy ralentizado. Mientras gira, su proyección sobre DII se alarga y se acorta, y por un momento pasa al lado del −.
 En cada instante, <b>la altura del trazado corresponde a la longitud de la proyección</b>.
 El mismo latido en seis derivaciones
+El nombre de cada derivación está escrito en el lado de su <b>+</b>.
 Cuando el vector es más largo, apunta hacia abajo y hacia la izquierda. ¿En qué derivación será más negativo el QRS?
 El + de aVR está en el brazo derecho, en el lado opuesto al vector, así que la proyección cae hacia el −.
 Ahora mira las demás derivaciones y busca la que tiene el QRS más alto.

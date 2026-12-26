@@ -127,6 +127,7 @@ How the QRS is formed
 This is the vector of a normal beat, greatly slowed down. As it turns, its projection onto lead II lengthens and shortens, and for a moment it falls on the − side.
 At every instant, <b>the height of the tracing matches the length of the projection</b>.
 The same beat in six leads
+The name of each lead is written at its <b>+</b> end.
 When the vector is longest, it points downward and to the left. In which lead will the QRS be most negative?
 The + of aVR is on the right arm, on the opposite side from the vector, so the projection falls toward the −.
 Now look at the other leads and find the one with the tallest QRS.

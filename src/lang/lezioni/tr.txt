@@ -127,6 +127,7 @@ QRS nasıl oluşur
 Bu, çok yavaşlatılmış normal bir atımın vektörü. Vektör dönerken D2 üzerindeki izdüşümü uzar, kısalır ve bir an için − tarafına geçer.
 Her an <b>trasenin yüksekliği izdüşümün uzunluğuna karşılık gelir</b>.
 Altı derivasyonda aynı atım
+Her derivasyonun adı kendi <b>+</b> ucunda yazılıdır.
 Vektör en uzun olduğu anda aşağıya ve sola yönelir. QRS hangi derivasyonda en negatif olur?
 aVR’nin + kutbu sağ koldadır, yani vektörün ters tarafındadır. Bu yüzden izdüşüm − tarafına düşer.
 Şimdi diğer derivasyonlara bak ve QRS’in en yüksek olduğu derivasyonu bul.

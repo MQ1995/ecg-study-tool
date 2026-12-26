@@ -127,6 +127,7 @@ Jak powstaje zespół QRS
 To wektor prawidłowego uderzenia serca w dużym spowolnieniu. Gdy się obraca, jego rzut na oś II wydłuża się i skraca, a przez chwilę przechodzi na stronę −.
 W każdej chwili <b>wysokość zapisu odpowiada długości rzutu</b>.
 To samo uderzenie w sześciu odprowadzeniach
+Nazwa każdego odprowadzenia jest podana po stronie jego bieguna <b>+</b>.
 Gdy wektor jest najdłuższy, jest skierowany w dół i w lewo. W którym odprowadzeniu zespół QRS będzie najbardziej ujemny?
 Biegun + odprowadzenia aVR znajduje się na prawej ręce, po stronie przeciwnej do kierunku wektora, więc rzut wypada po stronie −.
 Teraz przejrzyj pozostałe odprowadzenia i znajdź to z najwyższym zespołem QRS.
