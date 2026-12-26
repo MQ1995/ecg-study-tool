@@ -317,8 +317,20 @@ Z elektrod na obu rękach i lewej nodze tworzy się trzy pary. To trzy pierwsze 
 Trójkąt
 Willem Einthoven przedstawił je jako boki trójkąta równobocznego z sercem pośrodku. Ciało nie ma takiego kształtu, ale jako przybliżenie dobrze się to sprawdza.
 Wektor rzutuje się <b>na wszystkie trzy boki jednocześnie</b>, a każdemu rzutowi odpowiada jeden zapis.
-Wyobraź sobie trzy różne wysokości. Jeśli od prawej ręki do lewej wchodzisz o 5 w górę, a od lewej ręki do nogi o kolejne 3, to od prawej ręki do nogi łącznie wchodzisz o 8.
-Z napięciami jest tak samo. Zatrzymaj uderzenie serca w dowolnym punkcie i sprawdź sumę, która <b>zgadza się w każdej chwili</b>.
+Trzy elektrody, trzy poziomy
+W każdej chwili każda elektroda znajduje się na pewnym <b>poziomie elektrycznym</b>. Tutaj poziomy są narysowane jako wysokości, w małych kratkach. Nie mają związku z położeniem na ciele: w tym przykładzie noga ma wyższy poziom niż prawa ręka.
+Odprowadzenie mierzy <b>różnicę poziomów między dwiema elektrodami</b>, od − do +. I biegnie od prawej ręki do lewej. III zaczyna się od lewej ręki i kończy na nodze. II biegnie od prawej ręki do nogi <b>bez przystanku</b>.
+Przesuń poziom lewej ręki i zobacz, co się dzieje z I, III i II.
+Poziom lewej ręki
+Wchodzisz o {0} w górę, potem o kolejne {1}.
+Schodzisz o {0} w dół, potem wchodzisz o {1} w górę.
+Wchodzisz o {0} w górę, potem schodzisz o {1} w dół.
+II zawsze wynosi 8.
+Spraw, by I i III były równe
+Spraw, by I było ujemne
+wysokość = poziom elektryczny
+Podczas uderzenia serca trzy poziomy stale się zmieniają, ale III zawsze zaczyna się tam, gdzie kończy się I. Dlatego suma obu różnic jest zawsze równa II.
+Zatrzymaj uderzenie serca w dowolnym punkcie i sprawdź liczby. Suma <b>zgadza się w każdej chwili</b>.
 Przykład z liczbami
 W tej samej chwili zapis ma wysokość 6 małych kratek w I i 10 w II. Ile małych kratek ma w III?
 4 małe kratki

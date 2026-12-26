@@ -317,8 +317,20 @@ Aus den Elektroden an beiden Armen und am linken Bein lassen sich drei Paare bil
 Das Dreieck
 Willem Einthoven stellte sie als Seiten eines gleichseitigen Dreiecks dar, mit dem Herzen in der Mitte. Der Körper hat nicht diese Form, aber als Näherung funktioniert das gut.
 Der Vektor wird <b>auf alle drei Seiten gleichzeitig</b> projiziert, und jede Projektion entspricht einer Kurve.
-Stell dir drei verschiedene Höhen vor. Wenn du vom rechten zum linken Arm um 5 steigst und vom linken Arm zum Bein um weitere 3, bist du vom rechten Arm zum Bein um 8 gestiegen.
-Mit Spannungen ist es genauso. Halte den Herzschlag an einer beliebigen Stelle an und prüfe die Summe: Sie <b>stimmt in jedem Augenblick</b>.
+Drei Elektroden, drei Niveaus
+In jedem Augenblick liegt jede Elektrode auf einem bestimmten <b>elektrischen Niveau</b>. Hier sind die Niveaus als Höhen in kleinen Kästchen gezeichnet. Mit der Lage am Körper haben sie nichts zu tun: In diesem Beispiel liegt das Bein auf einem höheren Niveau als der rechte Arm.
+Eine Ableitung misst den <b>Höhenunterschied zwischen zwei Elektroden</b>, von − nach +. I geht vom rechten zum linken Arm. III beginnt wieder am linken Arm und endet am Bein. II geht vom rechten Arm <b>ohne Zwischenhalt</b> zum Bein.
+Verschiebe das Niveau des linken Arms und beobachte, was mit I, III und II geschieht.
+Niveau des linken Arms
+Du steigst um {0}, dann um weitere {1}.
+Du gehst um {0} nach unten, dann um {1} nach oben.
+Du steigst um {0}, dann gehst du um {1} nach unten.
+II bleibt immer bei 8.
+Mach I und III gleich groß
+Mach I negativ
+Höhe = elektrisches Niveau
+Während eines Herzschlags ändern sich die drei Niveaus ständig, aber III beginnt immer dort, wo I endet. Deshalb ist die Summe der beiden Unterschiede immer gleich II.
+Halte den Herzschlag an einer beliebigen Stelle an und prüfe die Zahlen. Die Summe <b>stimmt in jedem Augenblick</b>.
 Ein Zahlenbeispiel
 Im selben Augenblick steht die Kurve in I bei 6 und in II bei 10 kleinen Kästchen. Wie viele kleine Kästchen sind es in III?
 4 Kästchen

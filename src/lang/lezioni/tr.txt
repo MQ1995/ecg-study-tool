@@ -317,8 +317,20 @@ sol bacak
 Üçgen
 Willem Einthoven bu derivasyonları, merkezinde kalbin bulunduğu eşkenar bir üçgenin kenarları olarak gösterdi. Vücut bu biçimde değildir, ama yaklaşık bir model olarak iyi sonuç verir.
 Vektörün izdüşümü <b>aynı anda üç kenara birden</b> düşer ve her izdüşüm bir traseye karşılık gelir.
-Üç farklı yükseklik düşün. Sağ koldan sol kola 5, sol koldan bacağa 3 birim daha çıkarsan sağ koldan bacağa 8 birim çıkmış olursun.
-Gerilimlerde de durum aynıdır. Atımı herhangi bir noktada durdur ve toplamı kontrol et. Bu ilişki <b>her an geçerlidir</b>.
+Üç elektrot, üç seviye
+Her an, her elektrot belirli bir <b>elektriksel seviyededir</b>. Burada seviyeler küçük karelerle ölçülen yükseklikler olarak çizilmiştir. Vücuttaki konumla ilgileri yoktur: bu örnekte bacağın seviyesi sağ kolunkinden yüksektir.
+Bir derivasyon, − kutuptan + kutba doğru <b>iki elektrot arasındaki seviye farkını</b> ölçer. D1 sağ koldan sol kola gider. D3 sol koldan başlar ve bacağa ulaşır. D2 sağ koldan bacağa <b>hiç durmadan</b> gider.
+Sol kolun seviyesini değiştir ve D1, D3 ile D2’ye ne olduğuna bak.
+Sol kolun seviyesi
+Önce {0}, sonra {1} birim daha çıkarsın.
+Önce {0} birim iner, sonra {1} birim çıkarsın.
+Önce {0} birim çıkar, sonra {1} birim inersin.
+D2 her zaman 8 kalır.
+D1 ile D3’ü eşitle
+D1’i negatif yap
+yükseklik = elektriksel seviye
+Bir atım sırasında üç seviye sürekli değişir, ama D3 her zaman D1’in bittiği yerden başlar. Bu yüzden iki farkın toplamı her zaman D2’ye eşittir.
+Atımı herhangi bir noktada durdur ve sayıları kontrol et. Toplam <b>her an geçerlidir</b>.
 Sayılarla bir örnek
 Aynı anda trase D1’de 6, D2’de 10 küçük kare yüksekliğinde. D3’te kaç küçük kare olur?
 4 küçük kare

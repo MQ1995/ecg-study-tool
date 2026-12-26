@@ -317,8 +317,20 @@ Avec les électrodes des deux bras et de la jambe gauche, on forme trois paires.
 Le triangle
 Willem Einthoven les a représentées comme les côtés d’un triangle équilatéral avec le cœur au centre. Le corps n’a pas cette forme, mais l’approximation fonctionne bien.
 Le vecteur se projette <b>sur les trois côtés au même moment</b>, et chaque projection correspond à un tracé.
-Imaginez trois hauteurs différentes. Si vous montez de 5 du bras droit au bras gauche, puis encore de 3 du bras gauche à la jambe, vous êtes monté de 8 du bras droit à la jambe.
-Avec les tensions, c’est pareil. Arrêtez le battement à n’importe quel moment et vérifiez la somme : <b>elle est valable à chaque instant</b>.
+Trois électrodes, trois niveaux
+À chaque instant, chaque électrode se trouve à un certain <b>niveau électrique</b>. Ici, les niveaux sont dessinés comme des hauteurs, en petits carreaux. Ils n’ont rien à voir avec la position sur le corps : dans cet exemple, la jambe est à un niveau plus élevé que le bras droit.
+Une dérivation mesure le <b>dénivelé entre deux électrodes</b>, du − au +. D1 va du bras droit au bras gauche. D3 repart du bras gauche et arrive à la jambe. D2 va du bras droit à la jambe <b>sans étape</b>.
+Déplacez le niveau du bras gauche et regardez ce que deviennent D1, D3 et D2.
+Niveau du bras gauche
+Vous montez de {0}, puis encore de {1}.
+Vous descendez de {0}, puis vous remontez de {1}.
+Vous montez de {0}, puis vous descendez de {1}.
+D2 reste toujours à 8.
+Rendez D1 et D3 égales
+Rendez D1 négative
+hauteur = niveau électrique
+Pendant un battement, les trois niveaux changent sans cesse, mais D3 repart toujours du point où D1 s’arrête. C’est pourquoi la somme des deux dénivelés est toujours égale à D2.
+Arrêtez le battement à n’importe quel moment et vérifiez les chiffres. La somme <b>est valable à chaque instant</b>.
 Un exemple avec des chiffres
 Au même instant, le tracé est à 6 petits carreaux en D1 et à 10 en D2. Combien y a-t-il de petits carreaux en D3 ?
 4 petits carreaux

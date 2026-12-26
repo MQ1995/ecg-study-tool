@@ -317,8 +317,20 @@ Con los electrodos de los dos brazos y de la pierna izquierda se forman tres par
 El triángulo
 Willem Einthoven las representó como los lados de un triángulo equilátero con el corazón en el centro. El cuerpo no tiene esta forma, pero como aproximación funciona bien.
 El vector se proyecta <b>sobre los tres lados al mismo tiempo</b>, y cada proyección corresponde a un trazado.
-Imagina tres alturas distintas. Si del brazo derecho al izquierdo subes 5, y del brazo izquierdo a la pierna subes otros 3, del brazo derecho a la pierna has subido 8.
-Con los voltajes funciona igual. Detén el latido en cualquier punto y comprueba la suma, que <b>se cumple en todos los instantes</b>.
+Tres electrodos, tres niveles
+En cada instante, cada electrodo se encuentra a un determinado <b>nivel eléctrico</b>. Aquí los niveles están dibujados como alturas, en cuadraditos. No tienen que ver con la posición en el cuerpo: en este ejemplo la pierna tiene un nivel más alto que el brazo derecho.
+Una derivación mide el <b>desnivel entre dos electrodos</b>, del − al +. DI va del brazo derecho al izquierdo. DIII sale del izquierdo y llega a la pierna. DII va del brazo derecho a la pierna <b>sin paradas</b>.
+Mueve el nivel del brazo izquierdo y observa qué les pasa a DI, DIII y DII.
+Nivel del brazo izquierdo
+Subes {0} y luego otros {1}.
+Bajas {0} y luego subes {1}.
+Subes {0} y luego bajas {1}.
+DII siempre sigue en 8.
+Haz que DI y DIII sean iguales
+Haz que DI sea negativa
+altura = nivel eléctrico
+Durante un latido los tres niveles cambian continuamente, pero DIII siempre empieza donde termina DI. Por eso la suma de los dos desniveles siempre es igual a DII.
+Detén el latido en cualquier punto y comprueba los números. La suma <b>se cumple en todos los instantes</b>.
 Un ejemplo con números
 En el mismo instante, el trazado está a 6 cuadraditos en DI y a 10 en DII. ¿Cuántos cuadraditos hay en DIII?
 4 cuadraditos

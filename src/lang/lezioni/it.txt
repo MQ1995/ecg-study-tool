@@ -317,8 +317,20 @@ Con gli elettrodi delle due braccia e della gamba sinistra si formano tre coppie
 Il triangolo
 Willem Einthoven le rappresentò come i lati di un triangolo equilatero con il cuore al centro. Il corpo non ha questa forma, ma come approssimazione funziona bene.
 Il vettore si proietta <b>su tutti e tre i lati nello stesso momento</b>, e ogni proiezione corrisponde a un tracciato.
-Immagina tre altezze diverse. Se dal braccio destro al sinistro sali di 5, e dal braccio sinistro alla gamba sali di altri 3, dal braccio destro alla gamba sei salito di 8.
-Con le tensioni funziona allo stesso modo. Ferma il battito in un punto qualsiasi e controlla la somma, che <b>è valida in ogni istante</b>.
+Tre elettrodi, tre livelli
+In ogni istante ciascun elettrodo si trova a un certo <b>livello elettrico</b>. Qui i livelli sono disegnati come altezze, in quadretti. Non c’entrano con la posizione nel corpo: in questo esempio la gamba ha un livello più alto del braccio destro.
+Una derivazione misura il <b>dislivello fra due elettrodi</b>, dal − al +. D1 va dal braccio destro al sinistro. D3 riparte dal sinistro e arriva alla gamba. D2 va dal braccio destro alla gamba <b>senza tappe</b>.
+Sposta il livello del braccio sinistro e guarda che cosa succede a D1, D3 e D2.
+Livello del braccio sinistro
+Sali di {0}, poi di altri {1}.
+Scendi di {0}, poi risali di {1}.
+Sali di {0}, poi scendi di {1}.
+D2 resta sempre 8.
+Rendi D1 e D3 uguali
+Rendi negativa D1
+altezza = livello elettrico
+Durante un battito i tre livelli cambiano di continuo, ma D3 riparte sempre da dove finisce D1. Per questo la somma dei due dislivelli è sempre uguale a D2.
+Ferma il battito in un punto qualsiasi e controlla i numeri. La somma <b>è valida in ogni istante</b>.
 Un esempio con i numeri
 Nello stesso istante il tracciato è a 6 quadretti in D1 e a 10 in D2. Quanti quadretti ci sono in D3?
 4 quadretti

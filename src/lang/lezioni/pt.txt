@@ -317,8 +317,20 @@ Com os eletrodos dos dois braços e da perna esquerda formam-se três pares. Sã
 O triângulo
 Willem Einthoven as representou como os lados de um triângulo equilátero com o coração no centro. O corpo não tem essa forma, mas a aproximação funciona bem.
 O vetor se projeta <b>sobre os três lados ao mesmo tempo</b>, e cada projeção corresponde a um traçado.
-Imagine três alturas diferentes. Se do braço direito ao esquerdo você sobe 5 e do braço esquerdo à perna sobe mais 3, do braço direito à perna você subiu 8.
-Com as tensões funciona do mesmo modo. Pare o batimento em um ponto qualquer e confira a soma, que <b>é válida em cada instante</b>.
+Três eletrodos, três níveis
+Em cada instante, cada eletrodo está em um certo <b>nível elétrico</b>. Aqui os níveis são desenhados como alturas, em quadradinhos. Eles não têm relação com a posição no corpo: neste exemplo, a perna está em um nível mais alto que o braço direito.
+Uma derivação mede o <b>desnível entre dois eletrodos</b>, do − ao +. D1 vai do braço direito ao esquerdo. D3 parte do esquerdo e chega à perna. D2 vai do braço direito à perna <b>sem paradas</b>.
+Mova o nível do braço esquerdo e veja o que acontece com D1, D3 e D2.
+Nível do braço esquerdo
+Você sobe {0} e depois mais {1}.
+Você desce {0} e depois sobe {1}.
+Você sobe {0} e depois desce {1}.
+D2 continua sempre em 8.
+Deixe D1 e D3 iguais
+Deixe D1 negativa
+altura = nível elétrico
+Durante um batimento os três níveis mudam o tempo todo, mas D3 sempre começa onde D1 termina. Por isso a soma dos dois desníveis é sempre igual a D2.
+Pare o batimento em um ponto qualquer e confira os números. A soma <b>é válida em cada instante</b>.
 Um exemplo com números
 No mesmo instante, o traçado está a 6 quadradinhos em D1 e a 10 em D2. Quantos quadradinhos há em D3?
 4 quadradinhos

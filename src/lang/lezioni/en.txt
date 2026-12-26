@@ -317,8 +317,20 @@ The electrodes on the two arms and the left leg form three pairs. These are the 
 The triangle
 Willem Einthoven represented them as the sides of an equilateral triangle with the heart at the center. The body does not have this shape, but it works well as an approximation.
 The vector is projected <b>onto all three sides at the same time</b>, and each projection corresponds to a tracing.
-Imagine three different heights. If you climb 5 from the right arm to the left arm, and another 3 from the left arm to the leg, you have climbed 8 from the right arm to the leg.
-Voltages work in the same way. Pause the beat at any point and check the sum, which <b>holds at every instant</b>.
+Three electrodes, three levels
+At every instant, each electrode sits at a certain <b>electrical level</b>. Here the levels are drawn as heights, in small squares. They have nothing to do with position on the body: in this example the leg is at a higher level than the right arm.
+A lead measures the <b>difference in level between two electrodes</b>, from − to +. Lead I goes from the right arm to the left arm. Lead III starts again from the left arm and ends at the leg. Lead II goes from the right arm to the leg <b>without stopping on the way</b>.
+Move the level of the left arm and watch what happens to I, III and II.
+Level of the left arm
+You go up {0}, then up another {1}.
+You go down {0}, then back up {1}.
+You go up {0}, then down {1}.
+Lead II always stays at 8.
+Make I and III equal
+Make lead I negative
+height = electrical level
+During a beat the three levels change continuously, but III always starts where I ends. That is why the two differences always add up to II.
+Pause the beat at any point and check the numbers. The sum <b>holds at every instant</b>.
 An example with numbers
 At the same instant the tracing is at 6 small squares in lead I and at 10 in lead II. How many small squares is it in lead III?
 4 small squares
