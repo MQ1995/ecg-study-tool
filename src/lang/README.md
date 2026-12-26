@@ -1,6 +1,6 @@
 # Tradurre l'app
 
-`it.txt` è l'originale, `en.txt` la versione inglese. Ogni lingua è un file `<codice>.txt` di **365 righe**: la riga N traduce la riga N. La cartella `lezioni/` funziona allo stesso modo per le lezioni guidate (**1233 righe**). Nessuna riga vuota, nessun a capo dentro un testo.
+`it.txt` è l'originale, `en.txt` la versione inglese. Ogni lingua è un file `<codice>.txt` di **381 righe**: la riga N traduce la riga N. La cartella `lezioni/` funziona allo stesso modo per le lezioni guidate (**1233 righe**). Nessuna riga vuota, nessun a capo dentro un testo.
 
 - Pubblico: studenti di infermieristica e medicina. Frasi semplici e dirette, terminologia medica davvero usata nei manuali e nei reparti di quella lingua (le sigle locali: per esempio AV-Block, FV, RCP/PCR). Mai tradurre parola per parola un termine medico. Il senso clinico deve restare identico all'italiano e all'inglese; destra e sinistra, sopra e sotto, numeri e unità vanno ricontrollati.
 - Nomi delle derivazioni degli arti come si usano in quella lingua (I, II, III oppure DI/D1...). Usare gli stessi nomi in tutte le frasi. V1-V6, aVR, aVL, aVF restano uguali. Il tratto PQ/PR va chiamato come si chiama lì. Sigla breve dell'extrasistole ventricolare (al massimo 4 caratteri).

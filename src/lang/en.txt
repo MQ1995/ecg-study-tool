@@ -363,3 +363,19 @@ Twenty short lessons, from zero to clinical cases.
 Simulation
 A 3D heart to explore freely: 21 rhythms and 12 leads.
 Learn
+Report a mistake or a bug
+Found a mistake?
+If something looks wrong in the anatomy, the ECG, the lessons or the translation, or if the app does not work properly, report it here. Just describe it: your current place in the app is added automatically.
+What is wrong?
+If you can, also say what it should be and cite a source.
+Where you are
+Your report will be public on GitHub, without your name. Do not include patient data or other personal data.
+Your place in the app, the language, the browser and the screen size are sent with the text.
+Send report
+Sending…
+Thank you! Your report has been sent.
+View the report
+Describe the problem before sending.
+The report could not be sent. Your text is still here: check your connection and try again.
+Too many reports have arrived in a short time. Your text is still here: try again later.
+Send it from your own GitHub account

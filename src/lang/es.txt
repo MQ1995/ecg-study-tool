@@ -345,7 +345,7 @@ Copiar el enlace a la aplicación
 Enlace copiado
 Otras aplicaciones…
 Detalles del modelo
-ECG: from zero to hero
+ECG desde cero
 Este ritmo
 Fases
 Fases del latido
@@ -363,3 +363,19 @@ Veinte lecciones breves, desde cero hasta los casos clínicos.
 Simulación
 Un corazón en 3D para explorar libremente: 21 ritmos y 12 derivaciones.
 Aprender
+Informar de un error o un fallo
+¿Has encontrado un error?
+Si algo no cuadra en la anatomía, el ECG, las lecciones o la traducción, o si la aplicación no funciona bien, avísanos aquí. Basta con describirlo: el punto en el que estás se añade automáticamente.
+¿Qué está mal?
+Si puedes, indica también cómo debería ser y cita una fuente.
+Dónde estás
+El informe será público en GitHub, sin tu nombre. No incluyas datos de pacientes ni otros datos personales.
+Junto con el texto se envían el punto de la aplicación, el idioma, el navegador y el tamaño de la pantalla.
+Enviar informe
+Enviando…
+¡Gracias! El informe se ha enviado.
+Ver el informe
+Describe el error antes de enviar.
+No se ha podido enviar. El texto sigue aquí: comprueba la conexión e inténtalo de nuevo.
+Han llegado demasiados informes en poco tiempo. El texto sigue aquí: inténtalo más tarde.
+Envíalo desde tu cuenta de GitHub

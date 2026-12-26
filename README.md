@@ -47,6 +47,10 @@ This rebuilds `index.html` from `src/`. Code comments are in Italian.
 
 The texts are in `src/lang/`, one per line; the rules are in [`src/lang/README.md`](src/lang/README.md) (in Italian). English and all languages except Italian were translated with AI and have **not yet been reviewed by native-speaking clinicians**: corrections are very welcome. The content of the lessons has not been reviewed by a clinician yet either.
 
+## Found a mistake?
+
+Use “Report a mistake or a bug” in the app and describe what is wrong: an issue is opened here for you, with your place in the app, and you do not need a GitHub account. You can also [open one here](https://github.com/MQ1995/ecg-study-tool/issues/new), in any language. Please never include patient data.
+
 ## Credits
 
 Heart shape from CT by Rodero et al. and body from BodyParts3D, both CC BY 4.0. Details in [NOTICE.md](NOTICE.md).

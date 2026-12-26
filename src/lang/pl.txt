@@ -345,7 +345,7 @@ Skopiuj link do aplikacji
 Link skopiowany
 Inne aplikacje…
 Szczegóły modelu
-ECG: from zero to hero
+EKG od zera
 Ten rytm
 Fazy
 Fazy uderzenia serca
@@ -363,3 +363,19 @@ Dwadzieścia krótkich lekcji, od zera do przypadków klinicznych.
 Symulacja
 Serce w 3D do swobodnego odkrywania: 21 rytmów i 12 odprowadzeń.
 Nauka
+Zgłoś błąd
+Widzisz błąd?
+Jeśli coś się nie zgadza w anatomii, EKG, lekcjach lub tłumaczeniu albo aplikacja nie działa prawidłowo, zgłoś to tutaj. Wystarczy opis: miejsce, w którym jesteś, zostanie dodane automatycznie.
+Co jest nie tak?
+Jeśli możesz, napisz też, jak powinno być, i podaj źródło.
+Zgłaszane miejsce
+Zgłoszenie będzie publiczne na GitHubie, bez Twojego nazwiska. Nie podawaj danych pacjentów ani innych danych osobowych.
+Razem z tekstem wysyłane są: miejsce w aplikacji, język, przeglądarka i rozmiar ekranu.
+Wyślij zgłoszenie
+Wysyłanie…
+Dziękujemy! Zgłoszenie zostało wysłane.
+Zobacz zgłoszenie
+Opisz błąd przed wysłaniem.
+Nie udało się wysłać. Tekst nadal tu jest: sprawdź połączenie i spróbuj ponownie.
+W krótkim czasie wpłynęło zbyt wiele zgłoszeń. Tekst nadal tu jest: spróbuj później.
+Wyślij ze swojego konta GitHub

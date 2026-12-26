@@ -142,7 +142,12 @@ function computeECG(H,par=PAR,dt=2){
   // X, Y, Z: il vettore cardiaco, dalla sola geometria
   H.cells.forEach((a,c)=>{st.forEach((d,i)=>{for(const s of[1,-1]){const b=a+s*d;if(H.typ[b]===H.typ[a]&&H.at[b]<1e8)W[8+i][c]+=(H.typ[a]===2?par.gV:par.gA)*s*GR.h}})});
   const out=keys.map(()=>new Float32Array(nT));
-  H.cells.forEach((a,c)=>{const at=H.at[a],ap=H.apd[a],ty=H.typ[a];for(let n=0;n<nT;n++){let v=vm(n*dt,at,ap,ty,par);if(n*dt<120)v+=vm(n*dt+RR,at,ap,ty,par);if(v>1e-5)for(let m=0;m<keys.length;m++)out[m][n]+=v*W[m][c]}});
+  // come vm(), ma a passi costanti gli esponenziali si ottengono moltiplicando; ogni cella pesa solo mentre e' attiva
+  const v=new Float64Array(nT),su=Math.exp(-dt/2);
+  const onda=(at,ap,ty,t0,n1)=>{const tau=ty===2?par.tau:30,giu=Math.exp(dt/tau);let n=Math.max(0,Math.ceil((at-12-t0)/dt)),u=n*dt+t0-at,a=Math.exp(-u/2),b=Math.exp((u-ap)/tau);
+    for(;n<n1;n++){const y=(b<1e-6?1-par.nu*b:Math.pow(1+b,-par.nu))/(1+a);if(y<1e-7&&b>1)break;v[n]+=y;a*=su;b*=giu}};
+  for(let c=0;c<M;c++){const a=H.cells[c],at=H.at[a],ap=H.apd[a],ty=H.typ[a];v.fill(0);onda(at,ap,ty,0,nT);onda(at,ap,ty,RR,Math.min(nT,Math.ceil(120/dt)));
+    let i=0,f=nT;while(i<nT&&v[i]<=1e-5)i++;while(f>i&&v[f-1]<=1e-5)f--;for(let m=0;m<keys.length;m++){const o=out[m],w=W[m][c];for(let n=i;n<f;n++)o[n]+=v[n]*w}}
   const S={};keys.forEach((k,m)=>{const z=out[m][nT-10],g=m<8?MV:1;S[k]=out[m].map(v=>(v-z)*g)});
   const lin=(a,b)=>S.D1.map((v,i)=>a*v+b*S.D2[i]);
   S.D3=lin(-1,1);S.aVR=lin(-.5,-.5);S.aVL=lin(1,-.5);S.aVF=lin(-.5,1);

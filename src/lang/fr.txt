@@ -345,7 +345,7 @@ Copier le lien vers l’application
 Lien copié
 Autres applications…
 Détails du modèle
-ECG: from zero to hero
+L’ECG en partant de zéro
 Ce rythme
 Phases
 Phases du battement
@@ -363,3 +363,19 @@ Vingt leçons courtes, de zéro aux cas cliniques.
 Simulation
 Un cœur en 3D à explorer librement : 21 rythmes et 12 dérivations.
 Apprendre
+Signaler une erreur ou un bug
+Vous avez trouvé une erreur ?
+Si quelque chose vous semble faux dans l’anatomie, l’ECG, les leçons ou la traduction, ou si l’application fonctionne mal, signalez-le ici. Il suffit de le décrire : l’endroit où vous êtes est ajouté automatiquement.
+Qu’est-ce qui ne va pas ?
+Si possible, indiquez aussi ce qu’il faudrait à la place et citez une source.
+Endroit signalé
+Le signalement sera public sur GitHub, sans votre nom. N’indiquez aucune donnée de patient ni autre donnée personnelle.
+L’endroit dans l’application, la langue, le navigateur et la taille de l’écran sont envoyés avec le texte.
+Envoyer
+Envoi en cours…
+Merci ! Le signalement a été envoyé.
+Voir le signalement
+Décrivez l’erreur avant d’envoyer.
+L’envoi a échoué. Votre texte est toujours là : vérifiez la connexion et réessayez.
+Trop de signalements sont arrivés en peu de temps. Votre texte est toujours là : réessayez plus tard.
+L’envoyer depuis votre compte GitHub

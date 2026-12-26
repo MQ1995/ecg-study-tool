@@ -1,0 +1,24 @@
+name = "ecg-reports"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+REPO = "MQ1995/ecg-study-tool"
+ORIGINI = "https://mq1995.github.io"
+PAGINE = "https://mq1995.github.io/ecg-study-tool/"
+APP_ID = "6397201"
+
+# al massimo 3 invii al minuto per persona e 10 in tutto
+[[ratelimits]]
+name = "SINGOLO"
+namespace_id = "4101"
+  [ratelimits.simple]
+  limit = 3
+  period = 60
+
+[[ratelimits]]
+name = "TUTTI"
+namespace_id = "4102"
+  [ratelimits.simple]
+  limit = 10
+  period = 60

@@ -345,7 +345,7 @@ Link zur App kopieren
 Link kopiert
 Andere Apps…
 Details zum Modell
-ECG: from zero to hero
+EKG von Grund auf
 Dieser Rhythmus
 Phasen
 Phasen des Herzschlags
@@ -363,3 +363,19 @@ Zwanzig kurze Lektionen, von null bis zu klinischen Fällen.
 Simulation
 Ein 3D-Herz zum freien Erkunden: 21 Rhythmen und 12 Ableitungen.
 Lernen
+Fehler oder Bug melden
+Fehler gefunden?
+Wenn an der Anatomie, am EKG, an den Lektionen oder an der Übersetzung etwas nicht stimmt oder die App nicht richtig funktioniert, melde es hier. Beschreibe es einfach: Wo du dich gerade befindest, wird automatisch ergänzt.
+Was stimmt nicht?
+Wenn möglich, schreib auch, wie es richtig wäre, und nenne eine Quelle.
+Gemeldete Stelle
+Die Meldung ist auf GitHub öffentlich, ohne deinen Namen. Gib keine Patientendaten oder andere personenbezogene Daten an.
+Mit dem Text werden die Stelle in der App, die Sprache, der Browser und die Bildschirmgröße gesendet.
+Meldung senden
+Wird gesendet…
+Danke! Die Meldung wurde gesendet.
+Meldung ansehen
+Beschreibe den Fehler, bevor du sendest.
+Senden fehlgeschlagen. Dein Text ist noch da: Prüfe die Verbindung und versuche es erneut.
+In kurzer Zeit sind zu viele Meldungen eingegangen. Dein Text ist noch da: Versuche es später erneut.
+Über dein eigenes GitHub-Konto senden

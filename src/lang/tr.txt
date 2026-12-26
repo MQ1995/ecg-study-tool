@@ -345,7 +345,7 @@ Uygulamanın bağlantısını kopyala
 Bağlantı kopyalandı
 Diğer uygulamalar…
 Modelin ayrıntıları
-ECG: from zero to hero
+Sıfırdan EKG
 Bu ritim
 Evreler
 Kalp atımının evreleri
@@ -363,3 +363,19 @@ Sıfırdan klinik vakalara yirmi kısa ders.
 Simülasyon
 Özgürce keşfedebileceğin 3D bir kalp: 21 ritim ve 12 derivasyon.
 Öğren
+Hata bildir
+Bir hata mı buldun?
+Anatomide, EKG’de, derslerde veya çeviride yanlış bir şey varsa ya da uygulama düzgün çalışmıyorsa buradan bildir. Anlatman yeterli: bulunduğun yer otomatik olarak eklenir.
+Yanlış olan ne?
+Mümkünse doğrusunun nasıl olması gerektiğini de yaz ve bir kaynak göster.
+Bildirilen yer
+Bildirim GitHub’da adın olmadan herkese açık yayımlanır. Hasta bilgisi veya başka kişisel veri yazma.
+Metinle birlikte uygulamadaki yer, dil, tarayıcı ve ekran boyutu gönderilir.
+Bildirimi gönder
+Gönderiliyor…
+Teşekkürler! Bildirim gönderildi.
+Bildirimi gör
+Göndermeden önce hatayı anlat.
+Gönderilemedi. Metnin hâlâ burada: bağlantını kontrol edip yeniden dene.
+Kısa sürede çok fazla bildirim geldi. Metnin hâlâ burada: daha sonra yeniden dene.
+Kendi GitHub hesabından gönder
