@@ -516,7 +516,9 @@ function draw12(){if($('twelve').clientHeight<60||$('twelve').clientWidth<120)re
 // ------------------------------------------------------------------ fotogramma
 let W=0,Ht=0;const prj=new THREE.Vector3();
 function place(d,p,dx=0,dy=0,hide){prj.copy(p).project(cam);const x=(prj.x+1)/2*W+dx,y=(1-prj.y)/2*Ht+dy,ok=!hide&&prj.z<1&&x>6&&x<W-6&&y>8&&y<Ht-8;d.style.display=ok?'':'none';if(ok)d.style.transform=`translate(-50%,-50%) translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`}
-let goal=null,inq=null;
+let goal=null,inq=null,libK='';
+// su telefono titolo e comandi coprono una parte della scena: LIB = quanto togliere sopra e sotto, il cuore si inquadra in quel che resta
+const LIB=[0,0],telefono=()=>box.clientWidth<=560,misuraLibero=()=>{const o=$('orlo').offsetHeight,t=app.querySelector('.testa'),p=app.querySelector('.piede');if(CO?.on||!telefono()){LIB[0]=o*.6;LIB[1]=0}else{LIB[0]=o+Math.max(0,t.offsetTop-o+t.offsetHeight-16);LIB[1]=p.offsetHeight+10}return LIB.join()};
 // inquadratura scelta: si ripete da sola quando cambia lo spazio, finché non ci si muove a mano
 const inquadra=f=>{inq=f;st.libera=false;f()};
 const polar=l=>({pos:{D1:['L'],D2:['F'],D3:['F'],aVR:['R'],aVL:['L'],aVF:['F']}[l]||[l],neg:{D1:['R'],D2:['R'],D3:['L'],aVR:['L','F'],aVL:['R','F'],aVF:['R','L']}[l]||['R','L','F']});
@@ -560,7 +562,7 @@ let last=0,nitT=6000;const fpsA=[];
 function frame(n){requestAnimationFrame(frame);const raw=n-last,dtm=Math.min(60,raw);last=n;fpsA.push(raw);if(fpsA.length>120)fpsA.shift();if(n>nitT&&fpsA.length===120&&!document.hidden){nitT=n+2500;const pr=R.getPixelRatio(),s=[...fpsA].sort((a,b)=>a-b),lenti=fpsA.filter(x=>x>25).length;if(pr>1&&(s[60]>18.5||lenti>12)){R.setPixelRatio(Math.max(1,pr-.25));fpsA.length=0;dirty=true}}
  if(st.play){st.t=(st.t+dtm*st.v)%span();dirty=true}else if(st.t>=span())st.t%=span();
  if(goal){const k=1-Math.exp(-dtm/130);cam.position.lerp(goal.p,k);ctl.target.lerp(goal.t,k);if(cam.position.distanceTo(goal.p)<.05)goal=null}
- muoviTasti(dtm);ctl.update();const w=box.clientWidth,h=box.clientHeight;if(w!==W||h!==Ht){W=w;Ht=h;R.setSize(w,h,false);cam.aspect=w/h;if(w>700&&!CO?.on)cam.setViewOffset(w,h,-Math.min(70,w*.06),0,w,h);else cam.clearViewOffset();cam.updateProjectionMatrix();dirty=true;if(inq&&!st.libera)inq()}
+ muoviTasti(dtm);ctl.update();const w=box.clientWidth,h=box.clientHeight,lb=misuraLibero();if(w!==W||h!==Ht||lb!==libK){W=w;Ht=h;libK=lb;R.setSize(w,h,false);cam.aspect=w/h;if(w>700&&!CO?.on)cam.setViewOffset(w,h,-Math.min(70,w*.06),0,w,h);else if(LIB[0]!==LIB[1])cam.setViewOffset(w,h,0,(LIB[1]-LIB[0])/2,w,h);else cam.clearViewOffset();cam.updateProjectionMatrix();dirty=true;if(inq&&!st.libera)inq()}
  if(CO?.on){CO.passo(n,dtm);if(CO.piena)return;if(!CO.lab||dirty){if(CO.vett)dirty=true}}
  if(dirty&&!CO?.lab){update();dirty=false}
  if(pair.visible){pairU.wh.value.set(W,Ht);pairU.re.value=fermoMoto.matches?.75:.72+.28*Math.sin(n/420)}
@@ -603,7 +605,7 @@ const prE=(q,mosso)=>{prj.set(...V3.add(mosso?defJ(q.p):q.p,q.t)).project(cam);r
 // Disposizione: due colonne ai lati del cuore, in ordine di altezza e senza sovrapposizioni. Si calcola sulla posizione a riposo, così il battito muove solo l'estremo della linea
 function disponiEti(n,dt_){const attive=(soloEti?Object.keys(soloEti).length:etiOn.size)&&!st.body&&!st.eye&&W>0;if(attive&&ETIS.some(e=>e.g!=='conduzione'&&accesa(e)))guardaEti(n);const vis=[],tra=st.mode==='trasparente';
  for(const e of ETIS){let i=-1;if(attive&&accesa(e)&&cePer(e,st.mode)){if(e.g==='conduzione')i=st.cond&&st.mode!=='valvole'?Math.max(0,e.pt.findIndex(q=>st.mode!=='spaccato'||!tolto(q.p))):-1;else if(tra)i=0;else i=e.v>=0&&e.pt[e.v].v?e.v:e.pt.findIndex(q=>q.v)}e.v=i;if(i>=0){e.r=prE(e.pt[i]);if(e.r[0]<4||e.r[0]>W-4||e.r[1]<4||e.r[1]>Ht-4)e.v=-1;else vis.push(e)}}
- const picc=W<560,h=picc?18:23,/* nelle lezioni in basso a sinistra c’è il pulsante di pausa */alti=[app.querySelector('.testa').offsetHeight+(picc?22:44),picc?app.querySelector('.nav').offsetTop+app.querySelector('.nav').offsetHeight+14:innerWidth<=900?64:30],piede=app.querySelector('.piede').offsetHeight+22,mini=0;
+ const picc=W<560,h=picc?18:23,/* nelle lezioni in basso a sinistra c’è il pulsante di pausa */alti=[app.querySelector('.testa').offsetHeight+$('orlo').offsetHeight+(picc?22:44),picc?app.querySelector('.nav').offsetTop+app.querySelector('.nav').offsetHeight+14:innerWidth<=900?64:30],piede=app.querySelector('.piede').offsetHeight+22,mini=0;
  const xs=vis.length?ETIS.flatMap(e=>cePer(e,st.mode)?e.pt.map(q=>prE(q)[0]):[]).filter(x=>x>0&&x<W):[];const lo=Math.min(...xs),hi=Math.max(...xs),cx=(lo+hi)/2,lati=[[],[]],piedi=[piede+(soloEti&&picc?48:0),piede],cap=[0,1].map(i=>Math.max(1,Math.floor((Ht-alti[i]-piedi[i]-h/2)/h)+1));
  vis.forEach(e=>lati[e.r[0]<cx+(e.n==='Branca destra'?(hi-lo)*.2:0)?0:1].push(e));for(const i of[0,1])while(lati[i].length>cap[i]&&lati[1-i].length<cap[1-i]){let b=lati[i][0];for(const e of lati[i])if(Math.abs(e.r[0]-cx)<Math.abs(b.r[0]-cx))b=e;lati[i].splice(lati[i].indexOf(b),1);lati[1-i].push(b)}
  const mostra=new Set();lati.forEach((L,i)=>{if(L.length>cap[i]){L.sort((a,b)=>ETIS.indexOf(a)-ETIS.indexOf(b));L.length=cap[i]}if(!L.length)return;L.sort((a,b)=>a.r[1]-b.r[1]);const giu=Ht-piedi[i]-h/2;let y=alti[i]-h;for(const e of L)e.ty=y=Math.max(e.r[1],y+h);y=giu+h;for(let j=L.length-1;j>=0;j--)y=L[j].ty=Math.min(L[j].ty,y-h);
@@ -617,10 +619,12 @@ const tutteEti=()=>usaEti(etiOn.size?[]:etiPrima||caselle.map(c=>c.dataset.eti))
 caselle.forEach(c=>c.onchange=()=>usaEti(caselle.filter(q=>q.checked).map(q=>q.dataset.eti)));$('e-tutte').onchange=e=>usaEti(e.target.checked?caselle.map(c=>c.dataset.eti):[]);
 
 // ------------------------------------------------------------------ comandi
-const tgt=vec([.8,1.2,1]),fitD=()=>{const a=box.clientWidth/box.clientHeight;return a<1?1/a:1};
+const tgt=vec([.8,1.2,1]),fitD=()=>{const h=box.clientHeight;return h/Math.min(box.clientWidth,Math.max(90,h-LIB[0]-LIB[1]))};
 function look(d,dist,t=tgt,fx){const q=vec(V3.norm(d));goal={t:t.clone(),p:t.clone().addScaledVector(q,dist*(fx||fitD()))}}
 const ht=vec([1.6,-.3,1.6]);
-const VIEWS={corpo:()=>{const a=box.clientWidth/box.clientHeight;look([.10,.03,1],a<1?Math.max(560,300/a):Math.max(470,250/a),vec(a<1?[9,-70,0]:[10,-66,0]),1)},davanti:()=>look([0,.02,1],66),sinistra:()=>look([1,.04,.02],62),piedi:()=>look([0,-1,.08],62),obliquo:()=>look([.52,.24,.95],64),cuore:()=>look([.3,.15,1],36,ht),elettrodo:()=>{const u=V3.add(AXS[st.lead],[0,.001,.03]);look(u,st.lead[0]==='V'?44:50,ht)}};
+// su telefono lo spazio è poco: stesse viste, più vicine e centrate sul cuore
+const intorno=(d,dist)=>telefono()?look(d,dist*.7,ht):look(d,dist);
+const VIEWS={corpo:()=>{if(telefono())return look([.10,.03,1],350,vec([9,-70,0]));const a=box.clientWidth/box.clientHeight;look([.10,.03,1],a<1?Math.max(560,300/a):Math.max(470,250/a),vec(a<1?[9,-70,0]:[10,-66,0]),1)},davanti:()=>intorno([0,.02,1],66),sinistra:()=>intorno([1,.04,.02],62),piedi:()=>intorno([0,-1,.08],62),obliquo:()=>intorno([.52,.24,.95],64),cuore:()=>look([.3,.15,1],36,ht),elettrodo:()=>{const u=V3.add(AXS[st.lead],[0,.001,.03]);look(u,(st.lead[0]==='V'?44:50)*(telefono()?.62:1),ht)}};
 function setView(v){if(st.mode==='valvole')setMode('intero');st.view=v;st.near=v==='cuore';st.eye=v==='elettrodo';st.body=v==='corpo';if(v!=='cuore'&&v!=='elettrodo'&&st.mode==='spaccato')setMode('intero');inquadra(VIEWS[v]);tidy()}
 document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>setView(b.dataset.view));$('mini').onclick=()=>setView('corpo');
 ctl.addEventListener('start',()=>{goal=null;st.libera=true;if(st.eye){st.eye=false;tidy()}});
@@ -656,7 +660,7 @@ addEventListener('keydown',e=>{const g=e.target.tagName,m=e.target.getAttribute?
 {const o=new ResizeObserver(()=>requestAnimationFrame(()=>dirty=true));for(const i of['twelve','strip','mech'])o.observe($(i))}
 // scia del vettore: ultimi 900 ms al massimo, ricostruita quando cambia finestra
 let trK=null;function trailTo(t){const Lw=Math.min(SC.L,RR),b0=Math.floor(t/Lw)*Lw,k=SC.id+b0;if(k!==trK){trK=k;const q=[];for(let i=0;i<=TR;i++)q.push(tipAt(Math.min(b0+i/TR*(Lw-4),SC.L-3)).add(Cv));trail.geometry.dispose();trail.geometry=new THREE.TubeGeometry(new THREE.CatmullRomCurve3(q,false,'catmullrom',.4),TR,.045,5)}trail.geometry.setDrawRange(0,Math.floor(clamp((t-b0)/(Lw-4))*TR)*5*6)}
-function setScenario(s){SC=s;if(!SC.PROJ)SC.PROJ=proj(SC.S);st.t=0;trK=null;phL='';cellS=null;$('k-inj').hidden=!s.lesa;speed(s.single?.1:.5);costruisciPassi();$('tabs').hidden=s===NORM;scheda(s===NORM?'mom':'info');dirty=true}
+function setScenario(s){SC=s;if(!SC.PROJ)SC.PROJ=proj(SC.S);st.t=0;trK=null;phL='';cellS=null;for(const e of document.querySelectorAll('.k-inj'))e.hidden=!s.lesa;speed(s.single?.1:.5);costruisciPassi();$('tabs').hidden=s===NORM;scheda(s===NORM?'mom':'info');dirty=true}
 // selettore: ogni voce si calcola alla prima apertura
 const KR=Ritmi(H,E0),VO=VOCI(KR),scen=new Map(),lista=$('lista');
 {let gr;const voce=(id,nome)=>{const m=MINI[id],b=document.createElement('button'),k=Math.max(1.5,m.b-m.a+.3)*100,y=-(m.b+m.a)*50-k/2;b.type='button';b.className='voce';b.dataset.id=id;b.innerHTML='<b></b><span class="carta"><svg viewBox="0 '+y+' 258 '+k+'" preserveAspectRatio="none" aria-hidden="true"><path d="M'+m.d+'"/></svg><em></em></span>';b.firstChild.dataset.it=nome;b.querySelector('em').dataset.it=m.l;b.onclick=()=>{$('scelta').close();scegli(id,true)};gr.appendChild(b)};
@@ -679,7 +683,10 @@ const righe=new Map(),faseE=document.createElement('div');faseE.id='fase';faseE.
 function costruisciPassi(){righe.clear();$('passi').replaceChildren();for(const q of tratti()){const k=chiave(q.p);if(righe.has(k))continue;const li=document.createElement('li'),b=document.createElement('button');b.type='button';b.className='passo';b.innerHTML='<span></span><i></i>';if(SC.single)b.lastChild.textContent=Math.round(q.a)+' ms';
   b.onclick=()=>{if(SC.single){salta(q);return}const t=st.t%SC.L,g=tratti().filter(x=>chiave(x.p)===k),ora=qui();salta(!st.play&&chiave(ora.p)===k?g.find(x=>x.a>t)||g[0]:g.find(x=>x.b>t)||g[0])};li.append(b);$('passi').append(li);righe.set(k,{li,b,p:q.p})}scriviPassi()}
 function scriviPassi(){for(const q of righe.values())q.b.firstChild.textContent=tr(q.p[0]);const b=faseE.querySelectorAll('b');b[0].textContent=tr('Attività elettrica.');b[1].textContent=tr('Attività meccanica.');$('mom-t').hidden=SC!==NORM;$('mom-t').textContent=tr('Fasi del battito');phL=''}
-let attiva=null;function racconta(ph){const q=righe.get(chiave(ph))||righe.get(chiave(qui().p));if(q&&q!==attiva){attiva?.li.classList.remove('ora');attiva?.b.removeAttribute('aria-current');q.li.classList.add('ora');q.b.setAttribute('aria-current','step');attiva=q;q.li.append(faseE)}
+// su telefono sotto la carta resta una riga col momento in corso; toccandola si apre la spiegazione
+function apriLettura(v,salva=true){app.classList.toggle('leggi',v);$('b-leggi').setAttribute('aria-expanded',v);if(v)$('corpo').scrollTop=0;if(salva)memoria.scrivi({leggi:v});dirty=true}
+$('b-leggi').onclick=()=>apriLettura(!app.classList.contains('leggi'));apriLettura(!!memoria.leggi().leggi,false);
+let attiva=null;function racconta(ph){const q=righe.get(chiave(ph))||righe.get(chiave(qui().p));if(q&&q!==attiva){attiva?.li.classList.remove('ora');attiva?.b.removeAttribute('aria-current');q.li.classList.add('ora');q.b.setAttribute('aria-current','step');attiva=q;q.li.append(faseE)}if(attiva)for(const i of[0,1])$('b-leggi').children[i].textContent=attiva.b.children[i].textContent;
  if(!st.play){const s=faseE.querySelectorAll('span');s[0].textContent=tr(ph[1]);s[1].textContent=tr(ph[2]);if(q&&!$('momenti').hidden){const c=$('corpo'),r=c.getBoundingClientRect(),a=q.b.getBoundingClientRect(),z=faseE.getBoundingClientRect();if(a.top<r.top)c.scrollTop+=a.top-r.top-8;else if(z.bottom>r.bottom)c.scrollTop+=Math.min(z.bottom-r.bottom+8,a.top-r.top-8)}}}
 // due schede, solo per i ritmi che hanno una loro spiegazione; fermarsi su un istante porta al suo racconto
 function scheda(k){const i=k==='info'&&SC!==NORM;$('info').hidden=!i;$('momenti').hidden=i;$('s-info').setAttribute('aria-selected',i);$('s-mom').setAttribute('aria-selected',!i);$('s-info').tabIndex=i?0:-1;$('s-mom').tabIndex=i?-1:0}
@@ -767,7 +774,7 @@ addEventListener('hashchange',()=>apri(location.hash));
 async function avvio(){const m=memoria.leggi();usaTema(m.tema);if(m.volume===true){$('c-vol').checked=true;$('mech').hidden=false}if(m.dodici===true)dodici(true);
  if(Array.isArray(m.etichette))usaEti(m.etichette,false);await scegli('normale');scriviLingua();
  if(location.hash)await apri(location.hash)}
-function suggerisci(){if(!memoria.leggi().visto){const e=$('aiuto');testoAiuto();e.hidden=false;ctl.addEventListener('start',function f(){ctl.removeEventListener('start',f);e.classList.add('via');memoria.scrivi({visto:true})});setTimeout(()=>e.classList.add('via'),14000)}}
+function suggerisci(){if(!memoria.leggi().visto){const e=$('aiuto');testoAiuto();e.hidden=false;ctl.addEventListener('start',function f(){ctl.removeEventListener('start',f);e.classList.add('via');memoria.scrivi({visto:true})});if(telefono())addEventListener('pointerdown',()=>{e.classList.add('via');memoria.scrivi({visto:true})},{once:true});setTimeout(()=>e.classList.add('via'),telefono()?7000:14000)}}
 // primo ingresso: lezioni o simulazione
 const ing=$('ingresso');
 function ingresso(){ing.returnValue='';ing.showModal()}
