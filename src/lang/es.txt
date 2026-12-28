@@ -379,3 +379,15 @@ Describe el error antes de enviar.
 No se ha podido enviar. El texto sigue aquí: comprueba la conexión e inténtalo de nuevo.
 Han llegado demasiados informes en poco tiempo. El texto sigue aquí: inténtalo más tarde.
 Envíalo desde tu cuenta de GitHub
+Derivaciones
+Triángulo de Einthoven
+Círculo de los ejes
+Corte transversal
+Eje del QRS
+Eje del QRS no medible
+Transición
+pecho
+pulmón derecho
+pulmón izquierdo
+<b>Círculo de los ejes.</b> El eje del QRS se calcula a partir de las amplitudes en I y aVF. Se considera normal entre −30° y +90°.
+<b>Corte transversal.</b> El corazón, los huesos y la piel son un corte real del modelo, justo por debajo de V1 y V2, visto desde los pies como en una TC. El contorno de los pulmones está reconstruido a partir de las costillas. Todos los electrodos se dibujan en el mismo plano, pero de V3 a V6 están en realidad más abajo.

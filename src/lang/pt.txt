@@ -379,3 +379,15 @@ Descreva o erro antes de enviar.
 Não foi possível enviar. O texto continua aqui: verifique a conexão e tente de novo.
 Chegaram relatos demais em pouco tempo. O texto continua aqui: tente mais tarde.
 Enviar pela sua conta do GitHub
+Derivações
+Triângulo de Einthoven
+Círculo dos eixos
+Corte transversal
+Eixo do QRS
+Eixo do QRS não mensurável
+Transição
+peito
+pulmão direito
+pulmão esquerdo
+<b>Círculo dos eixos.</b> O eixo do QRS é calculado a partir das amplitudes em I e aVF. É considerado normal entre −30° e +90°.
+<b>Corte transversal.</b> Coração, ossos e pele são um corte real do modelo, logo abaixo de V1 e V2, visto dos pés como em uma TC. O contorno dos pulmões foi reconstruído a partir das costelas. Todos os eletrodos aparecem no mesmo plano, mas de V3 a V6 eles ficam, na realidade, mais abaixo.

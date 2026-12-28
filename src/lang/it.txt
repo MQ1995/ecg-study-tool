@@ -379,3 +379,15 @@ Descrivi l’errore prima di inviare.
 Invio non riuscito. Il testo è ancora qui: controlla la connessione e riprova.
 Sono arrivate troppe segnalazioni in poco tempo. Il testo è ancora qui: riprova più tardi.
 Inviala dal tuo account GitHub
+Derivazioni
+Triangolo di Einthoven
+Cerchio degli assi
+Sezione trasversale
+Asse del QRS
+Asse del QRS non misurabile
+Transizione
+petto
+polmone destro
+polmone sinistro
+<b>Cerchio degli assi.</b> L’asse del QRS è calcolato dalle ampiezze in D1 e aVF. È considerato normale fra −30° e +90°.
+<b>Sezione trasversale.</b> Cuore, ossa e pelle sono il taglio vero del modello, poco sotto V1 e V2, visto dai piedi come in una TAC. Il contorno dei polmoni è ricostruito dalle coste. Gli elettrodi sono riportati tutti sullo stesso piano, ma da V3 a V6 si trovano più in basso.

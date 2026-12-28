@@ -379,3 +379,15 @@ Describe the problem before sending.
 The report could not be sent. Your text is still here: check your connection and try again.
 Too many reports have arrived in a short time. Your text is still here: try again later.
 Send it from your own GitHub account
+Leads
+Einthoven’s triangle
+Axis wheel
+Cross-section
+QRS axis
+QRS axis cannot be measured
+Transition
+chest
+right lung
+left lung
+<b>Axis wheel.</b> The QRS axis is calculated from the amplitudes in leads I and aVF. It is considered normal between −30° and +90°.
+<b>Cross-section.</b> The heart, bones and skin are a true cut through the model, just below V1 and V2, seen from the feet as on a CT scan. The outline of the lungs is reconstructed from the ribs. The electrodes are all drawn on the same plane, but V3 to V6 actually sit lower.

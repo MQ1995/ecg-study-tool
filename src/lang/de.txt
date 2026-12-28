@@ -379,3 +379,15 @@ Beschreibe den Fehler, bevor du sendest.
 Senden fehlgeschlagen. Dein Text ist noch da: Prüfe die Verbindung und versuche es erneut.
 In kurzer Zeit sind zu viele Meldungen eingegangen. Dein Text ist noch da: Versuche es später erneut.
 Über dein eigenes GitHub-Konto senden
+Ableitungen
+Einthoven-Dreieck
+Cabrera-Kreis
+Querschnitt
+QRS-Achse
+QRS-Achse nicht bestimmbar
+R/S-Umschlag
+Brust
+rechte Lunge
+linke Lunge
+<b>Cabrera-Kreis.</b> Die QRS-Achse wird aus den Amplituden in I und aVF berechnet. Als normal gilt sie zwischen −30° und +90°.
+<b>Querschnitt.</b> Herz, Knochen und Haut sind ein echter Schnitt durch das Modell, knapp unterhalb von V1 und V2, von den Füßen aus gesehen wie im CT. Der Umriss der Lungen ist aus den Rippen rekonstruiert. Alle Elektroden sind auf derselben Ebene eingezeichnet, V3 bis V6 liegen in Wirklichkeit aber tiefer.

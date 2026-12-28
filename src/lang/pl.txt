@@ -379,3 +379,15 @@ Opisz błąd przed wysłaniem.
 Nie udało się wysłać. Tekst nadal tu jest: sprawdź połączenie i spróbuj ponownie.
 W krótkim czasie wpłynęło zbyt wiele zgłoszeń. Tekst nadal tu jest: spróbuj później.
 Wyślij ze swojego konta GitHub
+Odprowadzenia
+Trójkąt Einthovena
+Koło osi
+Przekrój poprzeczny
+Oś QRS
+Osi QRS nie można zmierzyć
+Strefa przejściowa
+przód
+płuco prawe
+płuco lewe
+<b>Koło osi.</b> Oś QRS jest obliczana z amplitud w I i aVF. Za prawidłową uznaje się oś od −30° do +90°.
+<b>Przekrój poprzeczny.</b> Serce, kości i skóra to prawdziwe cięcie modelu, tuż poniżej V1 i V2, widziane od strony stóp jak w TK. Zarys płuc odtworzono na podstawie żeber. Wszystkie elektrody narysowano na tej samej płaszczyźnie, ale od V3 do V6 leżą w rzeczywistości niżej.

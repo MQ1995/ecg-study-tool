@@ -379,3 +379,15 @@ Göndermeden önce hatayı anlat.
 Gönderilemedi. Metnin hâlâ burada: bağlantını kontrol edip yeniden dene.
 Kısa sürede çok fazla bildirim geldi. Metnin hâlâ burada: daha sonra yeniden dene.
 Kendi GitHub hesabından gönder
+Derivasyonlar
+Einthoven üçgeni
+Eksen çemberi
+Enine kesit
+QRS ekseni
+QRS ekseni ölçülemiyor
+Geçiş bölgesi
+göğüs
+sağ akciğer
+sol akciğer
+<b>Eksen çemberi.</b> QRS ekseni, I ve aVF’deki genliklerden hesaplanır. −30° ile +90° arası normal kabul edilir.
+<b>Enine kesit.</b> Kalp, kemikler ve deri, modelin V1 ve V2’nin hemen altından alınmış gerçek kesitidir ve BT’deki gibi ayak tarafından görülür. Akciğerlerin sınırı kaburgalardan yola çıkılarak oluşturulmuştur. Elektrotların hepsi aynı düzlemde çizilmiştir, ama V3’ten V6’ya kadar olanlar gerçekte daha aşağıdadır.

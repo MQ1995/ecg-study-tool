@@ -379,3 +379,15 @@ Décrivez l’erreur avant d’envoyer.
 L’envoi a échoué. Votre texte est toujours là : vérifiez la connexion et réessayez.
 Trop de signalements sont arrivés en peu de temps. Votre texte est toujours là : réessayez plus tard.
 L’envoyer depuis votre compte GitHub
+Dérivations
+Triangle d’Einthoven
+Cercle des axes
+Coupe transversale
+Axe du QRS
+Axe du QRS non mesurable
+Transition
+poitrine
+poumon droit
+poumon gauche
+<b>Cercle des axes.</b> L’axe du QRS est calculé à partir des amplitudes en I et aVF. Il est considéré comme normal entre −30° et +90°.
+<b>Coupe transversale.</b> Le cœur, les os et la peau sont une vraie coupe du modèle, juste sous V1 et V2, vue depuis les pieds comme au scanner. Le contour des poumons est reconstruit à partir des côtes. Toutes les électrodes sont dessinées sur le même plan, mais de V3 à V6 elles se trouvent en réalité plus bas.
