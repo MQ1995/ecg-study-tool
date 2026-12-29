@@ -85,6 +85,19 @@ function tacIn(px,py,pz,J){for(let k=0;k<3;k++){const g=TG[k],q=k===0?px:k===1?p
  TO[0]=x;TO[1]=y;TO[2]=z;if(J){const k=-2*TI;J[0]=k*j0;J[1]=k*j1;J[2]=k*j2;J[3]=k*j3;J[4]=k*j4;J[5]=k*j5;J[6]=k*j6;J[7]=k*j7;J[8]=k*j8}return TO}
 const tac=p=>{const o=tacIn(p[0],p[1],p[2]);return[o[0],o[1],o[2]]};
 const JT=new Float64Array(9);
+// Per valvole e corde, che cambiano forma a ogni fotogramma: lo spostamento è liscio (gaussiane larghe 2,6 cm), quindi si legge su una griglia
+// a passo h e si interpola. I nodi si calcolano con tacIn la prima volta che servono; fuori dalla scatola lo·hi vale il calcolo esatto.
+function griglia(lo,hi,h){const n=lo.map((v,c)=>Math.ceil((hi[c]-v)/h)+1),[nx,ny,nz]=n,sy=nx*3,sz=sy*ny,V=new Float32Array(sz*nz).fill(NaN),o=new Float64Array(3);
+ const nodo=(i,j,k)=>{const q=k*sz+j*sy+i*3;if(V[q]!==V[q])V.set(tacIn(lo[0]+i*h,lo[1]+j*h,lo[2]+k*h),q)};
+ return(x,y,z)=>{const a=(x-lo[0])/h,b=(y-lo[1])/h,c=(z-lo[2])/h,i=Math.floor(a),j=Math.floor(b),k=Math.floor(c);if(!(i>=0&&j>=0&&k>=0&&i<nx-1&&j<ny-1&&k<nz-1))return tacIn(x,y,z);
+  const q=k*sz+j*sy+i*3;for(let e=0;e<8;e++){const w=q+(e&1)*3+(e>>1&1)*sy+(e>>2)*sz;if(V[w]!==V[w])nodo(i+(e&1),j+(e>>1&1),k+(e>>2))}
+  const u=a-i,v=b-j,w=c-k,u1=1-u,v1=1-v,w1=1-w,p0=u1*v1*w1,p1=u*v1*w1,p2=u1*v*w1,p3=u*v*w1,p4=u1*v1*w,p5=u*v1*w,p6=u1*v*w,p7=u*v*w;
+  for(let m=0;m<3;m++){const r=q+m,s=r+sz;o[m]=V[r]*p0+V[r+3]*p1+V[r+sy]*p2+V[r+sy+3]*p3+V[s]*p4+V[s+3]*p5+V[s+sy]*p6+V[s+sy+3]*p7}return o}}
+// come computeVertexNormals di three, ma direttamente sugli array: nelle valvole si rifà a ogni fotogramma
+function normali(g){const P=g.attributes.position.array,N=g.attributes.normal.array,I=g.index.array;N.fill(0);
+ for(let t=0;t<I.length;t+=3){const a=I[t]*3,b=I[t+1]*3,c=I[t+2]*3,bx=P[b],by=P[b+1],bz=P[b+2],ux=P[c]-bx,uy=P[c+1]-by,uz=P[c+2]-bz,vx=P[a]-bx,vy=P[a+1]-by,vz=P[a+2]-bz,x=uy*vz-uz*vy,y=uz*vx-ux*vz,z=ux*vy-uy*vx;
+  N[a]+=x;N[a+1]+=y;N[a+2]+=z;N[b]+=x;N[b+1]+=y;N[b+2]+=z;N[c]+=x;N[c+1]+=y;N[c+2]+=z}
+ for(let i=0;i<N.length;i+=3){const x=N[i],y=N[i+1],z=N[i+2],l=1/(Math.sqrt(x*x+y*y+z*z)||1);N[i]=x*l;N[i+1]=y*l;N[i+2]=z*l}}
 // attributi: aD spostamento, aM correzione della normale (cofattori della matrice jacobiana)
 function conTac(g,da=0,a_=g.attributes.position.count){const P=g.attributes.position,N=g.attributes.normal,n=P.count,J=JT;let D=g.userData.D,M=g.userData.M;if(!da){D=g.userData.D=new Float32Array(n*3);M=g.userData.M=new Float32Array(n*3)}for(let i=da;i<a_;i++){const d=tacIn(P.getX(i),P.getY(i),P.getZ(i),N?J:null);D[i*3]=d[0];D[i*3+1]=d[1];D[i*3+2]=d[2];if(!N)continue;
   const a=J[0]+1,b=J[1],c=J[2],e=J[3],f=J[4]+1,h=J[5],k=J[6],l=J[7],m=J[8]+1,x=N.getX(i),y=N.getY(i),z=N.getZ(i),X=(f*m-h*l)*x+(h*k-e*m)*y+(e*l-f*k)*z,Y=(c*l-b*m)*x+(a*m-c*k)*y+(b*k-a*l)*z,Z=(b*h-c*f)*x+(c*e-a*h)*y+(a*f-b*e)*z,q=Math.hypot(X,Y,Z)||1;M[i*3]=X/q-x;M[i*3+1]=Y/q-y;M[i*3+2]=Z/q-z}
@@ -240,6 +253,7 @@ const cordM=heartMat(2,{color:0xf0e2d0,roughness:.38,clearcoat:.5,noAO:true,cord
 const LEMBO={color:0xd6d0c0,roughness:.42,clearcoat:.35,noAO:true,pieno:true};
 // lembi: [centro (rad), semiampiezza, lunghezza, festoni]; K = punto d'incontro dei margini a valvola chiusa
 // G = anello misurato sulla TAC: centro, assi e, a ogni angolo, raggio e quota dell'attacco
+const PASSO_V=.1; // cm
 function valve(G,LM,kind,tips,K=[0,0]){const AVk=kind==='AV',ctr=G.c,N=vec(G.n),a=vec(G.a),b=vec(G.b),giro=(L,t)=>{const n=L.length,x=((t/(2*Math.PI))%1+1)%1*n,i=x|0;return L[i%n]+(L[(i+1)%n]-L[i%n])*(x-i)};
   // colonne: ogni lembo ha i suoi vertici, così fra un lembo e l'altro resta la commessura
   const col=[];LM.forEach((l,q)=>{const n=Math.round(30*l[1]/1.05/2)*2;for(let i=0;i<=n;i++)col.push({l,q,d:(i/n*2-1),last:i===n})});
@@ -248,13 +262,14 @@ function valve(G,LM,kind,tips,K=[0,0]){const AVk=kind==='AV',ctr=G.c,N=vec(G.n),
   const orlo=(u,w)=>I.push(u,u+nv,w,w,u+nv,w+nv);for(let k=0;k<ix.length;k+=3)I.push(ix[k],ix[k+1],ix[k+2],ix[k]+nv,ix[k+2]+nv,ix[k+1]+nv);
   for(let i=0;i<nc-1;i++)if(!col[i].last)orlo((row-1)*nc+i,(row-1)*nc+i+1),orlo(i+1,i);
   for(let i=0;i<nc;i++)for(let j=0;j<row-1;j++){if(i===0||col[i-1].last)orlo(j*nc+i,(j+1)*nc+i);if(col[i].last)orlo((j+1)*nc+i,j*nc+i)}
-  g0.setAttribute('position',new THREE.BufferAttribute(p,3));g0.setIndex(ix);
+  g0.setAttribute('position',new THREE.BufferAttribute(p,3));g0.setAttribute('normal',new THREE.BufferAttribute(new Float32Array(nv*3),3));g0.setIndex(ix);
   for(const[k,v]of[['position',P],['normal',new Float32Array(nv*6)],['aD',new Float32Array(nv*6)]])g.setAttribute(k,new THREE.BufferAttribute(v,3));g.setIndex(I);
   const m=new THREE.Mesh(g,heartMat(2,{...LEMBO}));m.frustumCulled=false;heart.add(m);
-  const cg=tips&&corde(heart,tips.map(([m,t])=>{const tip=vec(toW(t));return{tip,ax:tip.clone().sub(vec(toW(m))).normalize()}}),LM.map((l,q)=>({da:col.findIndex(c=>c.q===q),n:col.filter(c=>c.q===q).length,porta:LM.length===2&&q===0})),nc,row,cordM,LM.length*37);
+  const pt=[ctr,...(tips||[]).map(q=>toW(q[1]))],me=Math.max(...G.r)+.6,sposta=griglia([0,1,2].map(c=>Math.min(...pt.map(q=>q[c]))-me),[0,1,2].map(c=>Math.max(...pt.map(q=>q[c]))+me),PASSO_V);
+  const cg=tips&&corde(heart,tips.map(([m,t])=>{const tip=vec(toW(t));return{tip,ax:tip.clone().sub(vec(toW(m))).normalize()}}),LM.map((l,q)=>({da:col.findIndex(c=>c.q===q),n:col.filter(c=>c.q===q).length,porta:LM.length===2&&q===0})),nc,row,cordM,LM.length*37,sposta);
   // Lembi chiusi: i margini si toccano lungo le linee fra K e le commessure e, per le valvole AV, scendono
   // accostati nel ventricolo; il corpo del lembo si gonfia verso l'atrio in proporzione alla pressione (pr).
-  const v={kind,last:-1,lp:-1,set(o,pr){if(Math.abs(o-this.last)<.002&&Math.abs(pr-this.lp)<.004)return;this.last=o;this.lp=pr;for(let j=0;j<row;j++)for(let i=0;i<nc;i++){const{l,d}=col[i],t=l[0]+d*l[1],w=j/(row-1),e=Math.abs(d),ct=Math.cos(t),sn=Math.sin(t),r=giro(G.r,t),zr=giro(G.z,t)*(1-w);
+  const forma=(o,pr)=>{const f=new Float64Array(nv*3);for(let j=0;j<row;j++)for(let i=0;i<nc;i++){const{l,d}=col[i],t=l[0]+d*l[1],w=j/(row-1),e=Math.abs(d),ct=Math.cos(t),sn=Math.sin(t),r=giro(G.r,t),zr=giro(G.z,t)*(1-w);
      const fes=AVk?(.86+.14*Math.abs(Math.cos(d*Math.PI/2*l[3])))*(1-.05*Math.sin(d*23+l[0]*5)):1,lun=l[2]*(AVk?.20+.80*Math.pow(1-e*e,.85):.55+.45*Math.pow(Math.max(0,1-e*e),.6))*fes;
      const ro=r*(1-(AVk?.30+.10*(1-e):.22)*w*Math.min(1,lun/1.3)),zo=lun*w,bo=AVk?.10*Math.sin(Math.PI*w)*(1-e*e):0;
      const wc=.68,x=Math.min(1,w/wc),y=Math.max(0,(w-wc)/(1-wc)),tc=l[0]+Math.sign(d||1)*l[1],rc=giro(G.r,tc),gap=.03*(1-e),ea=e*.97;
@@ -266,9 +281,12 @@ function valve(G,LM,kind,tips,K=[0,0]){const AVk=kind==='AV',ctr=G.c,N=vec(G.n),
      const zc=AVk?z0*(.62*x*x*(3-2*x)*(1-.35*pr)+.16*(1-pr)*bel-.50*pr*bel*(1-.25*Math.pow(Math.abs(Math.sin(d*Math.PI/2*l[3])),4)*(l[3]>1?1:0))+.42*y)+.08*Math.sin(Math.PI*Math.min(1,x/.3)):z0*(-.42*bel+.10*x+.2*y);
      let X=cx+((ro+bo)*ct-cx)*o,Y=cy+((ro+bo)*sn-cy)*o,z=zc+(zo-zc)*o;
      z+=zr;
-     const q=vec(ctr).addScaledVector(a,X).addScaledVector(b,Y).addScaledVector(N,z);p.set([q.x,q.y,q.z],(j*nc+i)*3)}
-     g0.computeVertexNormals();const N0=g0.attributes.normal.array,D=g.attributes.aD;for(let j=0;j<row;j++)for(let i=0;i<nc;i++){const k=j*nc+i,w=j/(row-1),h=.5*(.045+.05*Math.exp(-((w/.15)**2))+.02*w*w),d=tac([p[k*3],p[k*3+1],p[k*3+2]]);for(let c=0;c<3;c++){const x=p[k*3+c],e=N0[k*3+c]*h;P[k*3+c]=x+e;P[(k+nv)*3+c]=x-e;D.array[k*3+c]=D.array[(k+nv)*3+c]=d[c]}}
-     D.needsUpdate=true;g.attributes.position.needsUpdate=true;g.computeVertexNormals();if(cg)cg(p,(1-o)*(.35+.65*pr),this.studio)}};if(cg){v.studio=true;for(const[o,q]of[[1,0],[.5,0],[0,1]])v.set(o,q);v.studio=false}valves.push(v)}
+     const q=vec(ctr).addScaledVector(a,X).addScaledVector(b,Y).addScaledVector(N,z);f.set([q.x,q.y,q.z],(j*nc+i)*3)}return f};
+  // la forma è lineare nell'apertura e, a valvola non del tutto aperta, nella pressione: bastano tre forme (chiusa senza e con pressione, aperta) per avere tutte le altre, esatte
+  const F0=forma(0,0),F1=forma(0,1),FA=forma(1,0),SP=Float64Array.from({length:row},(_,j)=>{const w=j/(row-1);return .5*(.045+.05*Math.exp(-((w/.15)**2))+.02*w*w)});
+  const v={kind,last:-1,lp:-1,set(o,pr){if(Math.abs(o-this.last)<.002&&Math.abs(pr-this.lp)<.004)return;this.last=o;this.lp=pr;const k1=(1-o)*pr,k0=(1-o)-k1;for(let i=0;i<p.length;i++)p[i]=F0[i]*k0+F1[i]*k1+FA[i]*o;
+     normali(g0);const N0=g0.attributes.normal.array,D=g.attributes.aD;for(let j=0;j<row;j++)for(let i=0;i<nc;i++){const k=j*nc+i,h=SP[j],d=sposta(p[k*3],p[k*3+1],p[k*3+2]);for(let c=0;c<3;c++){const x=p[k*3+c],e=N0[k*3+c]*h;P[k*3+c]=x+e;P[(k+nv)*3+c]=x-e;D.array[k*3+c]=D.array[(k+nv)*3+c]=d[c]}}
+     D.needsUpdate=true;g.attributes.position.needsUpdate=g.attributes.normal.needsUpdate=true;normali(g);if(cg)cg(p,(1-o)*(.35+.65*pr),this.studio)}};if(cg){v.studio=true;for(const[o,q]of[[1,0],[.5,0],[0,1]])v.set(o,q);v.studio=false}valves.push(v)}
 // Semilunari: tre tasche inserite a corona nei seni misurati (forme/semilunari.js). Tre forme già pronte, chiusa, a metà
 // e aperta, unite da una parabola: posizione nella TAC (v) e nella geometria del calcolo (r) si muovono insieme.
 const leggi=q=>{const b=atob(q.d),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);const w=new Uint16Array(u.buffer),f=new Float32Array(w.length);for(let i=0;i<f.length;i++)f[i]=q.lo[i%3]+w[i]/65535*(q.hi[i%3]-q.lo[i%3]);return f};
@@ -284,7 +302,7 @@ function semilunare(S,kind){
   const O=new Float32Array(n),W=nr/2-3;for(let k=0;k<n;k++){const j=k%nr,su=j>=nr/2,w=clamp((su?nr-2-j:j-1)/W);O[k]=su?.12+.73*Math.pow(w,.9):.55+.30*w}g.setAttribute('aO',new THREE.BufferAttribute(O,1));
   const m=new THREE.Mesh(g,heartMat(2,{...LEMBO,color:0xe6dccb,noAO:false,velo:true,pieno:false,tagX:kind==='pu'}));m.frustumCulled=false;heart.add(m);
   valves.push({kind,last:-1,set(o){if(Math.abs(o-this.last)<.002)return;this.last=o;const a=(1-o)*(1-2*o),b=4*o*(1-o),c=o*(2*o-1);for(let i=0;i<n;i++){pv[i]=a*V[i]+b*V[i+n]+c*V[i+2*n];pr[i]=a*R[i]+b*R[i+n]+c*R[i+2*n];D[i]=pv[i]-pr[i]}
-    gv.computeVertexNormals();for(const k of['position','normal','aD'])g.attributes[k].needsUpdate=true}})}
+    normali(gv);for(const k of['position','normal','aD'])g.attributes[k].needsUpdate=true}})}
 const AN=RP.an,verso=(G,q)=>{const d=V3.sub(q,G.c);return Math.atan2(V3.dot(d,G.b),V3.dot(d,G.a))},tM=verso(AN.mitrale,AN.aortica.c),tT=verso(AN.tricuspide,AN.mitrale.c);
 // mitrale: lembo anteriore dal lato dell'aorta, posteriore a tre festoni; tricuspide: settale, anteriore, posteriore
 valve(AN.mitrale,[[tM,1.12,1.75,1],[tM+Math.PI,2.0,1.0,3]],'AV',LVPAP.flatMap(q=>q.tips.map(t=>[q.mid,t])),[-.28*Math.cos(tM),-.28*Math.sin(tM)]);
@@ -816,7 +834,7 @@ VI=VISTE({tr,at,THREE,scene,st,vec,V3,AXS,Cv,tipAt,FO,U,heart,heartMat,el,clamp,
 CO=CORSO({tr,dec,at,sc:()=>SC,pelle:SHOW,punto:n=>{const e=ETIS.find(q=>q.n===n);return e&&vec(e.pt[0].p)},THREE,$,clamp,sst,vec,V3,scene,cam,ctl,R,st,regs,cells,GR,H,PAR,AXS,Cv,VSC,tipAt,RR,css,fit,FONT,dt,PROJ:()=>NORM.PROJ,app,memoria,box,cv,vecMat,NC,ht,look,inquadra,tidy,setMode,setView,setLead,play,scegli,velocita:speed,misura:misuraBarre,
  tema:()=>tema,ritmo:()=>idR,misure:()=>[W,Ht],sporca:()=>dirty=true,indica,ossa:v=>{PIENE.value=v?1:0;dirty=true},fasci:(v,pieni)=>{st.cond=cond.visible=v;condMat.uniforms.uF.value=pieni?1:0;condDi();dirty=true},ridimensiona:()=>{W=0},fermo:t=>{st.play=false;st.t=t;dirty=true},petto:v=>{st.petto=v;tidy();dirty=true},ingresso,asseMat:v=>{for(const m of[assM,ombM,dash.material,link.material])m.visible=v}});
 setLead('D2');setMode('intero');setScenario(NORM);setView('obliquo');cam.position.copy(goal.p);ctl.target.copy(goal.t);goal=null;await avvio();
-window.__ecg={get CO(){return CO},THREE,ETIS,PUNTI,etiOn,usaEti,defJ,tac,profondita,rtS,camS,cond:{SA,AVN,HIS,HB,sL,sR,sP,g:cond,PAR,bach:CALC.bachmann},torso,SHOW,dodici,tratti,passo,usaTema,scheda,creaLink,cambiaLingua,MANCANTI,testi:()=>[...FISSI.map(q=>q[0]),...PH.flatMap(p=>p.slice(1)),...Object.values(LT).map(t=>t+'.'),...LX,...VALV,...VO.flatMap(v=>[v.nome,v.info.c,v.info.g,v.info.s]),...GRUPPI,...SCRITTI],heart,scegli,VO,st,S,go,setLead,setMode,setView,VIEWS,cam,ctl,R,dip,H,setScenario,NORM,look:(d,dist,t)=>look(d,dist,t?vec(t):ht,1),play,fps:()=>1000/(fpsA.reduce((a,b)=>a+b,0)/fpsA.length),get disegni(){return disegni},get SC(){return SC},get dirty(){return dirty},redraw(){dirty=true}};
+window.__ecg={valves,tacIn,get CO(){return CO},THREE,ETIS,PUNTI,etiOn,usaEti,defJ,tac,profondita,rtS,camS,cond:{SA,AVN,HIS,HB,sL,sR,sP,g:cond,PAR,bach:CALC.bachmann},torso,SHOW,dodici,tratti,passo,usaTema,scheda,creaLink,cambiaLingua,MANCANTI,testi:()=>[...FISSI.map(q=>q[0]),...PH.flatMap(p=>p.slice(1)),...Object.values(LT).map(t=>t+'.'),...LX,...VALV,...VO.flatMap(v=>[v.nome,v.info.c,v.info.g,v.info.s]),...GRUPPI,...SCRITTI],heart,scegli,VO,st,S,go,setLead,setMode,setView,VIEWS,cam,ctl,R,dip,H,setScenario,NORM,look:(d,dist,t)=>look(d,dist,t?vec(t):ht,1),play,fps:()=>1000/(fpsA.reduce((a,b)=>a+b,0)/fpsA.length),get disegni(){return disegni},get SC(){return SC},get dirty(){return dirty},redraw(){dirty=true}};
 requestAnimationFrame(n=>{last=n;frame(n);$('load').remove();misuraBarre();if(!daLink)memoria.leggi().ingresso?suggerisci():ingresso();else suggerisci();play(!daLink&&!matchMedia('(prefers-reduced-motion:reduce)').matches);const avanti=()=>{if(!finisciTaglio(5))setTimeout(avanti,24);else dirty=true};setTimeout(avanti,400)});
 }
 start().catch(e=>{console.error(e);$('load-t').textContent=tr('Non riesco a mostrare la scena 3D: serve un browser recente con WebGL 2 attivo.')+' ('+e.message+')'});

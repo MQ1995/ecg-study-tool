@@ -45,9 +45,9 @@ function cresci(semi,{maglia=.62,passo=.16,largo,istante,rn,vecchi=[],max=2600})
 
 // Corde tendinee. Da ogni punta di un muscolo papillare partono pochi tronchi; ciascuno si divide due volte e arriva al lembo
 // a ventaglio: le corde marginali sul bordo libero, quelle della zona ruvida un po' più in alto. Sul lembo anteriore della mitrale
-// due corde portanti, più grosse. Le biforcazioni seguono il lembo in ogni istante; aD si calcola una volta per anello.
-function corde(heart,punte,gruppi,nc,row,mat,seme){
-  const rn=caso(seme),V=()=>new THREE.Vector3(),T=punte.map(p=>p.tip),RG=[],Q=8,K=6;let alberi=null,g,p,nr,aD,aV;
+// due corde portanti, più grosse. Le biforcazioni seguono il lembo in ogni istante; aD si legge una volta per anello, con `sposta`.
+function corde(heart,punte,gruppi,nc,row,mat,seme,sposta){
+  const rn=caso(seme),V=()=>new THREE.Vector3(),T=punte.map(p=>p.tip),RG=[],Q=8,K=6,CO=[0,1,2,3,4,5].map(k=>Math.cos(k/K*2*Math.PI)),SI=[0,1,2,3,4,5].map(k=>Math.sin(k/K*2*Math.PI));let alberi=null,g,p,nr,aD,aV;
   const raggio=n=>.0185*Math.pow(n,.56);
   function pianta(lp){alberi=[];const A=V();
     for(const{da,n,porta}of gruppi){let run=[];const vicina=i=>{A.fromArray(lp,((row-1)*nc+i)*3);let b=0,d=1e9;T.forEach((t,k)=>{const e=t.distanceTo(A);if(e<d){d=e;b=k}});return b};
@@ -73,7 +73,7 @@ function corde(heart,punte,gruppi,nc,row,mat,seme){
       u.crossVectors(rif,d).normalize();v.crossVectors(d,u);
       // si allarga dove entra nel papillare e nel lembo, e nelle biforcazioni, dove i rami partono spessi come il padre e restano uniti per un tratto
       let r=s.r0+(s.r1-s.r0)*f;if(s.base)r*=i?1+1.3*Math.exp(-f*L/.13):.05;else r+=(s.rp-r)*Math.exp(-Math.pow(f*L/.16,1.5));if(s.foglia)r*=1+.65*Math.exp(-(1-f)*L/.05);
-      const D=tac([q.x,q.y,q.z]);for(let k=0;k<K;k++){const a=k/K*2*Math.PI,co=Math.cos(a),si=Math.sin(a),j=((c*Q+i)*K+k)*3,x=u.x*co+v.x*si,y=u.y*co+v.y*si,z=u.z*co+v.z*si;nr[j]=x;nr[j+1]=y;nr[j+2]=z;p[j]=q.x+x*r;p[j+1]=q.y+y*r;p[j+2]=q.z+z*r;aD[j]=D[0];aD[j+1]=D[1];aD[j+2]=D[2]}}}
+      const D=sposta(q.x,q.y,q.z);for(let k=0;k<K;k++){const co=CO[k],si=SI[k],j=((c*Q+i)*K+k)*3,x=u.x*co+v.x*si,y=u.y*co+v.y*si,z=u.z*co+v.z*si;nr[j]=x;nr[j+1]=y;nr[j+2]=z;p[j]=q.x+x*r;p[j+1]=q.y+y*r;p[j+2]=q.z+z*r;aD[j]=D[0];aD[j+1]=D[1];aD[j+2]=D[2]}}}
   // le corde della zona ruvida arrivano dalla faccia ventricolare del lembo, senza attraversarlo
   let verso=0;const e1=V(),e2=V(),e3=V(),normale=(lp,k,o)=>{const f=(o,k)=>o.fromArray(lp,k*3),i=k%nc,di=i>0&&i<nc-1?1:0;f(o,k+(di||0)).sub(f(e1,k-(di||(i?1:-1))));f(e2,k+nc).sub(f(e3,k-nc));o.cross(e2).normalize();if(!verso){f(e1,k);e2.set(0,0,0);for(let i=0;i<nc;i+=3)e2.add(f(e3,(k-k%nc)+i));e2.multiplyScalar(1/Math.ceil(nc/3));verso=Math.sign(o.dot(e1.sub(e2)))||1}return o.multiplyScalar(verso)};
   const NN=V(),R=V(),C=V(),F1=V(),F2=V(),S2=V(),t0=V(),t1=V(),t2=V(),ts=V(),te=V(),x=V(),B=V();
