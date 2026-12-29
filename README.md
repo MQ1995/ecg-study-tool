@@ -25,9 +25,9 @@ To use it offline, download [`index.html`](index.html) and open it: it is a sing
 - One screen with everything in view: the heart, the ECG paper and the explanation, on computer, tablet and phone; light and dark theme
 - Step through the beat one moment at a time, with the matching stretch highlighted on the tracing
 - Share a link to the exact view: same rhythm, instant, lead and angle
-- A course of 20 short interactive lessons, from the cell to reading a 12-lead ECG, with quizzes and cases, in all 14 languages
+- A course of 20 short interactive lessons, from the cell to reading a 12-lead ECG, with quizzes and cases, in all 15 languages
 - The first visit asks where to start: guided lessons or free simulation
-- Opens in the browser's language, with English as the fallback. 14 languages: English, Italian, Spanish, French, Brazilian Portuguese, German, Polish, Turkish, Russian, Arabic, Hindi, Simplified Chinese, Japanese, Korean
+- Opens in the browser's language, with English as the fallback. 15 languages: English, Italian, Spanish, French, Brazilian Portuguese, German, Polish, Turkish, Greek, Russian, Arabic, Hindi, Simplified Chinese, Japanese, Korean
 
 ## How it works
 

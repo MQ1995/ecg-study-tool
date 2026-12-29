@@ -21,6 +21,7 @@ const LINGUE={
  de:['Deutsch',B_('o','#000','#d00','#ffce00')],
  pl:['Polski',B_('o','#fff','#dc143c')],
  tr:['Türkçe','<path fill="#e30a17" d="M0 0h24v16H0z"/><circle cx="8.5" cy="8" r="4" fill="#fff"/><circle cx="9.5" cy="8" r="3.2" fill="#e30a17"/>'+stella(14.2,8,2,'#fff',-Math.PI/10)],
+ el:['Ελληνικά',B_('o',...[0,1,0,1,0,1,0,1,0].map(b=>b?'#fff':'#0d5eaf'))+'<path fill="#0d5eaf" d="M0 0h8.89v8.89H0z"/><path fill="#fff" d="M3.56 0h1.77v8.89H3.56zM0 3.56h8.89v1.77H0z"/>'],
  ru:['Русский',B_('o','#fff','#0039a6','#d52b1e')],
  ar:['العربية',B_('o','#ce1126','#fff','#000')+'<path fill="#c09300" d="M12 5.8l1.7 1v2.6L12 10.4l-1.7-1V6.8z"/>'],
  hi:['हिन्दी',B_('o','#ff9933','#fff','#138808')+'<circle cx="12" cy="8" r="2" fill="none" stroke="#000080" stroke-width=".6"/><circle cx="12" cy="8" r=".6" fill="#000080"/>'],
@@ -30,6 +31,8 @@ const LINGUE={
 const bandiera=k=>`<svg class="band" viewBox="0 0 24 16" aria-hidden="true">${LINGUE[k][1]}</svg>`;
 const IDX=new Map(CHIAVI.map((k,i)=>[k,i])),MANCANTI=new Set();
 let LG='en',DIZ_=DIZ.en;
+// Onest e Avenir Next hanno solo qualche lettera greca (π, μ): per il greco si usa il font di sistema, che le ha tutte
+let FONT;
 const tr=s=>{if(!s||LG==='it')return s;const v=DIZ_?.[IDX.get(s)];if(v===undefined){MANCANTI.add(s);return s}return v};
 const trx=(s,x)=>tr(s).replace('{x}',x),dec=s=>/^(en|zh|ja|ko|hi|ar)$/.test(LG)?s:s.replace('.',',');
 // testi composti dal codice nuovo
@@ -40,7 +43,7 @@ function raccogli(){const bl='.guida p,.guida li,.guida h3,.guida dt,.guida dd';
  const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while(n=w.nextNode()){const e=n.parentElement;if(e.closest(bl+',script,style,#load,#labels,#passi,#mom-t,[data-lingue]'))continue;const m=n.data.match(/^(\s*)([\s\S]*?)(\s*)$/),q=n;if(!/\p{L}/u.test(m[2]))continue;FISSI.push([m[2],v=>q.data=m[1]+v+m[3]])}
  document.querySelectorAll('[aria-label]').forEach(e=>FISSI.push([e.getAttribute('aria-label'),v=>e.setAttribute('aria-label',v)]));document.querySelectorAll('[title]').forEach(e=>FISSI.push([e.title,v=>e.title=v]));
  FISSI.push(['Dal cuore all’ECG: un battito in 3D',v=>document.title=tr('ECG da zero')+' | '+v],['Guarda un cuore in 3D attivarsi e contrarsi mentre l’ECG si scrive: 21 ritmi, 12 derivazioni e una spiegazione per ogni momento del battito.',v=>document.querySelector('meta[name=description]').content=v])}
-function usaLingua(k){LG=LINGUE[k]&&(k==='it'||DIZ[k])?k:'en';DIZ_=DIZ[LG];document.documentElement.lang=LG==='zh'?'zh-Hans':LG==='pt'?'pt-BR':LG;for(const[s,f]of FISSI)f(tr(s))}
+function usaLingua(k){LG=LINGUE[k]&&(k==='it'||DIZ[k])?k:'en';DIZ_=DIZ[LG];FONT=LG==='el'?'system-ui,"Segoe UI",Roboto,sans-serif':'Testo,"Avenir Next","Segoe UI",Roboto,system-ui,sans-serif';document.documentElement.lang=LG==='zh'?'zh-Hans':LG==='pt'?'pt-BR':LG;for(const[s,f]of FISSI)f(tr(s))}
 // lingua: quella del link, poi quella scelta a mano, poi la prima del browser che l'app conosce, infine l'inglese
 const linguaBrowser=()=>{for(const l of navigator.languages?.length?navigator.languages:[navigator.language||'']){const k=l.toLowerCase().split('-')[0];if(LINGUE[k]&&(k==='it'||DIZ[k]))return k}return'en'};
 {let k=linguaBrowser();try{k=JSON.parse(localStorage.getItem('cuore-ecg-2'))?.lingua||k}catch{}const h=new URLSearchParams(location.hash.slice(1)).get('lang');raccogli();usaLingua(LINGUE[h]?h:k)}
@@ -484,7 +487,7 @@ const VALV=['Mitrale e tricuspide aperte, aortica e polmonare chiuse.','Tutte le
 // ------------------------------------------------------------------ carta ECG
 const cssM=new Map(),css=n=>{let v=cssM.get(n);if(v===undefined)cssM.set(n,v=getComputedStyle($('foglio')).getPropertyValue(n).trim());return v};
 function fit(c){const r=devicePixelRatio||1,w=c.clientWidth,h=c.clientHeight;if(c.width!==Math.round(w*r)||c.height!==Math.round(h*r)){c.width=Math.round(w*r);c.height=Math.round(h*r)}const g=c.getContext('2d');g.setTransform(r,0,0,r,0,0);g.clearRect(0,0,w,h);return[g,w,h]}
-const FONT='Testo,"Avenir Next","Segoe UI",Roboto,system-ui,sans-serif';
+
 // Carta quadrata: un quadretto misura mm pixel nei due sensi (40 ms × 0,1 mV). Lo decide l'altezza, poi la larghezza lo aggiusta:
 // con un battito che si ripete la carta contiene battiti interi, così il cursore la percorre tutta e riparte da sinistra nello stesso punto del ciclo; negli altri ritmi ci sta tutto il ciclo (6-10 secondi). Così la carta non si sposta mai, nemmeno quando il ciclo ricomincia
 const ML=46,MR=12,MT=26,carta=()=>{const c=$('strip'),[a,b]=rngOf()[st.lead],w=Math.max(1,c.clientWidth-ML-MR),m=Math.max(1,(c.clientHeight-MT-8)/(Math.max(1,b-a+.25)*10)),n=Math.max(1,Math.ceil(w/m*40/RR-.05));return SC.single?{mm:w/(n*RR/40),w:n*RR}:{mm:Math.min(m,w/(SC.L/40)),w:0}};
@@ -834,7 +837,7 @@ ing.onclose=()=>{memoria.scrivi({ingresso:1,invito:1});$('c-invito').hidden=true
 
 document.fonts?.ready.then(()=>{misuraBarre();dirty=true});
 VI=VISTE({tr,at,THREE,scene,st,vec,V3,AXS,Cv,tipAt,FO,U,heart,heartMat,el,clamp,box,tac,sc:()=>SC,marks,place,span:()=>SC.L,setLead,CO:()=>CO,tema:()=>tema,cam,cv,ECOL,etiOn,libera:()=>st.libera,misure:()=>[W,Ht]});
-CO=CORSO({tr,dec,at,sc:()=>SC,pelle:SHOW,punto:n=>{const e=ETIS.find(q=>q.n===n);return e&&vec(e.pt[0].p)},THREE,$,clamp,sst,vec,V3,scene,cam,ctl,R,st,regs,cells,GR,H,PAR,AXS,Cv,VSC,tipAt,RR,css,fit,FONT,dt,PROJ:()=>NORM.PROJ,app,memoria,box,cv,vecMat,NC,ht,look,inquadra,tidy,setMode,setView,setLead,play,scegli,velocita:speed,misura:misuraBarre,
+CO=CORSO({tr,dec,at,sc:()=>SC,pelle:SHOW,punto:n=>{const e=ETIS.find(q=>q.n===n);return e&&vec(e.pt[0].p)},THREE,$,clamp,sst,vec,V3,scene,cam,ctl,R,st,regs,cells,GR,H,PAR,AXS,Cv,VSC,tipAt,RR,css,fit,font:()=>FONT,dt,PROJ:()=>NORM.PROJ,app,memoria,box,cv,vecMat,NC,ht,look,inquadra,tidy,setMode,setView,setLead,play,scegli,velocita:speed,misura:misuraBarre,
  tema:()=>tema,ritmo:()=>idR,misure:()=>[W,Ht],sporca:()=>dirty=true,indica,ossa:v=>{PIENE.value=v?1:0;dirty=true},fasci:(v,pieni)=>{st.cond=cond.visible=v;condMat.uniforms.uF.value=pieni?1:0;condDi();dirty=true},ridimensiona:()=>{W=0},fermo:t=>{st.play=false;st.t=t;dirty=true},petto:v=>{st.petto=v;tidy();dirty=true},ingresso,asseMat:v=>{for(const m of[assM,ombM,dash.material,link.material])m.visible=v}});
 setLead('D2');setMode('intero');setScenario(NORM);setView('obliquo');cam.position.copy(goal.p);ctl.target.copy(goal.t);goal=null;await avvio();
 window.__ecg={valves,tacIn,get CO(){return CO},THREE,ETIS,PUNTI,etiOn,usaEti,defJ,tac,profondita,rtS,camS,cond:{SA,AVN,HIS,HB,sL,sR,sP,g:cond,PAR,bach:CALC.bachmann},torso,SHOW,dodici,tratti,passo,usaTema,scheda,creaLink,cambiaLingua,MANCANTI,testi:()=>[...FISSI.map(q=>q[0]),...PH.flatMap(p=>p.slice(1)),...Object.values(LT).map(t=>t+'.'),...LX,...VALV,...VO.flatMap(v=>[v.nome,v.info.c,v.info.g,v.info.s]),...GRUPPI,...SCRITTI],heart,scegli,VO,st,S,go,setLead,setMode,setView,VIEWS,cam,ctl,R,dip,H,setScenario,NORM,look:(d,dist,t)=>look(d,dist,t?vec(t):ht,1),play,fps:()=>1000/(fpsA.reduce((a,b)=>a+b,0)/fpsA.length),get disegni(){return disegni},get SC(){return SC},get dirty(){return dirty},redraw(){dirty=true}};
