@@ -10,12 +10,24 @@ const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.i
 const TB={v:null,a:null};for(const[k,tau]of[['v',PAR.tau],['a',30]]){const f=TB[k]=new Float32Array(2000);for(let i=0;i<2000;i++)f[i]=Math.pow(1+Math.exp((i-1000)/tau),-PAR.nu)}
 const vq=(u,ap,ty)=>{if(u<-12)return 0;const x=u-ap;if(x>990)return 0;const f=ty===2?TB.v:TB.a,q=x<-999?0:x+1000,i=q|0;return(u>16?1:1/(1+Math.exp(-u/2)))*(f[i]+(f[i+1]-f[i])*(q-i))};
 
+// I calcoli lunghi sono generatori: ogni yield è un punto in cui possono fermarsi. `tutto` li svolge in una volta sola; `aPassi` a fette di pochi
+// millisecondi, e fra una fetta e l'altra la pagina risponde (con `pausa` si decide quanto aspettare). Se `vivo` diventa falso si ferma e restituisce null: lo stesso generatore può riprendere dopo.
+const tutto=g=>{let r;do r=g.next();while(!r.done);return r.value};
+const respiro=(()=>{const c=new MessageChannel(),q=[];c.port1.onmessage=()=>q.shift()();return()=>new Promise(f=>{q.push(f);c.port2.postMessage(0)})})();
+async function aPassi(g,vivo=()=>true,ms=10,pausa=respiro){for(;;){if(!vivo())return null;const t=performance.now();let r;do r=g.next();while(!r.done&&performance.now()-t<ms);if(r.done)return r.value;await pausa()}}
+
 function Ritmi(H,E){
   const W=E.W,{nx,ny,nz,h}=GR,N=H.N,cells=H.cells,M=cells.length,ix=new Int32Array(N).fill(-1);cells.forEach((a,c)=>ix[a]=c);
   const pos=cells.map(a=>GR.pos(a%nx,((a/nx)|0)%ny,(a/(nx*ny))|0)),hc=pos.map(toH),isV=cells.map(a=>H.typ[a]===2),AT=atriTAC(),isRA=cells.map((a,c)=>!isV[c]&&AT.dx[a]===1);
   const nb=[];for(let c=-1;c<2;c++)for(let b=-1;b<2;b++)for(let a=-1;a<2;a++)if(a||b||c)nb.push([a+nx*(b+ny*c),h*Math.hypot(a,b,c)]);
   // vicini di ogni cella, una volta sola
   const nn=cells.map((a,c)=>{const o=[];for(const[d,l]of nb){const b=ix[a+d];if(b>=0&&isV[b]===isV[c])o.push(b,l)}return o});
+  // Contributo di una cella attivata in A, con potenziale lungo ap, a tutte le undici derivazioni: F = [istante][derivazione], istanti t0+i·passo da i0 a i1.
+  // È il ciclo più pesante dei ritmi: pesi di fila in un solo array e niente chiamate all'interno
+  const WP=new Float64Array(M*11);for(let c=0;c<M;c++)for(let q=0;q<11;q++)WP[c*11+q]=W[q][c];
+  function versa(F,c,A,ap,g,f,t0,passo,i0,i1,min){const z=c*11,a=WP[z],b=WP[z+1],d=WP[z+2],e=WP[z+3],h=WP[z+4],k=WP[z+5],l=WP[z+6],m=WP[z+7],n=WP[z+8],o=WP[z+9],p=WP[z+10];
+    for(let i=i0,j=i0*11;i<=i1;i++,j+=11){const u=t0+i*passo-A,x=u-ap;if(u<-12||x>990)continue;const y=x<-999?0:x+1000,r=y|0,v=g*(u>16?1:1/(1+Math.exp(-u/2)))*(f[r]+(f[r+1]-f[r])*(y-r));if(v<=min)continue;
+      F[j]+=v*a;F[j+1]+=v*b;F[j+2]+=v*d;F[j+3]+=v*e;F[j+4]+=v*h;F[j+5]+=v*k;F[j+6]+=v*l;F[j+7]+=v*m;F[j+8]+=v*n;F[j+9]+=v*o;F[j+10]+=v*p}}
   // velocità come nel modello, con lo strato rapido regolabile
   const speed=(kL=1,kR=kL,kM=1)=>cells.map((a,c)=>{if(!isV[c])return PAR.vAtr;const q=hc[c],p=pos[c],e=lvEpi(q),en=lvEndo(q),r=rvOut(q,p),rs=-(r+RVW);
     if(e<.02)return(en<.28&&q[0]>.9)?PAR.vEndo*kL:(rs>0&&e>-.28&&q[0]>1.6)?PAR.vRvEndo*.8*kR:PAR.vMyo*kM;return(r<-.17&&q[0]>1.2)?PAR.vRvEndo*kR:PAR.vMyo*1.15*kM});
@@ -32,14 +44,15 @@ function Ritmi(H,E){
   const vicina=(p,ventr,test)=>{let b=-1,d=1e9;for(let c=0;c<M;c++)if(isV[c]===ventr&&(!test||test(c))){const e=V3.len(V3.sub(pos[c],p));if(e<d){d=e;b=c}}return b};
   const macchia=(p,R,t,ventr=true)=>{const o=[];for(let c=0;c<M;c++)if(isV[c]===ventr){const d=V3.len(V3.sub(pos[c],p));if(d<R)o.push([c,t+d/.19])}return o.length?o:[[vicina(p,ventr),t]]};
   // --- forma d'onda di una mappa: Σ peso × potenziale. d = variazione di durata del potenziale d'azione
-  function onda(m,d=0){const k=Math.round(d);let w=m.wf.get(k);if(w)return w;const t0=Math.floor((m.min-14)/RDT)*RDT;let mx=0;for(let c=0;c<M;c++)if(isV[c]===m.ventr&&m.at[cells[c]]<1e8)mx=Math.max(mx,m.at[cells[c]]+m.apd[cells[c]]+d);
-    const n=Math.ceil((mx+170-t0)/RDT),o=KEYS.map(()=>new Float32Array(n)),ty=m.ventr?2:1;
-    for(let c=0;c<M;c++){if(isV[c]!==m.ventr)continue;const a=cells[c],A=m.at[a];if(A>1e8)continue;const ap=Math.max(60,m.apd[a]+d),g=m.amp?m.amp[c]:1;for(let i=Math.max(0,Math.floor((A-12-t0)/RDT));i<n;i++){const u=t0+i*RDT-A;if(u>ap+160)break;const v=g*vq(u,ap,ty);if(v>1e-5)for(let q=0;q<11;q++)o[q][i]+=v*W[q][c]}}
+  function*onda(m,d=0){const k=Math.round(d);let w=m.wf.get(k);if(w)return w;const t0=Math.floor((m.min-14)/RDT)*RDT;let mx=0;for(let c=0;c<M;c++)if(isV[c]===m.ventr&&m.at[cells[c]]<1e8)mx=Math.max(mx,m.at[cells[c]]+m.apd[cells[c]]+d);
+    const n=Math.ceil((mx+170-t0)/RDT),F=new Float64Array(n*11),f=m.ventr?TB.v:TB.a;
+    for(let c=0;c<M;c++){if(!(c&127))yield;if(isV[c]!==m.ventr)continue;const a=cells[c],A=m.at[a];if(A>1e8)continue;const ap=Math.max(60,m.apd[a]+d),g=m.amp?m.amp[c]:1;versa(F,c,A,ap,g,f,t0,RDT,Math.max(0,Math.floor((A-12-t0)/RDT)),Math.min(n-1,Math.floor((A+ap+160-t0)/RDT)),1e-5)}
+    const o=KEYS.map((_,q)=>Float32Array.from({length:n},(_,i)=>F[i*11+q]));
     w={t0,n,o};m.wf.set(k,w);return w}
   const deriva=raw=>{const S={};KEYS.forEach((k,m)=>{const g=m<8?MV:1;S[k]=raw[m].map(v=>v*g)});const lin=(a,b)=>S.D1.map((v,i)=>a*v+b*S.D2[i]);S.D3=lin(-1,1);S.aVR=lin(-.5,-.5);S.aVL=lin(1,-.5);S.aVF=lin(-.5,1);return S};
   // --- scenario ad anello: eventi {k:'v'|'a',o,m,d,...} con o = scarto rispetto ai tempi del battito normale
-  function scenario(def){const L=def.L,n=Math.round(L/RDT),raw=KEYS.map(()=>new Float32Array(n)),ev=def.ev.map(e=>({d:0,...e})).sort((a,b)=>a.o+a.m.min-b.o-b.m.min);
-    for(const e of ev){const w=onda(e.m,e.d),s=Math.round((e.o+w.t0)/RDT);for(let i=0;i<w.n;i++){const j=((s+i)%n+n)%n;for(let q=0;q<11;q++)raw[q][j]+=w.o[q][i]}}
+  function*scenario(def){const L=def.L,n=Math.round(L/RDT),raw=KEYS.map(()=>new Float32Array(n)),ev=def.ev.map(e=>({d:0,...e})).sort((a,b)=>a.o+a.m.min-b.o-b.m.min);
+    for(const e of ev){const w=yield*onda(e.m,e.d),s=Math.round((e.o+w.t0)/RDT);for(let i=0;i<w.n;i++){const j=((s+i)%n+n)%n;for(let q=0;q<11;q++)raw[q][j]+=w.o[q][i]}}
     if(def.caos)for(const x of def.caos)for(let q=0;q<11;q++)for(let i=0;i<n;i++)raw[q][i]+=x.raw[q][i];
     const all=[];for(const z of[-L,0,L])for(const e of ev)all.push({...e,o:e.o+z,s:e.o+z+e.m.min-6});
     const V=all.filter(e=>e.k==='v'),A=all.filter(e=>e.k==='a');
@@ -84,19 +97,21 @@ function Ritmi(H,E){
 
   // ---------------------------------------------------------------- automa eccitabile (FA e FV)
   // Ogni cella si attiva se una vicina attiva la raggiunge quando ha finito il periodo refrattario.
-  function automa(ventr,o){const id=[];for(let c=0;c<M;c++)if(isV[c]===ventr)id.push(c);const lo=new Int32Array(M).fill(-1);id.forEach((c,i)=>lo[c]=i);const n=id.length,r=rng(o.seme),sp=o.sp;
+  function*automa(ventr,o){const id=[];for(let c=0;c<M;c++)if(isV[c]===ventr)id.push(c);const lo=new Int32Array(M).fill(-1);id.forEach((c,i)=>lo[c]=i);const n=id.length,r=rng(o.seme),sp=o.sp;
     // refrattarietà disomogenea: rumore liscio nello spazio
     const g=[];for(let i=0;i<22;i++)g.push([(r()-.5)*2.2,(r()-.5)*2.2,(r()-.5)*2.2,r()*6.28]);const erp=new Float32Array(n);for(let i=0;i<n;i++){const p=pos[id[i]];let s=0;for(const q of g)s+=Math.sin(p[0]*q[0]+p[1]*q[1]+p[2]*q[2]+q[3]);erp[i]=o.erp*(1+o.var*Math.max(-1.6,Math.min(1.6,s/Math.sqrt(11))))}
     const nI=[],nD=[];for(let i=0;i<n;i++){const q=nn[id[i]],a=[],b=[];for(let k=0;k<q.length;k+=2)if(q[k+1]<h*1.5){a.push(lo[q[k]]);b.push(q[k+1]*2/(sp[id[i]]+sp[q[k]])*.98)}nI.push(Int32Array.from(a));nD.push(Float32Array.from(b))}
     const T=o.T,B=Array.from({length:T+400},()=>[]),lst=new Float32Array(n).fill(-1e4),ev=Array.from({length:n},()=>[]),ea=Array.from({length:n},()=>[]),al=o.rest||0,tr=o.tRest||60,cur=erp.map(x=>x*(1-.75*al));
     const put=(t,i)=>{const b=t|0;if(b>=0&&b<T)B[b].push(i,t)};o.stim(put,lo,lst);let tot=0;
-    for(let b=0;b<T;b++){const q=B[b];for(let k=0;k<q.length;k+=2){const i=q[k],t=q[k+1];if(t<lst[i]+cur[i])continue;const di=t-lst[i]-cur[i];cur[i]=erp[i]*(1-al*Math.exp(-di/tr));lst[i]=t;ev[i].push(t);ea[i].push(cur[i]*o.kApd);tot++;const I=nI[i],D=nD[i];for(let j=0;j<I.length;j++){const c=I[j],u=t+D[j],R=lst[c]+cur[c];if(u>=R)put(u,c);else if(R<t+o.fin&&lst[c]<t-20)put(R+D[j],c)}}B[b]=null}
+    for(let b=0;b<T;b++){if(!(b&15))yield;const q=B[b];for(let k=0;k<q.length;k+=2){const i=q[k],t=q[k+1];if(t<lst[i]+cur[i])continue;const di=t-lst[i]-cur[i];cur[i]=erp[i]*(1-al*Math.exp(-di/tr));lst[i]=t;ev[i].push(t);ea[i].push(cur[i]*o.kApd);tot++;const I=nI[i],D=nD[i];for(let j=0;j<I.length;j++){const c=I[j],u=t+D[j],R=lst[c]+cur[c];if(u>=R)put(u,c);else if(R<t+o.fin&&lst[c]<t-20)put(R+D[j],c)}}B[b]=null}
     // finestra [T0,T0+L): attività, tracciato
     const T0=o.T0,L=o.L,ok=t=>t>T0-600&&t<T0+L+5,E_=ev.map(l=>Float32Array.from(l.filter(ok).map(t=>t-T0))),EA=ev.map((l,i)=>Float32Array.from(ea[i].filter((_,k)=>ok(l[k])))),ty=ventr?2:1,pt=new Int32Array(n);let lastT=1e9;
     const trova=(i,t)=>{const l=E_[i];let p=pt[i];if(p>=l.length)p=l.length-1;while(p>0&&l[p]>t)p--;while(p+1<l.length&&l[p+1]<=t)p++;pt[i]=p;return l.length&&l[p]<=t?t-l[p]:1e9};
-    const step=4,m=L/step|0,raw0=KEYS.map(()=>new Float32Array(m+1));for(let k=0;k<=m;k++){const t=k*step;for(let i=0;i<n;i++){const u=trova(i,t);if(u>600)continue;const v=vq(u+4,EA[i][pt[i]],ty);if(v<1e-4)continue;const c=id[i];for(let q=0;q<11;q++)raw0[q][k]+=v*W[q][c]}}
+    // ogni cella conta dall'attivazione in corso fino alla successiva, per 600 ms al massimo
+    const step=4,m=L/step|0,f=ventr?TB.v:TB.a,F=new Float64Array((m+1)*11);for(let i=0;i<n;i++){if(!(i&31))yield;const l=E_[i];for(let p=0;p<l.length;p++){const a=l[p],fine=p+1<l.length?Math.ceil(l[p+1]/step)-1:m;versa(F,id[i],a-4,EA[i][p],1,f,0,step,Math.max(0,Math.ceil(a/step)),Math.min(m,fine,Math.floor((a+600)/step)),1e-4)}}
+    const raw0=KEYS.map((_,q)=>Float32Array.from({length:m+1},(_,k)=>F[k*11+q]));
     const N2=Math.round(L/RDT),raw=raw0.map(a=>{let s=0;for(const v of a)s+=v;s/=a.length;const z=new Float32Array(N2);for(let i=0;i<N2;i++){const y=i*RDT/step,j=y|0;z[i]=a[j]+(a[Math.min(m,j+1)]-a[j])*(y-j)-s}return z});
     const cella=new Int32Array(N).fill(-1);id.forEach((c,i)=>cella[cells[c]]=i);
     return{raw,ev:E_,grezzi:ev,n,tot,id,lo,trova:(a,t)=>trova(cella[a],t),ap:a=>{const i=cella[a];return EA[i][pt[i]]},riempi:(t,out)=>{for(let i=0;i<n;i++){const u=trova(i,t);out[cells[id[i]]]=u>600?0:vq(u+4,EA[i][pt[i]],ty)}}}}
   const statoCaos=X=>(t,a)=>{const u=X.trova(a,t),ap=X.ap(a),r=u-ap;if(u>1e8)return[0,0,0];const on=vq(u+4,ap,X.ty),f=Math.max(0,1-u/26),z=ss_(-70,10,r)*(1-ss_(30,110,r));return[255*on|0,255*f|0,255*z|0]};
-  return{M,cells,pos,hc,isV,isRA,speed,mappa,finisci,macchia,vicina,scenario,automa,statoCaos,NV,NA,onda,W,ix,nn}}
+  return{M,cells,pos,hc,isV,isRA,speed,mappa,finisci,macchia,vicina,scenario,automa,statoCaos,NV,NA,W,ix,nn}}

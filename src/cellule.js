@@ -1,22 +1,22 @@
 // Cardiomiociti delle lezioni: un fascetto di cellule vere di forma, non capsule.
 // Dall'istologia: allungate, estremità smussate, ramificate, unite testa a testa dai dischi intercalari (linee scure a gradini), striate, un nucleo ovale al centro.
 // Fuori scala per scelta: le striature vere sono circa quattro volte più fitte, qui si perderebbero nei pixel.
-function MIOCITI(THREE,{A,B,clamp}){
+function*MIOCITI(THREE,{A,B,clamp}){
  const D=1,RC=.375,H0=1.5,WC=.3; // passo fra le fibre, raggio e mezza lunghezza di una cellula
  let sd=11;const rn=()=>(sd=sd*16807%2147483647)/2147483647;
  const smin=(a,b,k)=>{const h=clamp(.5+.5*(b-a)/k);return b+(a-b)*h-k*h*(1-h)},smax=(a,b,k)=>-smin(-a,-b,k);
  const sst2=q=>{q=clamp((q-.6)/.4);return q*q*(3-2*q)};
  // ---- una forma: corpo e, se c'è, ramo verso +y; restituisce superficie, normali e coordinate lungo la cellula
- function forma(ramo,s){const a=[s*2.1,s*3.7,s*5.3,s*1.7],P0=[-.35,.04],P1=[H0*.95,D*.9],dx=P1[0]-P0[0],dy=P1[1]-P0[1],LR=Math.hypot(dx,dy),ux=dx/LR,uy=dy/LR;
+ function*forma(ramo,s){const a=[s*2.1,s*3.7,s*5.3,s*1.7],P0=[-.35,.04],P1=[H0*.95,D*.9],dx=P1[0]-P0[0],dy=P1[1]-P0[1],LR=Math.hypot(dx,dy),ux=dx/LR,uy=dy/LR;
   const grad=(y,z,q)=>{const h=Math.sin(Math.floor((y+1)/.21)*12.9+Math.floor((z+1)/.25)*78.2+q)*43758.5;return(h-Math.floor(h))*.07};
   const corpo=(x,y,z)=>{const pg=ramo?sst2(.6+.4*(x+.35)/1.3):0;y+=.12*pg*(1-sst2(.6+.4*(x-.8)/(H0-.8)));const t=Math.atan2(z,y),r=RC*(1+.09*Math.sin(2*t+a[0]+.9*x)+.06*Math.sin(3*t+a[1]-.8*x)+.07*Math.sin(2.3*x+a[2])*(1-(x/H0)**2)+.09*Math.exp(-x*x/.2))*(1-.2*pg);return smax(Math.hypot(y,z)-r,Math.abs(x)-H0+grad(y,z,x>0?s:s+5),.06)};
   const lungo=(x,y)=>(x-P0[0])*ux+(y-P0[1])*uy,ram=(x,y,z)=>{const q=lungo(x,y),l=-(x-P0[0])*uy+(y-P0[1])*ux;return smax(Math.hypot(l,z*1.05)-(.205+.09*Math.exp(-q*q/.35)+.05*sst2(q/LR)+.012*Math.sin(5*q+a[3])),Math.max(-q,q-LR),.07)};
   const f=ramo?(x,y,z)=>smin(corpo(x,y,z),ram(x,y,z),.26):corpo;
   // reti di superficie: un vertice per cubetto attraversato, poi quadrilateri fra cubetti vicini
   const hx=.07,h=.055,x0=-H0-.1,y0=-.66,z0=-.54,nx=Math.ceil((2*H0+.2)/hx)+1,ny=Math.ceil(((ramo?D+.32:.54)-y0)/h)+1,nz=Math.ceil(1.08/h)+1,V=new Float32Array(nx*ny*nz),id=(i,j,k)=>i+nx*(j+ny*k),no=new Int32Array(nx*ny*nz).fill(-1);
-  for(let k=0;k<nz;k++)for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)V[id(i,j,k)]=f(x0+i*hx,y0+j*h,z0+k*h);
+  for(let k=0;k<nz;k++,yield)for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)V[id(i,j,k)]=f(x0+i*hx,y0+j*h,z0+k*h);
   const pos=[],nor=[],S=[],E=[],I=[];
-  for(let k=0;k<nz-1;k++)for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){let n=0,X=0,Y=0,Z=0;const c=(u,v,w)=>V[id(i+u,j+v,k+w)];
+  for(let k=0;k<nz-1;k++,yield)for(let j=0;j<ny-1;j++)for(let i=0;i<nx-1;i++){let n=0,X=0,Y=0,Z=0;const c=(u,v,w)=>V[id(i+u,j+v,k+w)];
    const sp=(p,q)=>{const a_=c(...p),b_=c(...q);if((a_<0)===(b_<0))return;const t=a_/(a_-b_);X+=p[0]+(q[0]-p[0])*t;Y+=p[1]+(q[1]-p[1])*t;Z+=p[2]+(q[2]-p[2])*t;n++};
    for(const u of[0,1])for(const v of[0,1]){sp([0,u,v],[1,u,v]);sp([u,0,v],[u,1,v]);sp([u,v,0],[u,v,1])}if(!n)continue;
    const x=x0+(i+X/n)*hx,y=y0+(j+Y/n)*h,z=z0+(k+Z/n)*h,e=.012,g=[f(x+e,y,z)-f(x-e,y,z),f(x,y+e,z)-f(x,y-e,z),f(x,y,z+e)-f(x,y,z-e)],l=Math.hypot(...g)||1,q=lungo(x,y),w=ramo?clamp(.5+.5*(corpo(x,y,z)-ram(x,y,z))/.26):0;
@@ -25,14 +25,14 @@ function MIOCITI(THREE,{A,B,clamp}){
   for(let k=1;k<nz-1;k++)for(let j=1;j<ny-1;j++)for(let i=1;i<nx-1;i++){const o=V[id(i,j,k)]<0,m=(a_,b_,c_)=>no[id(i+a_,j+b_,k+c_)];
    if(o!==V[id(i+1,j,k)]<0)quad(m(0,-1,-1),m(0,0,-1),m(0,0,0),m(0,-1,0),o);if(o!==V[id(i,j+1,k)]<0)quad(m(-1,0,-1),m(-1,0,0),m(0,0,0),m(0,0,-1),o);if(o!==V[id(i,j,k+1)]<0)quad(m(-1,-1,0),m(0,-1,0),m(0,0,0),m(-1,0,0),o)}
   return{pos,nor,S,E,I}}
- const LISCE=[1,2].map(s=>forma(false,s)),RAMI=[3,4,6].map(s=>forma(true,s));
+ const LISCE=[],RAMI=[];for(const s of[1,2])LISCE.push(yield*forma(false,s));for(const s of[3,4,6])RAMI.push(yield*forma(true,s));
  // ---- il fascetto: fibre a nido d'ape, ognuna una fila di cellule sfalsata rispetto alle vicine
  const FIB=new Map(),key=(j,q)=>j+','+q;for(let j=-3;j<=3;j++)for(let q=-3;q<=3;q++){const y=j*D*.87,z=(q+(j&1?.5:0))*D,r=(y*y+z*z)/(B*B);if(r>=1.02)continue;const m=Math.max(1.35,A*Math.sqrt(1-Math.min(.9,r*.92))),n=Math.max(1,Math.round(2*m/3)),cel=[];let x=-m+(rn()-.5)*.5;const t=[...Array(n)].map(()=>.85+.3*rn()),so=t.reduce((a,b)=>a+b),tot=2*m+(rn()-.5)*.3;for(const u of t){const l=clamp(u/so*tot,2.1,3.7);cel.push([x,x+l]);x+=l-.06}const f=(cel[0][0]+x)/2*.7;FIB.set(key(j,q),{y,z,cel:cel.map(c=>c.map(v=>v-f))})}
  const P=[],N=[],LO=[],QQ=[],SE=[],IX=[],tr=[];
  // le fibre ondeggiano insieme alle vicine, più un poco ognuna per conto suo
  const onda=(x,y,z,Y,Z)=>[y+.13*Math.sin(.60*x+1.1*z+.6*y+.4)+.055*Math.sin(1.25*x+5*Y+3*Z),z+.12*Math.sin(.55*x+2.1+.9*y)+.055*Math.sin(1.1*x+4*Z+2*Y+1)];
  const fuori=F=>Math.hypot(F.y,F.z),TUTTE=[...FIB.values()].flatMap(F=>F.cel.map(c=>[F,c])).sort((a,b)=>fuori(b[0])-fuori(a[0])+.001*(a[1][0]-b[1][0]));
- for(const[F,[xa,xb]]of TUTTE){const xm=(xa+xb)/2,hl=(xb-xa)/2,k=hl/H0;let v=null;
+ for(const[F,[xa,xb]]of TUTTE){yield;const xm=(xa+xb)/2,hl=(xb-xa)/2,k=hl/H0;let v=null;
   const giri=[0,1,2,3,4,5].map(i=>{const t=i*Math.PI/3+Math.PI/2;return[i,rn()*.5-Math.hypot(F.y+D*Math.cos(t),F.z+D*Math.sin(t))]}).sort((a,b)=>a[1]-b[1]),ver=rn()<.5?1:-1;
   for(const[g]of giri){const t=g*Math.PI/3+Math.PI/2,Y=F.y+D*Math.cos(t),Z=F.z+D*Math.sin(t),X=xm+ver*hl*.92,o=[...FIB.values()].find(q=>Math.hypot(q.y-Y,q.z-Z)<.12);if(!o||!o.cel.some(c=>X>c[0]+.1&&X<c[1]-.1)||tr.some(q=>Math.hypot(q[0]-(X+xm)/2,q[1]-(Y+F.y)/2,q[2]-(Z+F.z)/2)<.95))continue;tr.push([(X+xm)/2,(Y+F.y)/2,(Z+F.z)/2]);v=[RAMI[Math.floor(rn()*3)],t];break}
   if(!v)v=[LISCE[rn()<.5?0:1],Math.floor(rn()*6)*Math.PI/3+rn()];
