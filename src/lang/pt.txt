@@ -178,9 +178,7 @@ O impulso gira em um pequeno circuito dentro do nó AV. A cada volta ativa ao me
 QRS estreito, muito regular, cerca de 175/min. A P cai dentro do QRS ou logo depois: muitas vezes não se vê, ou então forma um pequeno entalhe no fim do QRS, positivo em V1 (pseudo-r′).
 O circuito no nó não é simulado: aqui se veem só as duas saídas, átrios e ventrículos.
 Extrassístole ventricular
-Um ponto do ventrículo, aqui abaixo da valva pulmonar, dispara antes da hora. A frente avança de célula em célula, sem a rede rápida. A P seguinte encontra os ventrículos refratários.
 Um QRS precoce, largo e de forma diferente, sem uma P antes. Depois, uma pausa: o batimento seguinte chega quando era esperado (pausa compensatória). O pulso desse batimento precoce é fraco.
-O foco é fixo e a P depois da extrassístole fica escondida na T.
 Taquicardia ventricular monomórfica
 Um circuito ou um foco em uma parede do ventrículo esquerdo, em geral perto de uma cicatriz, comanda o coração a cerca de 170/min. Os átrios continuam por conta própria.
 QRS largos (acima de 120 ms), todos iguais e regulares. As P, quando aparecem, não têm relação com os QRS. Volume e pulso caem; o pulso pode estar ausente.
@@ -359,7 +357,6 @@ Escolha um ritmo
 Tema escuro
 Por onde você quer começar?
 Aulas guiadas
-Vinte aulas curtas, do zero aos casos clínicos.
 Simulação
 Um coração em 3D para explorar livremente: 21 ritmos e 12 derivações.
 Aprender
@@ -391,3 +388,35 @@ pulmão direito
 pulmão esquerdo
 <b>Círculo dos eixos.</b> O eixo do QRS é calculado a partir das amplitudes em I e aVF. É considerado normal entre −30° e +90°.
 <b>Corte transversal.</b> Coração, ossos e pele são um corte real do modelo, logo abaixo de V1 e V2, visto dos pés como em uma TC. O contorno dos pulmões foi reconstruído a partir das costelas. Todos os eletrodos aparecem no mesmo plano, mas de V3 a V6 eles ficam, na realidade, mais abaixo.
+Vinte e uma aulas curtas, do zero aos casos clínicos.
+Onde começa
+Via de saída direita
+Via de saída esquerda
+Ápice esquerdo
+Abra as 12 derivações para comparar as formas.
+Um ponto do ventrículo se ativa precocemente. A frente avança de célula em célula, sem a rede rápida. A P seguinte encontra os ventrículos refratários.
+O foco é fixo e a P depois da extrassístole fica escondida na T. Os três locais são exemplos: nos pacientes, a forma depende também da posição do coração e das cicatrizes.
+Via de saída do ventrículo direito (<b>VSVD</b>), abaixo da valva pulmonar. É o local mais comum em corações saudáveis. Em V1 o QRS é negativo, como em um bloqueio de ramo esquerdo, e fica positivo tarde, por volta de V4 e V5. Em D2, D3 e aVF é positivo, porque a frente desce em direção aos pés.
+Via de saída do ventrículo esquerdo (<b>VSVE</b>), abaixo da valva aórtica. Aqui também D2, D3 e aVF são positivas, mas em V1 já há uma R evidente e o QRS fica positivo antes, por volta de V3. Nos pacientes, as duas vias de saída são muito parecidas e muitas vezes o ECG sozinho não basta para distingui-las.
+<b>Ápice do ventrículo esquerdo.</b> A frente sobe em direção à base do coração, por isso o QRS é negativo em D2, D3 e aVF e positivo em aVR. Em V1 é positivo, como em um bloqueio de ramo direito, e de V4 a V6 é predominantemente negativo.
+Eletrodos dos membros
+No lugar certo
+Braços trocados
+Braço direito e perna esquerda trocados
+Braço esquerdo e perna esquerda trocados
+Braço direito e perna direita trocados
+Braço esquerdo e perna direita trocados
+Eletrodos trocados
+Recolocar os eletrodos no lugar certo
+D1 está invertida, D2 e D3 trocam de lugar entre si, assim como aVR e aVL. aVF continua igual. Pode parecer uma dextrocardia, mas as precordiais não mudam.
+D2 está invertida, D1 e D3 se invertem e trocam de lugar entre si, aVR e aVF trocam de lugar. aVL continua igual. Em um batimento normal, D1, D2, D3 e aVF ficam negativas e aVR, positiva.
+D3 está invertida, D1 e D2 trocam de lugar entre si, assim como aVL e aVF. aVR continua igual. É fácil não perceber: um indício é uma P mais alta em D1 do que em D2.
+D2 se torna quase uma linha reta, porque seus dois eletrodos estão nas pernas. D1 mostra D3 invertida, e aVR e aVF são iguais. As precordiais também mudam um pouco.
+D3 se torna quase uma linha reta, porque seus dois eletrodos estão nas pernas. D1 e D2 são iguais, assim como aVL e aVF. As precordiais também mudam um pouco.
+Com esta troca, muda um pouco, porque a referência comum das precordiais se desloca.
+Com esta troca, continua igual.
+Com esta troca, é uma linha reta.
+Com esta troca, registra {x}.
+Com esta troca, registra {x} invertida.
+Com esta troca, registra {x} com metade da altura.
+<b>Eletrodos trocados.</b> São escolhidos no menu das derivações. Cada derivação é recalculada a partir do ponto em que seus eletrodos realmente estão. As duas pernas são consideradas no mesmo potencial, por isso a linha reta aqui é perfeita; em um paciente resta uma pequena oscilação.

@@ -178,9 +178,7 @@ Impuls krąży w małej pętli w węźle AV. Przy każdym okrążeniu pobudza je
 QRS wąski, bardzo miarowy, około 175/min. Załamek P wypada w QRS lub tuż po nim: często go nie widać albo tworzy małe zazębienie na końcu QRS, dodatnie w V1 (pseudo-r′).
 Pętla w węźle nie jest symulowana: widać tu tylko jej dwa wyjścia, przedsionki i komory.
 Przedwczesne pobudzenie komorowe
-Punkt w komorze, tutaj pod zastawką pnia płucnego, wyładowuje się przed czasem. Front przesuwa się od komórki do komórki, bez szybkiej sieci. Następny załamek P trafia na komory w okresie refrakcji.
 Przedwczesny, szeroki QRS o innym kształcie, bez poprzedzającego załamka P. Potem przerwa: kolejne uderzenie pojawia się wtedy, gdy było oczekiwane (przerwa wyrównawcza). Tętno przedwczesnego uderzenia jest słabe.
-Ognisko jest stałe, a załamek P po pobudzeniu przedwczesnym pozostaje ukryty w załamku T.
 Monomorficzny częstoskurcz komorowy
 Pętla lub ognisko w ścianie lewej komory, zwykle w pobliżu blizny, narzuca sercu rytm około 170/min. Przedsionki pracują dalej niezależnie.
 Szerokie zespoły QRS (ponad 120 ms), wszystkie jednakowe i miarowe. Załamki P, jeśli są widoczne, nie mają związku z QRS. Objętość wyrzutowa i tętno słabną; tętna może nie być.
@@ -359,7 +357,6 @@ Wybierz rytm
 Ciemny motyw
 Od czego chcesz zacząć?
 Lekcje z przewodnikiem
-Dwadzieścia krótkich lekcji, od zera do przypadków klinicznych.
 Symulacja
 Serce w 3D do swobodnego odkrywania: 21 rytmów i 12 odprowadzeń.
 Nauka
@@ -391,3 +388,35 @@ płuco prawe
 płuco lewe
 <b>Koło osi.</b> Oś QRS jest obliczana z amplitud w I i aVF. Za prawidłową uznaje się oś od −30° do +90°.
 <b>Przekrój poprzeczny.</b> Serce, kości i skóra to prawdziwe cięcie modelu, tuż poniżej V1 i V2, widziane od strony stóp jak w TK. Zarys płuc odtworzono na podstawie żeber. Wszystkie elektrody narysowano na tej samej płaszczyźnie, ale od V3 do V6 leżą w rzeczywistości niżej.
+Dwadzieścia jeden krótkich lekcji, od podstaw do przypadków klinicznych.
+Skąd wychodzi
+Prawa droga odpływu
+Lewa droga odpływu
+Koniuszek lewej komory
+Otwórz 12 odprowadzeń, aby porównać kształty.
+Jeden punkt w komorze pobudza się przedwcześnie. Front przesuwa się od komórki do komórki, bez szybkiej sieci. Następny załamek P trafia na komory w okresie refrakcji.
+Ognisko jest stałe, a załamek P po pobudzeniu przedwczesnym pozostaje ukryty w załamku T. Trzy lokalizacje to przykłady: u pacjentów kształt zależy też od położenia serca i od blizn.
+Droga odpływu prawej komory (<b>RVOT</b>), poniżej zastawki pnia płucnego. To najczęstsza lokalizacja w zdrowym sercu. W V1 zespół QRS jest ujemny, jak w bloku lewej odnogi pęczka Hisa, i staje się dodatni późno, około V4 i V5. W II, III i aVF jest dodatni, bo front biegnie w dół, w stronę stóp.
+Droga odpływu lewej komory (<b>LVOT</b>), poniżej zastawki aortalnej. Także tutaj QRS jest dodatni w II, III i aVF, ale w V1 widać już wyraźny załamek R, a QRS staje się dodatni wcześniej, około V3. U pacjentów obie drogi odpływu dają bardzo podobny obraz i samo EKG często nie wystarcza, aby je odróżnić.
+<b>Koniuszek lewej komory.</b> Front biegnie w górę, w stronę podstawy serca, więc QRS jest ujemny w II, III i aVF, a dodatni w aVR. W V1 jest dodatni, jak w bloku prawej odnogi pęczka Hisa, a od V4 do V6 głównie ujemny.
+Elektrody kończynowe
+Prawidłowo założone
+Zamiana rąk
+Zamiana prawej ręki i lewej nogi
+Zamiana lewej ręki i lewej nogi
+Zamiana prawej ręki i prawej nogi
+Zamiana lewej ręki i prawej nogi
+Zamienione elektrody
+Załóż elektrody z powrotem prawidłowo
+Zapis w I jest odwrócony, II i III zamieniają się miejscami, podobnie jak aVR i aVL. aVF pozostaje bez zmian. Może to przypominać dekstrokardię, ale odprowadzenia przedsercowe się nie zmieniają.
+Zapis w II jest odwrócony, I i III odwracają się i zamieniają miejscami, a aVR i aVF zamieniają się miejscami. aVL pozostaje bez zmian. Przy prawidłowym pobudzeniu I, II, III i aVF stają się ujemne, a aVR dodatnie.
+Zapis w III jest odwrócony, I i II zamieniają się miejscami, podobnie jak aVL i aVF. aVR pozostaje bez zmian. Łatwo to przeoczyć: wskazówką jest załamek P wyższy w I niż w II.
+II staje się prawie płaską linią, bo obie jego elektrody są na nogach. I pokazuje odwrócone odprowadzenie III, a aVR i aVF są jednakowe. Nieco zmieniają się też odprowadzenia przedsercowe.
+III staje się prawie płaską linią, bo obie jego elektrody są na nogach. I i II są jednakowe, podobnie jak aVL i aVF. Nieco zmieniają się też odprowadzenia przedsercowe.
+Przy tej zamianie nieco się zmienia, bo przesuwa się wspólny punkt odniesienia odprowadzeń przedsercowych.
+Przy tej zamianie pozostaje bez zmian.
+Przy tej zamianie jest płaską linią.
+Przy tej zamianie rejestruje odprowadzenie {x}.
+Przy tej zamianie rejestruje odwrócone odprowadzenie {x}.
+Przy tej zamianie rejestruje odprowadzenie {x} o połowę niższe.
+<b>Zamienione elektrody.</b> Wybiera się je w menu odprowadzeń. Każde odprowadzenie jest obliczane na nowo na podstawie miejsca, w którym naprawdę znajdują się jego elektrody. Przyjęto, że obie nogi mają ten sam potencjał, więc płaska linia jest tutaj idealna; u pacjenta pozostają niewielkie wahania.

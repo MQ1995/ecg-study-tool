@@ -179,7 +179,6 @@ Ventriküler taşikardi, torsades, VF
 V1 ve V6’da tanıma
 İskemi ve enfarktüs
 Etkilenen duvarı ve acil durumları tanıma
-Potasyum, QT, kalp pili
 Tanınması gereken diğer değişiklikler
 Klinik vakalar
 Değerlendirilecek on hasta
@@ -203,7 +202,6 @@ Sonraki ders
 Derslere dön
 İleri
 EKG’yi sıfırdan öğren
-Kalp hücresinden 12 derivasyonlu EKG’yi okumaya, alıştırmalı yirmi kısa ders.
 Sürdür: {0}
 Devam et: {0}
 Başla
@@ -1015,8 +1013,6 @@ Spike <b>P’den hemen öncedir</b>. Ardından uyarı normal ileti sistemini izl
 Biri P’den, biri QRS’ten önce olmak üzere <b>iki spike</b> vardır.
 Yakalama kaybı
 <b>Spike’ın ardından QRS gelmez.</b> Uyarı verilir, ama kas yanıt vermez. Hemen hastayı ve nabzı kontrol et, sonra hekime haber ver, çünkü elektrot yerinden oynamış olabilir.
-Algılama kaybı
-Kalp pili hastanın atımlarını <b>algılamaz</b> ve spike’lar rastgele, QRS’in ya da T’nin üzerine veya duraklamalara düşer. Hekime haber ver, çünkü T’nin üzerine düşen bir uyarı aritmi başlatabilir.
 Potasyum
 Hücrelerin istirahat potansiyeli potasyuma bağlıdır. Kandaki değeri değiştiğinde trase de değişir. Nasıl değiştiğini görmek için sürgüyü kaydır.
 Kandaki potasyum
@@ -1053,7 +1049,6 @@ Kalp pili iyi çalışıyor
 Bazı uyarılar kalbi kasmıyor
 Uyarılar yanlış anda geliyor
 Bazı spike’lardan sonra QRS yok.
-Şimdi bunu diğer uyarı türleriyle karşılaştır.
 Uyarı türü
 Spike’lar görünmediğinde
 Modern kalp pilleri, monitörün göstermeyebileceği çok küçük uyarılar kullanır. Hastanın kalp pili varsa ve QRS geniş ve düzenliyse monitörde kalp pili uyarılarını tanıma özelliğinin açık olduğunu kontrol et.
@@ -1244,3 +1239,60 @@ PR 260 ms
 PR 90 ms
 <b>{0}</b> derivasyonunda + kutup {1} açısındadır.
 Sinüs duraklaması
+Kalp hücresinden 12 derivasyonlu EKG okumaya, alıştırmalı yirmi bir kısa ders.
+Potasyum ve QT
+Spike, yakalama ve duyarlılık
+Spike
+Spike’ın yeri, hangi kalp boşluğunun uyarıldığını gösterir.
+Yakalama kaybı
+Yalnızca gerektiğinde uyarı
+Kalp pili genellikle kalbi dinler ve yalnızca atım gelmediğinde devreye girer. Buradaki kalp pili ventriküldedir ve 60/dk’ya ayarlanmıştır.
+İki atımdan sonra AV düğüm iletimi durdurur. Kalp pili uyarı vermeden önce ne kadar bekler?
+Yarım saniye
+Bir saniye
+Üç saniye
+60/dk hızda aralık bir saniyedir. <b>Zamanlayıcı</b> son QRS’ten başlar ve süre dolarsa kalp pili uyarı verir.
+Hastanın kendi QRS’i yeniden ortaya çıktığında zamanlayıcı sıfırdan başlar ve uyarı verilmez. Bu moda <b>VVI</b> denir: ventrikülü uyarır, ventrikülü algılar ve bir atım algıladığında <b>inhibe olur</b>.
+Çit
+Kalp pili tahta bir çitin arkasında durur ve yalnızca çiti aşan dalgaları görür. Ağaçlar gibi yüksek olan <b>QRS</b>’leri görmeli, çalılar gibi alçak olan <b>P</b> ve <b>T</b>’leri görmemelidir.
+Çitin yüksekliği, milivolt cinsinden <b>duyarlılıktır</b>. Çiti sürükle ve neyin değiştiğine bak.
+Doğru yüksekliği bul
+Kalp pili uyarı vermeyi bırakana kadar çiti alçalt
+Kalp pilinin uyardığı QRS’lerin neden adı yok
+Kalp pili her QRS’ten ve her uyarıdan sonra yaklaşık çeyrek saniye boyunca sinyalleri yok sayar. Bu süre <b>refrakter dönemdir</b> ve aynı atımın iki kez sayılmasını önler.
+<b>Undersensing (yetersiz algılama).</b> Çit her şeyi kapatır ve kalp pili QRS’leri bile görmez. Kalbin durduğunu sanır ve sabit hızda, T’lerin üzerine bile uyarı verir.
+<b>Doğru yükseklik.</b> Kalp pili QRS’leri görür, diğer dalgaları görmez. Kalp kendiliğinden attığında susar, QRS gelmediğinde uyarı verir.
+<b>Oversensing (aşırı algılama).</b> Kalp pili T’leri de görür ve atım olarak sayar. Zamanlayıcı her T’de yeniden başlar ve uyarılar gecikir.
+<b>Oversensing (aşırı algılama).</b> Kalp pili P’leri de görür ve atım olarak sayar. Zamanlayıcı sürekli yeniden başlar, hiç uyarı verilmez ve ventriküller 3 saniyeden uzun süre hareketsiz kalır.
+Sayı ters yönde işler
+Monitörde spike’lar rastgele, T’lerin üzerine bile düşüyor. Geçici kalp pilinin duyarlılığı 10 mV’ye ayarlı, kalp piline ulaşan QRS’ler ise 8 mV. Sayı nasıl değişmeli?
+Yükseltilmeli, örneğin 15 mV’ye
+Düşürülmeli, örneğin 4 mV’ye
+Böyle uygun, hız artırılmalı
+Çit QRS’lerden daha yüksektir ve alçaltılması gerekir. <b>Sayı küçüldükçe kalp pili daha duyarlı olur.</b>
+Kalp pilinin bütün QRS’leri hâlâ algıladığı en yüksek değer kontrol sırasında ölçülür ve <b>algılama eşiği</b> olarak adlandırılır. Sinyal küçülürse bir pay kalsın diye duyarlılık genellikle bunun yarısına, burada 4 mV’ye ayarlanır.
+Spike’sız bir duraklama
+Kalp ameliyatı geçirmiş bir hastada geçici kalp pili var. Monitör, <b>spike olmadan</b> 3 saniyeyi aşan duraklamalar gösteriyor ve hastanın bu sırada başı dönüyor. Neden şüphelenirsin?
+Undersensing (yetersiz algılama)
+Oversensing (aşırı algılama)
+Kalp pilinin uyarı vermesi gerekiyordu ama vermedi, çünkü başka sinyalleri atım sanıyor. Yakalama kaybında spike’lar görülürdü, ama ardından QRS gelmezdi.
+<b>Klinikte.</b> Hastaya bak, nabzı kontrol et ve hemen yardım çağır. Kabloların ve konnektörlerin iyi takılı, bataryanın dolu olduğunu kontrol et ve transkütan (eksternal) pacemaker’ı hazır bulundur. Duyarlılık ve mod yalnızca hekim istemiyle ya da protokole göre değiştirilir. Bu durumda sayı <b>yükseltilmelidir</b>; duraklamalar sürerse hekim kısa süreliğine, kalbi dinlemeyen sabit hızlı uyarıya geçebilir.
+Spike’lara ve QRS’lere bak, sonra yanıtı seç.
+Spike’lar yalnızca QRS gelmediğinde görülüyor ve her birinin ardından QRS geliyor.
+Kas yanıt vermeye hazır olduğu hâlde ardından QRS gelmeyen spike’lar var.
+Spike’lar hastanın kendi QRS’lerinin hemen ardına, T’lerin üzerine de düşüyor.
+Uzun bir duraklama var ve hiç spike yok.
+İyi çalışıyor
+<b>Undersensing (yetersiz algılama)</b>: çit fazla yüksektir. Kalp pili QRS’leri görmez ve gerekmediğinde uyarı verir, uyarının T’nin üzerine düşme riski vardır. Sayı düşürülmelidir.
+<b>Oversensing (aşırı algılama)</b>: çit fazla alçaktır. Kalp pili başka sinyalleri QRS sanır ve gerektiğinde uyarı vermez. Sayı yükseltilmelidir.
+<b>Daha az milivolt, daha yüksek duyarlılık demektir.</b>
+Bir duraklama görüldüğünde önce hasta gelir: nabız, bilinç, yardım.
+Kalp pilinin duyarlılığı
+Duyarlılık
+Ventrikülün içi
+Kalp pilinin zamanlayıcısı
+EKG
+T üzerinde
+{0} sn duraklama
+şematik trase, örnek değerler
+Sorunu tanı

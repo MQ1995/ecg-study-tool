@@ -178,9 +178,7 @@ The impulse circles in a small circuit inside the AV node. With each lap it acti
 Narrow, very regular QRS, about 175/min. The P wave falls inside the QRS or just after it: often it cannot be seen, or it makes a small notch at the end of the QRS, positive in V1 (pseudo r′).
 The circuit in the node is not simulated: here you see only its two outputs, atria and ventricles.
 Premature ventricular beat
-A point in the ventricle, here below the pulmonary valve, fires early. The front advances from cell to cell, without the fast network. The next P wave finds the ventricles refractory.
 An early, wide QRS with a different shape and no P wave before it. Then a pause: the following beat arrives when it was expected (compensatory pause). The pulse of that early beat is weak.
-The focus is fixed, and the P wave after the premature beat stays hidden in the T wave.
 Monomorphic ventricular tachycardia
 A circuit or a focus in a wall of the left ventricle, usually near a scar, drives the heart at about 170/min. The atria carry on independently.
 Wide QRS complexes (over 120 ms), all alike and regular. The P waves, when visible, are unrelated to the QRS. Volume and pulse fall; there may be no pulse.
@@ -359,7 +357,6 @@ Choose a rhythm
 Dark theme
 Where would you like to start?
 Guided lessons
-Twenty short lessons, from zero to clinical cases.
 Simulation
 A 3D heart to explore freely: 21 rhythms and 12 leads.
 Learn
@@ -391,3 +388,35 @@ right lung
 left lung
 <b>Axis wheel.</b> The QRS axis is calculated from the amplitudes in leads I and aVF. It is considered normal between −30° and +90°.
 <b>Cross-section.</b> The heart, bones and skin are a true cut through the model, just below V1 and V2, seen from the feet as on a CT scan. The outline of the lungs is reconstructed from the ribs. The electrodes are all drawn on the same plane, but V3 to V6 actually sit lower.
+Twenty-one short lessons, from the basics to clinical cases.
+Where it starts
+Right outflow
+Left outflow
+Left apex
+Open the 12 leads to compare the shapes.
+A spot in the ventricle fires early. The wavefront spreads from cell to cell, without the fast network. The next P wave finds the ventricles refractory.
+The focus is fixed, and the P wave after the PVC stays hidden in the T wave. The three sites are examples: in patients the shape also depends on the position of the heart and on any scars.
+Right ventricular outflow tract (<b>RVOT</b>), below the pulmonary valve. This is the most common site in healthy hearts. In V1 the QRS is negative, as in left bundle branch block, and it turns positive late, around V4 and V5. In II, III and aVF it is positive, because the wavefront travels down towards the feet.
+Left ventricular outflow tract (<b>LVOT</b>), below the aortic valve. II, III and aVF are positive here too, but V1 already has a clear R wave and the QRS turns positive earlier, around V3. In patients the two outflow tracts look very similar, and the ECG alone is often not enough to tell them apart.
+<b>Apex of the left ventricle.</b> The wavefront travels up towards the base of the heart, so the QRS is negative in II, III and aVF and positive in aVR. In V1 it is positive, as in right bundle branch block, and from V4 to V6 it is mostly negative.
+Limb electrodes
+Correctly placed
+Arms swapped
+Right arm and left leg swapped
+Left arm and left leg swapped
+Right arm and right leg swapped
+Left arm and right leg swapped
+Electrodes swapped
+Put the electrodes back in place
+I is inverted, II and III trade places, and so do aVR and aVL. aVF stays the same. It can look like dextrocardia, but the chest leads do not change.
+II is inverted, I and III are inverted and trade places, aVR and aVF trade places. aVL stays the same. In a normal beat I, II, III and aVF become negative and aVR becomes positive.
+III is inverted, I and II trade places, and so do aVL and aVF. aVR stays the same. It is easy to miss: one clue is a P wave that is taller in I than in II.
+II becomes almost a flat line, because both of its electrodes are on the legs. I shows III upside down, and aVR and aVF are identical. The chest leads change slightly too.
+III becomes almost a flat line, because both of its electrodes are on the legs. I and II are identical, and so are aVL and aVF. The chest leads change slightly too.
+With this swap it changes slightly, because the common reference of the chest leads moves.
+With this swap it stays the same.
+With this swap it is a flat line.
+With this swap it records {x}.
+With this swap it records {x} upside down.
+With this swap it records {x} at half height.
+<b>Swapped electrodes.</b> You choose them in the lead menu. Each lead is recalculated from where its electrodes really are. Both legs are treated as having the same potential, so the flat line here is perfect; in a patient a small ripple remains.

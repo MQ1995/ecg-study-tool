@@ -179,7 +179,6 @@ Tachycardie ventriculaire, torsades, FV
 Les reconnaître en V1 et V6
 Ischémie et infarctus
 Reconnaître la paroi atteinte et les urgences
-Potassium, QT, pacemaker
 Autres anomalies à reconnaître
 Cas cliniques
 Dix patients à évaluer
@@ -203,7 +202,6 @@ Leçon suivante
 Retour aux leçons
 Suivant
 Apprendre l’ECG en partant de zéro
-Vingt leçons courtes avec des exercices, de la cellule cardiaque à la lecture d’un ECG à 12 dérivations.
 Reprendre : {0}
 Continuer : {0}
 Commencer
@@ -1015,8 +1013,6 @@ Double chambre
 Il y a <b>deux spikes</b>, un avant l’onde P et un avant le QRS.
 Défaut de capture
 <b>Le spike n’est pas suivi d’un QRS.</b> Le stimulus est délivré mais le muscle ne répond pas. Vérifiez tout de suite l’état du patient et son pouls, puis prévenez le médecin, car la sonde s’est peut-être déplacée.
-Défaut de détection
-Le pacemaker <b>ne détecte pas</b> les battements du patient et les spikes tombent au hasard, sur le QRS, sur l’onde T ou dans les pauses. Prévenez le médecin, car un stimulus sur l’onde T peut déclencher une arythmie.
 Le potassium
 Le potentiel de repos des cellules dépend du potassium. Quand sa valeur dans le sang change, le tracé change aussi. Déplacez le curseur pour voir comment.
 Potassium dans le sang
@@ -1053,7 +1049,6 @@ Le pacemaker fonctionne bien
 Certains stimuli ne font pas se contracter le cœur
 Les stimuli tombent au mauvais moment
 Après certains spikes, il manque le QRS.
-Comparez maintenant avec les autres types de stimulation.
 Type de stimulation
 Quand les spikes ne se voient pas
 Les pacemakers modernes utilisent des impulsions très faibles, que le moniteur peut ne pas afficher. Si le patient a un pacemaker et que le QRS est large et régulier, vérifiez que la détection des impulsions est activée sur le moniteur.
@@ -1244,3 +1239,60 @@ PR 260 ms
 PR 90 ms
 En <b>{0}</b>, le + est à {1}.
 Pause sinusale
+Vingt et une leçons courtes avec exercices, de la cellule du cœur à la lecture d’un ECG à 12 dérivations.
+Potassium et QT
+Spikes, capture et sensibilité
+Le spike
+La position du spike indique quelle cavité est stimulée.
+Le défaut de capture
+Stimuler seulement quand il le faut
+En général, le pacemaker écoute le cœur et n’intervient que si un battement manque. Celui-ci se trouve dans le ventricule et il est réglé à 60 par minute.
+Après deux battements, le nœud AV cesse de conduire. Combien de temps le pacemaker attend-il avant de stimuler ?
+Une demi-seconde
+Une seconde
+Trois secondes
+À 60 par minute, l’intervalle est d’une seconde. Le <b>minuteur</b> part du dernier QRS et, s’il arrive au bout, le pacemaker stimule.
+Quand un QRS du patient réapparaît, le minuteur repart de zéro et le stimulus n’est pas envoyé. Ce mode s’appelle <b>VVI</b> : le pacemaker stimule le ventricule, écoute le ventricule et s’<b>inhibe</b> quand il détecte un battement.
+La palissade
+Le pacemaker se tient derrière une palissade et ne voit que les ondes qui la dépassent. Il doit voir les <b>QRS</b>, hauts comme des arbres, mais pas les ondes <b>P</b> et <b>T</b>, basses comme des buissons.
+La hauteur de la palissade est la <b>sensibilité</b>, en millivolts. Faites-la glisser et regardez ce qui change.
+Trouvez la bonne hauteur
+Abaissez-la jusqu’à ce que le pacemaker ne stimule plus
+Pourquoi les QRS stimulés ne portent pas de nom
+Après chaque QRS et après chaque stimulus, le pacemaker ignore les signaux pendant environ un quart de seconde. C’est la <b>période réfractaire</b>, qui sert à ne pas compter deux fois le même battement.
+<b>Sous-détection (undersensing).</b> La palissade cache tout et le pacemaker ne voit même pas les QRS. Il croit que le cœur est arrêté et stimule à un rythme fixe, même sur les ondes T.
+<b>Bonne hauteur.</b> Le pacemaker voit les QRS et pas les autres ondes. Il se tait quand le cœur bat tout seul et stimule quand les QRS manquent.
+<b>Surdétection (oversensing).</b> Le pacemaker voit aussi les ondes T et les compte comme des battements. Le minuteur repart à chaque onde T et les stimuli arrivent en retard.
+<b>Surdétection (oversensing).</b> Le pacemaker voit aussi les ondes P et les compte comme des battements. Le minuteur repart sans cesse, aucun stimulus n’est envoyé et les ventricules restent à l’arrêt pendant plus de 3 secondes.
+Le chiffre fonctionne à l’envers
+Sur le moniteur, les spikes tombent au hasard, même sur les ondes T. La sensibilité du pacemaker temporaire est réglée à 10 mV et les QRS qu’il reçoit sont de 8 mV. Comment faut-il modifier le chiffre ?
+Il faut l’augmenter, par exemple à 15 mV
+Il faut le diminuer, par exemple à 4 mV
+Il est bon, on augmente la fréquence
+La palissade est plus haute que les QRS et il faut l’abaisser. <b>Un chiffre plus petit rend le pacemaker plus sensible.</b>
+La valeur la plus élevée à laquelle le pacemaker détecte encore tous les QRS se mesure lors du contrôle et s’appelle le <b>seuil de détection</b>. En général, on règle la sensibilité à la moitié, ici 4 mV, pour garder une marge si le signal diminue.
+Une pause sans spikes
+Un patient opéré du cœur a un pacemaker temporaire. Le moniteur montre des pauses de plus de 3 secondes <b>sans spikes</b>, et pendant ces pauses le patient a des vertiges. Que suspectez-vous ?
+Sous-détection
+Surdétection
+Le pacemaker aurait dû stimuler et ne l’a pas fait, car il prend d’autres signaux pour des battements. Dans un défaut de capture, il y aurait des spikes, mais sans QRS.
+<b>En pratique clinique.</b> Regardez le patient, vérifiez le pouls et appelez tout de suite à l’aide. Vérifiez que les câbles et les connecteurs sont bien branchés et que la batterie est chargée, et gardez prêt le pacemaker externe transcutané. La sensibilité et le mode ne se modifient que sur prescription médicale ou selon le protocole. Dans ce cas, il faut <b>augmenter</b> le chiffre ; si les pauses continuent, le médecin peut passer brièvement à une stimulation fixe, qui n’écoute pas le cœur.
+Regardez les spikes et les QRS, puis choisissez la réponse.
+Les spikes n’apparaissent que lorsque le QRS manque, et chacun est suivi d’un QRS.
+Il y a des spikes sans QRS, alors que le muscle est prêt à répondre.
+Des spikes tombent aussi juste après les QRS du patient, sur les ondes T.
+Il y a une longue pause et aucun spike.
+Fonctionne bien
+<b>Sous-détection</b> : la palissade est trop haute. Le pacemaker ne voit pas les QRS et stimule quand il ne doit pas, avec le risque que le stimulus tombe sur une onde T. Il faut diminuer le chiffre.
+<b>Surdétection</b> : la palissade est trop basse. Le pacemaker prend d’autres signaux pour des QRS et ne stimule pas quand il le doit. Il faut augmenter le chiffre.
+<b>Moins de millivolts signifie plus sensible.</b>
+Devant une pause, le patient passe d’abord : pouls, conscience, aide.
+Sensibilité du pacemaker
+Sensibilité
+Dans le ventricule
+Minuteur du pacemaker
+ECG
+sur la T
+pause de {0} s
+tracé schématique, valeurs d’exemple
+Reconnaissez le problème

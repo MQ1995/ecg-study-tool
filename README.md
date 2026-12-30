@@ -16,6 +16,8 @@ To use it offline, download [`index.html`](index.html) and open it: it is a sing
 
 - Follows the electrical impulse through the heart, with the cardiac vector and its projection on the selected lead
 - 12 leads and 21 rhythms: sinus rhythms, AV blocks, atrial and ventricular arrhythmias, ischemia, bundle branch blocks, asystole
+- Choose where a premature ventricular beat starts (right or left outflow tract, left ventricular apex) and compare the tracings
+- Swap the limb electrodes on any rhythm and see how the leads change
 - An explanation for every phase of the beat and every rhythm, including what the model simplifies
 - Three lead views: Einthoven's triangle, the axis wheel with the QRS axis, and a cross-section of the chest with V1 to V6 around the heart
 - Whole, cutaway, transparent and valve views; rotate, move and zoom with mouse, trackpad, touch or keyboard
@@ -25,7 +27,7 @@ To use it offline, download [`index.html`](index.html) and open it: it is a sing
 - One screen with everything in view: the heart, the ECG paper and the explanation, on computer, tablet and phone; light and dark theme
 - Step through the beat one moment at a time, with the matching stretch highlighted on the tracing
 - Share a link to the exact view: same rhythm, instant, lead and angle
-- A course of 20 short interactive lessons, from the cell to reading a 12-lead ECG, with quizzes and cases, in all 15 languages
+- A course of 21 short interactive lessons, from the cell to reading a 12-lead ECG, with quizzes and cases, in all 15 languages. The pacemaker lesson has an adjustable sensitivity “fence” to see undersensing and oversensing
 - The first visit asks where to start: guided lessons or free simulation
 - Opens in the browser's language, with English as the fallback. 15 languages: English, Italian, Spanish, French, Brazilian Portuguese, German, Polish, Turkish, Greek, Russian, Arabic, Hindi, Simplified Chinese, Japanese, Korean
 

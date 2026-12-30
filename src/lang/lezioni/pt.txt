@@ -179,7 +179,6 @@ Taquicardia ventricular, torsades, FV
 Reconhecê-los em V1 e V6
 Isquemia e infarto
 Reconhecer a parede afetada e as urgências
-Potássio, QT, marca-passo
 Outras alterações a reconhecer
 Casos clínicos
 Dez pacientes para avaliar
@@ -203,7 +202,6 @@ Próxima aula
 Voltar às aulas
 Avançar
 Aprenda ECG do zero
-Vinte aulas curtas com exercícios, da célula do coração à leitura de um ECG de 12 derivações.
 Retomar: {0}
 Continuar: {0}
 Começar
@@ -1015,8 +1013,6 @@ Bicameral
 Há <b>duas espículas</b>, uma antes da P e outra antes do QRS.
 Falha de captura
 <b>A espícula não é seguida de QRS.</b> O estímulo é emitido, mas o músculo não responde. Verifique imediatamente o paciente e o pulso, depois avise o médico, porque o cabo-eletrodo pode ter se deslocado.
-Falha de sensibilidade
-O marca-passo <b>não detecta</b> os batimentos do paciente e as espículas caem ao acaso, sobre o QRS, sobre a T ou nas pausas. Avise o médico, porque um estímulo sobre a T pode desencadear uma arritmia.
 O potássio
 O potencial de repouso das células depende do potássio. Quando o valor dele no sangue muda, o traçado também muda. Mova o cursor para ver como.
 Potássio no sangue
@@ -1053,7 +1049,6 @@ O marca-passo funciona bem
 Alguns estímulos não fazem o coração se contrair
 Os estímulos caem no momento errado
 Depois de algumas espículas falta o QRS.
-Agora compare com os outros tipos de estimulação.
 Tipo de estimulação
 Quando as espículas não aparecem
 Os marca-passos modernos usam impulsos muito pequenos, que o monitor pode não mostrar. Se o paciente tem marca-passo e o QRS é largo e regular, verifique se a detecção de marca-passo está ativada no monitor.
@@ -1244,3 +1239,60 @@ PR 260 ms
 PR 90 ms
 Em <b>{0}</b> o + está a {1}.
 Pausa sinusal
+Vinte e uma aulas curtas com exercícios, da célula do coração à leitura de um ECG de 12 derivações.
+Potássio e QT
+Espículas, captura e sensibilidade
+A espícula
+A posição da espícula indica qual câmara é estimulada.
+A falha de captura
+Estimular só quando é preciso
+Em geral, o marca-passo escuta o coração e só intervém se faltar um batimento. Este fica no ventrículo e está programado em 60 bpm.
+Depois de dois batimentos, o nó AV para de conduzir. Quanto tempo o marca-passo espera antes de estimular?
+Meio segundo
+Um segundo
+Três segundos
+A 60 bpm, o intervalo é de um segundo. O <b>temporizador</b> começa a contar no último QRS e, se chega ao fim, o marca-passo estimula.
+Quando reaparece um QRS do paciente, o temporizador recomeça do zero e o estímulo não é emitido. Esse modo se chama <b>VVI</b>: estimula o ventrículo, escuta o ventrículo e se <b>inibe</b> quando sente um batimento.
+A cerca
+O marca-passo fica atrás de uma cerca e só vê as ondas que passam acima dela. Ele deve ver os <b>QRS</b>, altos como árvores, mas não as <b>P</b> nem as <b>T</b>, baixas como arbustos.
+A altura da cerca é a <b>sensibilidade</b>, em milivolts. Arraste-a e observe o que muda.
+Encontre a altura certa
+Abaixe-a até o marca-passo parar de estimular
+Por que os QRS estimulados não têm nome
+Depois de cada QRS e de cada estímulo, o marca-passo ignora os sinais por cerca de um quarto de segundo. É o <b>período refratário</b>, que serve para não contar duas vezes o mesmo batimento.
+<b>Undersensing (sensibilidade insuficiente).</b> A cerca cobre tudo e o marca-passo não vê nem os QRS. Ele acha que o coração está parado e estimula em ritmo fixo, até sobre as T.
+<b>Altura certa.</b> O marca-passo vê os QRS e não as outras ondas. Fica em silêncio quando o coração bate sozinho e estimula quando faltam os QRS.
+<b>Oversensing (sensibilidade excessiva).</b> O marca-passo vê também as T e as conta como batimentos. O temporizador recomeça a cada T e os estímulos chegam atrasados.
+<b>Oversensing (sensibilidade excessiva).</b> O marca-passo vê também as P e as conta como batimentos. O temporizador recomeça o tempo todo, nenhum estímulo é emitido e os ventrículos ficam parados por mais de 3 segundos.
+O número funciona ao contrário
+No monitor, as espículas caem ao acaso, até sobre as T. O marca-passo provisório está com a sensibilidade em 10 mV e os QRS que chegam a ele são de 8 mV. Como o número deve mudar?
+Deve aumentar, por exemplo para 15 mV
+Deve diminuir, por exemplo para 4 mV
+Está bom assim, aumenta-se a frequência
+A cerca é mais alta que os QRS e precisa ser abaixada. <b>Um número menor torna o marca-passo mais sensível.</b>
+O valor mais alto em que o marca-passo ainda sente todos os QRS é medido durante a avaliação do aparelho e se chama <b>limiar de sensibilidade</b>. Em geral, a sensibilidade é programada na metade, aqui 4 mV, para haver uma margem se o sinal diminuir.
+Uma pausa sem espículas
+Um paciente operado do coração está com um marca-passo provisório. O monitor mostra pausas de mais de 3 segundos <b>sem espículas</b>, e durante as pausas o paciente tem tontura. Do que você suspeita?
+Undersensing
+Oversensing
+O marca-passo deveria ter estimulado e não o fez, porque confunde outros sinais com batimentos. Na falha de captura haveria espículas, mas sem QRS.
+<b>Na prática clínica.</b> Olhe o paciente, verifique o pulso e peça ajuda imediatamente. Verifique se os cabos e conectores estão bem conectados e se a bateria está carregada, e deixe pronto o marca-passo transcutâneo. A sensibilidade e o modo só são alterados por indicação médica ou conforme o protocolo. Neste caso, o número deve <b>aumentar</b>; se as pausas continuarem, o médico pode passar por pouco tempo para uma estimulação fixa, que não escuta o coração.
+Observe as espículas e os QRS e escolha a resposta.
+As espículas só aparecem quando falta o QRS, e cada uma é seguida de um QRS.
+Há espículas sem QRS, com o músculo pronto para responder.
+As espículas caem também logo depois dos QRS do paciente, sobre as T.
+Há uma pausa longa e nenhuma espícula.
+Funciona bem
+<b>Undersensing</b>: a cerca está alta demais. O marca-passo não vê os QRS e estimula quando não deve, com o risco de o estímulo cair sobre uma T. O número deve diminuir.
+<b>Oversensing</b>: a cerca está baixa demais. O marca-passo confunde outros sinais com QRS e não estimula quando deve. O número deve aumentar.
+<b>Menos milivolts significa mais sensível.</b>
+Diante de uma pausa, o paciente vem primeiro: pulso, consciência, ajuda.
+Sensibilidade do marca-passo
+Sensibilidade
+Dentro do ventrículo
+Temporizador do marca-passo
+ECG
+sobre a T
+pausa de {0} s
+traçado esquemático, valores de exemplo
+Reconheça o problema

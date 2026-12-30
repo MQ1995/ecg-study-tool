@@ -179,7 +179,6 @@ Taquicardia ventricular, torsade, FV
 Reconocerlos en V1 y V6
 Isquemia e infarto
 Reconocer la pared afectada y las urgencias
-Potasio, QT, marcapasos
 Otras alteraciones que hay que reconocer
 Casos clínicos
 Diez pacientes que valorar
@@ -203,7 +202,6 @@ Lección siguiente
 A las lecciones
 Siguiente
 Aprende el ECG desde cero
-Veinte lecciones breves con ejercicios, desde la célula del corazón hasta la lectura de un ECG de 12 derivaciones.
 Retomar: {0}
 Continuar: {0}
 Empezar
@@ -1015,8 +1013,6 @@ Bicameral
 Hay <b>dos espículas</b>, una antes de la P y otra antes del QRS.
 Fallo de captura
 <b>La espícula no va seguida de QRS.</b> El estímulo se emite, pero el músculo no responde. Comprueba enseguida al paciente y el pulso, y después avisa al médico, porque el electrocatéter puede haberse desplazado.
-Fallo de detección
-El marcapasos <b>no detecta</b> los latidos del paciente y las espículas caen al azar, sobre el QRS, sobre la T o en las pausas. Avisa al médico, porque un estímulo sobre la T puede desencadenar una arritmia.
 El potasio
 El potencial de reposo de las células depende del potasio. Cuando cambia su valor en la sangre, cambia también el trazado. Mueve el cursor para ver cómo.
 Potasio en sangre
@@ -1053,7 +1049,6 @@ El marcapasos funciona bien
 Algunos estímulos no hacen que el corazón se contraiga
 Los estímulos caen en el momento equivocado
 Después de algunas espículas falta el QRS.
-Ahora compáralo con los demás tipos de estimulación.
 Tipo de estimulación
 Cuando las espículas no se ven
 Los marcapasos modernos usan impulsos muy pequeños, que el monitor puede no mostrar. Si el paciente tiene un marcapasos y el QRS es ancho y regular, comprueba que en el monitor esté activada la detección de los impulsos.
@@ -1244,3 +1239,60 @@ PR 260 ms
 PR 90 ms
 En <b>{0}</b> el + está a {1}.
 Pausa sinusal
+Veintiuna lecciones breves con ejercicios, desde la célula del corazón hasta la lectura de un ECG de 12 derivaciones.
+Potasio y QT
+Espículas, captura y sensibilidad
+La espícula
+La posición de la espícula indica qué cámara se estimula.
+El fallo de captura
+Estimular solo cuando hace falta
+Normalmente el marcapasos escucha al corazón e interviene solo si falta un latido. Este se encuentra en el ventrículo y está programado a 60 por minuto.
+Después de dos latidos el nodo AV deja de conducir. ¿Cuánto espera el marcapasos antes de estimular?
+Medio segundo
+Un segundo
+Tres segundos
+A 60 por minuto el intervalo es de un segundo. El <b>temporizador</b> arranca con el último QRS y, si llega al final, el marcapasos estimula.
+Cuando reaparece un QRS del paciente, el temporizador vuelve a empezar de cero y el estímulo no se emite. Este modo se llama <b>VVI</b>: estimula el ventrículo, escucha el ventrículo y se <b>inhibe</b> cuando detecta un latido.
+La valla
+El marcapasos está detrás de una valla y solo ve las ondas que la superan. Debe ver los <b>QRS</b>, altos como árboles, pero no las <b>P</b> ni las <b>T</b>, bajas como arbustos.
+La altura de la valla es la <b>sensibilidad</b>, en milivoltios. Arrástrala y mira qué cambia.
+Encuentra la altura correcta
+Bájala hasta que el marcapasos deje de estimular
+Por qué los QRS estimulados no llevan nombre
+Después de cada QRS y de cada estímulo, el marcapasos ignora las señales durante aproximadamente un cuarto de segundo. Es el <b>periodo refractario</b>, y sirve para no contar dos veces el mismo latido.
+<b>Infradetección (undersensing).</b> La valla lo tapa todo y el marcapasos no ve ni siquiera los QRS. Cree que el corazón está parado y estimula a ritmo fijo, incluso sobre las T.
+<b>Altura correcta.</b> El marcapasos ve los QRS y no las demás ondas. Calla cuando el corazón late por sí solo y estimula cuando faltan los QRS.
+<b>Sobredetección (oversensing).</b> El marcapasos ve también las T y las cuenta como latidos. El temporizador vuelve a empezar con cada T y los estímulos llegan con retraso.
+<b>Sobredetección (oversensing).</b> El marcapasos ve también las P y las cuenta como latidos. El temporizador vuelve a empezar una y otra vez, no se emite ningún estímulo y los ventrículos quedan parados más de 3 segundos.
+El número va al revés
+En el monitor las espículas caen al azar, incluso sobre las T. El marcapasos temporal tiene la sensibilidad en 10 mV y los QRS que le llegan son de 8 mV. ¿Cómo debe cambiar el número?
+Hay que subirlo, por ejemplo a 15 mV
+Hay que bajarlo, por ejemplo a 4 mV
+Está bien así, se sube la frecuencia
+La valla es más alta que los QRS y hay que bajarla. <b>Un número más pequeño hace que el marcapasos sea más sensible.</b>
+El valor más alto con el que el marcapasos detecta todavía todos los QRS se mide durante la revisión y se llama <b>umbral de detección</b>. Normalmente la sensibilidad se programa a la mitad, aquí 4 mV, para tener un margen si la señal disminuye.
+Una pausa sin espículas
+Un paciente operado del corazón lleva un marcapasos temporal. El monitor muestra pausas de más de 3 segundos <b>sin espículas</b>, y durante las pausas el paciente tiene mareo. ¿Qué sospechas?
+Infradetección
+Sobredetección
+El marcapasos debía estimular y no lo ha hecho, porque confunde otras señales con latidos. En el fallo de captura habría espículas, pero sin QRS.
+<b>En la práctica.</b> Mira al paciente, comprueba el pulso y pide ayuda enseguida. Comprueba que los cables y los conectores estén bien conectados y que la batería tenga carga, y ten preparado el marcapasos externo transcutáneo. La sensibilidad y el modo se cambian solo por indicación del médico o según el protocolo. En este caso hay que <b>subir</b> el número; si las pausas continúan, el médico puede pasar durante poco tiempo a una estimulación fija, que no escucha al corazón.
+Mira las espículas y los QRS, y elige la respuesta.
+Las espículas aparecen solo cuando falta el QRS, y cada una va seguida de un QRS.
+Hay espículas sin QRS, con el músculo preparado para responder.
+Las espículas caen también justo después de los QRS del paciente, sobre las T.
+Hay una pausa larga y ninguna espícula.
+Funciona bien
+<b>Infradetección</b>: la valla está demasiado alta. El marcapasos no ve los QRS y estimula cuando no debe, con el riesgo de que el estímulo caiga sobre una T. Hay que bajar el número.
+<b>Sobredetección</b>: la valla está demasiado baja. El marcapasos confunde otras señales con QRS y no estimula cuando debe. Hay que subir el número.
+<b>Menos milivoltios significa más sensible.</b>
+Ante una pausa, lo primero es el paciente: pulso, consciencia, ayuda.
+Sensibilidad del marcapasos
+Sensibilidad
+Dentro del ventrículo
+Temporizador del marcapasos
+ECG
+sobre la T
+pausa de {0} s
+trazado esquemático, valores de ejemplo
+Reconoce el problema

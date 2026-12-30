@@ -178,9 +178,7 @@ L’impulso gira in un piccolo circuito dentro il nodo AV. A ogni giro attiva in
 QRS stretto, regolarissimo, circa 175/min. La P cade dentro il QRS o subito dopo: spesso non si vede, oppure dà un piccolo scatto alla fine del QRS, positivo in V1 (pseudo r′).
 Il circuito nel nodo non è simulato: qui si vedono solo le due uscite, atri e ventricoli.
 Extrasistole ventricolare
-Un punto del ventricolo, qui sotto la valvola polmonare, si attiva in anticipo. Il fronte avanza da cellula a cellula, senza la rete rapida. La P successiva trova i ventricoli refrattari.
 Un QRS precoce, largo e di forma diversa, senza una P prima. Poi una pausa: il battito dopo arriva dove era atteso (pausa compensatoria). Il polso di quel battito è debole.
-Il focolaio è fisso e la P dopo l’extrasistole resta nascosta nella T.
 Tachicardia ventricolare monomorfa
 Un circuito o un focolaio in una parete del ventricolo sinistro, di solito vicino a una cicatrice, comanda il cuore a circa 170/min. Gli atri continuano per conto loro.
 QRS largo (oltre 120 ms), tutti uguali e regolari. Le P, quando si vedono, non hanno rapporto con i QRS. Volume e polso calano; il polso può mancare.
@@ -359,7 +357,6 @@ Scegli un ritmo
 Tema scuro
 Da dove vuoi cominciare?
 Lezioni guidate
-Venti lezioni brevi, da zero ai casi clinici.
 Simulazione
 Il cuore in 3D da esplorare liberamente: 21 ritmi e 12 derivazioni.
 Impara
@@ -391,3 +388,35 @@ polmone destro
 polmone sinistro
 <b>Cerchio degli assi.</b> L’asse del QRS è calcolato dalle ampiezze in D1 e aVF. È considerato normale fra −30° e +90°.
 <b>Sezione trasversale.</b> Cuore, ossa e pelle sono il taglio vero del modello, poco sotto V1 e V2, visto dai piedi come in una TAC. Il contorno dei polmoni è ricostruito dalle coste. Gli elettrodi sono riportati tutti sullo stesso piano, ma da V3 a V6 si trovano più in basso.
+Ventuno lezioni brevi, da zero ai casi clinici.
+Da dove parte
+Efflusso destro
+Efflusso sinistro
+Apice sinistro
+Apri le 12 derivazioni per confrontare le forme.
+Un punto del ventricolo si attiva in anticipo. Il fronte avanza da cellula a cellula, senza la rete rapida. La P successiva trova i ventricoli refrattari.
+Il focolaio è fisso e la P dopo l’extrasistole resta nascosta nella T. Le tre sedi sono esempi: nei pazienti la forma dipende anche dalla posizione del cuore e dalle cicatrici.
+Tratto di efflusso del ventricolo destro (<b>RVOT</b>), sotto la valvola polmonare. È la sede più comune nei cuori sani. In V1 il QRS è negativo, come in un blocco di branca sinistra, e diventa positivo tardi, verso V4 e V5. In D2, D3 e aVF è positivo, perché il fronte scende verso i piedi.
+Tratto di efflusso del ventricolo sinistro (<b>LVOT</b>), sotto la valvola aortica. Anche qui D2, D3 e aVF sono positive, ma in V1 c’è già una R evidente e il QRS diventa positivo prima, intorno a V3. Nei pazienti i due tratti di efflusso si somigliano molto e spesso l’ECG da solo non basta a distinguerli.
+<b>Apice del ventricolo sinistro.</b> Il fronte risale verso la base del cuore, quindi il QRS è negativo in D2, D3 e aVF e positivo in aVR. In V1 è positivo, come in un blocco di branca destra, e da V4 a V6 è soprattutto negativo.
+Elettrodi degli arti
+Al posto giusto
+Braccia scambiate
+Scambio braccio destro e gamba sinistra
+Scambio braccio sinistro e gamba sinistra
+Scambio braccio destro e gamba destra
+Scambio braccio sinistro e gamba destra
+Elettrodi scambiati
+Rimetti gli elettrodi al posto giusto
+D1 è capovolta, D2 e D3 si scambiano fra loro, e così aVR e aVL. aVF resta uguale. Può sembrare una destrocardia, ma le precordiali non cambiano.
+D2 è capovolta, D1 e D3 si capovolgono e si scambiano fra loro, aVR e aVF si scambiano. aVL resta uguale. In un battito normale D1, D2, D3 e aVF diventano negative e aVR positiva.
+D3 è capovolta, D1 e D2 si scambiano fra loro, e così aVL e aVF. aVR resta uguale. Si nota poco: un indizio è una P più alta in D1 che in D2.
+D2 diventa quasi una linea piatta, perché i suoi due elettrodi sono entrambi sulle gambe. D1 mostra D3 capovolta, aVR e aVF sono uguali. Cambiano un po’ anche le precordiali.
+D3 diventa quasi una linea piatta, perché i suoi due elettrodi sono entrambi sulle gambe. D1 e D2 sono uguali, e così aVL e aVF. Cambiano un po’ anche le precordiali.
+Con questo scambio cambia un po’, perché si sposta il riferimento comune delle precordiali.
+Con questo scambio resta uguale.
+Con questo scambio è una linea piatta.
+Con questo scambio registra {x}.
+Con questo scambio registra {x} capovolta.
+Con questo scambio registra {x}, alta la metà.
+<b>Elettrodi scambiati.</b> Si scelgono nel menu delle derivazioni. Ogni derivazione è ricalcolata dal punto in cui si trovano davvero i suoi elettrodi. Le due gambe sono considerate allo stesso potenziale, quindi la linea piatta qui è perfetta; in un paziente resta una piccola oscillazione.

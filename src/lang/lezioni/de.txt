@@ -179,7 +179,6 @@ Ventrikuläre Tachykardie, Torsade, Kammerflimmern
 An V1 und V6 erkennen
 Ischämie und Infarkt
 Betroffene Wand und Notfälle erkennen
-Kalium, QT-Zeit, Schrittmacher
 Weitere wichtige Veränderungen
 Klinische Fälle
 Zehn Patienten beurteilen
@@ -203,7 +202,6 @@ Nächste Lektion
 Zu den Lektionen
 Weiter
 Lerne das EKG von Grund auf
-Zwanzig kurze Lektionen mit Übungen, von der Herzzelle bis zum 12-Kanal-EKG.
 Fortsetzen: {0}
 Weiter: {0}
 Anfangen
@@ -1015,8 +1013,6 @@ Zweikammer
 Es gibt <b>zwei Spikes</b>, einen vor der P-Welle und einen vor dem QRS.
 Capture-Verlust
 <b>Auf den Spike folgt kein QRS.</b> Der Reiz wird abgegeben, aber der Muskel antwortet nicht. Prüfe sofort den Patienten und den Puls und informiere dann den Arzt, denn die Schrittmachersonde kann sich verschoben haben.
-Undersensing
-Der Schrittmacher <b>erkennt die Eigenschläge des Patienten nicht</b>, und die Spikes fallen zufällig auf den QRS, auf die T-Welle oder in die Pausen. Informiere den Arzt, denn ein Reiz auf die T-Welle kann eine Arrhythmie auslösen.
 Das Kalium
 Das Ruhepotenzial der Zellen hängt vom Kalium ab. Ändert sich der Kaliumwert im Blut, ändert sich auch die Kurve. Bewege den Regler, um zu sehen, wie.
 Kalium im Blut
@@ -1053,7 +1049,6 @@ Der Schrittmacher arbeitet richtig
 Manche Reize lösen keine Kontraktion aus
 Die Reize kommen zum falschen Zeitpunkt
 Nach einigen Spikes fehlt der QRS.
-Vergleiche das jetzt mit den anderen Stimulationsarten.
 Stimulationsart
 Wenn die Spikes nicht zu sehen sind
 Moderne Schrittmacher arbeiten mit sehr kleinen Impulsen, die der Monitor manchmal nicht anzeigt. Hat der Patient einen Schrittmacher und ist der QRS breit und regelmäßig, prüfe, ob am Monitor die Schrittmachererkennung eingeschaltet ist.
@@ -1244,3 +1239,60 @@ PQ 260 ms
 PQ 90 ms
 In <b>{0}</b> liegt der +-Pol bei {1}.
 Sinuspause
+Einundzwanzig kurze Lektionen mit Übungen, von der Herzzelle bis zur Befundung eines 12-Kanal-EKGs.
+Kalium und QT-Zeit
+Spikes, Capture und Empfindlichkeit
+Der Spike
+Die Position des Spikes zeigt, welche Herzhöhle stimuliert wird.
+Capture-Verlust
+Nur bei Bedarf stimulieren
+Normalerweise beobachtet der Schrittmacher den Herzschlag und greift nur ein, wenn ein Schlag ausbleibt. Dieser hier liegt in der Kammer und ist auf 60 pro Minute eingestellt.
+Nach zwei Schlägen leitet der AV-Knoten nicht mehr. Wie lange wartet der Schrittmacher, bevor er stimuliert?
+Eine halbe Sekunde
+Eine Sekunde
+Drei Sekunden
+Bei 60 pro Minute beträgt das Intervall eine Sekunde. Der <b>Timer</b> startet mit dem letzten QRS, und wenn er abläuft, stimuliert der Schrittmacher.
+Erscheint wieder ein eigener QRS des Patienten, beginnt der Timer von vorn, und es wird kein Reiz abgegeben. Dieser Modus heißt <b>VVI</b>: Der Schrittmacher stimuliert die Kammer, nimmt Signale aus der Kammer wahr und wird <b>inhibiert</b>, wenn er einen Schlag wahrnimmt.
+Der Zaun
+Der Schrittmacher steht hinter einem Zaun und sieht nur die Wellen, die darüber hinausragen. Er muss die <b>QRS-Komplexe</b> sehen, die hoch wie Bäume sind, aber nicht die <b>P-</b> und <b>T-Wellen</b>, die niedrig wie Büsche sind.
+Die Höhe des Zauns ist die <b>Empfindlichkeit</b> in Millivolt. Zieh am Zaun und schau, was sich ändert.
+Finde die richtige Höhe
+Senke den Zaun, bis der Schrittmacher nicht mehr stimuliert
+Warum stimulierte QRS-Komplexe nicht beschriftet sind
+Nach jedem QRS und nach jedem Reiz ignoriert der Schrittmacher etwa eine Viertelsekunde lang alle Signale. Das ist die <b>Refraktärzeit</b>. Sie verhindert, dass derselbe Schlag zweimal gezählt wird.
+<b>Undersensing.</b> Der Zaun verdeckt alles, und der Schrittmacher sieht nicht einmal die QRS-Komplexe. Er verhält sich, als stünde das Herz still, und stimuliert mit fester Frequenz, auch in die T-Wellen hinein.
+<b>Richtige Höhe.</b> Der Schrittmacher sieht die QRS-Komplexe, aber nicht die anderen Wellen. Er bleibt still, wenn das Herz von selbst schlägt, und stimuliert, wenn QRS-Komplexe ausbleiben.
+<b>Oversensing.</b> Der Schrittmacher sieht auch die T-Wellen und zählt sie als Schläge. Der Timer beginnt bei jeder T-Welle von vorn, und die Reize kommen zu spät.
+<b>Oversensing.</b> Der Schrittmacher sieht auch die P-Wellen und zählt sie als Schläge. Der Timer beginnt immer wieder von vorn, es wird kein Reiz abgegeben, und die Kammern stehen mehr als 3 Sekunden lang still.
+Die Zahl wirkt umgekehrt
+Auf dem Monitor fallen die Spikes wahllos ein, auch in die T-Wellen. Die Empfindlichkeit des temporären Schrittmachers ist auf 10 mV eingestellt, und die QRS-Komplexe, die bei ihm ankommen, sind 8 mV hoch. Wie muss sich die Zahl ändern?
+Sie muss erhöht werden, zum Beispiel auf 15 mV
+Sie muss gesenkt werden, zum Beispiel auf 4 mV
+Sie kann so bleiben, man erhöht die Frequenz
+Der Zaun ist höher als die QRS-Komplexe und muss gesenkt werden. <b>Eine kleinere Zahl macht den Schrittmacher empfindlicher.</b>
+Der höchste Wert, bei dem der Schrittmacher noch alle QRS-Komplexe wahrnimmt, wird bei der Kontrolle gemessen und heißt <b>Wahrnehmungsschwelle</b>. Meist stellt man die Empfindlichkeit auf die Hälfte ein, hier 4 mV, damit eine Reserve bleibt, falls das Signal kleiner wird.
+Eine Pause ohne Spikes
+Ein Patient hat nach einer Herzoperation einen temporären Schrittmacher. Der Monitor zeigt Pausen von mehr als 3 Sekunden <b>ohne Spikes</b>, und in den Pausen ist dem Patienten schwindlig. Woran denkst du?
+Undersensing
+Oversensing
+Der Schrittmacher hätte stimulieren müssen und hat es nicht getan, weil er andere Signale für Herzschläge hält. Bei einem Capture-Verlust wären Spikes zu sehen, aber ohne QRS danach.
+<b>Auf Station.</b> Schau nach dem Patienten, prüfe den Puls und rufe sofort Hilfe. Prüfe, ob Kabel und Stecker fest sitzen und die Batterie geladen ist, und halte den externen (transkutanen) Schrittmacher bereit. Empfindlichkeit und Modus werden nur auf ärztliche Anordnung oder nach Protokoll geändert. In diesem Fall muss die Zahl <b>erhöht</b> werden. Bleiben die Pausen bestehen, kann der Arzt kurzzeitig auf eine starrfrequente Stimulation umstellen, die den Herzschlag nicht beachtet.
+Schau dir die Spikes und die QRS-Komplexe an und wähle die Antwort.
+Spikes erscheinen nur, wenn ein QRS ausbleibt, und auf jeden folgt ein QRS.
+Es gibt Spikes ohne QRS, obwohl der Muskel erregbar war.
+Spikes fallen auch kurz nach den eigenen QRS-Komplexen des Patienten ein, in die T-Wellen.
+Es gibt eine lange Pause und keinen Spike.
+Arbeitet richtig
+<b>Undersensing</b>: Der Zaun ist zu hoch. Der Schrittmacher sieht die QRS-Komplexe nicht und stimuliert, wenn er es nicht soll. Dabei kann ein Reiz in eine T-Welle fallen. Die Zahl muss gesenkt werden.
+<b>Oversensing</b>: Der Zaun ist zu niedrig. Der Schrittmacher hält andere Signale für QRS-Komplexe und stimuliert nicht, wenn er es soll. Die Zahl muss erhöht werden.
+<b>Weniger Millivolt bedeuten eine höhere Empfindlichkeit.</b>
+Bei einer Pause kommt zuerst der Patient: Puls, Bewusstsein, Hilfe rufen.
+Empfindlichkeit des Schrittmachers
+Empfindlichkeit
+In der Kammer
+Timer des Schrittmachers
+EKG
+auf T
+Pause {0} s
+schematische Kurve, Beispielwerte
+Erkenne das Problem

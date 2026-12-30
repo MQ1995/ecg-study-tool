@@ -179,7 +179,6 @@ Ventricular tachycardia, torsades, VF
 Recognizing them in V1 and V6
 Ischemia and infarction
 Recognizing the affected wall and the emergencies
-Potassium, QT, pacemakers
 Other changes to recognize
 Clinical cases
 Ten patients to assess
@@ -203,7 +202,6 @@ Next lesson
 Back to lessons
 Next
 Learn the ECG from zero
-Twenty short lessons with exercises, from the heart cell to reading a 12-lead ECG.
 Resume: {0}
 Continue: {0}
 Start
@@ -1015,8 +1013,6 @@ Dual-chamber
 There are <b>two spikes</b>, one before the P wave and one before the QRS.
 Failure to capture
 <b>The spike is not followed by a QRS.</b> The stimulus is delivered but the muscle does not respond. Check the patient and the pulse immediately, then inform the doctor, because the pacing lead may have moved.
-Failure to sense
-The pacemaker <b>does not detect</b> the patient’s own beats and the spikes fall at random, on the QRS, on the T wave or in the pauses. Inform the doctor, because a stimulus on the T wave can trigger an arrhythmia.
 Potassium
 The resting potential of the cells depends on potassium. When its level in the blood changes, the tracing changes too. Move the slider to see how.
 Potassium in the blood
@@ -1053,7 +1049,6 @@ The pacemaker is working well
 Some stimuli do not make the heart contract
 The stimuli fall at the wrong moment
 Some spikes are not followed by a QRS.
-Now compare it with the other types of pacing.
 Type of pacing
 When the spikes are not visible
 Modern pacemakers use very small impulses, which the monitor may not show. If the patient has a pacemaker and the QRS is wide and regular, check that the pacemaker detection setting on the monitor is active.
@@ -1244,3 +1239,60 @@ PR 260 ms
 PR 90 ms
 In <b>{0}</b> the + is at {1}.
 Sinus pause
+Twenty-one short lessons with exercises, from the heart cell to reading a 12-lead ECG.
+Potassium and QT
+Spikes, capture and sensitivity
+The spike
+The position of the spike tells you which chamber is being paced.
+Failure to capture
+Pacing only when needed
+A pacemaker usually listens to the heart and steps in only if a beat is missing. This one is in the ventricle and is set to 60 per minute.
+After two beats the AV node stops conducting. How long does the pacemaker wait before it paces?
+Half a second
+One second
+Three seconds
+At 60 per minute the interval is one second. The <b>timer</b> starts from the last QRS and, if it runs out, the pacemaker paces.
+When one of the patient’s own QRS complexes appears, the timer restarts from zero and no stimulus is sent. This mode is called <b>VVI</b>: it paces the ventricle, senses the ventricle and is <b>inhibited</b> when it senses a beat.
+The fence
+The pacemaker stands behind a fence and sees only the waves that rise above it. It must see the <b>QRS</b> complexes, tall as trees, but not the <b>P</b> and <b>T</b> waves, low as bushes.
+The height of the fence is the <b>sensitivity</b>, in millivolts. Drag it and watch what changes.
+Find the right height
+Lower it until the pacemaker stops pacing
+Why the paced QRS complexes have no label
+After every QRS and every stimulus the pacemaker ignores signals for about a quarter of a second. This is the <b>refractory period</b>, and it stops the same beat from being counted twice.
+<b>Undersensing.</b> The fence hides everything and the pacemaker cannot even see the QRS complexes. It behaves as if the heart had stopped and paces at a fixed rate, even on top of T waves.
+<b>Right height.</b> The pacemaker sees the QRS complexes and not the other waves. It stays silent when the heart beats on its own and paces when QRS complexes are missing.
+<b>Oversensing.</b> The pacemaker also sees the T waves and counts them as beats. The timer restarts at every T wave and the stimuli come late.
+<b>Oversensing.</b> The pacemaker also sees the P waves and counts them as beats. The timer keeps restarting, no stimulus is sent and the ventricles stand still for more than 3 seconds.
+The number works backwards
+On the monitor the spikes fall at random, even on T waves. The temporary pacemaker has its sensitivity set to 10 mV, and the QRS complexes reaching it measure 8 mV. How should the number change?
+It should go up, for example to 15 mV
+It should go down, for example to 4 mV
+It is fine, raise the rate instead
+The fence is taller than the QRS complexes and must come down. <b>A smaller number makes the pacemaker more sensitive.</b>
+The highest setting at which the pacemaker still senses every QRS is measured during the check and is called the <b>sensing threshold</b>. Sensitivity is usually set to half of it, here 4 mV, to leave a margin if the signal gets smaller.
+A pause without spikes
+A patient has a temporary pacemaker after heart surgery. The monitor shows pauses of more than 3 seconds <b>without spikes</b>, and the patient feels dizzy during them. What do you suspect?
+Undersensing
+Oversensing
+The pacemaker should have paced and did not, because it mistakes other signals for beats. With failure to capture there would be spikes, but no QRS after them.
+<b>On the ward.</b> Look at the patient, check the pulse and call for help straight away. Check that cables and connectors are secure and the battery is charged, and keep the transcutaneous pacemaker ready. Sensitivity and mode are changed only on medical orders or according to protocol. Here the number must go <b>up</b>; if the pauses continue, the doctor may switch briefly to fixed-rate pacing, which does not listen to the heart.
+Look at the spikes and the QRS complexes, then choose the answer.
+Spikes appear only when a QRS is missing, and each one is followed by a QRS.
+There are spikes without a QRS, although the muscle was ready to respond.
+Spikes also fall just after the patient’s own QRS complexes, on the T waves.
+There is a long pause and no spike.
+Working properly
+<b>Undersensing</b>: the fence is too high. The pacemaker does not see the QRS complexes and paces when it should not, with the risk of hitting a T wave. The number must go down.
+<b>Oversensing</b>: the fence is too low. The pacemaker mistakes other signals for QRS complexes and does not pace when it should. The number must go up.
+<b>Fewer millivolts means more sensitive.</b>
+When there is a pause, the patient comes first: pulse, consciousness, help.
+Pacemaker sensitivity
+Sensitivity
+Inside the ventricle
+Pacemaker timer
+ECG
+on the T
+{0} s pause
+schematic tracing, example values
+Recognize the problem

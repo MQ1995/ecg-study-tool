@@ -178,9 +178,7 @@ Uyarı AV düğümün içindeki küçük bir devrede döner. Her turda aynı and
 Dar, çok düzenli QRS, yaklaşık 175/dk. P, QRS’in içine ya da hemen sonrasına düşer: çoğu zaman görülmez ya da QRS’in sonunda, V1’de pozitif olan küçük bir çentik yapar (psödo r′).
 Düğümdeki devre simüle edilmemiştir: burada yalnızca iki çıkışı, atriyumlar ve ventriküller görülür.
 Ventriküler ekstrasistol
-Ventrikülün bir noktası, burada pulmoner kapağın altı, erken uyarı çıkarır. Cephe hızlı ağı kullanmadan hücreden hücreye ilerler. Sonraki P, ventrikülleri refrakter bulur.
 Öncesinde P olmayan, erken, geniş ve farklı biçimde bir QRS. Ardından duraklama: sonraki atım beklendiği anda gelir (kompansatuvar duraklama). O erken atımın nabzı zayıftır.
-Odak sabittir ve ekstrasistolden sonraki P, T’nin içinde gizli kalır.
 Monomorfik ventriküler taşikardi
 Sol ventrikülün bir duvarındaki, genellikle bir skarın yakınındaki devre ya da odak, kalbi yaklaşık 170/dk hızla yönetir. Atriyumlar bağımsız olarak devam eder.
 Geniş QRS (120 ms’den uzun), hepsi aynı ve düzenli. P’ler görüldüğünde QRS’lerle ilişkisizdir. Hacim ve nabız azalır; nabız alınamayabilir.
@@ -359,7 +357,6 @@ Bir ritim seç
 Koyu tema
 Nereden başlamak istersin?
 Rehberli dersler
-Sıfırdan klinik vakalara yirmi kısa ders.
 Simülasyon
 Özgürce keşfedebileceğin 3D bir kalp: 21 ritim ve 12 derivasyon.
 Öğren
@@ -391,3 +388,35 @@ sağ akciğer
 sol akciğer
 <b>Eksen çemberi.</b> QRS ekseni, I ve aVF’deki genliklerden hesaplanır. −30° ile +90° arası normal kabul edilir.
 <b>Enine kesit.</b> Kalp, kemikler ve deri, modelin V1 ve V2’nin hemen altından alınmış gerçek kesitidir ve BT’deki gibi ayak tarafından görülür. Akciğerlerin sınırı kaburgalardan yola çıkılarak oluşturulmuştur. Elektrotların hepsi aynı düzlemde çizilmiştir, ama V3’ten V6’ya kadar olanlar gerçekte daha aşağıdadır.
+Sıfırdan klinik vakalara yirmi bir kısa ders.
+Başladığı yer
+Sağ çıkış yolu
+Sol çıkış yolu
+Sol apeks
+Şekilleri karşılaştırmak için 12 derivasyonu aç.
+Ventrikülün bir noktası erken aktive olur. Cephe, hızlı ağı kullanmadan hücreden hücreye ilerler. Sonraki P, ventrikülleri refrakter dönemde bulur.
+Odak sabittir ve ekstrasistolden sonraki P, T’nin içinde gizli kalır. Üç yerleşim birer örnektir: hastalarda şekil, kalbin konumuna ve skarlara da bağlıdır.
+Sağ ventrikül çıkış yolu (<b>RVOT</b>), pulmoner kapağın altında. Sağlıklı kalplerde en sık görülen yerleşimdir. V1’de QRS sol dal bloğundaki gibi negatiftir ve geç, V4 ile V5 dolayında pozitifleşir. D2, D3 ve aVF’de pozitiftir, çünkü cephe ayaklara doğru iner.
+Sol ventrikül çıkış yolu (<b>LVOT</b>), aort kapağının altında. Burada da D2, D3 ve aVF pozitiftir, ama V1’de belirgin bir R vardır ve QRS daha erken, V3 dolayında pozitifleşir. Hastalarda iki çıkış yolu birbirine çok benzer ve onları ayırt etmek için tek başına EKG çoğu zaman yetmez.
+<b>Sol ventrikülün apeksi.</b> Cephe kalbin tabanına doğru yükselir, bu yüzden QRS D2, D3 ve aVF’de negatif, aVR’de pozitiftir. V1’de sağ dal bloğundaki gibi pozitiftir, V4’ten V6’ya kadar ağırlıklı olarak negatiftir.
+Ekstremite elektrotları
+Doğru yerleştirilmiş
+Kollar karışmış
+Sağ kol ile sol bacak karışmış
+Sol kol ile sol bacak karışmış
+Sağ kol ile sağ bacak karışmış
+Sol kol ile sağ bacak karışmış
+Elektrotlar karışmış
+Elektrotları doğru yerlerine tak
+D1 ters döner, D2 ile D3 birbiriyle yer değiştirir, aVR ile aVL de öyle. aVF aynı kalır. Dekstrokardi gibi görünebilir, ama prekordiyal derivasyonlar değişmez.
+D2 ters döner, D1 ile D3 ters dönüp birbiriyle yer değiştirir, aVR ile aVF de yer değiştirir. aVL aynı kalır. Normal bir atımda D1, D2, D3 ve aVF negatif, aVR pozitif olur.
+D3 ters döner, D1 ile D2 birbiriyle yer değiştirir, aVL ile aVF de öyle. aVR aynı kalır. Kolayca gözden kaçar: bir ipucu, P’nin D1’de D2’dekinden daha yüksek olmasıdır.
+D2 neredeyse düz bir çizgiye dönüşür, çünkü iki elektrodu da bacaklardadır. D1, D3’ün ters dönmüş hâlini gösterir, aVR ile aVF aynıdır. Prekordiyal derivasyonlar da biraz değişir.
+D3 neredeyse düz bir çizgiye dönüşür, çünkü iki elektrodu da bacaklardadır. D1 ile D2 aynıdır, aVL ile aVF de öyle. Prekordiyal derivasyonlar da biraz değişir.
+Bu karışıklıkta biraz değişir, çünkü prekordiyal derivasyonların ortak referans noktası kayar.
+Bu karışıklıkta aynı kalır.
+Bu karışıklıkta düz bir çizgidir.
+Bu karışıklıkta {x} derivasyonunu kaydeder.
+Bu karışıklıkta {x} derivasyonunu ters dönmüş olarak kaydeder.
+Bu karışıklıkta {x} derivasyonunu yarı yükseklikte kaydeder.
+<b>Karışmış elektrotlar.</b> Derivasyon menüsünden seçilir. Her derivasyon, elektrotlarının gerçekte bulunduğu yere göre yeniden hesaplanır. İki bacağın aynı potansiyelde olduğu varsayılır, bu yüzden düz çizgi burada kusursuzdur; hastada küçük bir dalgalanma kalır.

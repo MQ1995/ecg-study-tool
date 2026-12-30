@@ -178,9 +178,7 @@ Der Impuls kreist in einem kleinen Kreis im AV-Knoten. Bei jeder Runde erregt er
 Schmaler, sehr regelmäßiger QRS, etwa 175/min. Die P-Welle fällt in den QRS oder kurz dahinter: Oft sieht man sie nicht, oder sie macht eine kleine Zacke am Ende des QRS, positiv in V1 (Pseudo-r′).
 Der Kreis im Knoten ist nicht simuliert: Hier siehst du nur seine beiden Ausgänge, Vorhöfe und Kammern.
 Ventrikuläre Extrasystole
-Ein Punkt der Kammer, hier unterhalb der Pulmonalklappe, feuert vorzeitig. Die Front rückt von Zelle zu Zelle vor, ohne das schnelle Leitungsnetz. Die nächste P-Welle trifft auf refraktäre Kammern.
 Ein vorzeitiger, breiter, anders geformter QRS ohne P-Welle davor. Dann eine Pause: Der folgende Schlag kommt dann, wann er erwartet wurde (kompensatorische Pause). Der Puls der Extrasystole ist schwach.
-Der Fokus ist fest, und die P-Welle nach der Extrasystole bleibt in der T-Welle versteckt.
 Monomorphe ventrikuläre Tachykardie
 Ein Erregungskreis oder Fokus in einer Wand der linken Kammer, meist nahe einer Narbe, treibt das Herz mit etwa 170/min an. Die Vorhöfe schlagen unabhängig weiter.
 Breite QRS-Komplexe (über 120 ms), alle gleich und regelmäßig. Die P-Wellen haben, wenn sichtbar, keinen Bezug zu den QRS-Komplexen. Volumen und Puls nehmen ab; der Puls kann fehlen.
@@ -359,7 +357,6 @@ Wähle einen Rhythmus
 Dunkles Design
 Womit möchtest du anfangen?
 Geführte Lektionen
-Zwanzig kurze Lektionen, von null bis zu klinischen Fällen.
 Simulation
 Ein 3D-Herz zum freien Erkunden: 21 Rhythmen und 12 Ableitungen.
 Lernen
@@ -391,3 +388,35 @@ rechte Lunge
 linke Lunge
 <b>Cabrera-Kreis.</b> Die QRS-Achse wird aus den Amplituden in I und aVF berechnet. Als normal gilt sie zwischen −30° und +90°.
 <b>Querschnitt.</b> Herz, Knochen und Haut sind ein echter Schnitt durch das Modell, knapp unterhalb von V1 und V2, von den Füßen aus gesehen wie im CT. Der Umriss der Lungen ist aus den Rippen rekonstruiert. Alle Elektroden sind auf derselben Ebene eingezeichnet, V3 bis V6 liegen in Wirklichkeit aber tiefer.
+Einundzwanzig kurze Lektionen, von den Grundlagen bis zu klinischen Fällen.
+Ursprungsort
+Rechter Ausflusstrakt
+Linker Ausflusstrakt
+Linke Kammerspitze
+Öffne die 12 Ableitungen, um die Formen zu vergleichen.
+Ein Punkt der Kammer wird vorzeitig erregt. Die Front rückt von Zelle zu Zelle vor, ohne das schnelle Leitungsnetz. Die nächste P-Welle trifft auf refraktäre Kammern.
+Der Fokus ist fest, und die P-Welle nach der Extrasystole bleibt in der T-Welle verborgen. Die drei Ursprungsorte sind Beispiele: Bei Patienten hängt die Form auch von der Lage des Herzens und von Narben ab.
+Ausflusstrakt der rechten Kammer (<b>RVOT</b>), unterhalb der Pulmonalklappe. Das ist der häufigste Ursprungsort bei gesundem Herzen. In V1 ist der QRS negativ wie bei einem Linksschenkelblock, und er wird erst spät positiv, etwa in V4 und V5. In II, III und aVF ist er positiv, weil die Front nach unten zu den Füßen läuft.
+Ausflusstrakt der linken Kammer (<b>LVOT</b>), unterhalb der Aortenklappe. Auch hier sind II, III und aVF positiv, aber in V1 ist schon eine deutliche R-Zacke zu sehen, und der QRS wird früher positiv, etwa in V3. Bei Patienten sehen sich die beiden Ausflusstrakte sehr ähnlich, und oft reicht das EKG allein nicht aus, um sie zu unterscheiden.
+<b>Spitze der linken Kammer.</b> Die Front läuft nach oben zur Herzbasis, deshalb ist der QRS in II, III und aVF negativ und in aVR positiv. In V1 ist er positiv wie bei einem Rechtsschenkelblock, und von V4 bis V6 ist er überwiegend negativ.
+Extremitätenelektroden
+Richtig angelegt
+Arme vertauscht
+Rechter Arm und linkes Bein vertauscht
+Linker Arm und linkes Bein vertauscht
+Rechter Arm und rechtes Bein vertauscht
+Linker Arm und rechtes Bein vertauscht
+Elektroden vertauscht
+Elektroden wieder richtig anlegen
+I steht auf dem Kopf, II und III sind miteinander vertauscht, ebenso aVR und aVL. aVF bleibt gleich. Das kann wie eine Dextrokardie aussehen, aber die Brustwandableitungen ändern sich nicht.
+II steht auf dem Kopf, I und III stehen auf dem Kopf und sind miteinander vertauscht, aVR und aVF sind vertauscht. aVL bleibt gleich. Bei einem normalen Schlag werden I, II, III und aVF negativ und aVR positiv.
+III steht auf dem Kopf, I und II sind miteinander vertauscht, ebenso aVL und aVF. aVR bleibt gleich. Das fällt kaum auf: Ein Hinweis ist eine P-Welle, die in I höher ist als in II.
+II wird fast zu einer flachen Linie, weil ihre beiden Elektroden an den Beinen liegen. I zeigt die umgekehrte Ableitung III, aVR und aVF sind gleich. Auch die Brustwandableitungen ändern sich etwas.
+III wird fast zu einer flachen Linie, weil ihre beiden Elektroden an den Beinen liegen. I und II sind gleich, ebenso aVL und aVF. Auch die Brustwandableitungen ändern sich etwas.
+Bei dieser Vertauschung ändert sie sich etwas, weil sich der gemeinsame Bezugspunkt der Brustwandableitungen verschiebt.
+Bei dieser Vertauschung bleibt sie gleich.
+Bei dieser Vertauschung ist sie eine flache Linie.
+Bei dieser Vertauschung zeigt sie Ableitung {x}.
+Bei dieser Vertauschung zeigt sie die umgekehrte Ableitung {x}.
+Bei dieser Vertauschung zeigt sie Ableitung {x} in halber Höhe.
+<b>Vertauschte Elektroden.</b> Du wählst sie im Menü der Ableitungen. Jede Ableitung wird danach neu berechnet, wo ihre Elektroden wirklich liegen. Für beide Beine wird dasselbe Potenzial angenommen, deshalb ist die flache Linie hier perfekt; bei einem Patienten bleibt ein kleiner Ausschlag.

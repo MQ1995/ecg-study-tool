@@ -178,9 +178,7 @@ L’impulsion tourne dans un petit circuit à l’intérieur du nœud AV. À cha
 QRS fin, très régulier, environ 175/min. L’onde P tombe dans le QRS ou juste après : souvent on ne la voit pas, ou bien elle donne un petit crochet à la fin du QRS, positif en V1 (pseudo-r′).
 Le circuit dans le nœud n’est pas simulé : on ne voit ici que ses deux sorties, oreillettes et ventricules.
 Extrasystole ventriculaire
-Un point du ventricule, ici sous la valve pulmonaire, se déclenche en avance. Le front avance de cellule en cellule, sans le réseau rapide. L’onde P suivante trouve les ventricules réfractaires.
 Un QRS prématuré, large et de forme différente, sans onde P avant lui. Puis une pause : le battement suivant arrive au moment attendu (pause compensatrice). Le pouls de ce battement prématuré est faible.
-Le foyer est fixe et l’onde P qui suit l’extrasystole reste cachée dans l’onde T.
 Tachycardie ventriculaire monomorphe
 Un circuit ou un foyer dans une paroi du ventricule gauche, d’habitude près d’une cicatrice, commande le cœur à environ 170/min. Les oreillettes continuent de leur côté.
 QRS larges (plus de 120 ms), tous identiques et réguliers. Les ondes P, quand on les voit, n’ont pas de rapport avec les QRS. Le volume et le pouls diminuent ; le pouls peut être absent.
@@ -359,7 +357,6 @@ Choisis un rythme
 Thème sombre
 Par où voulez-vous commencer ?
 Leçons guidées
-Vingt leçons courtes, de zéro aux cas cliniques.
 Simulation
 Un cœur en 3D à explorer librement : 21 rythmes et 12 dérivations.
 Apprendre
@@ -391,3 +388,35 @@ poumon droit
 poumon gauche
 <b>Cercle des axes.</b> L’axe du QRS est calculé à partir des amplitudes en I et aVF. Il est considéré comme normal entre −30° et +90°.
 <b>Coupe transversale.</b> Le cœur, les os et la peau sont une vraie coupe du modèle, juste sous V1 et V2, vue depuis les pieds comme au scanner. Le contour des poumons est reconstruit à partir des côtes. Toutes les électrodes sont dessinées sur le même plan, mais de V3 à V6 elles se trouvent en réalité plus bas.
+Vingt et une leçons courtes, des bases aux cas cliniques.
+Point de départ
+Chambre de chasse droite
+Chambre de chasse gauche
+Apex gauche
+Ouvrez les 12 dérivations pour comparer les formes.
+Un point du ventricule s’active prématurément. Le front avance de cellule en cellule, sans le réseau rapide. L’onde P suivante trouve les ventricules en période réfractaire.
+Le foyer est fixe et l’onde P qui suit l’extrasystole reste cachée dans l’onde T. Les trois sites sont des exemples : chez les patients, la forme dépend aussi de la position du cœur et des cicatrices.
+Chambre de chasse du ventricule droit (<b>RVOT</b>), sous la valve pulmonaire. C’est le site le plus fréquent dans les cœurs sains. En V1, le QRS est négatif, comme dans un bloc de branche gauche, et il devient positif tard, vers V4 et V5. En D2, D3 et aVF, il est positif, car le front descend vers les pieds.
+Chambre de chasse du ventricule gauche (<b>LVOT</b>), sous la valve aortique. Ici aussi, D2, D3 et aVF sont positives, mais il y a déjà une onde R nette en V1 et le QRS devient positif plus tôt, autour de V3. Chez les patients, les deux chambres de chasse se ressemblent beaucoup et l’ECG seul ne suffit souvent pas à les distinguer.
+<b>Apex du ventricule gauche.</b> Le front remonte vers la base du cœur, donc le QRS est négatif en D2, D3 et aVF et positif en aVR. En V1, il est positif, comme dans un bloc de branche droit, et de V4 à V6 il est surtout négatif.
+Électrodes des membres
+Bien placées
+Bras inversés
+Bras droit et jambe gauche inversés
+Bras gauche et jambe gauche inversés
+Bras droit et jambe droite inversés
+Bras gauche et jambe droite inversés
+Électrodes inversées
+Remettre les électrodes à leur place
+D1 est inversée, D2 et D3 échangent leurs places, tout comme aVR et aVL. aVF reste identique. On peut croire à une dextrocardie, mais les précordiales ne changent pas.
+D2 est inversée, D1 et D3 s’inversent et échangent leurs places, aVR et aVF échangent leurs places. aVL reste identique. Dans un battement normal, D1, D2, D3 et aVF deviennent négatives et aVR positive.
+D3 est inversée, D1 et D2 échangent leurs places, tout comme aVL et aVF. aVR reste identique. Cela se remarque peu : un indice est une onde P plus haute en D1 qu’en D2.
+D2 devient presque une ligne plate, car ses deux électrodes sont toutes les deux sur les jambes. D1 montre D3 inversée, aVR et aVF sont identiques. Les précordiales changent un peu elles aussi.
+D3 devient presque une ligne plate, car ses deux électrodes sont toutes les deux sur les jambes. D1 et D2 sont identiques, tout comme aVL et aVF. Les précordiales changent un peu elles aussi.
+Avec cette inversion, elle change un peu, car la référence commune des précordiales se déplace.
+Avec cette inversion, elle reste identique.
+Avec cette inversion, c’est une ligne plate.
+Avec cette inversion, elle enregistre {x}.
+Avec cette inversion, elle enregistre {x} à l’envers.
+Avec cette inversion, elle enregistre {x} avec une amplitude réduite de moitié.
+<b>Électrodes inversées.</b> Le choix se fait dans le menu des dérivations. Chaque dérivation est recalculée à partir de l’endroit où se trouvent réellement ses électrodes. Les deux jambes sont considérées comme étant au même potentiel, la ligne plate est donc parfaite ici ; chez un patient, il reste une petite oscillation.

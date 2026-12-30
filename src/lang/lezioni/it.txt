@@ -179,7 +179,6 @@ Tachicardia ventricolare, torsione, FV
 Riconoscerli in V1 e V6
 Ischemia e infarto
 Riconoscere la parete colpita e le urgenze
-Potassio, QT, pacemaker
 Altre alterazioni da riconoscere
 Casi clinici
 Dieci pazienti da valutare
@@ -203,7 +202,6 @@ Prossima lezione
 Alle lezioni
 Avanti
 Impara l’ECG da zero
-Venti lezioni brevi con esercizi, dalla cellula del cuore alla lettura di un ECG a 12 derivazioni.
 Riprendi: {0}
 Continua: {0}
 Comincia
@@ -1015,8 +1013,6 @@ Bicamerale
 Ci sono <b>due spike</b>, uno prima della P e uno prima del QRS.
 Mancata cattura
 <b>Lo spike non è seguito dal QRS.</b> Lo stimolo viene erogato ma il muscolo non risponde. Controlla subito il paziente e il polso, poi avvisa il medico, perché l’elettrocatetere può essersi spostato.
-Mancato sensing
-Il pacemaker <b>non rileva</b> i battiti del paziente e gli spike cadono a caso, sul QRS, sulla T o nelle pause. Avvisa il medico, perché uno stimolo sulla T può scatenare un’aritmia.
 Il potassio
 Il potenziale di riposo delle cellule dipende dal potassio. Quando il suo valore nel sangue cambia, cambia anche il tracciato. Muovi il cursore per vedere come.
 Potassio nel sangue
@@ -1053,7 +1049,6 @@ Il pacemaker funziona bene
 Alcuni stimoli non fanno contrarre il cuore
 Gli stimoli cadono nel momento sbagliato
 Dopo alcuni spike manca il QRS.
-Ora confrontalo con gli altri tipi di stimolazione.
 Tipo di stimolazione
 Quando gli spike non si vedono
 I pacemaker moderni usano impulsi molto piccoli, che il monitor può non mostrare. Se il paziente ha un pacemaker e il QRS è largo e regolare, controlla che sul monitor sia attivo il riconoscimento degli impulsi.
@@ -1244,3 +1239,60 @@ PR 260 ms
 PR 90 ms
 In <b>{0}</b> il + è a {1}.
 Pausa sinusale
+Ventuno lezioni brevi con esercizi, dalla cellula del cuore alla lettura di un ECG a 12 derivazioni.
+Potassio e QT
+Spike, cattura e sensibilità
+Lo spike
+La posizione dello spike dice quale camera viene stimolata.
+La mancata cattura
+Stimolare solo quando serve
+Di solito il pacemaker ascolta il cuore e interviene solo se il battito manca. Questo si trova nel ventricolo ed è impostato a 60 al minuto.
+Dopo due battiti il nodo AV smette di condurre. Quanto aspetta il pacemaker prima di stimolare?
+Mezzo secondo
+Un secondo
+Tre secondi
+A 60 al minuto l’intervallo è di un secondo. Il <b>timer</b> parte dall’ultimo QRS e, se arriva alla fine, il pacemaker stimola.
+Quando ricompare un QRS del paziente il timer riparte da zero e lo stimolo non parte. Questa modalità si chiama <b>VVI</b>: stimola il ventricolo, ascolta il ventricolo e si <b>inibisce</b> quando sente un battito.
+La staccionata
+Il pacemaker sta dietro una staccionata e vede solo le onde che la superano. Deve vedere i <b>QRS</b>, alti come alberi, ma non le <b>P</b> e le <b>T</b>, basse come cespugli.
+L’altezza della staccionata è la <b>sensibilità</b>, in millivolt. Trascinala e guarda che cosa cambia.
+Trova l’altezza giusta
+Abbassala finché il pacemaker non stimola più
+Perché i QRS stimolati non hanno il nome
+Dopo ogni QRS e dopo ogni stimolo il pacemaker ignora i segnali per circa un quarto di secondo. È il <b>periodo refrattario</b>, e serve a non contare due volte lo stesso battito.
+<b>Undersensing.</b> La staccionata copre tutto e il pacemaker non vede nemmeno i QRS. Crede che il cuore sia fermo e stimola a ritmo fisso, anche sopra le T.
+<b>Altezza giusta.</b> Il pacemaker vede i QRS e non le altre onde. Tace quando il cuore batte da solo e stimola quando i QRS mancano.
+<b>Oversensing.</b> Il pacemaker vede anche le T e le conta come battiti. Il timer riparte a ogni T e gli stimoli arrivano in ritardo.
+<b>Oversensing.</b> Il pacemaker vede anche le P e le conta come battiti. Il timer riparte sempre, nessuno stimolo parte e i ventricoli restano fermi per più di 3 secondi.
+Il numero va al contrario
+Sul monitor gli spike cadono a caso, anche sulle T. Il pacemaker temporaneo ha la sensibilità a 10 mV e i QRS che sente sono di 8 mV. Come deve cambiare il numero?
+Va alzato, per esempio a 15 mV
+Va abbassato, per esempio a 4 mV
+Va bene così, si alza la frequenza
+La staccionata è più alta dei QRS e va abbassata. <b>Un numero più piccolo rende il pacemaker più sensibile.</b>
+Il valore più alto a cui il pacemaker sente ancora tutti i QRS si misura durante il controllo e si chiama <b>soglia di sensing</b>. Di solito la sensibilità si imposta alla metà, qui 4 mV, per avere un margine se il segnale si riduce.
+Una pausa senza spike
+Un paziente operato al cuore ha un pacemaker temporaneo. Il monitor mostra pause di oltre 3 secondi <b>senza spike</b>, e nelle pause il paziente ha capogiri. Che cosa sospetti?
+Undersensing
+Oversensing
+Il pacemaker doveva stimolare e non lo ha fatto, perché scambia altri segnali per battiti. Nella mancata cattura gli spike ci sarebbero, ma senza QRS.
+<b>In reparto.</b> Guarda il paziente, controlla il polso e chiama subito aiuto. Controlla che cavi e connettori siano ben collegati e che la batteria sia carica, e tieni pronto il pacemaker esterno. Sensibilità e modalità si cambiano solo su indicazione del medico o secondo il protocollo. In questo caso il numero va <b>alzato</b>; se le pause continuano, il medico può passare per poco a una stimolazione fissa, che non ascolta il cuore.
+Guarda gli spike e i QRS, e scegli la risposta.
+Gli spike compaiono solo quando manca il QRS, e ognuno è seguito da un QRS.
+Ci sono spike senza QRS, con il muscolo pronto a rispondere.
+Gli spike cadono anche subito dopo i QRS del paziente, sulle T.
+C’è una lunga pausa e nessuno spike.
+Funziona bene
+<b>Undersensing</b>: la staccionata è troppo alta. Il pacemaker non vede i QRS e stimola quando non deve, con il rischio di colpire una T. Il numero va abbassato.
+<b>Oversensing</b>: la staccionata è troppo bassa. Il pacemaker scambia altri segnali per QRS e non stimola quando deve. Il numero va alzato.
+<b>Meno millivolt significa più sensibile.</b>
+Davanti a una pausa conta prima il paziente: polso, coscienza, aiuto.
+Sensibilità del pacemaker
+Sensibilità
+Dentro il ventricolo
+Timer del pacemaker
+ECG
+sulla T
+pausa di {0} s
+tracciato schematico, valori di esempio
+Riconosci il problema

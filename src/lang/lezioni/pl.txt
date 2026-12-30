@@ -179,7 +179,6 @@ Częstoskurcz komorowy, torsade, VF
 Rozpoznawanie w V1 i V6
 Niedokrwienie i zawał
 Rozpoznawanie zajętej ściany i stanów nagłych
-Potas, QT, stymulator
 Inne zmiany, które trzeba rozpoznać
 Przypadki kliniczne
 Dziesięcioro pacjentów do oceny
@@ -203,7 +202,6 @@ Następna lekcja
 Do listy lekcji
 Dalej
 Naucz się EKG od podstaw
-Dwadzieścia krótkich lekcji z ćwiczeniami, od komórki serca do odczytania 12-odprowadzeniowego EKG.
 Wróć do: {0}
 Kontynuuj: {0}
 Zacznij
@@ -1015,8 +1013,6 @@ Dwujamowa
 Widać <b>dwie iglice</b>, jedną przed załamkiem P i jedną przed zespołem QRS.
 Nieskuteczna
 <b>Po iglicy nie ma zespołu QRS.</b> Impuls stymulatora jest wysyłany, ale mięsień nie odpowiada. Natychmiast sprawdź pacjenta i tętno, a potem powiadom lekarza, bo elektroda stymulatora mogła się przemieścić.
-Zaburzone sterowanie
-Stymulator <b>nie wykrywa</b> własnych pobudzeń serca pacjenta i iglice pojawiają się przypadkowo: na zespole QRS, na załamku T lub w pauzach. Powiadom lekarza, bo impuls trafiający w załamek T może wywołać arytmię.
 Potas
 Potencjał spoczynkowy komórek zależy od potasu. Gdy zmienia się jego stężenie we krwi, zmienia się także zapis. Przesuwaj suwak, aby zobaczyć jak.
 Potas we krwi
@@ -1053,7 +1049,6 @@ Stymulator działa prawidłowo
 Niektóre impulsy nie wywołują skurczu serca
 Impulsy trafiają w niewłaściwy moment
 Po niektórych iglicach brakuje zespołu QRS.
-Teraz porównaj ten zapis z innymi rodzajami stymulacji.
 Rodzaj stymulacji
 Gdy iglic nie widać
 Nowoczesne stymulatory używają bardzo małych impulsów, których monitor może nie pokazywać. Jeśli pacjent ma stymulator, a QRS jest szeroki i miarowy, sprawdź, czy w monitorze włączono wykrywanie impulsów stymulatora.
@@ -1244,3 +1239,60 @@ PQ 260 ms
 PQ 90 ms
 W <b>{0}</b> biegun + leży pod kątem {1}.
 Pauza zatokowa
+Dwadzieścia jeden krótkich lekcji z ćwiczeniami, od komórki serca do odczytu 12-odprowadzeniowego EKG.
+Potas i QT
+Iglice, skuteczność stymulacji i czułość
+Iglica
+Położenie iglicy wskazuje, która jama serca jest stymulowana.
+Nieskuteczna stymulacja
+Stymulacja tylko w razie potrzeby
+Zwykle stymulator śledzi pracę serca i włącza się tylko wtedy, gdy brakuje uderzenia. Ten znajduje się w komorze i jest ustawiony na 60 na minutę.
+Po dwóch uderzeniach węzeł AV przestaje przewodzić. Jak długo stymulator czeka, zanim wyśle impuls?
+Pół sekundy
+Jedną sekundę
+Trzy sekundy
+Przy 60 na minutę odstęp wynosi jedną sekundę. <b>Zegar</b> rusza od ostatniego zespołu QRS, a gdy dojdzie do końca, stymulator wysyła impuls.
+Gdy znów pojawia się własny zespół QRS pacjenta, zegar rusza od zera i impuls nie zostaje wysłany. Ten tryb nazywa się <b>VVI</b>: stymulator pobudza komorę, odbiera sygnały z komory i jest <b>hamowany</b>, gdy wykryje pobudzenie.
+Płot
+Stymulator stoi za płotem i widzi tylko załamki, które wystają ponad niego. Musi widzieć zespoły <b>QRS</b>, wysokie jak drzewa, ale nie załamki <b>P</b> i <b>T</b>, niskie jak krzaki.
+Wysokość płotu to <b>czułość</b>, wyrażona w miliwoltach. Przeciągnij płot i zobacz, co się zmienia.
+Znajdź właściwą wysokość
+Obniżaj płot, aż stymulator przestanie stymulować
+Dlaczego stymulowane zespoły QRS nie mają podpisu
+Po każdym zespole QRS i po każdym impulsie stymulator przez około ćwierć sekundy ignoruje sygnały. To <b>okres refrakcji</b>, dzięki któremu to samo pobudzenie nie jest liczone dwa razy.
+<b>Undersensing.</b> Płot zasłania wszystko i stymulator nie widzi nawet zespołów QRS. Zachowuje się tak, jakby serce stanęło, i stymuluje ze stałą częstością, także na załamkach T.
+<b>Właściwa wysokość.</b> Stymulator widzi zespoły QRS, ale nie widzi innych załamków. Milczy, gdy serce bije samo, i stymuluje, gdy brakuje zespołów QRS.
+<b>Oversensing.</b> Stymulator widzi także załamki T i liczy je jako uderzenia. Zegar rusza od nowa przy każdym załamku T i impulsy pojawiają się z opóźnieniem.
+<b>Oversensing.</b> Stymulator widzi także załamki P i liczy je jako uderzenia. Zegar ciągle rusza od nowa, żaden impuls nie zostaje wysłany i komory nie kurczą się przez ponad 3 sekundy.
+Liczba działa odwrotnie
+Na monitorze iglice pojawiają się przypadkowo, także na załamkach T. Czułość stymulatora czasowego jest ustawiona na 10 mV, a docierające do niego zespoły QRS mają 8 mV. Jak trzeba zmienić tę liczbę?
+Trzeba ją zwiększyć, na przykład do 15 mV
+Trzeba ją zmniejszyć, na przykład do 4 mV
+Może zostać, trzeba zwiększyć częstość stymulacji
+Płot jest wyższy niż zespoły QRS i trzeba go obniżyć. <b>Mniejsza liczba oznacza, że stymulator jest bardziej czuły.</b>
+Najwyższą wartość, przy której stymulator wykrywa jeszcze wszystkie zespoły QRS, mierzy się podczas kontroli i nazywa <b>progiem sterowania</b>. Czułość ustawia się zwykle na połowę tej wartości, tutaj 4 mV, aby zachować margines na wypadek osłabienia sygnału.
+Pauza bez iglic
+Pacjent po operacji serca ma stymulator czasowy. Na monitorze widać pauzy dłuższe niż 3 sekundy <b>bez iglic</b>, a w czasie pauz pacjent ma zawroty głowy. Co podejrzewasz?
+Undersensing
+Oversensing
+Stymulator powinien był wysłać impuls, ale tego nie zrobił, bo bierze inne sygnały za uderzenia serca. Przy nieskutecznej stymulacji iglice byłyby widoczne, ale bez zespołów QRS.
+<b>Na oddziale.</b> Spójrz na pacjenta, sprawdź tętno i natychmiast wezwij pomoc. Sprawdź, czy przewody i złącza są dobrze podłączone, a bateria naładowana, i miej w pogotowiu stymulator zewnętrzny (przezskórny). Czułość i tryb zmienia się tylko na zlecenie lekarza lub zgodnie z protokołem. W tym przypadku liczbę trzeba <b>zwiększyć</b>; jeśli pauzy się utrzymują, lekarz może na krótko przełączyć stymulator na stymulację asynchroniczną, o stałej częstości, która nie uwzględnia własnej pracy serca.
+Przyjrzyj się iglicom i zespołom QRS, a potem wybierz odpowiedź.
+Iglice pojawiają się tylko wtedy, gdy brakuje zespołu QRS, i po każdej następuje QRS.
+Są iglice bez zespołu QRS, choć mięsień był gotowy do odpowiedzi.
+Iglice pojawiają się także tuż po własnych zespołach QRS pacjenta, na załamkach T.
+Jest długa pauza i ani jednej iglicy.
+Działa prawidłowo
+<b>Undersensing</b>: płot jest za wysoki. Stymulator nie widzi zespołów QRS i stymuluje, kiedy nie powinien, z ryzykiem trafienia w załamek T. Liczbę trzeba zmniejszyć.
+<b>Oversensing</b>: płot jest za niski. Stymulator bierze inne sygnały za zespoły QRS i nie stymuluje, kiedy powinien. Liczbę trzeba zwiększyć.
+<b>Mniej miliwoltów oznacza większą czułość.</b>
+Gdy pojawia się pauza, najważniejszy jest pacjent: tętno, przytomność, wezwanie pomocy.
+Czułość stymulatora
+Czułość
+Wewnątrz komory
+Zegar stymulatora
+EKG
+na T
+pauza {0} s
+zapis schematyczny, wartości przykładowe
+Rozpoznaj problem

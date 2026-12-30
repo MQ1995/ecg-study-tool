@@ -178,9 +178,7 @@ El impulso gira en un pequeño circuito dentro del nodo AV. En cada vuelta activ
 QRS estrecho, muy regular, unos 175/min. La P cae dentro del QRS o justo después: a menudo no se ve, o bien produce una pequeña muesca al final del QRS, positiva en V1 (pseudo-r′).
 El circuito en el nodo no se simula: aquí solo se ven sus dos salidas, aurículas y ventrículos.
 Extrasístole ventricular
-Un punto del ventrículo, aquí debajo de la válvula pulmonar, se dispara antes de tiempo. El frente avanza de célula a célula, sin la red rápida. La P siguiente encuentra los ventrículos refractarios.
 Un QRS prematuro, ancho y de forma distinta, sin una P delante. Después, una pausa: el latido siguiente llega cuando se esperaba (pausa compensadora). El pulso de ese latido prematuro es débil.
-El foco es fijo y la P posterior a la extrasístole queda oculta en la T.
 Taquicardia ventricular monomorfa
 Un circuito o un foco en una pared del ventrículo izquierdo, normalmente cerca de una cicatriz, dirige el corazón a unos 170/min. Las aurículas siguen por su cuenta.
 QRS anchos (más de 120 ms), todos iguales y regulares. Las P, cuando se ven, no guardan relación con los QRS. El volumen y el pulso disminuyen; puede no haber pulso.
@@ -359,7 +357,6 @@ Elige un ritmo
 Tema oscuro
 ¿Por dónde quieres empezar?
 Lecciones guiadas
-Veinte lecciones breves, desde cero hasta los casos clínicos.
 Simulación
 Un corazón en 3D para explorar libremente: 21 ritmos y 12 derivaciones.
 Aprender
@@ -391,3 +388,35 @@ pulmón derecho
 pulmón izquierdo
 <b>Círculo de los ejes.</b> El eje del QRS se calcula a partir de las amplitudes en I y aVF. Se considera normal entre −30° y +90°.
 <b>Corte transversal.</b> El corazón, los huesos y la piel son un corte real del modelo, justo por debajo de V1 y V2, visto desde los pies como en una TC. El contorno de los pulmones está reconstruido a partir de las costillas. Todos los electrodos se dibujan en el mismo plano, pero de V3 a V6 están en realidad más abajo.
+Veintiuna lecciones breves, desde cero hasta los casos clínicos.
+Dónde se origina
+Tracto de salida derecho
+Tracto de salida izquierdo
+Ápex izquierdo
+Abre las 12 derivaciones para comparar las formas.
+Un punto del ventrículo se activa antes de tiempo. El frente avanza de célula a célula, sin la red rápida. La P siguiente encuentra los ventrículos refractarios.
+El foco es fijo y la P que sigue a la extrasístole queda oculta en la T. Las tres localizaciones son ejemplos: en los pacientes la forma depende también de la posición del corazón y de las cicatrices.
+Tracto de salida del ventrículo derecho (<b>TSVD</b>), por debajo de la válvula pulmonar. Es la localización más frecuente en los corazones sanos. En V1 el QRS es negativo, como en un bloqueo de rama izquierda, y se hace positivo tarde, hacia V4 y V5. En DII, DIII y aVF es positivo, porque el frente baja hacia los pies.
+Tracto de salida del ventrículo izquierdo (<b>TSVI</b>), por debajo de la válvula aórtica. También aquí DII, DIII y aVF son positivas, pero en V1 ya hay una R evidente y el QRS se hace positivo antes, alrededor de V3. En los pacientes los dos tractos de salida se parecen mucho y a menudo el ECG por sí solo no basta para distinguirlos.
+<b>Ápex del ventrículo izquierdo.</b> El frente sube hacia la base del corazón, así que el QRS es negativo en DII, DIII y aVF y positivo en aVR. En V1 es positivo, como en un bloqueo de rama derecha, y de V4 a V6 es sobre todo negativo.
+Electrodos de las extremidades
+Bien colocados
+Brazos intercambiados
+Brazo derecho y pierna izquierda intercambiados
+Brazo izquierdo y pierna izquierda intercambiados
+Brazo derecho y pierna derecha intercambiados
+Brazo izquierdo y pierna derecha intercambiados
+Electrodos intercambiados
+Volver a colocar los electrodos en su sitio
+DI está invertida, DII y DIII se intercambian entre sí, igual que aVR y aVL. aVF no cambia. Puede parecer una dextrocardia, pero las precordiales no cambian.
+DII está invertida, DI y DIII se invierten y se intercambian entre sí, aVR y aVF se intercambian. aVL no cambia. En un latido normal DI, DII, DIII y aVF se vuelven negativas y aVR positiva.
+DIII está invertida, DI y DII se intercambian entre sí, igual que aVL y aVF. aVR no cambia. Es fácil que pase inadvertido: un indicio es una P más alta en DI que en DII.
+DII se convierte casi en una línea plana, porque sus dos electrodos están en las piernas. DI muestra DIII invertida, y aVR y aVF son iguales. También cambian un poco las precordiales.
+DIII se convierte casi en una línea plana, porque sus dos electrodos están en las piernas. DI y DII son iguales, y también aVL y aVF. También cambian un poco las precordiales.
+Con este intercambio cambia un poco, porque se desplaza la referencia común de las precordiales.
+Con este intercambio no cambia.
+Con este intercambio es una línea plana.
+Con este intercambio registra {x}.
+Con este intercambio registra {x} invertida.
+Con este intercambio registra {x} con la mitad de altura.
+<b>Electrodos intercambiados.</b> Se eligen en el menú de las derivaciones. Cada derivación se recalcula a partir del punto en el que están realmente sus electrodos. Se considera que las dos piernas tienen el mismo potencial, así que aquí la línea plana es perfecta; en un paciente queda una pequeña oscilación.
