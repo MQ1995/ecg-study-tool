@@ -420,3 +420,6 @@ Bei dieser Vertauschung zeigt sie Ableitung {x}.
 Bei dieser Vertauschung zeigt sie die umgekehrte Ableitung {x}.
 Bei dieser Vertauschung zeigt sie Ableitung {x} in halber Höhe.
 <b>Vertauschte Elektroden.</b> Du wählst sie im Menü der Ableitungen. Jede Ableitung wird danach neu berechnet, wo ihre Elektroden wirklich liegen. Für beide Beine wird dasselbe Potenzial angenommen, deshalb ist die flache Linie hier perfekt; bei einem Patienten bleibt ein kleiner Ausschlag.
+Nicht übergeleitete P-Welle
+Der Impuls bleibt im AV-Knoten stecken. Die Kammern folgen dem Ersatzrhythmus: Kommt ein QRS, hängt er nicht von dieser P-Welle ab.
+Die Vorhöfe kontrahieren sich für sich allein, ohne Abstimmung mit den Kammern.

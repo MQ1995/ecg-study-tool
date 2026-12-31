@@ -590,7 +590,7 @@ function update(){
  trail.visible=st.trail;trailTo(t);
  if(st.loc){const cv_=cells(t);regs.forEach((r,i)=>{const o=[0,0,0];for(let k=0;k<r.e.length;k+=3){const ty=H.typ[r.e[k]];o[r.e[k+2]]-=(ty===2?PAR.gV:PAR.gA)*GR.h*(cv_[r.e[k+1]]-cv_[r.e[k]])}locA[i].set(r.p,vec(o).multiplyScalar(VSC*3.2),.2)})}else locA.forEach(q=>q.g.visible=false);
  const ph=SC.phase(t),key=SC.id+ph[0]+t.toFixed(0);if(key!==phL){phL=key;racconta(ph)}
- const mv=at(SC.S[st.lead],t);$('lead-v').textContent=(mv<0?'−':'+')+dec(Math.abs(mv).toFixed(2))+' mV';
+ const mv=at(SC.S[st.lead],t);$('lead-v').textContent=(Math.abs(mv)<.005?'':mv<0?'−':'+')+dec(Math.abs(mv).toFixed(2))+' mV';
  const pv=at(SC.PROJ[st.lead],t);$('lead-x').textContent=tr(Math.abs(mv)>=.1&&pv*mv<=0?LX[0]:Math.abs(mv)<.035?LX[1]:mv>0?LX[2]:LX[3]);
  $('val').textContent=tr(VALV[m>.5?(a>.5?3:0):(a>.5?2:1)]);if(st.play)$('lead-x').textContent='';$('ms').textContent=SC.single?Math.round(t)+' ms':dec((st.t/1000).toFixed(2))+' s';
  const r=$('time');r.max=span()-1;r.value=st.t;r.style.setProperty('--p',(st.t/r.max).toFixed(4));const vt=Math.round(t)+' ms, '+tr(ph[0]);r.setAttribute('aria-valuetext',vt);const fo=$('foglio');fo.setAttribute('aria-valuemax',r.max);fo.setAttribute('aria-valuenow',Math.round(st.t));fo.setAttribute('aria-valuetext',vt);

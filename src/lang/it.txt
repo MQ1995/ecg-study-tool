@@ -420,3 +420,6 @@ Con questo scambio registra {x}.
 Con questo scambio registra {x} capovolta.
 Con questo scambio registra {x}, alta la metà.
 <b>Elettrodi scambiati.</b> Si scelgono nel menu delle derivazioni. Ogni derivazione è ricalcolata dal punto in cui si trovano davvero i suoi elettrodi. Le due gambe sono considerate allo stesso potenziale, quindi la linea piatta qui è perfetta; in un paziente resta una piccola oscillazione.
+P non condotta
+L’impulso si ferma nel nodo AV. I ventricoli seguono il ritmo di scappamento: se arriva un QRS, non dipende da questa P.
+Gli atri si contraggono per conto loro, senza coordinarsi con i ventricoli.

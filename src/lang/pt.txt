@@ -420,3 +420,6 @@ Com esta troca, registra {x}.
 Com esta troca, registra {x} invertida.
 Com esta troca, registra {x} com metade da altura.
 <b>Eletrodos trocados.</b> São escolhidos no menu das derivações. Cada derivação é recalculada a partir do ponto em que seus eletrodos realmente estão. As duas pernas são consideradas no mesmo potencial, por isso a linha reta aqui é perfeita; em um paciente resta uma pequena oscilação.
+P não conduzida
+O impulso para no nó AV. Os ventrículos seguem o ritmo de escape: se aparecer um QRS, ele não depende desta P.
+Os átrios se contraem por conta própria, sem coordenação com os ventrículos.

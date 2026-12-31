@@ -420,3 +420,6 @@ Przy tej zamianie rejestruje odprowadzenie {x}.
 Przy tej zamianie rejestruje odwrócone odprowadzenie {x}.
 Przy tej zamianie rejestruje odprowadzenie {x} o połowę niższe.
 <b>Zamienione elektrody.</b> Wybiera się je w menu odprowadzeń. Każde odprowadzenie jest obliczane na nowo na podstawie miejsca, w którym naprawdę znajdują się jego elektrody. Przyjęto, że obie nogi mają ten sam potencjał, więc płaska linia jest tutaj idealna; u pacjenta pozostają niewielkie wahania.
+Nieprzewiedziony załamek P
+Impuls zatrzymuje się w węźle AV. Komory pracują w rytmie zastępczym: jeśli pojawi się QRS, nie zależy on od tego załamka P.
+Przedsionki kurczą się niezależnie, bez koordynacji z komorami.

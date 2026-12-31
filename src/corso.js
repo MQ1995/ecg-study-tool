@@ -172,7 +172,7 @@ function disegnaFoglio(o){const c=$('c-strip');if(!o||c.clientHeight<40)return;c
  // colonne: un solo complesso per ogni derivazione, alto quanto l'ombra
  else if(o.tipo==='colonne'){carta(g,w,h,0,q,y0);const n=o.v.length,cw=w/n;o.v.forEach((e,i)=>{const x0=i*cw;if(i){g.strokeStyle=css('--ink2');g.globalAlpha=.5;g.beginPath();g.moveTo(x0,0);g.lineTo(x0,h);g.stroke();g.globalAlpha=1}nome(e.n,x0+14,18,16);const m=x0+cw/2,s=Math.min(26,cw*.09);g.strokeStyle=css('--trace');g.lineWidth=2.6;g.globalAlpha=e.no?.35:1;g.beginPath();g.moveTo(x0+cw*.16,y0);if(e.no){g.setLineDash([2,7]);g.lineTo(x0+cw*.84,y0);g.stroke();g.setLineDash([]);g.globalAlpha=1;return}
    const k=e.v*(o.k??1);g.lineTo(m-s,y0);g.lineTo(m-s*.65,y0+k*amp*.06);g.lineTo(m,y0-k*amp*.98);g.lineTo(m+s*.65,y0+k*amp*.1);g.lineTo(m+s,y0);g.lineTo(x0+cw*.84,y0);g.stroke();g.globalAlpha=1});if(o.nota)nota(o.nota)}}
-const virgola=x=>K.dec(x.toFixed(1).replace('.0','')),segno=v=>(v<-.005?'−':'+')+K.dec(Math.abs(v).toFixed(2))+' mV';
+const virgola=x=>K.dec(x.toFixed(1).replace('.0','')),segno=v=>(Math.abs(v)<.005?'':v<0?'−':'+')+K.dec(Math.abs(v).toFixed(2))+' mV';
 // segnale vero del ritmo in corso, in mV; t in ms, ripetuto ad anello
 const segnale=(l,t)=>K.at(K.sc().S[l],t);
 const DODICI=[['D1','aVR','V1','V4'],['D2','aVL','V2','V5'],['D3','aVF','V3','V6']];

@@ -420,3 +420,6 @@ Con este intercambio registra {x}.
 Con este intercambio registra {x} invertida.
 Con este intercambio registra {x} con la mitad de altura.
 <b>Electrodos intercambiados.</b> Se eligen en el menú de las derivaciones. Cada derivación se recalcula a partir del punto en el que están realmente sus electrodos. Se considera que las dos piernas tienen el mismo potencial, así que aquí la línea plana es perfecta; en un paciente queda una pequeña oscilación.
+P no conducida
+El impulso se detiene en el nodo AV. Los ventrículos siguen el ritmo de escape: si aparece un QRS, no depende de esta P.
+Las aurículas se contraen por su cuenta, sin coordinarse con los ventrículos.

@@ -420,3 +420,6 @@ Avec cette inversion, elle enregistre {x}.
 Avec cette inversion, elle enregistre {x} à l’envers.
 Avec cette inversion, elle enregistre {x} avec une amplitude réduite de moitié.
 <b>Électrodes inversées.</b> Le choix se fait dans le menu des dérivations. Chaque dérivation est recalculée à partir de l’endroit où se trouvent réellement ses électrodes. Les deux jambes sont considérées comme étant au même potentiel, la ligne plate est donc parfaite ici ; chez un patient, il reste une petite oscillation.
+Onde P non conduite
+L’impulsion s’arrête dans le nœud AV. Les ventricules suivent le rythme d’échappement : si un QRS apparaît, il ne dépend pas de cette onde P.
+Les oreillettes se contractent de leur côté, sans coordination avec les ventricules.

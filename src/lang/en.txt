@@ -420,3 +420,6 @@ With this swap it records {x}.
 With this swap it records {x} upside down.
 With this swap it records {x} at half height.
 <b>Swapped electrodes.</b> You choose them in the lead menu. Each lead is recalculated from where its electrodes really are. Both legs are treated as having the same potential, so the flat line here is perfect; in a patient a small ripple remains.
+Non-conducted P wave
+The impulse stops in the AV node. The ventricles follow the escape rhythm: if a QRS comes next, it is not caused by this P wave.
+The atria contract on their own, out of step with the ventricles.

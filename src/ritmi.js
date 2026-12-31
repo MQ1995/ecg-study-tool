@@ -91,9 +91,11 @@ function Ritmi(H,E){
     ['Giro nell’atrio destro','Il fronte gira attorno alla tricuspide e poi ricomincia. I ventricoli per ora sono a riposo.','Gli atri si contraggono rapidissimi e spingono poco.'],
     ['Fibrillazione ventricolare','Molti fronti si inseguono e si spezzano. Non c’è un vettore ordinato.','I ventricoli tremano: nessuna eiezione, nessun polso.'],
     ['Diastole con zona lesa','Le cellule lese sono meno polarizzate delle sane già a riposo. L’elettrocardiografo riporta comunque la linea a zero: la differenza si vede poi nel tratto ST.','I ventricoli si riempiono.'],
-    ['Nessuna attività','Nessuna cellula si attiva.','Cuore fermo: nessun polso.']];
+    ['Nessuna attività','Nessuna cellula si attiva.','Cuore fermo: nessun polso.'],
+    // BAV completo: i ventricoli hanno un ritmo loro, quindi un QRS può seguire la P per caso e non manca nessuna eiezione
+    ['P non condotta','L’impulso si ferma nel nodo AV. I ventricoli seguono il ritmo di scappamento: se arriva un QRS, non dipende da questa P.','Gli atri si contraggono per conto loro, senza coordinarsi con i ventricoli.']];
   function fase(s,V,A,def,t){if(def.fermo)return FASI[def.vuoto?11:9];const v=s.ev(t).v[0],a=s.ev(t).a[0];if(v){const u=t-v.o;if(u<v.m.max+4)return FASI[v.bad?5:4];if(u<v.m.max+300+(v.d||0))return FASI[6]}
-    if(def.atri==='fa')return FASI[7];if(def.atri==='fl')return FASI[8];if(a){const u=t-a.o;if(u<a.m.max+6)return FASI[1];if(a.salta&&u<a.m.max+260)return FASI[3];if(!a.salta&&u<222+(a.D||0))return FASI[2]}return FASI[s.lesa?10:0]}
+    if(def.atri==='fa')return FASI[7];if(def.atri==='fl')return FASI[8];if(a){const u=t-a.o;if(u<a.m.max+6)return FASI[1];if(a.salta&&u<a.m.max+260)return FASI[def.diss?12:3];if(!a.salta&&u<222+(a.D||0))return FASI[2]}return FASI[s.lesa?10:0]}
 
   // ---------------------------------------------------------------- automa eccitabile (FA e FV)
   // Ogni cella si attiva se una vicina attiva la raggiunge quando ha finito il periodo refrattario.

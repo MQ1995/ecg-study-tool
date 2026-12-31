@@ -420,3 +420,6 @@ Bu karışıklıkta {x} derivasyonunu kaydeder.
 Bu karışıklıkta {x} derivasyonunu ters dönmüş olarak kaydeder.
 Bu karışıklıkta {x} derivasyonunu yarı yükseklikte kaydeder.
 <b>Karışmış elektrotlar.</b> Derivasyon menüsünden seçilir. Her derivasyon, elektrotlarının gerçekte bulunduğu yere göre yeniden hesaplanır. İki bacağın aynı potansiyelde olduğu varsayılır, bu yüzden düz çizgi burada kusursuzdur; hastada küçük bir dalgalanma kalır.
+İletilmeyen P
+Uyarı AV düğümde durur. Ventriküller kaçış ritmini izler: bir QRS gelirse bu P’ye bağlı değildir.
+Atriyumlar kendi başlarına, ventriküllerle eşgüdüm olmadan kasılır.
